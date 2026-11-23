@@ -1,0 +1,79 @@
+{
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "targets": [
+    "snippet.durations:parse_duration",
+    "snippet.durations:clamp"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 526,
+        "completion_tokens": 3000,
+        "total_tokens": 3526,
+        "eval_seconds": 505.0
+      },
+      "seconds": 582.1,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 526,
+        "completion_tokens": 243,
+        "total_tokens": 769,
+        "eval_seconds": 34.6
+      },
+      "seconds": 542.9,
+      "finish_reason": "stop",
+      "passed": 0,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1017,
+        "completion_tokens": 227,
+        "total_tokens": 1244,
+        "eval_seconds": 33.6
+      },
+      "seconds": 94.5,
+      "finish_reason": "stop",
+      "passed": 1,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 913,
+        "completion_tokens": 227,
+        "total_tokens": 1140,
+        "eval_seconds": 33.3
+      },
+      "seconds": 99.8,
+      "finish_reason": "stop",
+      "passed": 1,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_parse_duration"
+  ],
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 1327.4,
+  "tokens": 6679,
+  "status": "ok"
+}

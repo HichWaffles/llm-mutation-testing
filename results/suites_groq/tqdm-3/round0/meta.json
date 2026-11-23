@@ -1,0 +1,40 @@
+{
+  "bug": "tqdm-3",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:tqdm.__bool__",
+    "tqdm._tqdm:tqdm.__nonzero__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.282301591,
+        "prompt_tokens": 754,
+        "prompt_time": 0.033766149,
+        "completion_tokens": 1803,
+        "completion_time": 3.773302895,
+        "total_tokens": 2557,
+        "total_time": 3.807069044,
+        "completion_tokens_details": {
+          "reasoning_tokens": 956
+        }
+      },
+      "seconds": 4.0,
+      "finish_reason": "stop",
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "final_passed": 8,
+  "final_failed": 0,
+  "seconds": 712.0,
+  "tokens": 2557,
+  "status": "ok"
+}

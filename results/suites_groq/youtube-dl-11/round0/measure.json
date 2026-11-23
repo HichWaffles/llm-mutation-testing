@@ -1,0 +1,180 @@
+{
+  "key": "youtube-dl-11",
+  "tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:str_to_int"
+  ],
+  "real_bug": {
+    "fixed_passed": 6,
+    "fixed_failed": 0,
+    "buggy_passed": 5,
+    "buggy_failed": 1,
+    "buggy_failing_tests": [
+      "test_generated.py::test_non_string_inputs_are_returned_unchanged"
+    ],
+    "caught": true,
+    "buggy_output_tail": "F.....                                                                   [100%]\n=================================== FAILURES ===================================\n________________ test_non_string_inputs_are_returned_unchanged _________________\ntest_generated.py:18: in test_non_string_inputs_are_returned_unchanged\n    assert str_to_int(value) is value\n           ^^^^^^^^^^^^^^^^^\n../../../bugs/youtube-dl/11/buggy/youtube_dl/utils.py:3524: in str_to_int\n    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/usr/lib/python3.12/re/__init__.py:186: in sub\n    return _compile(pattern, flags).sub(repl, string, count)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: expected string or bytes-like object, got 'int'\n=========================== short test summary info ============================\nFAILED test_generated.py::test_non_string_inputs_are_returned_unchanged - Typ...\n1 failed, 5 passed in 2.85s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 4,
+      "total": 4,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 2,
+      "total": 2,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "str_to_int",
+        "covered": 4,
+        "total": 4
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          3522,
+          3523,
+          3524,
+          3525
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            3522,
+            3525
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 11,
+    "killed": 11,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 11
+    },
+    "seconds": 123.2,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_1",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def str_to_int(int_str):\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n-    if not isinstance(int_str, compat_str):\n+    if isinstance(int_str, compat_str):\n         return int_str\n     int_str = re.sub(r'[,\\.\\+]', '', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_2",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = None\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_3",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(None, '', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_4",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'[,\\.\\+]', None, int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_5",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'[,\\.\\+]', '', None)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_6",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub('', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_7",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'[,\\.\\+]', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_8",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'[,\\.\\+]', '', )\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_9",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'XX[,\\.\\+]XX', '', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_10",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = re.sub(r'[,\\.\\+]', 'XXXX', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl.utils.x_str_to_int__mutmut_11",
+        "status": "killed",
+        "function": "str_to_int",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,4 +3,4 @@\n     if not isinstance(int_str, compat_str):\n         return int_str\n     int_str = re.sub(r'[,\\.\\+]', '', int_str)\n-    return int(int_str)\n+    return int(None)"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 2,
+    "killed": 2,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 2
+    },
+    "seconds": 23.9,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:3522:7:core/ReplaceUnaryOperator_Delete_Not:23",
+        "function": "str_to_int",
+        "line": 3522,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -3519,7 +3519,7 @@\n \n def str_to_int(int_str):\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n-    if not isinstance(int_str, compat_str):\n+    if  isinstance(int_str, compat_str):\n         return int_str\n     int_str = re.sub(r'[,\\.\\+]', '', int_str)\n     return int(int_str)"
+      },
+      {
+        "id": "youtube_dl/utils.py:3522:7:core/AddNot:204",
+        "function": "str_to_int",
+        "line": 3522,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -3519,7 +3519,7 @@\n \n def str_to_int(int_str):\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n-    if not isinstance(int_str, compat_str):\n+    if not not isinstance(int_str, compat_str):\n         return int_str\n     int_str = re.sub(r'[,\\.\\+]', '', int_str)\n     return int(int_str)"
+      }
+    ]
+  },
+  "seconds": 164.3
+}

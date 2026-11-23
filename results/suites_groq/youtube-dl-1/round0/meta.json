@@ -1,0 +1,62 @@
+{
+  "bug": "youtube-dl-1",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:_match_one"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.284834476,
+        "prompt_tokens": 1870,
+        "prompt_time": 0.108383358,
+        "completion_tokens": 2321,
+        "completion_time": 4.885471734,
+        "total_tokens": 4191,
+        "total_time": 4.993855092,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1113
+        }
+      },
+      "seconds": 5.5,
+      "finish_reason": "stop",
+      "passed": 26,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.018655841,
+        "prompt_tokens": 3885,
+        "prompt_time": 0.238358517,
+        "completion_tokens": 3156,
+        "completion_time": 6.716137851,
+        "total_tokens": 7041,
+        "total_time": 6.954496368,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1939
+        }
+      },
+      "seconds": 6.8,
+      "finish_reason": "stop",
+      "passed": 28,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 68,
+  "final_passed": 28,
+  "final_failed": 0,
+  "seconds": 143.7,
+  "tokens": 11232,
+  "status": "ok"
+}

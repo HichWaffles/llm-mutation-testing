@@ -1,0 +1,86 @@
+{
+  "bug": "tqdm-1",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "tqdm.contrib:tenumerate"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.017895182,
+        "prompt_tokens": 513,
+        "prompt_time": 0.023149337,
+        "completion_tokens": 2492,
+        "completion_time": 5.241498048,
+        "total_tokens": 3005,
+        "total_time": 5.264647385,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1137
+        }
+      },
+      "seconds": 5.4,
+      "finish_reason": "stop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.482725245,
+        "prompt_tokens": 2055,
+        "prompt_time": 2.019330728,
+        "completion_tokens": 1957,
+        "completion_time": 4.351511481,
+        "total_tokens": 4012,
+        "total_time": 6.370842209,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 460
+        }
+      },
+      "seconds": 8.1,
+      "finish_reason": "stop",
+      "passed": 1,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.200496202,
+        "prompt_tokens": 2515,
+        "prompt_time": 0.356808771,
+        "completion_tokens": 2746,
+        "completion_time": 5.763631028,
+        "total_tokens": 5261,
+        "total_time": 6.120439799,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1228
+        }
+      },
+      "seconds": 6.3,
+      "finish_reason": "stop",
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "final_passed": 5,
+  "final_failed": 0,
+  "seconds": 148.9,
+  "tokens": 12278,
+  "status": "ok"
+}

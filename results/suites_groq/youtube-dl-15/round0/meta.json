@@ -1,0 +1,90 @@
+{
+  "bug": "youtube-dl-15",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.048614627,
+        "prompt_tokens": 855,
+        "prompt_time": 0.048569892,
+        "completion_tokens": 2283,
+        "completion_time": 5.799252293,
+        "total_tokens": 3138,
+        "total_time": 5.847822185,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1325
+        }
+      },
+      "seconds": 8.2,
+      "finish_reason": "stop",
+      "passed": 9,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.282276932,
+        "prompt_tokens": 2416,
+        "prompt_time": 0.950179524,
+        "completion_tokens": 2771,
+        "completion_time": 6.340900759,
+        "total_tokens": 5187,
+        "total_time": 7.291080283,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1699
+        }
+      },
+      "seconds": 5565.6,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.213390069,
+        "prompt_tokens": 2353,
+        "prompt_time": 0.115754254,
+        "completion_tokens": 2654,
+        "completion_time": 5.613836952,
+        "total_tokens": 5007,
+        "total_time": 5.729591206,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1580
+        }
+      },
+      "seconds": 4355.5,
+      "finish_reason": "stop",
+      "passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 39,
+  "final_passed": 11,
+  "final_failed": 0,
+  "seconds": 10501.3,
+  "tokens": 13332,
+  "status": "ok"
+}

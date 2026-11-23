@@ -1,0 +1,13 @@
+{
+  "bug": "youtube-dl-16",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:dfxp2srt"
+  ],
+  "steps": [],
+  "pruned": [],
+  "target_lines": 159,
+  "status": "too_large"
+}

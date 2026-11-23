@@ -1,0 +1,13 @@
+{
+  "bug": "youtube-dl-2",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.extractor.common:InfoExtractor._parse_mpd_formats"
+  ],
+  "steps": [],
+  "pruned": [],
+  "target_lines": 268,
+  "status": "too_large"
+}

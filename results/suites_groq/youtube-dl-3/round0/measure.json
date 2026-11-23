@@ -1,0 +1,292 @@
+{
+  "key": "youtube-dl-3",
+  "tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:unescapeHTML"
+  ],
+  "real_bug": {
+    "fixed_passed": 15,
+    "fixed_failed": 0,
+    "buggy_passed": 14,
+    "buggy_failed": 1,
+    "buggy_failing_tests": [
+      "test_generated.py::test_ampersand_followed_by_ampersand"
+    ],
+    "caught": true,
+    "buggy_output_tail": "..........F....                                                          [100%]\n=================================== FAILURES ===================================\n_____________________ test_ampersand_followed_by_ampersand _____________________\ntest_generated.py:86: in test_ampersand_followed_by_ampersand\n    assert unescapeHTML(s) == \"&&\"\nE   AssertionError: assert '&&amp;' == '&&'\nE     \nE     - &&\nE     + &&amp;\n=============================== warnings summary ===============================\n../../../bugs/youtube-dl/3/buggy/youtube_dl/extractor/megaphone.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/3/buggy/youtube_dl/extractor/megaphone.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https://.*\\.png.*$',\n\n../../../bugs/youtube-dl/3/buggy/youtube_dl/extractor/pandatv.py:39\n  /home/hicc/work/ltm/bugs/youtube-dl/3/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: \"is not\" with 'int' literal. Did you mean \"!=\"?\n    if error_code is not 0:\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_ampersand_followed_by_ampersand - AssertionErr...\n1 failed, 14 passed, 2 warnings in 1.97s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 4,
+      "total": 4,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 2,
+      "total": 2,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "unescapeHTML",
+        "covered": 4,
+        "total": 4
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          594,
+          595,
+          596,
+          598
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            594,
+            599
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 14,
+    "killed": 14,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 14
+    },
+    "seconds": 36.0,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_1",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def unescapeHTML(s):\n-    if s is None:\n+    if s is not None:\n         return None\n     assert type(s) == compat_str"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_2",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(None) == compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_3",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) != compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_4",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        None, lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_5",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', None, s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_6",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_7",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_8",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_9",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), )"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_10",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'XX&([^&;]+;)XX', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_11",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: None, s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_12",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(None), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_13",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(None)), s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_unescapeHTML__mutmut_14",
+        "status": "killed",
+        "function": "unescapeHTML",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,4 +4,4 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(2)), s)"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 12,
+    "killed": 11,
+    "survived": 1,
+    "score": 91.7,
+    "by_status": {
+      "killed": 11,
+      "survived": 1
+    },
+    "seconds": 43.3,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_NotEq:11",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) != compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_Lt:11",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) < compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_LtE:11",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) <= compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_Gt:11",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) > compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_GtE:11",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) >= compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_Is:9",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_Is",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) is compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_IsNot:9",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/ReplaceComparisonOperator_Eq_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) is not compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:594:9:core/ReplaceComparisonOperator_Is_IsNot:10",
+        "function": "unescapeHTML",
+        "line": 594,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -591,7 +591,7 @@\n \n \n def unescapeHTML(s):\n-    if s is None:\n+    if s is not None:\n         return None\n     assert type(s) == compat_str"
+      },
+      {
+        "id": "youtube_dl/utils.py:594:7:core/AddNot:55",
+        "function": "unescapeHTML",
+        "line": 594,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -591,7 +591,7 @@\n \n \n def unescapeHTML(s):\n-    if s is None:\n+    if not s is None:\n         return None\n     assert type(s) == compat_str"
+      },
+      {
+        "id": "youtube_dl/utils.py:596:11:core/AddNot:56",
+        "function": "unescapeHTML",
+        "line": 596,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -593,7 +593,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert not type(s) == compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+      },
+      {
+        "id": "youtube_dl/utils.py:599:63:core/NumberReplacer:50",
+        "function": "unescapeHTML",
+        "line": 599,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -596,7 +596,7 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group( 2)), s)\n \n \n def get_subprocess_encoding():"
+      },
+      {
+        "id": "youtube_dl/utils.py:599:63:core/NumberReplacer:51",
+        "function": "unescapeHTML",
+        "line": 599,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -596,7 +596,7 @@\n     assert type(s) == compat_str\n \n     return re.sub(\n-        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)\n+        r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group( 0)), s)\n \n \n def get_subprocess_encoding():"
+      }
+    ]
+  },
+  "seconds": 94.9
+}

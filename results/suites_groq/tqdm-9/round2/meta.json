@@ -1,0 +1,126 @@
+{
+  "round": 2,
+  "model": "openai/gpt-oss-120b",
+  "survivors_sent": 6,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "queue_time": 0.295554268,
+            "prompt_tokens": 1484,
+            "prompt_time": 0.629416839,
+            "completion_tokens": 2004,
+            "completion_time": 4.197253563,
+            "total_tokens": 3488,
+            "total_time": 4.8266704019999995,
+            "completion_tokens_details": {
+              "reasoning_tokens": 1563
+            }
+          },
+          "seconds": 640.1
+        }
+      ],
+      "pruned": [],
+      "tests_added": 2,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M3",
+      "reason": "using '{0:1.2F}' produces the same output as '{0:1.2f}' for normal numbers."
+    },
+    {
+      "sid": "M4",
+      "reason": "using '{0:2.1F}' produces the same output as '{0:2.1f}' for normal numbers."
+    },
+    {
+      "sid": "M5",
+      "reason": "using '{0:3.0F}' produces the same output as '{0:3.0f}' for normal numbers."
+    },
+    {
+      "sid": "M6",
+      "reason": "using '{0:3.1F}' produces the same output as '{0:3.1f}' for normal numbers."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'XXZXX']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_15"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_16"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_30"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_35"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_40"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1F}Y'.format(num) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_48"
+        ]
+      },
+      "sid": "M6"
+    }
+  ],
+  "final_passed": 44,
+  "final_failed": 0,
+  "tests_added": 2,
+  "tokens": 3488,
+  "seconds": 642.4,
+  "status": "ok",
+  "bug": "tqdm-9",
+  "python": "3.12"
+}

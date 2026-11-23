@@ -1,0 +1,50 @@
+{
+  "created": 1795460533.7387612,
+  "rounds": 1,
+  "until_no_gain": false,
+  "max_rounds": 6,
+  "tools": [
+    "mutmut",
+    "cosmic-ray"
+  ],
+  "status": "interrupted",
+  "model": "openai/gpt-oss-120b",
+  "completed_rounds": [],
+  "id": "20261123-200213-durations",
+  "mode": "code",
+  "name": "durations",
+  "python": "3.12",
+  "module": "snippet.durations",
+  "file": "snippet/durations.py",
+  "code": "def parse_duration(text):\n    \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n    if not text:\n        return None\n    total, number = 0, \"\"\n    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n    for ch in text.strip().lower():\n        if ch.isdigit():\n            number += ch\n        elif ch in units and number:\n            total += int(number) * units[ch]\n            number = \"\"\n        else:\n            return None\n    if number:\n        return None\n    return total\n\n\ndef clamp(value, low, high):\n    if low > high:\n        raise ValueError(\"low must not exceed high\")\n    return max(low, min(value, high))\n",
+  "targets": [
+    {
+      "qualname": "parse_duration",
+      "lineno": 1,
+      "end_lineno": 17
+    },
+    {
+      "qualname": "clamp",
+      "lineno": 20,
+      "end_lineno": 23
+    }
+  ],
+  "started": 1795460533.777243,
+  "target_list": [
+    {
+      "file": "snippet/durations.py",
+      "module": "snippet.durations",
+      "qualname": "parse_duration",
+      "lineno": 1,
+      "end_lineno": 17
+    },
+    {
+      "file": "snippet/durations.py",
+      "module": "snippet.durations",
+      "qualname": "clamp",
+      "lineno": 20,
+      "end_lineno": 23
+    }
+  ],
+  "error": "the server stopped during this run"
+}

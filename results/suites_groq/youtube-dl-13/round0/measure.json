@@ -1,0 +1,409 @@
+{
+  "key": "youtube-dl-13",
+  "tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:urljoin"
+  ],
+  "real_bug": {
+    "fixed_passed": 12,
+    "fixed_failed": 0,
+    "buggy_passed": 11,
+    "buggy_failed": 1,
+    "buggy_failing_tests": [
+      "test_generated.py::test_absolute_path_is_returned_unchanged_for_any_base"
+    ],
+    "caught": true,
+    "buggy_output_tail": "...........F                                                             [100%]\n=================================== FAILURES ===================================\n____________ test_absolute_path_is_returned_unchanged_for_any_base _____________\n  + Exception Group Traceback (most recent call last):\n  |   File \"/home/hicc/work/ltm/suites/youtube-dl-13/round0/test_generated.py\", line 107, in test_absolute_path_is_returned_unchanged_for_any_base\n  |     path=st.from_regex(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//.*$', fullmatch=True)\n  |                ^^^\n  | ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)\n  +-+---------------- 1 ----------------\n    | Traceback (most recent call last):\n    |   File \"/home/hicc/work/ltm/suites/youtube-dl-13/round0/test_generated.py\", line 113, in test_absolute_path_is_returned_unchanged_for_any_base\n    |     assert urljoin(base, path) == path\n    |            ^^^^^^^^^^^^^^^^^^^\n    |   File \"/home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/utils.py\", line 1878, in urljoin\n    |     return compat_urlparse.urljoin(base, path)\n    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |   File \"/usr/lib/python3.12/urllib/parse.py\", line 567, in urljoin\n    |     urlparse(url, bscheme, allow_fragments)\n    |   File \"/usr/lib/python3.12/urllib/parse.py\", line 395, in urlparse\n    |     splitresult = urlsplit(url, scheme, allow_fragments)\n    |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    |   File \"/usr/lib/python3.12/urllib/parse.py\", line 514, in urlsplit\n    |     raise ValueError(\"Invalid IPv6 URL\")\n    | ValueError: Invalid IPv6 URL\n    | Failing test case: test_absolute_path_is_returned_unchanged_for_any_base(\n    |     # The test always failed when commented parts were varied together.\n    |     path='A://[',\n    | )\n    | Explanation:\n    |     These lines were always and only run by failing test cases:\n    |         /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/utils.py:1873\n    |         /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/utils.py:1878\n    +---------------- 2 ----------------\n    | Traceback (most recent call last):\n    |   File \"/home/hicc/work/ltm/suites/youtube-dl-13/round0/test_generated.py\", line 113, in test_absolute_path_is_returned_unchanged_for_any_base\n    |     assert urljoin(base, path) == path\n    | AssertionError: assert None == 'A://'\n    |  +  where None = urljoin('ftp://example.com', 'A://')\n    | Failing test case: test_absolute_path_is_returned_unchanged_for_any_base(\n    |     # The test always failed when commented parts were varied together.\n    |     path='A://',\n    | )\n    | Explanation:\n    |     These lines were always and only run by failing test cases:\n    |         /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/utils.py:1873\n    |         /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/utils.py:1878\n    +------------------------------------\n=============================== warnings summary ===============================\n../../../bugs/youtube-dl/13/buggy/youtube_dl/extractor/pandatv.py:39\n  /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: \"is not\" with 'int' literal. Did you mean \"!=\"?\n    if error_code is not 0:\n\n../../../bugs/youtube-dl/13/buggy/youtube_dl/extractor/tvnow.py:210\n  /home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/extractor/tvnow.py:210: SyntaxWarning: invalid escape sequence '\\.'\n    \"\"\"\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n================================== Hypothesis ==================================\n`git apply .hypothesis/patches/2026-11-23--33aec4c9.patch` to add failing test cases to your code.\n=========================== short test summary info ============================\nFAILED test_generated.py::test_absolute_path_is_returned_unchanged_for_any_base\n1 failed, 11 passed, 2 warnings in 4.99s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 11,
+      "total": 11,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 10,
+      "total": 10,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "urljoin",
+        "covered": 11,
+        "total": 11
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1867,
+          1868,
+          1869,
+          1870,
+          1871,
+          1872,
+          1873,
+          1874,
+          1875,
+          1877,
+          1878
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            1867,
+            1878
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 31,
+    "killed": 29,
+    "survived": 2,
+    "score": 93.5,
+    "by_status": {
+      "killed": 29,
+      "survived": 2
+    },
+    "seconds": 76.7,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_1",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n-        path = path.decode('utf-8')\n+        path = None\n     if not isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_2",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n-        path = path.decode('utf-8')\n+        path = path.decode(None)\n     if not isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_3",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n-        path = path.decode('utf-8')\n+        path = path.decode('XXutf-8XX')\n     if not isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_4",
+        "status": "survived",
+        "function": "urljoin",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n-        path = path.decode('utf-8')\n+        path = path.decode('UTF-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_5",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) and not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_6",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_7",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) or path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_8",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(None, path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_9",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', None):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_10",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_11",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', ):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_12",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'XX^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//XX', path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_13",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[a-za-z][a-za-z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_14",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[A-ZA-Z][A-ZA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_15",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n-        base = base.decode('utf-8')\n+        base = None\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_16",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n-        base = base.decode('utf-8')\n+        base = base.decode(None)\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_17",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n-        base = base.decode('utf-8')\n+        base = base.decode('XXutf-8XX')\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_18",
+        "status": "survived",
+        "function": "urljoin",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n-        base = base.decode('utf-8')\n+        base = base.decode('UTF-8')\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_19",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if not isinstance(base, compat_str) and not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_20",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_21",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if not isinstance(base, compat_str) or re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_22",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            None, base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_23",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            r'^(?:https?:)?//', None):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_24",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_25",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            r'^(?:https?:)?//', ):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_26",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            r'XX^(?:https?:)?//XX', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_27",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,6 +8,6 @@\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n-            r'^(?:https?:)?//', base):\n+            r'^(?:HTTPS?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_28",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,4 +10,4 @@\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(None, path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_29",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,4 +10,4 @@\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(base, None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_30",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,4 +10,4 @@\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(path)"
+      },
+      {
+        "id": "youtube_dl.utils.x_urljoin__mutmut_31",
+        "status": "killed",
+        "function": "urljoin",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,4 +10,4 @@\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(base, )"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 11,
+    "killed": 11,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 11
+    },
+    "seconds": 45.4,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1869:7:core/ReplaceUnaryOperator_Delete_Not:18",
+        "function": "urljoin",
+        "line": 1869,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1866,7 +1866,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if  isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl/utils.py:1869:43:core/ReplaceUnaryOperator_Delete_Not:19",
+        "function": "urljoin",
+        "line": 1869,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1866,7 +1866,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) or  path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl/utils.py:1875:7:core/ReplaceUnaryOperator_Delete_Not:20",
+        "function": "urljoin",
+        "line": 1875,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1872,7 +1872,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if  isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1875:43:core/ReplaceUnaryOperator_Delete_Not:21",
+        "function": "urljoin",
+        "line": 1875,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1872,7 +1872,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if not isinstance(base, compat_str) or  re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1867:7:core/AddNot:189",
+        "function": "urljoin",
+        "line": 1867,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1864,7 +1864,7 @@\n \n \n def urljoin(base, path):\n-    if isinstance(path, bytes):\n+    if not isinstance(path, bytes):\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None"
+      },
+      {
+        "id": "youtube_dl/utils.py:1869:7:core/AddNot:190",
+        "function": "urljoin",
+        "line": 1869,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1866,7 +1866,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if not not isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl/utils.py:1871:7:core/AddNot:191",
+        "function": "urljoin",
+        "line": 1871,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1868,7 +1868,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if not re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+      },
+      {
+        "id": "youtube_dl/utils.py:1873:7:core/AddNot:192",
+        "function": "urljoin",
+        "line": 1873,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1870,7 +1870,7 @@\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path\n-    if isinstance(base, bytes):\n+    if not isinstance(base, bytes):\n         base = base.decode('utf-8')\n     if not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1875:7:core/AddNot:193",
+        "function": "urljoin",
+        "line": 1875,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1872,7 +1872,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if not not isinstance(base, compat_str) or not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1869:40:core/ReplaceOrWithAnd:19",
+        "function": "urljoin",
+        "line": 1869,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1866,7 +1866,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) and not path:\n         return None\n     if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n         return path"
+      },
+      {
+        "id": "youtube_dl/utils.py:1875:40:core/ReplaceOrWithAnd:20",
+        "function": "urljoin",
+        "line": 1875,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1872,7 +1872,7 @@\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')\n-    if not isinstance(base, compat_str) or not re.match(\n+    if not isinstance(base, compat_str) and not re.match(\n             r'^(?:https?:)?//', base):\n         return None\n     return compat_urlparse.urljoin(base, path)"
+      }
+    ]
+  },
+  "seconds": 138.7
+}

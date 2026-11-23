@@ -1,0 +1,124 @@
+{
+  "round": 1,
+  "model": "openai/gpt-oss-120b",
+  "survivors_sent": 6,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "queue_time": 0.27550728,
+            "prompt_tokens": 1361,
+            "prompt_time": 0.072770898,
+            "completion_tokens": 3183,
+            "completion_time": 6.80461994,
+            "total_tokens": 4544,
+            "total_time": 6.877390838,
+            "completion_tokens_details": {
+              "reasoning_tokens": 2388
+            }
+          },
+          "seconds": 70.6
+        },
+        {
+          "usage": {
+            "queue_time": 0.283362287,
+            "prompt_tokens": 1869,
+            "prompt_time": 0.134084758,
+            "completion_tokens": 1513,
+            "completion_time": 3.164067129,
+            "total_tokens": 3382,
+            "total_time": 3.298151887,
+            "completion_tokens_details": {
+              "reasoning_tokens": 709
+            }
+          },
+          "seconds": 3141.9
+        }
+      ],
+      "pruned": [],
+      "tests_added": 12,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'XXZXX']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_15"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_16"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_30"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_35"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_40"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1F}Y'.format(num) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_48"
+        ]
+      },
+      "sid": "M6"
+    }
+  ],
+  "final_passed": 42,
+  "final_failed": 0,
+  "tests_added": 12,
+  "tokens": 7926,
+  "seconds": 3277.7,
+  "status": "ok",
+  "bug": "tqdm-9",
+  "python": "3.12"
+}

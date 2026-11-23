@@ -1,0 +1,43 @@
+{
+  "bug": "youtube-dl-17",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:cli_bool_option"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.0477276,
+        "prompt_tokens": 451,
+        "prompt_time": 0.018097224,
+        "completion_tokens": 1757,
+        "completion_time": 7.661644695,
+        "total_tokens": 2208,
+        "total_time": 7.679741919,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 947
+        }
+      },
+      "seconds": 7.3,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 8,
+  "final_passed": 10,
+  "final_failed": 0,
+  "seconds": 77.1,
+  "tokens": 2208,
+  "status": "ok"
+}

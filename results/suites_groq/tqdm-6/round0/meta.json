@@ -1,0 +1,61 @@
+{
+  "bug": "tqdm-6",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:tqdm.__len__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.211743849,
+        "prompt_tokens": 575,
+        "prompt_time": 0.03090065,
+        "completion_tokens": 1878,
+        "completion_time": 3.963209697,
+        "total_tokens": 2453,
+        "total_time": 3.994110347,
+        "completion_tokens_details": {
+          "reasoning_tokens": 967
+        }
+      },
+      "seconds": 4.4,
+      "finish_reason": "stop",
+      "passed": 5,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.018611879,
+        "prompt_tokens": 1936,
+        "prompt_time": 0.094597252,
+        "completion_tokens": 1721,
+        "completion_time": 3.6346424859999997,
+        "total_tokens": 3657,
+        "total_time": 3.729239738,
+        "completion_tokens_details": {
+          "reasoning_tokens": 785
+        }
+      },
+      "seconds": 3.9,
+      "finish_reason": "stop",
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "final_passed": 9,
+  "final_failed": 0,
+  "seconds": 121.5,
+  "tokens": 6110,
+  "status": "ok"
+}

@@ -1,0 +1,12 @@
+{"t": 1795460533.8, "kind": "queued", "position": 1}
+{"t": 1795460533.8, "kind": "stage", "stage": "prepare", "detail": "setting up the code and a Python environment"}
+{"t": 1795460533.9, "kind": "stage", "stage": "generate", "round": 0, "detail": "the LLM writes the baseline suite"}
+{"t": 1795460533.9, "kind": "progress", "round": 0, "tool": "generate", "step": "asking LLM"}
+{"t": 1795460533.9, "kind": "llm_call", "prompt_tokens": 683}
+{"t": 1795460538.3, "kind": "llm_done", "tokens": 2652, "seconds": 4.3}
+{"t": 1795460541.5, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 39, "failed": 2}
+{"t": 1795460541.5, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 1"}
+{"t": 1795460541.5, "kind": "llm_wait", "reason": "tokens-per-minute budget", "seconds": 53}
+{"t": 1795460600.7, "kind": "llm_call", "prompt_tokens": 2972}
+{"t": 1795460600.8, "kind": "llm_wait", "reason": "Groq 429", "seconds": 1873, "detail": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2mr7q8yekpshs8768a9tk1g` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199857, Requested 4477. Please try again in 31m12.287999999s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"t": 1795462628.7, "kind": "llm_wait", "reason": "Groq 429", "seconds": 1037, "detail": "{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2mr7q8yekpshs8768a9tk1g` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199658, Requested 2742. Please try again in 17m16.8s. Need more tokens? Upgrade to Dev Tier today at https://c"}

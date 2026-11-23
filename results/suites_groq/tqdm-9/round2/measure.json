@@ -1,0 +1,1407 @@
+{
+  "key": "tqdm-9",
+  "tests": {
+    "passed": 44,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/_tqdm.py:format_sizeof",
+    "tqdm/_tqdm.py:tqdm.__len__"
+  ],
+  "real_bug": {
+    "fixed_passed": 44,
+    "fixed_failed": 0,
+    "buggy_passed": 33,
+    "buggy_failed": 11,
+    "buggy_failing_tests": [
+      "test_generated.py::test_format_sizeof_known_values[9.995-10.0]",
+      "test_generated.py::test_format_sizeof_known_values[99.95-100]",
+      "test_generated.py::test_format_sizeof_known_values[999.95-1.00K]",
+      "test_generated.py::test_format_sizeof_known_values[999950000-1.00G]",
+      "test_generated.py::test_format_sizeof_known_values[9999999-10.0M]",
+      "test_generated.py::test_format_sizeof_known_values[9999999999999-10.0T]",
+      "test_generated.py::test_len_with_empty_iterable_uses_total",
+      "test_generated.py::test_len_without_iterable_uses_total",
+      "test_round1_b1.py::test_format_sizeof_branch_mid",
+      "test_round1_b1.py::test_len_returns_total_when_iterable_is_none",
+      "test_round1_b1.py::test_len_uses_total_when_iterable_is_empty_falsy"
+    ],
+    "caught": true,
+    "buggy_output_tail": ".0' == '100'\nE     - 100\nE     + 100.0\nE     ?    ++\n________________ test_format_sizeof_known_values[999.95-1.00K] _________________\ntest_generated.py:51: in test_format_sizeof_known_values\n    assert format_sizeof(num) == expected\nE   AssertionError: assert '1000' == '1.00K'\nE     - 1.00K\nE     + 1000\n________________ test_format_sizeof_known_values[9999999-10.0M] ________________\ntest_generated.py:51: in test_format_sizeof_known_values\n    assert format_sizeof(num) == expected\nE   AssertionError: assert '10.00M' == '10.0M'\nE     - 10.0M\nE     + 10.00M\nE     ?     +\n_______________ test_format_sizeof_known_values[999950000-1.00G] _______________\ntest_generated.py:51: in test_format_sizeof_known_values\n    assert format_sizeof(num) == expected\nE   AssertionError: assert '1000M' == '1.00G'\nE     - 1.00G\nE     + 1000M\n_____________ test_format_sizeof_known_values[9999999999999-10.0T] _____________\ntest_generated.py:51: in test_format_sizeof_known_values\n    assert format_sizeof(num) == expected\nE   AssertionError: assert '10.00T' == '10.0T'\nE     - 10.0T\nE     + 10.00T\nE     ?     +\n___________________ test_len_with_empty_iterable_uses_total ____________________\ntest_generated.py:97: in test_len_with_empty_iterable_uses_total\n    assert len(bar) == 42\nE   assert 0 == 42\nE    +  where 0 = len(<tqdm._tqdm.tqdm object at 0x762a0eeb2540>)\n----------------------------- Captured stderr call -----------------------------\n\n  0%|          | 0/42 [00:00<?, ?it/s]\n_____________________ test_len_without_iterable_uses_total _____________________\ntest_generated.py:103: in test_len_without_iterable_uses_total\n    assert len(bar) == 13\n../../../bugs/tqdm/9/buggy/tqdm/_tqdm.py:363: in __len__\n    return len(self.iterable)\nE   TypeError: object of type 'NoneType' has no len()\n----------------------------- Captured stderr call -----------------------------\n\n  0%|          | 0/13 [00:00<?, ?it/s]\n________________________ test_format_sizeof_branch_mid _________________________\ntest_round1_b1.py:15: in test_format_sizeof_branch_mid\n    assert format_sizeof(9.995) == \"10.0\"  # boundary rounds up\nE   AssertionError: assert '9.99' == '10.0'\nE     - 10.0\nE     + 9.99\n_________________ test_len_returns_total_when_iterable_is_none _________________\ntest_round1_b1.py:61: in test_len_returns_total_when_iterable_is_none\n    assert len(bar) == 7\n../../../bugs/tqdm/9/buggy/tqdm/_tqdm.py:363: in __len__\n    return len(self.iterable)\nE   TypeError: object of type 'NoneType' has no len()\n----------------------------- Captured stderr call -----------------------------\n\n  0%|          | 0/7 [00:00<?, ?it/s]\n_______________ test_len_uses_total_when_iterable_is_empty_falsy _______________\ntest_round1_b1.py:82: in test_len_uses_total_when_iterable_is_empty_falsy\n    assert len(bar) == 9\nE   assert 0 == 9\nE    +  where 0 = len(<tqdm._tqdm.tqdm object at 0x762a0edb5310>)\n----------------------------- Captured stderr call -----------------------------\n\n  0%|          | 0/9 [00:00<?, ?it/s]\n=========================== short test summary info ============================\nFAILED test_generated.py::test_format_sizeof_known_values[9.995-10.0] - Asser...\nFAILED test_generated.py::test_format_sizeof_known_values[99.95-100] - Assert...\nFAILED test_generated.py::test_format_sizeof_known_values[999.95-1.00K] - Ass...\nFAILED test_generated.py::test_format_sizeof_known_values[9999999-10.0M] - As...\nFAILED test_generated.py::test_format_sizeof_known_values[999950000-1.00G] - ...\nFAILED test_generated.py::test_format_sizeof_known_values[9999999999999-10.0T]\nFAILED test_generated.py::test_len_with_empty_iterable_uses_total - assert 0 ...\nFAILED test_generated.py::test_len_without_iterable_uses_total - TypeError: o...\nFAILED test_round1_b1.py::test_format_sizeof_branch_mid - AssertionError: ass...\nFAILED test_round1_b1.py::test_len_returns_total_when_iterable_is_none - Type...\nFAILED test_round1_b1.py::test_len_uses_total_when_iterable_is_empty_falsy - ...\n11 failed, 33 passed in 0.18s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 10,
+      "total": 10,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 8,
+      "total": 8,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "format_sizeof",
+        "covered": 9,
+        "total": 9
+      },
+      {
+        "target": "tqdm.__len__",
+        "covered": 1,
+        "total": 1
+      }
+    ],
+    "per_file": {
+      "tqdm/_tqdm.py": {
+        "covered": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          363
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            40,
+            48
+          ],
+          [
+            363,
+            363
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 50,
+    "killed": 46,
+    "survived": 4,
+    "score": 92.0,
+    "by_status": {
+      "killed": 46,
+      "survived": 4
+    },
+    "seconds": 62.7,
+    "mutants": [
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_1",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,4 +1,4 @@\n-def format_sizeof(num, suffix=''):\n+def format_sizeof(num, suffix='XXXX'):\n     \"\"\"\n     Formats a number (greater than unity) with SI Order of Magnitude prefixes."
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_2",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['XXXX', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_3",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'XXKXX', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_4",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'k', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_5",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'XXMXX', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_6",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'm', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_7",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'XXGXX', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_8",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'g', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_9",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'XXTXX', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_10",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 't', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_11",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'XXPXX', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_12",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'p', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_13",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'XXEXX', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_14",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'e', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_15",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'XXZXX']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_16",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -14,7 +14,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_17",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -15,7 +15,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(None) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_18",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -15,7 +15,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) <= 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_19",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -15,7 +15,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) < 1000.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_20",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -16,7 +16,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(None) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_21",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -16,7 +16,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) <= 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_22",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -16,7 +16,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) < 100.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_23",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -17,7 +17,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(None) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_24",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -17,7 +17,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) <= 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_25",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -17,7 +17,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) < 10.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_26",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit - suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_27",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) - unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_28",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(None) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_29",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return 'XX{0:1.2f}XX'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_30",
+        "status": "survived",
+        "function": "format_sizeof",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2F}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_31",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -19,7 +19,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit - suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_32",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -19,7 +19,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) - unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_33",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -19,7 +19,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(None) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_34",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -19,7 +19,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return 'XX{0:2.1f}XX'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_35",
+        "status": "survived",
+        "function": "format_sizeof",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -19,7 +19,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1F}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_36",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -20,6 +20,6 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit - suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_37",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -20,6 +20,6 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) - unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_38",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -20,6 +20,6 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(None) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_39",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -20,6 +20,6 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return 'XX{0:3.0f}XX'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_40",
+        "status": "survived",
+        "function": "format_sizeof",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -20,6 +20,6 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0F}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_41",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -21,5 +21,5 @@\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n-        num /= 1000.0\n+        num = 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_42",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -21,5 +21,5 @@\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n-        num /= 1000.0\n+        num *= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_43",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -21,5 +21,5 @@\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n-        num /= 1000.0\n+        num /= 1001.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_44",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -22,4 +22,4 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) - suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_45",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -22,4 +22,4 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(None) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_46",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -22,4 +22,4 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return 'XX{0:3.1f}YXX'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_47",
+        "status": "killed",
+        "function": "format_sizeof",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -22,4 +22,4 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x_format_sizeof__mutmut_48",
+        "status": "survived",
+        "function": "format_sizeof",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -22,4 +22,4 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1F}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_1",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,2 +1,2 @@\n def __len__(self):\n-    return len(self.iterable) if self.iterable else self.total\n+    return len(self.iterable) if (self.iterable) and False else self.total"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_2",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,2 +1,2 @@\n def __len__(self):\n-    return len(self.iterable) if self.iterable else self.total\n+    return len(self.iterable) if (self.iterable) or True else self.total"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 105,
+    "killed": 105,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 105
+    },
+    "seconds": 83.2,
+    "mutants": [
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_Sub:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) - unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_Sub:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit - suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Sub:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) - unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Sub:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit - suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Sub:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) - unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Sub:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit - suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Sub:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) - suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_Mul:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) * unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_Mul:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit * suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Mul:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) * unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Mul:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit * suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Mul:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) * unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Mul:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit * suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Mul:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) * suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_Div:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) / unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_Div:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit / suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Div:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) / unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Div:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit / suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Div:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) / unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Div:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit / suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Div:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) / suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_FloorDiv:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) // unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_FloorDiv:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit // suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_FloorDiv:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) // unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_FloorDiv:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit // suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_FloorDiv:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) // unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_FloorDiv:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit // suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_FloorDiv:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) // suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_Mod:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) % unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_Mod:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit % suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Mod:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) % unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Mod:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit % suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Mod:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) % unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Mod:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit % suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Mod:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) % suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_Pow:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) ** unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_Pow:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit ** suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Pow:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) ** unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Pow:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit ** suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Pow:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) ** unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Pow:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit ** suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Pow:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) ** suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_RShift:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) >> unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_RShift:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit >> suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_RShift:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) >> unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_RShift:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit >> suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_RShift:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) >> unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_RShift:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit >> suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_RShift:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) >> suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_LShift:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) << unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_LShift:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit << suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_LShift:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) << unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_LShift:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit << suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_LShift:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) << unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_LShift:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit << suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_LShift:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) << suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_BitOr:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) | unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_BitOr:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit | suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitOr:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) | unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitOr:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit | suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitOr:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) | unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitOr:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit | suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitOr:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) | suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_BitAnd:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) & unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_BitAnd:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit & suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitAnd:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) & unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitAnd:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit & suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitAnd:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) & unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitAnd:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit & suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitAnd:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) & suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:50:core/ReplaceBinaryOperator_Add_BitXor:0",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) ^ unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:44:57:core/ReplaceBinaryOperator_Add_BitXor:1",
+        "function": "format_sizeof",
+        "line": 44,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -41,7 +41,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit ^ suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitXor:2",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) ^ unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitXor:3",
+        "function": "format_sizeof",
+        "line": 45,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit ^ suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitXor:4",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) ^ unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitXor:5",
+        "function": "format_sizeof",
+        "line": 46,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit ^ suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitXor:6",
+        "function": "format_sizeof",
+        "line": 48,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -45,7 +45,7 @@\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) ^ suffix\n \n \n def format_interval(t):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_Eq:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/ReplaceComparisonOperator_Lt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) == 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_Eq:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/ReplaceComparisonOperator_Lt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) == 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_Eq:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/ReplaceComparisonOperator_Lt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) == 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_NotEq:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/ReplaceComparisonOperator_Lt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) != 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_NotEq:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/ReplaceComparisonOperator_Lt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) != 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_NotEq:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/ReplaceComparisonOperator_Lt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) != 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_LtE:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/ReplaceComparisonOperator_Lt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) <= 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_LtE:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/ReplaceComparisonOperator_Lt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) <= 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_LtE:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/ReplaceComparisonOperator_Lt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) <= 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_Gt:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/ReplaceComparisonOperator_Lt_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) > 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_Gt:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/ReplaceComparisonOperator_Lt_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) > 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_Gt:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/ReplaceComparisonOperator_Lt_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) > 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_GtE:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/ReplaceComparisonOperator_Lt_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) >= 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_GtE:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/ReplaceComparisonOperator_Lt_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) >= 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_GtE:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/ReplaceComparisonOperator_Lt_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) >= 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:11:core/AddNot:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if not abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:15:core/AddNot:1",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if not abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:19:core/AddNot:2",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if not abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:363:37:core/AddNot:32",
+        "function": "__len__",
+        "line": 363,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -360,7 +360,7 @@\n         self.n = 0\n \n     def __len__(self):\n-        return len(self.iterable) if self.iterable else self.total\n+        return len(self.iterable) if not self.iterable else self.total\n \n     def __iter__(self):\n         ''' Backward-compatibility to use: for x in tqdm(iterable) '''"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:22:core/NumberReplacer:0",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) < 1000.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:41:22:core/NumberReplacer:1",
+        "function": "format_sizeof",
+        "line": 41,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -38,7 +38,7 @@\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n-        if abs(num) < 999.95:\n+        if abs(num) < 998.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:26:core/NumberReplacer:2",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) < 100.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:42:26:core/NumberReplacer:3",
+        "function": "format_sizeof",
+        "line": 42,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) < 98.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:30:core/NumberReplacer:4",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) < 10.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:43:30:core/NumberReplacer:5",
+        "function": "format_sizeof",
+        "line": 43,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -40,7 +40,7 @@\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n-                if abs(num) < 9.995:\n+                if abs(num) < 8.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:47:15:core/NumberReplacer:6",
+        "function": "format_sizeof",
+        "line": 47,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -44,7 +44,7 @@\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n-        num /= 1000.0\n+        num /= 1001.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:47:15:core/NumberReplacer:7",
+        "function": "format_sizeof",
+        "line": 47,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -44,7 +44,7 @@\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n-        num /= 1000.0\n+        num /= 999.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:40:16:core/ZeroIterationForLoop:0",
+        "function": "format_sizeof",
+        "line": 40,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -37,7 +37,7 @@\n     out  : str\n         Number with Order of Magnitude SI unit postfix.\n     \"\"\"\n-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in []:\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:"
+      }
+    ]
+  },
+  "seconds": 149.3
+}

@@ -1,0 +1,2159 @@
+{
+  "key": "youtube-dl-6",
+  "tests": {
+    "passed": 26,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:parse_dfxp_time_expr",
+    "youtube_dl/utils.py:dfxp2srt"
+  ],
+  "real_bug": {
+    "fixed_passed": 26,
+    "fixed_failed": 0,
+    "buggy_passed": 24,
+    "buggy_failed": 2,
+    "buggy_failing_tests": [
+      "test_generated.py::test_dfxp2srt_skips_paragraph_without_begin",
+      "test_generated.py::test_parse_dfxp_time_expr_empty_returns_none"
+    ],
+    "caught": true,
+    "buggy_output_tail": "e.py:55: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xfileshare.py:64\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xfileshare.py:64: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xfileshare.py:75\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xfileshare.py:75: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:43\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:43: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:60\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xuite.py:60: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/xvideos.py:55\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/xvideos.py:55: SyntaxWarning: invalid escape sequence '\\('\n    'mobileReplacePlayerDivTwoQual\\(([^)]+)\\)',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/yesjapan.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/yesjapan.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/yinyuetai.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/yinyuetai.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/ynet.py:20\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/ynet.py:28\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/youporn.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/youporn.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/youporn.py:46\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/youporn.py:46: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/yourupload.py:22\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/yourupload.py:22: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/zapiks.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/zapiks.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/6/buggy/youtube_dl/extractor/zingmp3.py:71\n  /home/hicc/work/ltm/bugs/youtube-dl/6/buggy/youtube_dl/extractor/zingmp3.py:71: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_parse_dfxp_time_expr_empty_returns_none - Asse...\nFAILED test_generated.py::test_dfxp2srt_skips_paragraph_without_begin - KeyEr...\n2 failed, 24 passed, 413 warnings in 0.90s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 32,
+      "total": 36,
+      "pct": 88.9
+    },
+    "branch": {
+      "covered": 18,
+      "total": 22,
+      "pct": 81.8
+    },
+    "per_target": [
+      {
+        "target": "parse_dfxp_time_expr",
+        "covered": 8,
+        "total": 8
+      },
+      {
+        "target": "dfxp2srt",
+        "covered": 24,
+        "total": 28
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1978,
+          1979,
+          1981,
+          1982,
+          1983,
+          1985,
+          1986,
+          1987,
+          1995,
+          2000,
+          2001,
+          2003,
+          2005,
+          2006,
+          2007,
+          2013,
+          2015,
+          2016,
+          2017,
+          2019,
+          2020,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026,
+          2027,
+          2028,
+          2029,
+          2031,
+          2032,
+          2038
+        ],
+        "missing": [
+          2008,
+          2009,
+          2011,
+          2030
+        ],
+        "partial": [
+          2006,
+          2029
+        ],
+        "ranges": [
+          [
+            1978,
+            1987
+          ],
+          [
+            1995,
+            2038
+          ]
+        ],
+        "missing_branches": [
+          [
+            2006,
+            2008
+          ],
+          [
+            2008,
+            2009
+          ],
+          [
+            2008,
+            2011
+          ],
+          [
+            2029,
+            2030
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 148,
+    "killed": 117,
+    "survived": 31,
+    "score": 79.1,
+    "by_status": {
+      "killed": 117,
+      "survived": 31
+    },
+    "seconds": 141.0,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_1",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_2",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = None\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_3",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(None, time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_4",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', None)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_5",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_6",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', )\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_7",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'XX^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$XX', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_8",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?p<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_9",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<TIME_OFFSET>\\d+(?:\\.\\d+)?)S?$', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_10",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(None)\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_11",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group(None))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_12",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group('XXtime_offsetXX'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_13",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group('TIME_OFFSET'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_14",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = None\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_15",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = re.match(None, time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_16",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', None)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_17",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = re.match(time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_18",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', )\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_19",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n+    mobj = re.match(r'XX^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$XX', time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_20",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) - float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_21",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) - 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_22",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 / int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_23",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3601 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_24",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(None) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_25",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(None)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_26",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(2)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_27",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 / int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_28",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 61 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_29",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(None) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_30",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(None)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_31",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(3)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_32",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_33",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(None))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_34",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(4))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_1",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,8 +1,5 @@\n def dfxp2srt(dfxp_data):\n-    _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n-    })\n+    _x = None\n \n     def parse_node(node):\n         str_or_empty = functools.partial(str_or_none, default='')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_2",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def dfxp2srt(dfxp_data):\n-    _x = functools.partial(xpath_with_ns, ns_map={\n+    _x = functools.partial(None, ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_3",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,8 +1,5 @@\n def dfxp2srt(dfxp_data):\n-    _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n-    })\n+    _x = functools.partial(xpath_with_ns, ns_map=None)\n \n     def parse_node(node):\n         str_or_empty = functools.partial(str_or_none, default='')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_4",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def dfxp2srt(dfxp_data):\n-    _x = functools.partial(xpath_with_ns, ns_map={\n+    _x = functools.partial(ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_5",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,8 +1,5 @@\n def dfxp2srt(dfxp_data):\n-    _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n-    })\n+    _x = functools.partial(xpath_with_ns, )\n \n     def parse_node(node):\n         str_or_empty = functools.partial(str_or_none, default='')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_6",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n+        'XXttmlXX': 'http://www.w3.org/ns/ttml',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_7",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n+        'TTML': 'http://www.w3.org/ns/ttml',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_8",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n+        'ttml': 'XXhttp://www.w3.org/ns/ttmlXX',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_9",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n-        'ttml': 'http://www.w3.org/ns/ttml',\n+        'ttml': 'HTTP://WWW.W3.ORG/NS/TTML',\n         'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n     })"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_10",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n+        'XXttaf1XX': 'http://www.w3.org/2006/10/ttaf1',\n     })\n \n     def parse_node(node):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_11",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n+        'TTAF1': 'http://www.w3.org/2006/10/ttaf1',\n     })\n \n     def parse_node(node):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_12",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n+        'ttaf1': 'XXhttp://www.w3.org/2006/10/ttaf1XX',\n     })\n \n     def parse_node(node):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_13",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def dfxp2srt(dfxp_data):\n     _x = functools.partial(xpath_with_ns, ns_map={\n         'ttml': 'http://www.w3.org/ns/ttml',\n-        'ttaf1': 'http://www.w3.org/2006/10/ttaf1',\n+        'ttaf1': 'HTTP://WWW.W3.ORG/2006/10/TTAF1',\n     })\n \n     def parse_node(node):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_14",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = None\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_15",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = functools.partial(None, default='')\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_16",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = functools.partial(str_or_none, default=None)\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_17",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = functools.partial(default='')\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_18",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = functools.partial(str_or_none, )\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_19",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n     })\n \n     def parse_node(node):\n-        str_or_empty = functools.partial(str_or_none, default='')\n+        str_or_empty = functools.partial(str_or_none, default='XXXX')\n \n         out = str_or_empty(node.text)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_20",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     def parse_node(node):\n         str_or_empty = functools.partial(str_or_none, default='')\n \n-        out = str_or_empty(node.text)\n+        out = None\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_21",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     def parse_node(node):\n         str_or_empty = functools.partial(str_or_none, default='')\n \n-        out = str_or_empty(node.text)\n+        out = str_or_empty(None)\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_22",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag not in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_23",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x(None), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_24",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('XXttml:brXX'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_25",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('TTML:BR'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_26",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('ttml:br'), _x(None), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_27",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('ttml:br'), _x('XXttaf1:brXX'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_28",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('ttml:br'), _x('TTAF1:BR'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_29",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'XXbrXX'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_30",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'BR'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_31",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out = '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_32",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out -= '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_33",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' - str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_34",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += 'XX\\nXX' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_35",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' + str_or_empty(None)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_36",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag not in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_37",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x(None), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_38",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('XXttml:spanXX'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_39",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('TTML:SPAN'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_40",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('ttml:span'), _x(None), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_41",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('ttml:span'), _x('XXttaf1:spanXX'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_42",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('ttml:span'), _x('TTAF1:SPAN'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_43",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'XXspanXX'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_44",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n-            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n+            elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'SPAN'):\n                 out += str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_45",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n-                out += str_or_empty(parse_node(child))\n+                out = str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_46",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n-                out += str_or_empty(parse_node(child))\n+                out -= str_or_empty(parse_node(child))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_47",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n-                out += str_or_empty(parse_node(child))\n+                out += str_or_empty(None)\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_48",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n-                out += str_or_empty(parse_node(child))\n+                out += str_or_empty(parse_node(None))\n             else:\n                 out += str_or_empty(xml.etree.ElementTree.tostring(child))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_49",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n-                out += str_or_empty(xml.etree.ElementTree.tostring(child))\n+                out = str_or_empty(xml.etree.ElementTree.tostring(child))\n \n         return out"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_50",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n-                out += str_or_empty(xml.etree.ElementTree.tostring(child))\n+                out -= str_or_empty(xml.etree.ElementTree.tostring(child))\n \n         return out"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_51",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n-                out += str_or_empty(xml.etree.ElementTree.tostring(child))\n+                out += str_or_empty(None)\n \n         return out"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_52",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:\n-                out += str_or_empty(xml.etree.ElementTree.tostring(child))\n+                out += str_or_empty(xml.etree.ElementTree.tostring(None))\n \n         return out"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_53",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n \n         return out\n \n-    dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n+    dfxp = None\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_54",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n \n         return out\n \n-    dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n+    dfxp = compat_etree_fromstring(None)\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_55",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n \n         return out\n \n-    dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n+    dfxp = compat_etree_fromstring(dfxp_data.encode(None))\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_56",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n \n         return out\n \n-    dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n+    dfxp = compat_etree_fromstring(dfxp_data.encode('XXutf-8XX'))\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_57",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n \n         return out\n \n-    dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n+    dfxp = compat_etree_fromstring(dfxp_data.encode('UTF-8'))\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_58",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return out\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n-    out = []\n+    out = None\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_59",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = None\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_60",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) and dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_61",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) and dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_62",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(None) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_63",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x(None)) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_64",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('XX.//ttml:pXX')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_65",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//TTML:P')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_66",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(None) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_67",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x(None)) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_68",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('XX.//ttaf1:pXX')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_69",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//TTAF1:P')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_70",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall(None)\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_71",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('XX.//pXX')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_72",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//P')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_73",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,7 +23,7 @@\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n-    if not paras:\n+    if paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_74",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError(None)\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_75",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('XXInvalid dfxp/TTML subtitleXX')\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_76",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('invalid dfxp/ttml subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_77",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('INVALID DFXP/TTML SUBTITLE')\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_78",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(None, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_79",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, None):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_80",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_81",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, ):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_82",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, itertools.count(None)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_83",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, itertools.count(2)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_84",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n-        begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n+        begin_time = None\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_85",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n-        begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n+        begin_time = parse_dfxp_time_expr(None)\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_86",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n-        begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n+        begin_time = parse_dfxp_time_expr(para.attrib.get(None))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_87",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n-        begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n+        begin_time = parse_dfxp_time_expr(para.attrib.get('XXbeginXX'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_88",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):\n-        begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n+        begin_time = parse_dfxp_time_expr(para.attrib.get('BEGIN'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_89",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n-        end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n+        end_time = None\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_90",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n-        end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n+        end_time = parse_dfxp_time_expr(None)\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_91",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n-        end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n+        end_time = parse_dfxp_time_expr(para.attrib.get(None))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_92",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n-        end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n+        end_time = parse_dfxp_time_expr(para.attrib.get('XXendXX'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_93",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n \n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n-        end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n+        end_time = parse_dfxp_time_expr(para.attrib.get('END'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_94",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n-        dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n+        dur = None\n         if begin_time is None:\n             continue\n         if not end_time:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_95",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n-        dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n+        dur = parse_dfxp_time_expr(None)\n         if begin_time is None:\n             continue\n         if not end_time:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_96",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n-        dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n+        dur = parse_dfxp_time_expr(para.attrib.get(None))\n         if begin_time is None:\n             continue\n         if not end_time:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_97",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n-        dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n+        dur = parse_dfxp_time_expr(para.attrib.get('XXdurXX'))\n         if begin_time is None:\n             continue\n         if not end_time:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_98",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n     for para, index in zip(paras, itertools.count(1)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n-        dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n+        dur = parse_dfxp_time_expr(para.attrib.get('DUR'))\n         if begin_time is None:\n             continue\n         if not end_time:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_99",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n-        if begin_time is None:\n+        if begin_time is not None:\n             continue\n         if not end_time:\n             if not dur:"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_100",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -31,7 +31,7 @@\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n-            continue\n+            break\n         if not end_time:\n             if not dur:\n                 continue"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_101",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -32,7 +32,7 @@\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue\n-        if not end_time:\n+        if end_time:\n             if not dur:\n                 continue\n             end_time = begin_time + dur"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_102",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n         if begin_time is None:\n             continue\n         if not end_time:\n-            if not dur:\n+            if dur:\n                 continue\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_103",
+        "status": "survived",
+        "function": "dfxp2srt",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -34,7 +34,7 @@\n             continue\n         if not end_time:\n             if not dur:\n-                continue\n+                break\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_104",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = None\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_105",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time - dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_106",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,10 +36,6 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n-            index,\n-            srt_subtitles_timecode(begin_time),\n-            srt_subtitles_timecode(end_time),\n-            parse_node(para)))\n+        out.append(None)\n \n     return ''.join(out)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_107",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,7 +36,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' / (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_108",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,7 +36,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('XX%d\\n%s --> %s\\n%s\\n\\nXX' % (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_109",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,7 +36,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%D\\n%S --> %S\\n%S\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_110",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -38,7 +38,7 @@\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n-            srt_subtitles_timecode(begin_time),\n+            srt_subtitles_timecode(None),\n             srt_subtitles_timecode(end_time),\n             parse_node(para)))"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_111",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -39,7 +39,7 @@\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),\n-            srt_subtitles_timecode(end_time),\n+            srt_subtitles_timecode(None),\n             parse_node(para)))\n \n     return ''.join(out)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_112",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,6 +40,6 @@\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),\n-            parse_node(para)))\n+            parse_node(None)))\n \n     return ''.join(out)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_113",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -42,4 +42,4 @@\n             srt_subtitles_timecode(end_time),\n             parse_node(para)))\n \n-    return ''.join(out)\n+    return ''.join(None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_dfxp2srt__mutmut_114",
+        "status": "killed",
+        "function": "dfxp2srt",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -42,4 +42,4 @@\n             srt_subtitles_timecode(end_time),\n             parse_node(para)))\n \n-    return ''.join(out)\n+    return 'XXXX'.join(out)"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 108,
+    "killed": 106,
+    "survived": 2,
+    "score": 98.1,
+    "by_status": {
+      "killed": 106,
+      "survived": 2
+    },
+    "seconds": 167.0,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Sub:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) - 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Sub:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) - float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_Sub:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' - str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_Sub:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time - dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Mul:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) * 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Mul:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) * float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_Mul:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' * str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_Mul:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time * dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Div:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) / 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Div:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) / float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_Div:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' / str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_Div:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time / dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_FloorDiv:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) // 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_FloorDiv:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) // float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_FloorDiv:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' // str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_FloorDiv:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time // dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Mod:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) % 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Mod:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) % float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_Mod:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' % str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_Mod:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time % dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Pow:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) ** 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Pow:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) ** float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_Pow:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' ** str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_Pow:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time ** dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_RShift:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) >> 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_RShift:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) >> float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_RShift:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' >> str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_RShift:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time >> dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_LShift:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) << 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_LShift:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) << float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_LShift:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' << str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_LShift:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time << dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitOr:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) | 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitOr:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) | float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_BitOr:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' | str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_BitOr:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time | dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitAnd:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) & 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitAnd:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) & float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_BitAnd:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' & str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_BitAnd:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time & dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitXor:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) ^ 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitXor:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) ^ float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2007:28:core/ReplaceBinaryOperator_Add_BitXor:30",
+        "function": "parse_node",
+        "line": 2007,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2004,7 +2004,7 @@\n \n         for child in node:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n-                out += '\\n' + str_or_empty(child.tail)\n+                out += '\\n' ^ str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))\n             else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2031:34:core/ReplaceBinaryOperator_Add_BitXor:31",
+        "function": "dfxp2srt",
+        "line": 2031,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2028,7 +2028,7 @@\n         if not end_time:\n             if not dur:\n                 continue\n-            end_time = begin_time + dur\n+            end_time = begin_time ^ dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,\n             srt_subtitles_timecode(begin_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Add:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 + int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Add:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 + int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Sub:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 - int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Sub:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 - int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Div:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 / int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Div:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 / int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_FloorDiv:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 // int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_FloorDiv:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 // int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Mod:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 % int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Mod:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 % int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Pow:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 ** int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Pow:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 ** int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_RShift:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 >> int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_RShift:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 >> int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_LShift:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 << int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_LShift:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 << int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitOr:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 | int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitOr:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 | int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitAnd:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 & int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitAnd:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 & int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitXor:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 ^ int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitXor:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 ^ int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_Add:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' + (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_Sub:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' - (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_Mul:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' * (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_Div:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' / (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_FloorDiv:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' // (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_Pow:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' ** (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_RShift:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' >> (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_LShift:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' << (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_BitOr:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' | (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_BitAnd:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' & (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2032:43:core/ReplaceBinaryOperator_Mod_BitXor:42",
+        "function": "dfxp2srt",
+        "line": 2032,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2029,7 +2029,7 @@\n             if not dur:\n                 continue\n             end_time = begin_time + dur\n-        out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n+        out.append('%d\\n%s --> %s\\n%s\\n\\n' ^ (\n             index,\n             srt_subtitles_timecode(begin_time),\n             srt_subtitles_timecode(end_time),"
+      },
+      {
+        "id": "youtube_dl/utils.py:2026:22:core/ReplaceComparisonOperator_Is_IsNot:41",
+        "function": "dfxp2srt",
+        "line": 2026,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2023,7 +2023,7 @@\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n-        if begin_time is None:\n+        if begin_time is not None:\n             continue\n         if not end_time:\n             if not dur:"
+      },
+      {
+        "id": "youtube_dl/utils.py:1978:7:core/ReplaceUnaryOperator_Delete_Not:26",
+        "function": "parse_dfxp_time_expr",
+        "line": 1978,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1975,7 +1975,7 @@\n \n \n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if  time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:2019:7:core/ReplaceUnaryOperator_Delete_Not:27",
+        "function": "dfxp2srt",
+        "line": 2019,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2016,7 +2016,7 @@\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n-    if not paras:\n+    if  paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2028:11:core/ReplaceUnaryOperator_Delete_Not:28",
+        "function": "dfxp2srt",
+        "line": 2028,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2025,7 +2025,7 @@\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue\n-        if not end_time:\n+        if  end_time:\n             if not dur:\n                 continue\n             end_time = begin_time + dur"
+      },
+      {
+        "id": "youtube_dl/utils.py:2029:15:core/ReplaceUnaryOperator_Delete_Not:29",
+        "function": "dfxp2srt",
+        "line": 2029,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2026,7 +2026,7 @@\n         if begin_time is None:\n             continue\n         if not end_time:\n-            if not dur:\n+            if  dur:\n                 continue\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:1978:7:core/AddNot:224",
+        "function": "parse_dfxp_time_expr",
+        "line": 1978,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1975,7 +1975,7 @@\n \n \n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if not not time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1982:7:core/AddNot:225",
+        "function": "parse_dfxp_time_expr",
+        "line": 1982,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1979,7 +1979,7 @@\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n-    if mobj:\n+    if not mobj:\n         return float(mobj.group('time_offset'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1986:7:core/AddNot:226",
+        "function": "parse_dfxp_time_expr",
+        "line": 1986,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1983,7 +1983,7 @@\n         return float(mobj.group('time_offset'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n-    if mobj:\n+    if not mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2006:15:core/AddNot:227",
+        "function": "parse_node",
+        "line": 2006,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2003,7 +2003,7 @@\n         out = str_or_empty(node.text)\n \n         for child in node:\n-            if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n+            if not child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):\n                 out += str_or_empty(parse_node(child))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2019:7:core/AddNot:228",
+        "function": "dfxp2srt",
+        "line": 2019,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2016,7 +2016,7 @@\n     out = []\n     paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n-    if not paras:\n+    if not not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n     for para, index in zip(paras, itertools.count(1)):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2026:11:core/AddNot:229",
+        "function": "dfxp2srt",
+        "line": 2026,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2023,7 +2023,7 @@\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n-        if begin_time is None:\n+        if not begin_time is None:\n             continue\n         if not end_time:\n             if not dur:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2028:11:core/AddNot:230",
+        "function": "dfxp2srt",
+        "line": 2028,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2025,7 +2025,7 @@\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n             continue\n-        if not end_time:\n+        if not not end_time:\n             if not dur:\n                 continue\n             end_time = begin_time + dur"
+      },
+      {
+        "id": "youtube_dl/utils.py:2029:15:core/AddNot:231",
+        "function": "dfxp2srt",
+        "line": 2029,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2026,7 +2026,7 @@\n         if begin_time is None:\n             continue\n         if not end_time:\n-            if not dur:\n+            if not not dur:\n                 continue\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2017:42:core/ReplaceOrWithAnd:18",
+        "function": "dfxp2srt",
+        "line": 2017,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2014,7 +2014,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) and dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2017:76:core/ReplaceOrWithAnd:19",
+        "function": "dfxp2srt",
+        "line": 2017,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2014,7 +2014,7 @@\n \n     dfxp = compat_etree_fromstring(dfxp_data.encode('utf-8'))\n     out = []\n-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(_x('.//ttaf1:p')) and dfxp.findall('.//p')\n \n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2027:12:core/ReplaceContinueWithBreak:3",
+        "function": "dfxp2srt",
+        "line": 2027,
+        "operator": "core/ReplaceContinueWithBreak",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2024,7 +2024,7 @@\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))\n         if begin_time is None:\n-            continue\n+            break\n         if not end_time:\n             if not dur:\n                 continue"
+      },
+      {
+        "id": "youtube_dl/utils.py:2030:16:core/ReplaceContinueWithBreak:4",
+        "function": "dfxp2srt",
+        "line": 2030,
+        "operator": "core/ReplaceContinueWithBreak",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2027,7 +2027,7 @@\n             continue\n         if not end_time:\n             if not dur:\n-                continue\n+                break\n             end_time = begin_time + dur\n         out.append('%d\\n%s --> %s\\n%s\\n\\n' % (\n             index,"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:15:core/NumberReplacer:450",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3601 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:15:core/NumberReplacer:451",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3599 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:37:core/NumberReplacer:452",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group( 2)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:37:core/NumberReplacer:453",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group( 0)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:43:core/NumberReplacer:454",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 61 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:43:core/NumberReplacer:455",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 59 * int(mobj.group(2)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:63:core/NumberReplacer:456",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group( 3)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:63:core/NumberReplacer:457",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group( 1)) + float(mobj.group(3))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:86:core/NumberReplacer:458",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group( 4))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:86:core/NumberReplacer:459",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:\\.\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group( 2))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2022:50:core/NumberReplacer:472",
+        "function": "dfxp2srt",
+        "line": 2022,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2019,7 +2019,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, itertools.count( 2)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2022:50:core/NumberReplacer:473",
+        "function": "dfxp2srt",
+        "line": 2022,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2019,7 +2019,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in zip(paras, itertools.count( 0)):\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2005:21:core/ZeroIterationForLoop:12",
+        "function": "parse_node",
+        "line": 2005,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2002,7 +2002,7 @@\n \n         out = str_or_empty(node.text)\n \n-        for child in node:\n+        for child in []:\n             if child.tag in (_x('ttml:br'), _x('ttaf1:br'), 'br'):\n                 out += '\\n' + str_or_empty(child.tail)\n             elif child.tag in (_x('ttml:span'), _x('ttaf1:span'), 'span'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2022:23:core/ZeroIterationForLoop:13",
+        "function": "dfxp2srt",
+        "line": 2022,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2019,7 +2019,7 @@\n     if not paras:\n         raise ValueError('Invalid dfxp/TTML subtitle')\n \n-    for para, index in zip(paras, itertools.count(1)):\n+    for para, index in []:\n         begin_time = parse_dfxp_time_expr(para.attrib.get('begin'))\n         end_time = parse_dfxp_time_expr(para.attrib.get('end'))\n         dur = parse_dfxp_time_expr(para.attrib.get('dur'))"
+      }
+    ]
+  },
+  "seconds": 315.3
+}

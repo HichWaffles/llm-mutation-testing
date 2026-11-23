@@ -1,0 +1,108 @@
+{
+  "bug": "youtube-dl-7",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.878431644,
+        "prompt_tokens": 609,
+        "prompt_time": 0.134482248,
+        "completion_tokens": 3209,
+        "completion_time": 6.853131416,
+        "total_tokens": 3818,
+        "total_time": 6.9876136639999995,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2416
+        }
+      },
+      "seconds": 10.0,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.285087927,
+        "prompt_tokens": 2239,
+        "prompt_time": 0.113172008,
+        "completion_tokens": 4040,
+        "completion_time": 8.472910311,
+        "total_tokens": 6279,
+        "total_time": 8.586082318999999,
+        "completion_tokens_details": {
+          "reasoning_tokens": 3268
+        }
+      },
+      "seconds": 8.4,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.211946683,
+        "prompt_tokens": 2213,
+        "prompt_time": 0.223258621,
+        "completion_tokens": 4092,
+        "completion_time": 10.271213669,
+        "total_tokens": 6305,
+        "total_time": 10.49447229,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3139
+        }
+      },
+      "seconds": 10.1,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.212154918,
+        "prompt_tokens": 2394,
+        "prompt_time": 0.108039223,
+        "completion_tokens": 801,
+        "completion_time": 1.681391077,
+        "total_tokens": 3195,
+        "total_time": 1.7894303,
+        "completion_tokens_details": {
+          "reasoning_tokens": 264
+        }
+      },
+      "seconds": 2.2,
+      "finish_reason": "stop",
+      "passed": 10,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "final_passed": 10,
+  "final_failed": 0,
+  "seconds": 404.2,
+  "tokens": 19597,
+  "status": "ok"
+}

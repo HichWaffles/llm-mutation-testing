@@ -1,0 +1,13 @@
+{
+  "bug": "tqdm-7",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.10",
+  "targets": [
+    "tqdm._main:main"
+  ],
+  "steps": [],
+  "pruned": [],
+  "target_lines": 90,
+  "status": "too_large"
+}

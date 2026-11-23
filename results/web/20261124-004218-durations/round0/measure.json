@@ -1,0 +1,699 @@
+{
+  "key": "20261124-004218-durations",
+  "tests": {
+    "passed": 1,
+    "failed": 0
+  },
+  "targets": [
+    "snippet/durations.py:parse_duration",
+    "snippet/durations.py:clamp"
+  ],
+  "real_bug": null,
+  "coverage": {
+    "line": {
+      "covered": 3,
+      "total": 17,
+      "pct": 17.6
+    },
+    "branch": {
+      "covered": 2,
+      "total": 12,
+      "pct": 16.7
+    },
+    "per_target": [
+      {
+        "target": "parse_duration",
+        "covered": 0,
+        "total": 14
+      },
+      {
+        "target": "clamp",
+        "covered": 3,
+        "total": 3
+      }
+    ],
+    "per_file": {
+      "snippet/durations.py": {
+        "covered": [
+          21,
+          22,
+          23
+        ],
+        "missing": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17
+        ],
+        "partial": [],
+        "ranges": [
+          [
+            3,
+            17
+          ],
+          [
+            21,
+            23
+          ]
+        ],
+        "missing_branches": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 37,
+    "killed": 8,
+    "survived": 29,
+    "score": 21.6,
+    "by_status": {
+      "no tests": 25,
+      "survived": 4,
+      "killed": 8
+    },
+    "seconds": 40.5,
+    "mutants": [
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_1",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,6 +1,6 @@\n def parse_duration(text):\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n-    if not text:\n+    if text:\n         return None\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_2",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -2,7 +2,7 @@\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n     if not text:\n         return None\n-    total, number = 0, \"\"\n+    total, number = None\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_3",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -2,7 +2,7 @@\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n     if not text:\n         return None\n-    total, number = 0, \"\"\n+    total, number = 1, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_4",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -2,7 +2,7 @@\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n     if not text:\n         return None\n-    total, number = 0, \"\"\n+    total, number = 0, \"XXXX\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_5",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = None\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_6",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"XXhXX\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_7",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"H\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_8",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3601, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_9",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"XXmXX\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_10",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"M\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_11",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 61, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_12",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 60, \"XXsXX\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_13",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 60, \"S\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_14",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 60, \"s\": 2}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_15",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -4,7 +4,7 @@\n         return None\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n-    for ch in text.strip().lower():\n+    for ch in text.strip().upper():\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_16",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -6,7 +6,7 @@\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n-            number += ch\n+            number = ch\n         elif ch in units and number:\n             total += int(number) * units[ch]\n             number = \"\""
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_17",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -6,7 +6,7 @@\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n-            number += ch\n+            number -= ch\n         elif ch in units and number:\n             total += int(number) * units[ch]\n             number = \"\""
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_18",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -7,7 +7,7 @@\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch\n-        elif ch in units and number:\n+        elif ch in units or number:\n             total += int(number) * units[ch]\n             number = \"\"\n         else:"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_19",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -7,7 +7,7 @@\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch\n-        elif ch in units and number:\n+        elif ch not in units and number:\n             total += int(number) * units[ch]\n             number = \"\"\n         else:"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_20",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total = int(number) * units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_21",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total -= int(number) * units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_22",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) / units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_23",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(None) * units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_24",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -9,7 +9,7 @@\n             number += ch\n         elif ch in units and number:\n             total += int(number) * units[ch]\n-            number = \"\"\n+            number = None\n         else:\n             return None\n     if number:"
+      },
+      {
+        "id": "snippet.durations.x_parse_duration__mutmut_25",
+        "status": "no tests",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -9,7 +9,7 @@\n             number += ch\n         elif ch in units and number:\n             total += int(number) * units[ch]\n-            number = \"\"\n+            number = \"XXXX\"\n         else:\n             return None\n     if number:"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_1",
+        "status": "survived",
+        "function": "clamp",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n-    if low > high:\n+    if low >= high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_2",
+        "status": "survived",
+        "function": "clamp",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(None)\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_3",
+        "status": "survived",
+        "function": "clamp",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(\"XXlow must not exceed highXX\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_4",
+        "status": "survived",
+        "function": "clamp",
+        "killed": false,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(\"LOW MUST NOT EXCEED HIGH\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_5",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(None, min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_6",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, None)"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_7",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(min(value, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_8",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, )"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_9",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, min(None, high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_10",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, min(value, None))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_11",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, min(high))"
+      },
+      {
+        "id": "snippet.durations.x_clamp__mutmut_12",
+        "status": "killed",
+        "function": "clamp",
+        "killed": true,
+        "diff": "--- snippet/durations.py\n+++ snippet/durations.py\n@@ -1,4 +1,4 @@\n def clamp(value, low, high):\n     if low > high:\n         raise ValueError(\"low must not exceed high\")\n-    return max(low, min(value, high))\n+    return max(low, min(value, ))"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 33,
+    "killed": 7,
+    "survived": 26,
+    "score": 21.2,
+    "by_status": {
+      "survived": 26,
+      "killed": 7
+    },
+    "seconds": 46.2,
+    "mutants": [
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_Add:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) + units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_Sub:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) - units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_Div:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) / units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_FloorDiv:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) // units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_Mod:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) % units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_Pow:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) ** units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_RShift:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) >> units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_LShift:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) << units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_BitOr:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) | units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_BitAnd:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) & units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:11:33:core/ReplaceBinaryOperator_Mul_BitXor:0",
+        "function": "parse_duration",
+        "line": 11,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -8,7 +8,7 @@\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:\n-            total += int(number) * units[ch]\n+            total += int(number) ^ units[ch]\n             number = \"\"\n         else:\n             return None"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_Eq:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low == high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_NotEq:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low != high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_Lt:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low < high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_LtE:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low <= high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_GtE:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_GtE",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low >= high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_Is:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low is high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:21:11:core/ReplaceComparisonOperator_Gt_IsNot:0",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/ReplaceComparisonOperator_Gt_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if low is not high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:3:7:core/ReplaceUnaryOperator_Delete_Not:0",
+        "function": "parse_duration",
+        "line": 3,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -1,6 +1,6 @@\n def parse_duration(text):\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n-    if not text:\n+    if  text:\n         return None\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}"
+      },
+      {
+        "id": "snippet/durations.py:3:7:core/AddNot:0",
+        "function": "parse_duration",
+        "line": 3,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -1,6 +1,6 @@\n def parse_duration(text):\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n-    if not text:\n+    if not not text:\n         return None\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}"
+      },
+      {
+        "id": "snippet/durations.py:8:11:core/AddNot:1",
+        "function": "parse_duration",
+        "line": 8,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -5,7 +5,7 @@\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n-        if ch.isdigit():\n+        if not ch.isdigit():\n             number += ch\n         elif ch in units and number:\n             total += int(number) * units[ch]"
+      },
+      {
+        "id": "snippet/durations.py:15:7:core/AddNot:2",
+        "function": "parse_duration",
+        "line": 15,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -12,7 +12,7 @@\n             number = \"\"\n         else:\n             return None\n-    if number:\n+    if not number:\n         return None\n     return total"
+      },
+      {
+        "id": "snippet/durations.py:21:7:core/AddNot:3",
+        "function": "clamp",
+        "line": 21,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -18,7 +18,7 @@\n \n \n def clamp(value, low, high):\n-    if low > high:\n+    if not low > high:\n         raise ValueError(\"low must not exceed high\")\n     return max(low, min(value, high))"
+      },
+      {
+        "id": "snippet/durations.py:10:25:core/ReplaceAndWithOr:0",
+        "function": "parse_duration",
+        "line": 10,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -7,7 +7,7 @@\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch\n-        elif ch in units and number:\n+        elif ch in units or number:\n             total += int(number) * units[ch]\n             number = \"\"\n         else:"
+      },
+      {
+        "id": "snippet/durations.py:5:20:core/NumberReplacer:0",
+        "function": "parse_duration",
+        "line": 5,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -2,7 +2,7 @@\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n     if not text:\n         return None\n-    total, number = 0, \"\"\n+    total, number = 1, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():"
+      },
+      {
+        "id": "snippet/durations.py:5:20:core/NumberReplacer:1",
+        "function": "parse_duration",
+        "line": 5,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -2,7 +2,7 @@\n     \"\"\"'1h30m', '45s', '2m5s' -> seconds. Returns None for anything else.\"\"\"\n     if not text:\n         return None\n-    total, number = 0, \"\"\n+    total, number = -1, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():"
+      },
+      {
+        "id": "snippet/durations.py:6:18:core/NumberReplacer:2",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3601, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:6:18:core/NumberReplacer:3",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3599, \"m\": 60, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:6:29:core/NumberReplacer:4",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 61, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:6:29:core/NumberReplacer:5",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 59, \"s\": 1}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:6:38:core/NumberReplacer:6",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 60, \"s\": 2}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:6:38:core/NumberReplacer:7",
+        "function": "parse_duration",
+        "line": 6,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -3,7 +3,7 @@\n     if not text:\n         return None\n     total, number = 0, \"\"\n-    units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n+    units = {\"h\": 3600, \"m\": 60, \"s\": 0}\n     for ch in text.strip().lower():\n         if ch.isdigit():\n             number += ch"
+      },
+      {
+        "id": "snippet/durations.py:7:14:core/ZeroIterationForLoop:0",
+        "function": "parse_duration",
+        "line": 7,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/snippet/durations.py\n+++ b/snippet/durations.py\n@@ -4,7 +4,7 @@\n         return None\n     total, number = 0, \"\"\n     units = {\"h\": 3600, \"m\": 60, \"s\": 1}\n-    for ch in text.strip().lower():\n+    for ch in []:\n         if ch.isdigit():\n             number += ch\n         elif ch in units and number:"
+      }
+    ]
+  },
+  "seconds": 90.4
+}

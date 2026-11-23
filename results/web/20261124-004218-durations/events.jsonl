@@ -1,0 +1,43 @@
+{"t": 1795477338.4, "kind": "queued", "position": 1}
+{"t": 1795477338.4, "kind": "stage", "stage": "prepare", "detail": "setting up the code and a Python environment"}
+{"t": 1795477338.6, "kind": "stage", "stage": "generate", "round": 0, "detail": "the LLM writes the baseline suite"}
+{"t": 1795477338.6, "kind": "progress", "round": 0, "tool": "generate", "step": "asking LLM"}
+{"t": 1795477338.6, "kind": "llm_call", "prompt_tokens": 728}
+{"t": 1795477920.7, "kind": "llm_done", "tokens": 3526, "seconds": 582.1}
+{"t": 1795477920.7, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 1"}
+{"t": 1795477920.7, "kind": "llm_call", "prompt_tokens": 728}
+{"t": 1795478463.5, "kind": "llm_done", "tokens": 769, "seconds": 542.9}
+{"t": 1795478465.1, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 0, "failed": 2}
+{"t": 1795478465.1, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 2"}
+{"t": 1795478465.1, "kind": "llm_call", "prompt_tokens": 1307}
+{"t": 1795478559.6, "kind": "llm_done", "tokens": 1244, "seconds": 94.5}
+{"t": 1795478560.9, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 1, "failed": 1}
+{"t": 1795478560.9, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 3"}
+{"t": 1795478560.9, "kind": "llm_call", "prompt_tokens": 1178}
+{"t": 1795478660.7, "kind": "llm_done", "tokens": 1140, "seconds": 99.8}
+{"t": 1795478662.2, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 1, "failed": 1}
+{"t": 1795478666.1, "kind": "stage", "stage": "measure", "round": 0, "detail": "coverage, real bug and mutation testing"}
+{"t": 1795478667.3, "kind": "progress", "round": 0, "tool": "coverage", "step": "running suite under coverage"}
+{"t": 1795478669.7, "kind": "progress", "round": 0, "tool": "mutmut", "step": "generating and running mutants", "patterns": 2}
+{"t": 1795478710.2, "kind": "progress", "round": 0, "tool": "mutmut", "step": "done", "mutants": 37, "killed": 8, "seconds": 41}
+{"t": 1795478710.2, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "init"}
+{"t": 1795478716.1, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "running mutants", "mutants": "33"}
+{"t": 1795478756.4, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "done", "mutants": 33, "killed": 7, "seconds": 46}
+{"t": 1795478756.5, "kind": "round_done", "round": 0, "line": 17.6, "branch": 16.7, "mutmut": 21.6, "cosmic_ray": 21.2, "caught": null}
+{"t": 1795478756.5, "kind": "stage", "stage": "strengthen", "round": 1, "detail": "surviving mutants go back to the LLM"}
+{"t": 1795478756.5, "kind": "progress", "round": 1, "tool": "strengthen", "step": "start", "survivors": 47, "batches": 1}
+{"t": 1795478756.5, "kind": "llm_call", "prompt_tokens": 3207}
+{"t": 1795479809.7, "kind": "llm_done", "tokens": 6154, "seconds": 1053.1}
+{"t": 1795479809.7, "kind": "llm_call", "prompt_tokens": 3207}
+{"t": 1795480594.3, "kind": "llm_done", "tokens": 6154, "seconds": 784.6}
+{"t": 1795480595.4, "kind": "stage", "stage": "measure", "round": 1, "detail": "coverage, real bug and mutation testing"}
+{"t": 1795480596.8, "kind": "progress", "round": 1, "tool": "coverage", "step": "running suite under coverage"}
+{"t": 1795480599.0, "kind": "progress", "round": 1, "tool": "mutmut", "step": "generating and running mutants", "patterns": 2}
+{"t": 1795480645.5, "kind": "progress", "round": 1, "tool": "mutmut", "step": "done", "mutants": 37, "killed": 8, "seconds": 47}
+{"t": 1795480645.5, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "init"}
+{"t": 1795480651.5, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "running mutants", "mutants": "33"}
+{"t": 1795480696.8, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "done", "mutants": 33, "killed": 7, "seconds": 51}
+{"t": 1795480696.9, "kind": "round_done", "round": 1, "line": 17.6, "branch": 16.7, "mutmut": 21.6, "cosmic_ray": 21.2, "caught": null}
+{"t": 1795480696.9, "kind": "stage", "stage": "strengthen", "round": 2, "detail": "surviving mutants go back to the LLM"}
+{"t": 1795480696.9, "kind": "progress", "round": 2, "tool": "strengthen", "step": "start", "survivors": 47, "batches": 1}
+{"t": 1795480696.9, "kind": "llm_call", "prompt_tokens": 3207}

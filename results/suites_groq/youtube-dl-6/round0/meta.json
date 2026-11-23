@@ -1,0 +1,115 @@
+{
+  "bug": "youtube-dl-6",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:parse_dfxp_time_expr",
+    "youtube_dl.utils:dfxp2srt"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.018273717,
+        "prompt_tokens": 1144,
+        "prompt_time": 0.042802828,
+        "completion_tokens": 2841,
+        "completion_time": 6.738104208,
+        "total_tokens": 3985,
+        "total_time": 6.780907036,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 798
+        }
+      },
+      "seconds": 6.5,
+      "finish_reason": "stop",
+      "passed": 23,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.05223465,
+        "prompt_tokens": 3987,
+        "prompt_time": 0.289077627,
+        "completion_tokens": 3214,
+        "completion_time": 6.751760011,
+        "total_tokens": 7201,
+        "total_time": 7.040837638,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1455
+        }
+      },
+      "seconds": 9.6,
+      "finish_reason": "stop",
+      "passed": 25,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.284139391,
+        "prompt_tokens": 3816,
+        "prompt_time": 0.839612627,
+        "completion_tokens": 3488,
+        "completion_time": 7.80426466,
+        "total_tokens": 7304,
+        "total_time": 8.643877287,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1644
+        }
+      },
+      "seconds": 8.4,
+      "finish_reason": "stop",
+      "passed": 26,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.281748642,
+        "prompt_tokens": 3895,
+        "prompt_time": 0.207265102,
+        "completion_tokens": 2895,
+        "completion_time": 6.771881926,
+        "total_tokens": 6790,
+        "total_time": 6.979147028,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1050
+        }
+      },
+      "seconds": 7.0,
+      "finish_reason": "stop",
+      "passed": 26,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_dfxp2srt_nested_spans_and_unknown_elements"
+  ],
+  "target_lines": 56,
+  "final_passed": 26,
+  "final_failed": 0,
+  "seconds": 408.1,
+  "tokens": 25280,
+  "status": "ok"
+}

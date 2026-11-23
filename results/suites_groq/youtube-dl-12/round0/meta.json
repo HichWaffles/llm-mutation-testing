@@ -1,0 +1,87 @@
+{
+  "bug": "youtube-dl-12",
+  "round": 0,
+  "model": "openai/gpt-oss-120b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.YoutubeDL:YoutubeDL._build_format_filter"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "queue_time": 0.289665148,
+        "prompt_tokens": 1024,
+        "prompt_time": 0.072882694,
+        "completion_tokens": 2602,
+        "completion_time": 5.447265281,
+        "total_tokens": 3626,
+        "total_time": 5.520147975,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1117
+        }
+      },
+      "seconds": 6.1,
+      "finish_reason": "stop",
+      "passed": 20,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.018490972,
+        "prompt_tokens": 3192,
+        "prompt_time": 0.189595583,
+        "completion_tokens": 2247,
+        "completion_time": 5.697422537,
+        "total_tokens": 5439,
+        "total_time": 5.8870181200000005,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 745
+        }
+      },
+      "seconds": 5.6,
+      "finish_reason": "stop",
+      "passed": 21,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "queue_time": 0.049117205,
+        "prompt_tokens": 3086,
+        "prompt_time": 0.134283576,
+        "completion_tokens": 1809,
+        "completion_time": 3.82416261,
+        "total_tokens": 4895,
+        "total_time": 3.9584461859999998,
+        "completion_tokens_details": {
+          "reasoning_tokens": 302
+        }
+      },
+      "seconds": 3.9,
+      "finish_reason": "stop",
+      "passed": 22,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 62,
+  "final_passed": 22,
+  "final_failed": 0,
+  "seconds": 201.9,
+  "tokens": 13960,
+  "status": "ok"
+}
