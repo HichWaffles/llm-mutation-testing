@@ -1,0 +1,25 @@
+$ python3 -m pytest tqdm/tests/tests_tqdm.py::test_si_format
+[exit 0]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/9/fixed
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_tqdm.py .                                               [100%]
+
+============================== 1 passed in 0.87s ===============================
+
+
+$ python3 -m pytest tqdm/tests/tests_tqdm.py::test_update
+[exit 0]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/9/fixed
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_tqdm.py .                                               [100%]
+
+============================== 1 passed in 0.84s ===============================
+

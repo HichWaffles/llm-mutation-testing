@@ -1,0 +1,11 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_match_str
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/1/fixed/youtube_dl/extractor/motherless.py:123: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://(?:www\.)?motherless\.com/gv?/(?P<id>[a-z0-9_]+)'
+/home/hicc/work/ltm/bugs/youtube-dl/1/fixed/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK

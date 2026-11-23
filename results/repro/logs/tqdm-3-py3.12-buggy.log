@@ -1,0 +1,83 @@
+$ python3 -m pytest tqdm/tests/tests_tqdm.py::test_bool
+[exit 1]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/3/buggy
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_tqdm.py F                                               [100%]
+
+=================================== FAILURES ===================================
+__________________________________ test_bool ___________________________________
+
+    @with_setup(pretest, posttest)
+    def test_bool():
+        """Test boolean cast"""
+    
+        def internal(our_file, disable):
+            with trange(10, file=our_file, disable=disable) as t:
+                assert t
+            with trange(0, file=our_file, disable=disable) as t:
+                assert not t
+    
+            def get_bool_for_tqdm(*args, **kwargs):
+                kwargs['file'] = our_file
+                kwargs['disable'] = disable
+                with tqdm(*args, **kwargs) as t:
+                    return bool(t)
+    
+            assert get_bool_for_tqdm(total=10)
+            assert not get_bool_for_tqdm(total=0)
+            assert not get_bool_for_tqdm([])
+            assert get_bool_for_tqdm([0])
+            assert get_bool_for_tqdm((x for x in []))
+            assert get_bool_for_tqdm((x for x in [1,2,3]))
+            try:
+                get_bool_for_tqdm()
+            except TypeError:
+                pass
+            else:
+                raise TypeError(
+                    "Expected tqdm() with neither total nor iterable to fail")
+    
+        # test with and without disable
+        with closing(StringIO()) as our_file:
+>           internal(our_file, False)
+
+tqdm/tests/tests_tqdm.py:1742: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tqdm/tests/tests_tqdm.py:1730: in internal
+    assert get_bool_for_tqdm((x for x in []))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (<generator object test_bool.<locals>.internal.<locals>.<genexpr> at 0x76f532c01000>,)
+kwargs = {'disable': False, 'file': <_io.StringIO object at 0x76f532c00880>}
+t = 0it [00:00, ?it/s]
+
+    def get_bool_for_tqdm(*args, **kwargs):
+        kwargs['file'] = our_file
+        kwargs['disable'] = disable
+        with tqdm(*args, **kwargs) as t:
+>           return bool(t)
+E           TypeError: 'NoneType' object cannot be interpreted as an integer
+
+tqdm/tests/tests_tqdm.py:1724: TypeError
+=============================== warnings summary ===============================
+tqdm/tests/tests_tqdm.py::test_bool
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:24: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_tqdm.py::test_bool is using nose method: `pretest` (setup)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    call_optional(func.obj, "setup", func.nodeid)
+
+tqdm/tests/tests_tqdm.py::test_bool
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:25: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_tqdm.py::test_bool is using nose method: `posttest` (teardown)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    func.addfinalizer(lambda: call_optional(func.obj, "teardown", func.nodeid))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tqdm/tests/tests_tqdm.py::test_bool - TypeError: 'NoneType' object can...
+======================== 1 failed, 2 warnings in 1.65s =========================
+

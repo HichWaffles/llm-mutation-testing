@@ -1,0 +1,32 @@
+$ python3 -m pytest tqdm/tests/tests_tqdm.py::test_format_meter
+[exit 1]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/2/buggy
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_tqdm.py F                                               [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_format_meter _______________________________
+
+    def test_format_meter():
+        """Test statistics and progress bar formatting"""
+        try:
+            unich = unichr
+        except NameError:
+            unich = chr
+    
+        format_meter = tqdm.format_meter
+    
+>       assert format_meter(0, 1000, 13) == \
+            "  0%|          | 0/1000 [00:13<?, ?it/s]"
+E       AssertionError: assert None == '  0%|          | 0/1000 [00:13<?, ?it/s]'
+E        +  where None = <function tqdm.format_meter at 0x74425f3c9e40>(0, 1000, 13)
+
+tqdm/tests/tests_tqdm.py:259: AssertionError
+=========================== short test summary info ============================
+FAILED tqdm/tests/tests_tqdm.py::test_format_meter - AssertionError: assert N...
+============================== 1 failed in 1.55s ===============================
+

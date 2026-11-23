@@ -1,0 +1,15 @@
+$ python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_match_filter
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/22/fixed/test/test_YoutubeDL.py:544: SyntaxWarning: invalid escape sequence '\s'
+  }), '^\s*10k$')
+/home/hicc/work/ltm/bugs/youtube-dl/22/fixed/youtube_dl/extractor/pornhub.py:172: SyntaxWarning: invalid escape sequence '\w'
+  """
+/home/hicc/work/ltm/bugs/youtube-dl/22/fixed/youtube_dl/extractor/douyutv.py:119: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+/home/hicc/work/ltm/bugs/youtube-dl/22/fixed/youtube_dl/extractor/pandatv.py:36: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+----------------------------------------------------------------------
+Ran 1 test in 0.208s
+
+OK

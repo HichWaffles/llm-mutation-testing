@@ -1,0 +1,51 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_unified_dates
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/utils.py:805: SyntaxWarning: invalid escape sequence '\d'
+  match = re.match('(now|today)(?P<sign>[+-])(?P<time>\d+)(?P<unit>day|week|month|year)(s)?', date_str)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/depositfiles.py:42: SyntaxWarning: invalid escape sequence '\s'
+  restriction_message = re.sub('\s+', ' ', mobj.group(1)).strip()
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/francetv.py:163: SyntaxWarning: invalid escape sequence '\.'
+  '\.fr/\?id-video=([^"/&]+)'),
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/youtube.py:1796: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = u'https?://www\.youtube\.com/feed/history|:ythistory'
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/huffpost.py:48: SyntaxWarning: invalid escape sequence '\.'
+  m = re.match('.*-([0-9]+x[0-9]+)\.', url)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/ign.py:75: SyntaxWarning: invalid escape sequence '\.'
+  '<param name="flashvars" value="[^"]*?url=(https?://www\.ign\.com/videos/.*?)["&]',
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/ivi.py:60: SyntaxWarning: invalid escape sequence '\s'
+  m = re.search('(?s)<a href="#" id="view-comments" class="action-button dim gradient">\s*Комментарии:\s*(?P<commentcount>\d+)\s*</a>', html)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/jukebox.py:40: SyntaxWarning: invalid escape sequence '\/'
+  youtube_url = unescapeHTML(mobj.group('youtube_url')).replace('\/','/')
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/jukebox.py:43: SyntaxWarning: invalid escape sequence '\/'
+  video_url = unescapeHTML(mobj.group('video_url')).replace('\/','/')
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/metacafe.py:114: SyntaxWarning: invalid escape sequence '\w'
+  m_external = re.match('^(\w{2})-(.*)$', video_id)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/myvideo.py:171: SyntaxWarning: invalid escape sequence '\('
+  video_swfobj = self._search_regex('swfobject.embedSWF\(\'(.+?)\'', webpage, u'swfobj')
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/smotri.py:317: SyntaxWarning: invalid escape sequence '\.'
+  'window\.broadcast_control\.addFlashVar\\(\'file\', \'([^\']+)\'\\);',
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/spankwire.py:49: SyntaxWarning: invalid escape sequence '\.'
+  if webpage.find('flashvars\.encrypted = "true"') != -1:
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:67: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(VideoPage.php\?[^"]+)">', coursepage))
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:93: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(CoursePage.php\?[^"]+)">', rootpage))
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/tinypic.py:31: SyntaxWarning: invalid escape sequence '\s'
+  '\s+fo\.addVariable\("s",\s"(?P<serverid>\d+)"\);', webpage)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/vimeo.py:191: SyntaxWarning: invalid escape sequence '\w'
+  m_variable_name = re.search('(\w)\.video\.id', webpage)
+/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/youku.py:37: SyntaxWarning: invalid escape sequence '\:'
+  source = list("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\:._-1234567890")
+======================================================================
+FAIL: test_unified_dates (test.test_utils.TestUtil.test_unified_dates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/41/buggy/test/test_utils.py", line 130, in test_unified_dates
+    self.assertEqual(unified_strdate('1968-12-10'), '19681210')
+AssertionError: None != '19681210'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.017s
+
+FAILED (failures=1)

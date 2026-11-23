@@ -1,0 +1,49 @@
+$ python3 -m pytest tqdm/tests/tests_main.py::test_main
+[exit 1]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/7/buggy
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_main.py F                                               [100%]
+
+=================================== FAILURES ===================================
+__________________________________ test_main ___________________________________
+
+    @with_setup(pretest, posttest)
+    def test_main():
+        """Test command line pipes"""
+        ls_out = _sh('ls').replace('\r\n', '\n')
+        ls = subprocess.Popen('ls', stdout=subprocess.PIPE,
+                              stderr=subprocess.STDOUT)
+        res = _sh(sys.executable, '-c', 'from tqdm import main; main()',
+                  stdin=ls.stdout, stderr=subprocess.STDOUT)
+        ls.wait()
+    
+        # actual test:
+    
+>       assert (ls_out in res.replace('\r\n', '\n'))
+E       assert 'CONTRIBUTING.md\nLICENCE\nMANIFEST.in\nMakefile\nREADME.rst\nasv.conf.json\nbenchmarks\ncodecov.yml\nexamples\nimages\nlogo.png\nsetup.cfg\nsetup.py\ntox.ini\ntqdm\ntqdm.1\ntqdm.1.md\n' in 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "/home/hicc/work/ltm/bugs/tqdm/7/b...ine 1111, in close\n    pos = self.pos\n          ^^^^^^^^\nAttributeError: \'tqdm\' object has no attribute \'pos\'\n'
+E        +  where 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "/home/hicc/work/ltm/bugs/tqdm/7/b...ine 1111, in close\n    pos = self.pos\n          ^^^^^^^^\nAttributeError: \'tqdm\' object has no attribute \'pos\'\n' = <built-in method replace of str object at 0x240b69e0>('\r\n', '\n')
+E        +    where <built-in method replace of str object at 0x240b69e0> = 'Traceback (most recent call last):\n  File "<string>", line 1, in <module>\n  File "/home/hicc/work/ltm/bugs/tqdm/7/b...ine 1111, in close\n    pos = self.pos\n          ^^^^^^^^\nAttributeError: \'tqdm\' object has no attribute \'pos\'\n'.replace
+
+tqdm/tests/tests_main.py:27: AssertionError
+=============================== warnings summary ===============================
+tqdm/tests/tests_main.py::test_main
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:24: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_main.py::test_main is using nose method: `pretest` (setup)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    call_optional(func.obj, "setup", func.nodeid)
+
+tqdm/tests/tests_main.py::test_main
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:25: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_main.py::test_main is using nose method: `posttest` (teardown)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    func.addfinalizer(lambda: call_optional(func.obj, "teardown", func.nodeid))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tqdm/tests/tests_main.py::test_main - assert 'CONTRIBUTING.md\nLICENCE...
+======================== 1 failed, 2 warnings in 1.55s =========================
+

@@ -1,0 +1,26 @@
+$ python3 -m pytest tqdm/tests/tests_tqdm.py::test_nototal
+[exit 0]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/4/fixed
+plugins: platformdirs-4.14.8, hypothesis-6.170.17
+collected 1 item
+
+tqdm/tests/tests_tqdm.py .                                               [100%]
+
+=============================== warnings summary ===============================
+tqdm/tests/tests_tqdm.py::test_nototal
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:24: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_tqdm.py::test_nototal is using nose method: `pretest` (setup)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    call_optional(func.obj, "setup", func.nodeid)
+
+tqdm/tests/tests_tqdm.py::test_nototal
+  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/nose.py:25: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_tqdm.py::test_nototal is using nose method: `posttest` (teardown)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    func.addfinalizer(lambda: call_optional(func.obj, "teardown", func.nodeid))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 1 passed, 2 warnings in 1.31s =========================
+

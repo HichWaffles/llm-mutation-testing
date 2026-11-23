@@ -1,0 +1,11 @@
+$ python -m unittest -q test.test_YoutubeDL.TestFormatSelection.test_format_selection_string_ops
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/12/fixed/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+/home/hicc/work/ltm/bugs/youtube-dl/12/fixed/youtube_dl/extractor/tvnow.py:210: SyntaxWarning: invalid escape sequence '\.'
+  """
+----------------------------------------------------------------------
+Ran 1 test in 0.320s
+
+OK

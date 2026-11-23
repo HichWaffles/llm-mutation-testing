@@ -1,0 +1,19 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_urljoin
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+/home/hicc/work/ltm/bugs/youtube-dl/13/buggy/youtube_dl/extractor/tvnow.py:210: SyntaxWarning: invalid escape sequence '\.'
+  """
+======================================================================
+FAIL: test_urljoin (test.test_utils.TestUtil.test_urljoin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/13/buggy/test/test_utils.py", line 511, in test_urljoin
+    self.assertEqual(urljoin(None, 'rtmp://foo.de'), 'rtmp://foo.de')
+AssertionError: None != 'rtmp://foo.de'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

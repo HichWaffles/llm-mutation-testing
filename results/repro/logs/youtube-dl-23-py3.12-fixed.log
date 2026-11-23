@@ -1,0 +1,11 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_js_to_json_edgecases
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/23/fixed/youtube_dl/extractor/douyutv.py:115: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+/home/hicc/work/ltm/bugs/youtube-dl/23/fixed/youtube_dl/extractor/pandatv.py:36: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

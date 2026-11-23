@@ -1,0 +1,11 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_unescape_html
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/3/fixed/youtube_dl/extractor/megaphone.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https://.*\.png.*$',
+/home/hicc/work/ltm/bugs/youtube-dl/3/fixed/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

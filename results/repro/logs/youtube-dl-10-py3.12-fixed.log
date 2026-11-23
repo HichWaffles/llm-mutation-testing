@@ -1,0 +1,515 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_js_to_json_realworld
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/utils.py:785: SyntaxWarning: invalid escape sequence '\d'
+  match = re.match('(now|today)(?P<sign>[+-])(?P<time>\d+)(?P<unit>day|week|month|year)(s)?', date_str)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/abc7news.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/adobetv.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/alphaporno.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/allocine.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/allocine.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/allocine.py:45: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ard.py:135: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = '(?P<mainurl>https?://(www\.)?daserste\.de/[^?#]+/videos/(?P<display_id>[^/?#]+)-(?P<id>[0-9]+))\.html'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ard.py:146: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/generic.py:164: SyntaxWarning: invalid escape sequence '\.'
+  'description': 're:^Chris Ziegler takes a look at the\.*',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/generic.py:408: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/youtube.py:1655: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://www\.youtube\.com/feed/history|:ythistory'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/atresplayer.py:32: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/atttechchannel.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/azubu.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpe?g',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/azubu.py:37: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpe?g',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/beeg.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/bet.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:(?i)^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/bet.py:47: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:(?i)^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/bilibili.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/camdemy.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/camdemy.py:43: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ccc.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ceskatelevize.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ceskatelevize.py:44: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/cliphunter.py:33: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/clipsyndicate.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/clubic.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://img\.clubic\.com/.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/collegerama.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ctsnews.py:31: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ctsnews.py:45: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/dbtv.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/deezer.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://cdn-images.deezer.com/images/cover/.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/drbonanza.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/drbonanza.py:37: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/drtuber.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/dump.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/divxstage.py:10: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = NovaMovIE._VALID_URL_TEMPLATE % {'host': 'divxstage\.(?:eu|net|ch|co|at|ag|to)'}
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/novamov.py:19: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = _VALID_URL_TEMPLATE % {'host': 'novamov\.com'}
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/einthusan.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/einthusan.py:30: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/empflix.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tnaflix.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tnaflix.py:63: SyntaxWarning: invalid escape sequence '\d'
+  video_url = re.sub('speed=\d+', 'speed=', item.find('videoLink').text)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/eroprofile.py:16: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/expotv.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/firedrive.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/firsttv.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:jpg|JPG)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/firsttv.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:jpg|JPG)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/foxgay.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/foxnews.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/foxnews.py:38: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/funnyordie.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/funnyordie.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gamekings.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gamekings.py:33: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/giantbomb.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/giga.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/glide.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*?\.cloudfront\.net/.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/globo.py:20: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://.+?\.globo\.com/(?P<id>.+)'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/godtube.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/goldenmoustache.py:16: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/goldenmoustache.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:png|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gorillavid.py:34: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gorillavid.py:43: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gorillavid.py:52: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/gorillavid.py:62: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/goshgay.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/grooveshark.py:86: SyntaxWarning: invalid escape sequence '\s'
+  return re.split('(?m)^\s*try\s*\{', js)[0] \
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/hearthisat.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/heise.py:32: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpe?g$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/hellporno.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/historicfilms.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/hitbox.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/hitbox.py:145: SyntaxWarning: invalid escape sequence '\.'
+  host = re.search('.+\.([^\.]+\.[^\./]+)/.+', base_url).group(1)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/hostingbulk.py:30: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/howstuffworks.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/howstuffworks.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/howstuffworks.py:46: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/huffpost.py:49: SyntaxWarning: invalid escape sequence '\.'
+  m = re.match('.*-([0-9]+x[0-9]+)\.', url)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ign.py:94: SyntaxWarning: invalid escape sequence '\.'
+  '<param name="flashvars"[^>]*value="[^"]*?url=(https?://www\.ign\.com/videos/.*?)["&]',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/instagram.py:61: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/iprima.py:39: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ivi.py:62: SyntaxWarning: invalid escape sequence '\s'
+  m = re.search('(?s)<a href="#" id="view-comments" class="action-button dim gradient">\s*Комментарии:\s*(?P<commentcount>\d+)\s*</a>', html)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/izlesene.py:31: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/izlesene.py:47: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/jove.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.png$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/jove.py:36: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.png$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/jukebox.py:40: SyntaxWarning: invalid escape sequence '\/'
+  video_url = unescapeHTML(video_url).replace('\/', '/')
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/jukebox.py:45: SyntaxWarning: invalid escape sequence '\/'
+  youtube_url = unescapeHTML(youtube_url).replace('\/', '/')
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/krasview.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/lifenews.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/livestream.py:34: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/lnkgo.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/lnkgo.py:40: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/metacafe.py:133: SyntaxWarning: invalid escape sequence '\w'
+  m_external = re.match('^(\w{2})-(.*)$', video_id)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mgoon.py:30: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/minhateca.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mixcloud.py:32: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mixcloud.py:45: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mlb.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mlb.py:40: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mlb.py:54: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mlb.py:68: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/moevideo.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/moevideo.py:50: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/mojvideo.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/motherless.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/motherless.py:40: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/motherless.py:54: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/movieclips.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/moviezine.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/movshare.py:10: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = NovaMovIE._VALID_URL_TEMPLATE % {'host': 'movshare\.(?:net|sx|ag)'}
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/muenchentv.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/myvideo.py:161: SyntaxWarning: invalid escape sequence '\('
+  video_swfobj = self._search_regex('swfobject.embedSWF\(\'(.+?)\'', webpage, 'swfobj')
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/netzkino.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nerdist.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*/thumbs/.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:77: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:101: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:112: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:131: SyntaxWarning: invalid escape sequence '\d'
+  _VALID_URL = 'http://www.appledaily.com.tw/animation/[^/]+/[^/]+/(?P<date>\d+)/(?P<id>\d+)(/.*)?'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nextmedia.py:139: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nfl.py:34: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nfl.py:47: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nosvideo.py:22: SyntaxWarning: invalid escape sequence '\?'
+  '(?:embed/|\?v=)(?P<id>[A-Za-z0-9]{12})/?'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nosvideo.py:32: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nowness.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nowness.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/nowvideo.py:10: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = NovaMovIE._VALID_URL_TEMPLATE % {'host': 'nowvideo\.(?:ch|sx|eu|at|ag|co|li)'}
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvde.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvru.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvru.py:37: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvru.py:49: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvru.py:61: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ntvru.py:73: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/oktoberfesttv.py:16: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/openfilm.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/pbs.py:68: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/pbs.py:81: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/playfm.py:36: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/pornhd.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/pornoxo.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/promptfile.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/quickvid.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:png|jpg|gif)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/quickvid.py:43: SyntaxWarning: invalid escape sequence '\s'
+  } for src in re.findall('<source\s+src="([^"]+)"', video_code)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/radiode.py:16: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.png',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/radiobremen.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/reverbnation.py:20: SyntaxWarning: invalid escape sequence '\.'
+  "thumbnail": "re:^https://gp1\.wac\.edgecastcdn\.net/.*?\.jpg$"
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ro220.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'description': 're:^Iata-ne reveniti dupa o binemeritata vacanta\. +Va astept si pe Facebook cu pareri si comentarii.$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rte.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rtlnl.py:42: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://screenshots\.rtl\.nl/system/thumb/sz=[0-9]+x[0-9]+/uuid=84ae5571-ac25-4225-ae0c-ef8d9efb2aed$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rtlnow.py:84: SyntaxWarning: invalid escape sequence '\.'
+  'description': 're:^Im Therapiezentrum \'Sonnalm\' kommen durch eine Unachtsamkeit die für die B.handlung mit Phobikern gehaltenen Voglespinnen frei\. Eine Ausreißerin',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rtp.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rts.py:38: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.image',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rts.py:55: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.image',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rts.py:72: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.image',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rts.py:90: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.image',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rts.py:121: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.image',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ruhd.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/rutube.py:76: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://rutube\.ru/video/embed/(?P<id>[0-9]+)'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/savefrom.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'description': 're:(?s).* Hi, my name is Rene Dreifuss\. And I\'m here to show you some MMA.*',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sbs.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screencast.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screencast.py:34: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screencast.py:44: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screencast.py:54: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.(?:gif|jpg)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screencastomatic.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/screenwavemedia.py:85: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://(?:www\.)?cinemassacre\.com/(?P<date_y>[0-9]{4})/(?P<date_m>[0-9]{2})/(?P<date_d>[0-9]{2})/(?P<display_id>[^?#/]+)'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sexu.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sexykarma.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sexykarma.py:41: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sexykarma.py:58: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/slutload.py:18: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*?\.jpg'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sockshare.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/soundgasm.py:29: SyntaxWarning: invalid escape sequence '\/'
+  audio_id = re.split('\/|\.', audio_url)[-2]
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/spankwire.py:73: SyntaxWarning: invalid escape sequence '\.'
+  if webpage.find('flashvars\.encrypted = "true"') != -1:
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/spiegel.py:93: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'https?://www\.spiegel\.de/(?!video/)[^?#]*?-(?P<id>[0-9]+)\.html'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/spiegeltv.py:17: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sport5.py:44: SyntaxWarning: invalid escape sequence '\w'
+  video_id = self._html_search_regex('clipId=([\w-]+)', webpage, 'video id')
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sportbox.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sportdeutschland.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sportdeutschland.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'description': 're:Die Badminton-WM 2014 aus Kopenhagen bei Sportdeutschland\.TV',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sportdeutschland.py:42: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/srmediathek.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/stanfordoc.py:69: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(VideoPage.php\?[^"]+)">', coursepage))
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/stanfordoc.py:87: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(CoursePage.php\?[^"]+)">', rootpage))
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/streetvoice.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/sunporno.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/svtplay.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*[\.-]jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/swrmediathek.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/swrmediathek.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/swrmediathek.py:49: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tagesschau.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tagesschau.py:31: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tapely.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.png$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tass.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/teachertube.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/teachertube.py:37: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ted.py:50: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/telemb.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.(?:jpg|png)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/telemb.py:35: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.(?:jpg|png)$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/testtube.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/theonion.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg\?\d+$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tinypic.py:37: SyntaxWarning: invalid escape sequence '\s'
+  '\s+fo\.addVariable\("s",\s"(?P<serverid>\d+)"\);', webpage)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tlc.py:51: SyntaxWarning: invalid escape sequence '\.'
+  '<iframe src="(http://www\.tlc\.de/wp-content/.+?)"', webpage,
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/trutube.py:16: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http:.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tudou.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tudou.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tumblr.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tumblr.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tunein.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.png$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/turbo.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tvp.py:82: SyntaxWarning: invalid escape sequence '\.'
+  m3u8_url = re.sub('([^/]*)\.ism/manifest', r'\1.ism/\1.m3u8', video_url)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/tweakers.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpe?g$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/twentyfourvideo.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/twitch.py:179: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/urort.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vgtv.py:22: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vgtv.py:37: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vgtv.py:56: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vgtv.py:92: SyntaxWarning: invalid escape sequence '\d'
+  m = re.search('(?P<width>\d+)_(?P<height>\d+)_(?P<vbr>\d+)', mp4_format)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/viddler.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/videolecturesnet.py:27: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/videomega.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/videoweed.py:10: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = NovaMovIE._VALID_URL_TEMPLATE % {'host': 'videoweed\.(?:es|com)'}
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vidme.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vimeo.py:258: SyntaxWarning: invalid escape sequence '\w'
+  m_variable_name = re.search('(\w)\.video\.id', webpage)
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vimeo.py:574: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vimple.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:https?://.*?\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vodlocker.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vporn.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vporn.py:44: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vube.py:29: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vube.py:47: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://frame\.thestaticvube\.com/snap/[0-9x]+/102e7e63057-5ebc-4f5c-4065-6ce4ebde131f\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vube.py:67: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://frame\.thestaticvube\.com/snap/[0-9x]+/102265d5a9f-0f17-4f6b-5753-adf08484ee1e\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vube.py:86: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://frame\.thestaticvube\.com/snap/[0-9x]+/10283ab622a-86c9-4681-51f2-30d1f65774af\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/vulture.py:25: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/walla.py:23: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/wdr.py:182: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = 'http://(?:www\.)?wdrmaus\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\.php5|(?<!index)\.php5|/(?:$|[?#]))'
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/wdr.py:189: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/wdr.py:199: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.+\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/webofstories.py:21: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/webofstories.py:33: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/xbef.py:19: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^http://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/xuite.py:26: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/xuite.py:42: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/xuite.py:59: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/yesjapan.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/youku.py:45: SyntaxWarning: invalid escape sequence '\:'
+  source = list("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\:._-1234567890")
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/yourupload.py:24: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpe?g',
+/home/hicc/work/ltm/bugs/youtube-dl/10/fixed/youtube_dl/extractor/zingmp3.py:61: SyntaxWarning: invalid escape sequence '\.'
+  'thumbnail': 're:^https?://.*\.jpg$',
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

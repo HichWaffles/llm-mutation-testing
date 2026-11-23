@@ -1,0 +1,53 @@
+$ python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_match_filter
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/test/test_YoutubeDL.py:544: SyntaxWarning: invalid escape sequence '\s'
+  }), '^\s*10k$')
+/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/extractor/pornhub.py:172: SyntaxWarning: invalid escape sequence '\w'
+  """
+/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/extractor/douyutv.py:119: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/extractor/pandatv.py:36: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+======================================================================
+ERROR: test_match_filter (test.test_YoutubeDL.TestYoutubeDL.test_match_filter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/test/test_YoutubeDL.py", line 664, in test_match_filter
+    res = get_videos(f)
+          ^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/test/test_YoutubeDL.py", line 629, in get_videos
+    ydl.process_ie_result(v, download=True)
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/YoutubeDL.py", line 753, in process_ie_result
+    return self.process_video_result(ie_result, download=download)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/YoutubeDL.py", line 1440, in process_video_result
+    self.process_info(new_info)
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/test/test_YoutubeDL.py", line 594, in process_info
+    super(YDL, self).process_info(info_dict)
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/YoutubeDL.py", line 1511, in process_info
+    reason = self._match_entry(info_dict, incomplete=False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/test/test_YoutubeDL.py", line 597, in _match_entry
+    res = super(FilterYDL, self)._match_entry(info_dict, incomplete)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/YoutubeDL.py", line 658, in _match_entry
+    ret = match_filter(info_dict)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/utils.py", line 2446, in _match_func
+    if match_str(filter_str, info_dict):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/utils.py", line 2440, in match_str
+    return all(
+           ^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/utils.py", line 2441, in <genexpr>
+    _match_one(filter_part, dct) for filter_part in filter_str.split('&'))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hicc/work/ltm/bugs/youtube-dl/22/buggy/youtube_dl/utils.py", line 2434, in _match_one
+    raise ValueError('Invalid filter part %r' % filter_part)
+ValueError: Invalid filter part 'uploader = "變態妍字幕版 太妍 тест"'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.123s
+
+FAILED (errors=1)

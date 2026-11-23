@@ -1,0 +1,20 @@
+$ python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_do_not_override_ie_key_in_url_transparent
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/18/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+======================================================================
+FAIL: test_do_not_override_ie_key_in_url_transparent (test.test_YoutubeDL.TestYoutubeDL.test_do_not_override_ie_key_in_url_transparent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/18/buggy/test/test_YoutubeDL.py", line 792, in test_do_not_override_ie_key_in_url_transparent
+    self.assertEqual(downloaded['id'], 'testid')
+AssertionError: 'foo1_id' != 'testid'
+- foo1_id
++ testid
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.031s
+
+FAILED (failures=1)

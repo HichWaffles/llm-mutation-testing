@@ -1,0 +1,26 @@
+$ python3 -m pytest tqdm/tests/tests_main.py::test_main
+[exit 0]
+============================= test session starts ==============================
+platform linux -- Python 3.10.20, pytest-7.4.4, pluggy-1.7.0
+rootdir: /home/hicc/work/ltm/bugs/tqdm/7/fixed
+plugins: hypothesis-6.168.5, platformdirs-4.12.4
+collected 1 item
+
+tqdm/tests/tests_main.py .                                               [100%]
+
+=============================== warnings summary ===============================
+tqdm/tests/tests_main.py::test_main
+  /home/hicc/work/ltm/envs/tqdm-py3.10/lib/python3.10/site-packages/_pytest/nose.py:24: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_main.py::test_main is using nose method: `pretest` (setup)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    call_optional(func.obj, "setup", func.nodeid)
+
+tqdm/tests/tests_main.py::test_main
+  /home/hicc/work/ltm/envs/tqdm-py3.10/lib/python3.10/site-packages/_pytest/nose.py:25: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  tqdm/tests/tests_main.py::test_main is using nose method: `posttest` (teardown)
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    func.addfinalizer(lambda: call_optional(func.obj, "teardown", func.nodeid))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 1 passed, 2 warnings in 1.50s =========================
+

@@ -1,0 +1,37 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_url_basename
+[exit 0]
+
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/utils.py:789: SyntaxWarning: invalid escape sequence '\d'
+  match = re.match('(now|today)(?P<sign>[+-])(?P<time>\d+)(?P<unit>day|week|month|year)(s)?', date_str)
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/depositfiles.py:42: SyntaxWarning: invalid escape sequence '\s'
+  restriction_message = re.sub('\s+', ' ', mobj.group(1)).strip()
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/francetv.py:160: SyntaxWarning: invalid escape sequence '\.'
+  '\.fr/\?id-video=([^"/&]+)'),
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/ign.py:75: SyntaxWarning: invalid escape sequence '\.'
+  '<param name="flashvars" value="[^"]*?url=(https?://www\.ign\.com/videos/.*?)["&]',
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/jukebox.py:40: SyntaxWarning: invalid escape sequence '\/'
+  youtube_url = unescapeHTML(mobj.group('youtube_url')).replace('\/','/')
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/jukebox.py:43: SyntaxWarning: invalid escape sequence '\/'
+  video_url = unescapeHTML(mobj.group('video_url')).replace('\/','/')
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/metacafe.py:114: SyntaxWarning: invalid escape sequence '\w'
+  m_external = re.match('^(\w{2})-(.*)$', video_id)
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/myvideo.py:169: SyntaxWarning: invalid escape sequence '\('
+  video_swfobj = self._search_regex('swfobject.embedSWF\(\'(.+?)\'', webpage, u'swfobj')
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/smotri.py:305: SyntaxWarning: invalid escape sequence '\.'
+  u'window\.broadcast_control\.addFlashVar\\(\'file\', \'([^\']+)\'\\);',
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/spankwire.py:46: SyntaxWarning: invalid escape sequence '\.'
+  if webpage.find('flashvars\.encrypted = "true"') != -1:
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/stanfordoc.py:67: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(VideoPage.php\?[^"]+)">', coursepage))
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/stanfordoc.py:93: SyntaxWarning: invalid escape sequence '\?'
+  links = orderedSet(re.findall('<a href="(CoursePage.php\?[^"]+)">', rootpage))
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/vimeo.py:155: SyntaxWarning: invalid escape sequence '\w'
+  m_variable_name = re.search('(\w)\.video\.id', webpage)
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/youku.py:37: SyntaxWarning: invalid escape sequence '\:'
+  source = list("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\:._-1234567890")
+/home/hicc/work/ltm/bugs/youtube-dl/43/fixed/youtube_dl/extractor/youtube.py:1881: SyntaxWarning: invalid escape sequence '\.'
+  _VALID_URL = u'https?://www\.youtube\.com/feed/history|:ythistory'
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

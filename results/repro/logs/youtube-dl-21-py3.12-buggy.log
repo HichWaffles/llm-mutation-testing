@@ -1,0 +1,17 @@
+$ python -m unittest -q test.test_utils.TestUtil.test_urljoin
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/21/buggy/youtube_dl/extractor/pandatv.py:36: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+======================================================================
+FAIL: test_urljoin (test.test_utils.TestUtil.test_urljoin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/21/buggy/test/test_utils.py", line 458, in test_urljoin
+    self.assertEqual(urljoin(b'http://foo.de/', '/a/b/c.txt'), 'http://foo.de/a/b/c.txt')
+AssertionError: None != 'http://foo.de/a/b/c.txt'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

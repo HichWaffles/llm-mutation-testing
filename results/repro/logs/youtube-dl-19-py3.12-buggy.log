@@ -1,0 +1,18 @@
+$ python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_prepare_filename
+[exit 1]
+
+/home/hicc/work/ltm/bugs/youtube-dl/19/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: "is not" with 'int' literal. Did you mean "!="?
+  if error_code is not 0:
+======================================================================
+FAIL: test_prepare_filename (test.test_YoutubeDL.TestYoutubeDL.test_prepare_filename)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/hicc/work/ltm/bugs/youtube-dl/19/buggy/test/test_YoutubeDL.py", line 556, in test_prepare_filename
+    self.assertEqual(fname('Hello %(title1)s'), 'Hello $PATH')
+AssertionError: 'Hello /home/hicc/.local/bin:/usr/local/sbin:/us[3759 chars]/bin' != 'Hello $PATH'
+Diff is 3828 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 1 test in 0.375s
+
+FAILED (failures=1)
