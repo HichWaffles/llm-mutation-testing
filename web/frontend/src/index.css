@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Tokens: light by default, dark from the OS setting unless the page forces light, or forced dark. */
+:root {
+  color-scheme: light;
+  --page: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f0efeb;
+  --ink: #111110;
+  --ink-2: #52514e;
+  --muted: #86857f;
+  --line: #e3e2dc;
+  --grid: #ebeae5;
+  --axis: #c3c2b7;
+  --accent: #2a62c9;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #eda100;
+  --good: #0ca30c;
+  --good-ink: #006300;
+  --warn: #fab219;
+  --crit: #d03b3b;
+  --hit: rgba(12, 163, 12, 0.10);
+  --miss: rgba(208, 59, 59, 0.15);
+  --part: rgba(250, 178, 25, 0.22);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0f0f0e; --surface: #181817; --surface-2: #222220;
+    --ink: #f0efec; --ink-2: #c3c2b7; --muted: #8b8a84;
+    --line: #2d2d2a; --grid: #262624; --axis: #3d3d39; --accent: #6fa3ec;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+    --good-ink: #2fbf2f;
+    --hit: rgba(12, 163, 12, 0.16); --miss: rgba(230, 103, 103, 0.20); --part: rgba(250, 178, 25, 0.18);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0f0f0e; --surface: #181817; --surface-2: #222220;
+  --ink: #f0efec; --ink-2: #c3c2b7; --muted: #8b8a84;
+  --line: #2d2d2a; --grid: #262624; --axis: #3d3d39; --accent: #6fa3ec;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+  --good-ink: #2fbf2f;
+  --hit: rgba(12, 163, 12, 0.16); --miss: rgba(230, 103, 103, 0.20); --part: rgba(250, 178, 25, 0.18);
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-good: var(--good);
+  --color-good-ink: var(--good-ink);
+  --color-warn: var(--warn);
+  --color-crit: var(--crit);
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--page); color: var(--ink); font-family: var(--font-sans); font-size: 14px; line-height: 1.5; }
+.tnum { font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
