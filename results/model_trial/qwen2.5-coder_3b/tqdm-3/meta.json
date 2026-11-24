@@ -1,0 +1,31 @@
+{
+  "bug": "tqdm-3",
+  "model": "ollama/qwen2.5-coder:3b",
+  "num_ctx": 8192,
+  "think": false,
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 700,
+        "completion_tokens": 206,
+        "total_tokens": 906,
+        "eval_seconds": 2.7
+      },
+      "seconds": 8.8,
+      "finish_reason": "stop",
+      "passed": 2,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "final_passed": 2,
+  "final_failed": 0,
+  "seconds": 12.4,
+  "tokens": 906,
+  "status": "ok",
+  "gen_seconds": 12.4
+}

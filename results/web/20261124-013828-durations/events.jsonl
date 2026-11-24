@@ -1,0 +1,62 @@
+{"t": 1795480708.6, "kind": "queued", "position": 1}
+{"t": 1795480708.6, "kind": "stage", "stage": "prepare", "detail": "setting up the code and a Python environment"}
+{"t": 1795480708.8, "kind": "stage", "stage": "generate", "round": 0, "detail": "the LLM writes the baseline suite"}
+{"t": 1795480708.8, "kind": "progress", "round": 0, "tool": "generate", "step": "asking LLM"}
+{"t": 1795480708.8, "kind": "llm_call", "prompt_tokens": 728}
+{"t": 1795480718.9, "kind": "llm_progress", "tokens": 53, "seconds": 10}
+{"t": 1795480728.9, "kind": "llm_progress", "tokens": 129, "seconds": 20}
+{"t": 1795480739.0, "kind": "llm_progress", "tokens": 204, "seconds": 30}
+{"t": 1795480750.3, "kind": "llm_progress", "tokens": 264, "seconds": 42}
+{"t": 1795480760.3, "kind": "llm_progress", "tokens": 339, "seconds": 52}
+{"t": 1795480770.4, "kind": "llm_progress", "tokens": 414, "seconds": 62}
+{"t": 1795480783.6, "kind": "llm_progress", "tokens": 487, "seconds": 75}
+{"t": 1795480793.6, "kind": "llm_progress", "tokens": 559, "seconds": 85}
+{"t": 1795480803.8, "kind": "llm_progress", "tokens": 633, "seconds": 95}
+{"t": 1795480816.9, "kind": "llm_progress", "tokens": 704, "seconds": 108}
+{"t": 1795480827.0, "kind": "llm_progress", "tokens": 777, "seconds": 118}
+{"t": 1795480837.1, "kind": "llm_progress", "tokens": 848, "seconds": 128}
+{"t": 1795480847.4, "kind": "llm_progress", "tokens": 917, "seconds": 139}
+{"t": 1795480857.4, "kind": "llm_progress", "tokens": 968, "seconds": 149}
+{"t": 1795480867.5, "kind": "llm_progress", "tokens": 1039, "seconds": 159}
+{"t": 1795480877.6, "kind": "llm_progress", "tokens": 1109, "seconds": 169}
+{"t": 1795480887.6, "kind": "llm_progress", "tokens": 1155, "seconds": 179}
+{"t": 1795480897.7, "kind": "llm_progress", "tokens": 1225, "seconds": 189}
+{"t": 1795480907.7, "kind": "llm_progress", "tokens": 1292, "seconds": 199}
+{"t": 1795480917.8, "kind": "llm_progress", "tokens": 1337, "seconds": 209}
+{"t": 1795480927.8, "kind": "llm_progress", "tokens": 1405, "seconds": 219}
+{"t": 1795480937.9, "kind": "llm_progress", "tokens": 1471, "seconds": 229}
+{"t": 1795480950.3, "kind": "llm_progress", "tokens": 1532, "seconds": 242}
+{"t": 1795480960.5, "kind": "llm_progress", "tokens": 1598, "seconds": 252}
+{"t": 1795480960.8, "kind": "llm_done", "tokens": 2328, "seconds": 252.0}
+{"t": 1795480961.8, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 0, "failed": 1}
+{"t": 1795480961.8, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 1"}
+{"t": 1795480961.8, "kind": "llm_call", "prompt_tokens": 1911}
+{"t": 1795480971.9, "kind": "llm_progress", "tokens": 47, "seconds": 10}
+{"t": 1795480983.6, "kind": "llm_progress", "tokens": 101, "seconds": 22}
+{"t": 1795480993.6, "kind": "llm_progress", "tokens": 165, "seconds": 32}
+{"t": 1795481003.7, "kind": "llm_progress", "tokens": 229, "seconds": 42}
+{"t": 1795481014.1, "kind": "llm_progress", "tokens": 292, "seconds": 52}
+{"t": 1795481024.2, "kind": "llm_progress", "tokens": 338, "seconds": 62}
+{"t": 1795481034.2, "kind": "llm_progress", "tokens": 401, "seconds": 72}
+{"t": 1795481044.4, "kind": "llm_progress", "tokens": 465, "seconds": 83}
+{"t": 1795481054.4, "kind": "llm_progress", "tokens": 507, "seconds": 93}
+{"t": 1795481064.5, "kind": "llm_progress", "tokens": 570, "seconds": 103}
+{"t": 1795481074.6, "kind": "llm_progress", "tokens": 631, "seconds": 113}
+{"t": 1795481084.6, "kind": "llm_progress", "tokens": 672, "seconds": 123}
+{"t": 1795481094.7, "kind": "llm_progress", "tokens": 734, "seconds": 133}
+{"t": 1795481104.8, "kind": "llm_progress", "tokens": 796, "seconds": 143}
+{"t": 1795481117.0, "kind": "llm_progress", "tokens": 850, "seconds": 155}
+{"t": 1795481127.1, "kind": "llm_progress", "tokens": 911, "seconds": 165}
+{"t": 1795481137.1, "kind": "llm_progress", "tokens": 972, "seconds": 175}
+{"t": 1795481150.3, "kind": "llm_progress", "tokens": 1032, "seconds": 188}
+{"t": 1795481160.5, "kind": "llm_progress", "tokens": 1093, "seconds": 199}
+{"t": 1795481170.6, "kind": "llm_progress", "tokens": 1154, "seconds": 209}
+{"t": 1795481183.6, "kind": "llm_progress", "tokens": 1212, "seconds": 222}
+{"t": 1795481193.7, "kind": "llm_progress", "tokens": 1272, "seconds": 232}
+{"t": 1795481203.8, "kind": "llm_progress", "tokens": 1332, "seconds": 242}
+{"t": 1795481217.0, "kind": "llm_progress", "tokens": 1390, "seconds": 255}
+{"t": 1795481227.1, "kind": "llm_progress", "tokens": 1449, "seconds": 265}
+{"t": 1795481237.1, "kind": "llm_progress", "tokens": 1508, "seconds": 275}
+{"t": 1795481250.3, "kind": "llm_progress", "tokens": 1566, "seconds": 288}
+{"t": 1795481256.2, "kind": "llm_done", "tokens": 3511, "seconds": 294.3}
+{"t": 1795481259.6, "kind": "failed", "error": "RuntimeError: baseline generation ended with status empty", "trace": "Traceback (most recent call last):\n  File \"/mnt/c/Users/Hich/Documents/test-stuff/web/jobs.py\", line 151, in worker\n    _execute(run_id)\n  File \"/mnt/c/Users/Hich/Documents/test-stuff/web/jobs.py\", line 296, in _execute\n    raise RuntimeError(f\"baseline generation ended with status {meta.get('status')}\")\nRuntimeError: baseline generation ended with status empty\n"}

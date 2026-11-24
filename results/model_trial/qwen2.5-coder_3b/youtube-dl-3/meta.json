@@ -1,0 +1,63 @@
+{
+  "bug": "youtube-dl-3",
+  "model": "ollama/qwen2.5-coder:3b",
+  "num_ctx": 8192,
+  "think": false,
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 7115,
+        "total_tokens": 7772,
+        "eval_seconds": 149.5
+      },
+      "seconds": 149.5,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 7115,
+        "total_tokens": 7772,
+        "eval_seconds": 157.1
+      },
+      "seconds": 156.9,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 7115,
+        "total_tokens": 7772,
+        "eval_seconds": 157.6
+      },
+      "seconds": 160.2,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 657,
+        "completion_tokens": 7115,
+        "total_tokens": 7772,
+        "eval_seconds": 155.1
+      },
+      "seconds": 154.6,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    }
+  ],
+  "pruned": [],
+  "status": "no_code",
+  "gen_seconds": 621.2
+}

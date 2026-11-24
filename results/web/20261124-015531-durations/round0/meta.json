@@ -1,0 +1,68 @@
+{
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "targets": [
+    "snippet.durations:parse_duration",
+    "snippet.durations:clamp"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 728,
+        "completion_tokens": 1600,
+        "total_tokens": 2328,
+        "eval_seconds": 0.0
+      },
+      "seconds": 254.1,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1911,
+        "completion_tokens": 1600,
+        "total_tokens": 3511,
+        "eval_seconds": 0.0
+      },
+      "seconds": 288.6,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 1600,
+        "total_tokens": 3515,
+        "eval_seconds": 0.0
+      },
+      "seconds": 292.9,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_parse_duration"
+  ],
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 838.1,
+  "tokens": 9354,
+  "status": "empty"
+}

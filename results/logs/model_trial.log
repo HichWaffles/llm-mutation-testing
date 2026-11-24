@@ -1,0 +1,10 @@
+qwen2.5-coder_3b tqdm-3: generation empty 
+qwen2.5-coder_3b tqdm-9: generation collection_error 
+qwen2.5-coder_3b youtube-dl-3: generation error RuntimeError('Ollama failed after 8 attempts: <urlopen error [Errno 110] Connection timed out>')
+qwen2.5-coder_3b tqdm-3: tests 2 pruned 0 steps 1 gen 12.4s | line 83.3% branch 75.0% | mutmut 18.2% (2/11) | bug Y
+qwen2.5-coder_3b tqdm-9: generation collection_error 
+qwen2.5-coder_3b youtube-dl-3: generation no_code 
+qwen2.5-coder_3b youtube-dl-12: generation empty 
+qwen2.5-coder_7b tqdm-3: tests 6 pruned 0 steps 1 gen 43.1s | line 83.3% branch 75.0% | mutmut 36.4% (4/11) | bug Y
+qwen2.5-coder_7b tqdm-9: generation empty 
+qwen2.5-coder_7b youtube-dl-3: tests 2 pruned 3 steps 4 gen 1730.7s | line 75.0% branch 50.0% | mutmut 100.0% (14/14) | bug N

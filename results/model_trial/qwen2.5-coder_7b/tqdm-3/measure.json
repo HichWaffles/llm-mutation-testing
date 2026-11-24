@@ -1,0 +1,176 @@
+{
+  "key": "tqdm-3",
+  "tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/_tqdm.py:tqdm.__bool__",
+    "tqdm/_tqdm.py:tqdm.__nonzero__"
+  ],
+  "real_bug": {
+    "fixed_passed": 6,
+    "fixed_failed": 0,
+    "buggy_passed": 0,
+    "buggy_failed": 6,
+    "buggy_failing_tests": [
+      "test_generated.py::test_tqdm_bool_with_iterable",
+      "test_generated.py::test_tqdm_bool_with_total",
+      "test_generated.py::test_tqdm_bool_without_total_or_iterable",
+      "test_generated.py::test_tqdm_nonzero_with_iterable",
+      "test_generated.py::test_tqdm_nonzero_with_total",
+      "test_generated.py::test_tqdm_nonzero_without_total_or_iterable"
+    ],
+    "caught": true,
+    "buggy_output_tail": "FFFFFF                                                                   [100%]\n=================================== FAILURES ===================================\n__________________________ test_tqdm_bool_with_total ___________________________\ntest_generated.py:5: in test_tqdm_bool_with_total\n    assert tqdm(total=1).__bool__() is True\nE   AttributeError: 'tqdm' object has no attribute '__bool__'. Did you mean: '__del__'?\n----------------------------- Captured stderr call -----------------------------\n\n  0%|          | 0/1 [00:00<?, ?it/s]\n_________________________ test_tqdm_bool_with_iterable _________________________\ntest_generated.py:9: in test_tqdm_bool_with_iterable\n    assert tqdm(iterable=[1, 2, 3]).__bool__() is True\nE   AttributeError: 'tqdm' object has no attribute '__bool__'. Did you mean: '__del__'?\n----------------------------- Captured stderr call -----------------------------\n\n\n  0%|          | 0/3 [00:00<?, ?it/s]\u001b[A\n___________________ test_tqdm_bool_without_total_or_iterable ___________________\ntest_generated.py:14: in test_tqdm_bool_without_total_or_iterable\n    tqdm().__bool__()\nE   AttributeError: 'tqdm' object has no attribute '__bool__'. Did you mean: '__del__'?\n----------------------------- Captured stderr call -----------------------------\n\n\n\n0it [00:00, ?it/s]\u001b[A\u001b[A\n_________________________ test_tqdm_nonzero_with_total _________________________\ntest_generated.py:17: in test_tqdm_nonzero_with_total\n    assert tqdm(total=1).__nonzero__() is True\nE   AttributeError: 'tqdm' object has no attribute '__nonzero__'\n----------------------------- Captured stderr call -----------------------------\n\n\n\n  0%|          | 0/1 [00:00<?, ?it/s]\u001b[A\u001b[A\n_______________________ test_tqdm_nonzero_with_iterable ________________________\ntest_generated.py:21: in test_tqdm_nonzero_with_iterable\n    assert tqdm(iterable=[1, 2, 3]).__nonzero__() is True\nE   AttributeError: 'tqdm' object has no attribute '__nonzero__'\n----------------------------- Captured stderr call -----------------------------\n\n\n\n\n  0%|          | 0/3 [00:00<?, ?it/s]\u001b[A\u001b[A\u001b[A\n_________________ test_tqdm_nonzero_without_total_or_iterable __________________\ntest_generated.py:26: in test_tqdm_nonzero_without_total_or_iterable\n    tqdm().__nonzero__()\nE   AttributeError: 'tqdm' object has no attribute '__nonzero__'\n----------------------------- Captured stderr call -----------------------------\n\n\n\n\n0it [00:00, ?it/s]\u001b[A\u001b[A\u001b[A\n=========================== short test summary info ============================\nFAILED test_generated.py::test_tqdm_bool_with_total - AttributeError: 'tqdm' ...\nFAILED test_generated.py::test_tqdm_bool_with_iterable - AttributeError: 'tqd...\nFAILED test_generated.py::test_tqdm_bool_without_total_or_iterable - Attribut...\nFAILED test_generated.py::test_tqdm_nonzero_with_total - AttributeError: 'tqd...\nFAILED test_generated.py::test_tqdm_nonzero_with_iterable - AttributeError: '...\nFAILED test_generated.py::test_tqdm_nonzero_without_total_or_iterable - Attri...\n6 failed in 0.07s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 5,
+      "total": 6,
+      "pct": 83.3
+    },
+    "branch": {
+      "covered": 3,
+      "total": 4,
+      "pct": 75.0
+    },
+    "per_target": [
+      {
+        "target": "tqdm.__bool__",
+        "covered": 4,
+        "total": 5
+      },
+      {
+        "target": "tqdm.__nonzero__",
+        "covered": 1,
+        "total": 1
+      }
+    ],
+    "per_file": {
+      "tqdm/_tqdm.py": {
+        "covered": [
+          951,
+          952,
+          953,
+          954,
+          959
+        ],
+        "missing": [
+          956
+        ],
+        "partial": [
+          953
+        ],
+        "ranges": [
+          [
+            951,
+            956
+          ],
+          [
+            959,
+            959
+          ]
+        ],
+        "missing_branches": [
+          [
+            953,
+            956
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 11,
+    "killed": 4,
+    "survived": 7,
+    "score": 36.4,
+    "by_status": {
+      "killed": 4,
+      "survived": 7
+    },
+    "seconds": 23.0,
+    "mutants": [
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_1",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __bool__(self):\n-    if self.total is not None:\n+    if self.total is None:\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_2",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __bool__(self):\n     if self.total is not None:\n-        return self.total > 0\n+        return self.total >= 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_3",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __bool__(self):\n     if self.total is not None:\n-        return self.total > 0\n+        return self.total > 1\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_4",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,7 +1,7 @@\n def __bool__(self):\n     if self.total is not None:\n         return self.total > 0\n-    if self.iterable is None:\n+    if self.iterable is not None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_5",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,5 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+        raise TypeError(None)\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,5 +3,5 @@\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,5 +3,5 @@\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -4,4 +4,4 @@\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n-    return bool(self.iterable)\n+    return bool(None)"
+      }
+    ],
+    "returncode": 0
+  },
+  "seconds": 25.9
+}

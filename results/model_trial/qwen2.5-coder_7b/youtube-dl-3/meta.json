@@ -1,0 +1,77 @@
+{
+  "bug": "youtube-dl-3",
+  "model": "ollama/qwen2.5-coder:7b",
+  "num_ctx": 8192,
+  "think": false,
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 686,
+        "completion_tokens": 3000,
+        "total_tokens": 3686,
+        "eval_seconds": 505.8
+      },
+      "seconds": 508.0,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 686,
+        "completion_tokens": 3000,
+        "total_tokens": 3686,
+        "eval_seconds": 507.5
+      },
+      "seconds": 1012.7,
+      "finish_reason": "length",
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 686,
+        "completion_tokens": 402,
+        "total_tokens": 1088,
+        "eval_seconds": 58.9
+      },
+      "seconds": 96.5,
+      "finish_reason": "stop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1425,
+        "completion_tokens": 413,
+        "total_tokens": 1838,
+        "eval_seconds": 64.9
+      },
+      "seconds": 99.8,
+      "finish_reason": "stop",
+      "passed": 2,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_unescapeHTML_edge_cases",
+    "test_unescapeHTML_error_paths",
+    "test_unescapeHTML_hypothesis"
+  ],
+  "final_passed": 2,
+  "final_failed": 0,
+  "seconds": 1730.7,
+  "tokens": 10298,
+  "status": "ok",
+  "gen_seconds": 1730.7
+}
