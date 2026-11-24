@@ -1,0 +1,962 @@
+[
+  {
+    "tests": 55,
+    "failing": [
+      "test_generated.test_tqdm_len_with_total",
+      "test_round1_b1.test_tqdm_len_with_total",
+      "test_round1_b10.test_tqdm_len_with_total",
+      "test_round1_b10.test_tqdm_len_with_none_iterable_and_total",
+      "test_round1_b4.test_tqdm_len_with_total",
+      "test_round1_b5.test_tqdm_len_with_total",
+      "test_round1_b6.test_tqdm_len_with_total",
+      "test_round1_b6.test_tqdm_len_with_none_iterable",
+      "test_round2_b1.test_tqdm_len_with_total",
+      "test_round2_b4.test_tqdm_len_with_total",
+      "test_round2_b4.test_tqdm_len_with_none_iterable_and_total",
+      "test_round2_b4.test_format_sizeof_mutant_M33"
+    ],
+    "scope_lines": 98,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        41
+      ],
+      [
+        "tqdm/_tqdm.py",
+        42
+      ],
+      [
+        "tqdm/_tqdm.py",
+        43
+      ],
+      [
+        "tqdm/_tqdm.py",
+        363
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        41
+      ],
+      [
+        "tqdm/_tqdm.py",
+        42
+      ],
+      [
+        "tqdm/_tqdm.py",
+        43
+      ],
+      [
+        "tqdm/_tqdm.py",
+        363
+      ]
+    ],
+    "tarantula": {
+      "rank": 53.5,
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "top10": false,
+      "exam": 0.5459,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          46,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          129,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          130,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          132,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          134,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          135,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          136,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          138,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          141,
+          0.7379
+        ],
+        [
+          "tqdm/_tqdm.py",
+          142,
+          0.7379
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 52.5,
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "top10": false,
+      "exam": 0.5357,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          129,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          130,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          132,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          134,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          135,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          136,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          138,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          141,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          142,
+          0.6351
+        ],
+        [
+          "tqdm/_tqdm.py",
+          144,
+          0.6351
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "real",
+    "kind": "real",
+    "round": 2,
+    "mutant": null,
+    "seconds": 10.0
+  },
+  {
+    "tests": 55,
+    "failing": [
+      "test_round1_b4.test_format_sizeof_hypothesis",
+      "test_round1_b4.test_format_sizeof_with_suffix_hypothesis"
+    ],
+    "scope_lines": 98,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        46
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        46
+      ]
+    ],
+    "tarantula": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0102,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          46,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.8413
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.7465
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.7465
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          45,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0102,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          46,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.4082
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.3162
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.3162
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          45,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "mut-cosmic_ray-qdm__tqdm.py_46_42_core_ReplaceBinaryOperator_Add_FloorDiv_4",
+    "kind": "injected",
+    "round": 2,
+    "mutant": {
+      "tool": "cosmic_ray",
+      "id": "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_FloorDiv:4",
+      "function": "format_sizeof",
+      "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -43,7 +43,7 @@\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) // unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+    },
+    "seconds": 12.9
+  },
+  {
+    "tests": 55,
+    "failing": [
+      "test_round1_b2.test_format_sizeof_zero",
+      "test_round1_b3.test_format_sizeof_zero",
+      "test_round1_b4.test_format_sizeof_hypothesis",
+      "test_round1_b4.test_format_sizeof_with_suffix_hypothesis",
+      "test_round1_b6.test_format_sizeof_zero",
+      "test_round2_b1.test_format_sizeof_small_numbers",
+      "test_round2_b1.test_format_sizeof_with_suffix_small_numbers",
+      "test_round2_b1.test_format_sizeof_zero",
+      "test_round2_b4.test_format_sizeof_with_suffix",
+      "test_round2_b4.test_format_sizeof_zero",
+      "test_round2_b4.test_format_sizeof_mutant_M33"
+    ],
+    "scope_lines": 97,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        44
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        44
+      ]
+    ],
+    "tarantula": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          44,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.9778
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.9778
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.8889
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.8302
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.8302
+        ],
+        [
+          "tqdm/_tqdm.py",
+          45,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          44,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.9574
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.9574
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.7416
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.7416
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.3482
+        ],
+        [
+          "tqdm/_tqdm.py",
+          45,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "mut-mutmut-tqdm._tqdm.x_format_sizeof__mutmut_26",
+    "kind": "injected",
+    "round": 2,
+    "mutant": {
+      "tool": "mutmut",
+      "id": "tqdm._tqdm.x_format_sizeof__mutmut_26",
+      "function": "format_sizeof",
+      "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit - suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+    },
+    "seconds": 12.6
+  },
+  {
+    "tests": 55,
+    "failing": [
+      "test_round1_b2.test_format_sizeof_zero",
+      "test_round1_b3.test_format_sizeof_zero",
+      "test_round1_b6.test_format_sizeof_zero",
+      "test_round2_b1.test_format_sizeof_small_numbers",
+      "test_round2_b1.test_format_sizeof_with_suffix_small_numbers",
+      "test_round2_b1.test_format_sizeof_with_suffix_large_numbers",
+      "test_round2_b1.test_format_sizeof_zero",
+      "test_round2_b4.test_format_sizeof_with_suffix",
+      "test_round2_b4.test_format_sizeof_zero",
+      "test_round2_b4.test_format_sizeof_mutant_M33"
+    ],
+    "scope_lines": 95,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        42
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        42
+      ]
+    ],
+    "tarantula": {
+      "rank": 2.0,
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0211,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          42,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          46,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.8491
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.8491
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          69,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          111,
+          0.0
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 1.5,
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0158,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          42,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          46,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.7454
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.7454
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.5477
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          69,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          111,
+          0.0
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "mut-cosmic_ray-tqdm__tqdm.py_42_24_core_ReplaceComparisonOperator_Lt_Eq_1",
+    "kind": "injected",
+    "round": 2,
+    "mutant": {
+      "tool": "cosmic_ray",
+      "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_Eq:1",
+      "function": "format_sizeof",
+      "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) == 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+    },
+    "seconds": 9.4
+  },
+  {
+    "tests": 55,
+    "failing": [
+      "test_round1_b4.test_format_sizeof_hypothesis",
+      "test_round1_b4.test_format_sizeof_with_suffix_hypothesis",
+      "test_round2_b1.test_format_sizeof_with_suffix_large_numbers"
+    ],
+    "scope_lines": 97,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        45
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        45
+      ]
+    ],
+    "tarantula": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          45,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.9455
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.8525
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.8525
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.7536
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.7536
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          45,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.5774
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.5
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.5
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.3873
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.3873
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "mut-cosmic_ray-tqdm__tqdm.py_45_53_core_ReplaceBinaryOperator_Add_RShift_3",
+    "kind": "injected",
+    "round": 2,
+    "mutant": {
+      "tool": "cosmic_ray",
+      "id": "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_RShift:3",
+      "function": "format_sizeof",
+      "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit >> suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+    },
+    "seconds": 13.1
+  },
+  {
+    "tests": 55,
+    "failing": [
+      "test_round1_b4.test_format_sizeof_hypothesis",
+      "test_round1_b4.test_format_sizeof_with_suffix_hypothesis",
+      "test_round2_b1.test_format_sizeof_with_suffix_large_numbers"
+    ],
+    "scope_lines": 97,
+    "faulty": [
+      [
+        "tqdm/_tqdm.py",
+        45
+      ]
+    ],
+    "faulty_executed": [
+      [
+        "tqdm/_tqdm.py",
+        45
+      ]
+    ],
+    "tarantula": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          45,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.9455
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.8525
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.8525
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.7536
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.7536
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "ochiai": {
+      "rank": 1.0,
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "top10": true,
+      "exam": 0.0103,
+      "top_lines": [
+        [
+          "tqdm/_tqdm.py",
+          45,
+          1.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          47,
+          0.5774
+        ],
+        [
+          "tqdm/_tqdm.py",
+          42,
+          0.5
+        ],
+        [
+          "tqdm/_tqdm.py",
+          43,
+          0.5
+        ],
+        [
+          "tqdm/_tqdm.py",
+          40,
+          0.3873
+        ],
+        [
+          "tqdm/_tqdm.py",
+          41,
+          0.3873
+        ],
+        [
+          "tqdm/_tqdm.py",
+          44,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          64,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          65,
+          0.0
+        ],
+        [
+          "tqdm/_tqdm.py",
+          66,
+          0.0
+        ]
+      ]
+    },
+    "status": "ok",
+    "bug": "tqdm-9",
+    "case": "mut-cosmic_ray-qdm__tqdm.py_45_46_core_ReplaceBinaryOperator_Add_FloorDiv_2",
+    "kind": "injected",
+    "round": 2,
+    "mutant": {
+      "tool": "cosmic_ray",
+      "id": "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_FloorDiv:2",
+      "function": "format_sizeof",
+      "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -42,7 +42,7 @@\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) // unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0\n     return '{0:3.1f}Y'.format(num) + suffix"
+    },
+    "seconds": 11.5
+  }
+]

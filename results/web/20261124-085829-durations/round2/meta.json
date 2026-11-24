@@ -1,0 +1,99 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 4,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1451,
+            "completion_tokens": 1520,
+            "total_tokens": 2971,
+            "eval_seconds": 0.0
+          },
+          "seconds": 223.8,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2239,
+            "completion_tokens": 349,
+            "total_tokens": 2588,
+            "eval_seconds": 50.9
+          },
+          "seconds": 58.2,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        elif ch in units and number:\n+        elif ch in units or number:",
+      "function": "parse_duration",
+      "ids": {
+        "mutmut": [
+          "snippet.durations.x_parse_duration__mutmut_18"
+        ],
+        "cosmic_ray": [
+          "snippet/durations.py:10:25:core/ReplaceAndWithOr:0"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(None)",
+      "function": "clamp",
+      "ids": {
+        "mutmut": [
+          "snippet.durations.x_clamp__mutmut_2"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(\"XXlow must not exceed highXX\")",
+      "function": "clamp",
+      "ids": {
+        "mutmut": [
+          "snippet.durations.x_clamp__mutmut_3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        raise ValueError(\"low must not exceed high\")\n+        raise ValueError(\"LOW MUST NOT EXCEED HIGH\")",
+      "function": "clamp",
+      "ids": {
+        "mutmut": [
+          "snippet.durations.x_clamp__mutmut_4"
+        ]
+      },
+      "sid": "M4"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File snippet/durations.py:\nLines no test runs:\n  14: return None\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  10->14    line 10: elif ch in units and number:",
+  "final_passed": 21,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 5559,
+  "seconds": 287.4,
+  "status": "ok"
+}

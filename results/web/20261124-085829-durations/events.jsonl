@@ -1,0 +1,127 @@
+{"t": 1795507109.6, "kind": "queued", "position": 1}
+{"t": 1795507109.7, "kind": "stage", "stage": "prepare", "detail": "setting up the code and a Python environment"}
+{"t": 1795507110.3, "kind": "stage", "stage": "generate", "round": 0, "detail": "the LLM writes the baseline suite"}
+{"t": 1795507110.3, "kind": "progress", "round": 0, "tool": "generate", "step": "asking LLM"}
+{"t": 1795507110.4, "kind": "llm_call", "prompt_tokens": 797}
+{"t": 1795507120.5, "kind": "llm_progress", "tokens": 72, "seconds": 10}
+{"t": 1795507130.6, "kind": "llm_progress", "tokens": 127, "seconds": 20}
+{"t": 1795507142.5, "kind": "llm_progress", "tokens": 201, "seconds": 32}
+{"t": 1795507152.6, "kind": "llm_progress", "tokens": 294, "seconds": 42}
+{"t": 1795507164.5, "kind": "llm_progress", "tokens": 357, "seconds": 54}
+{"t": 1795507174.7, "kind": "llm_progress", "tokens": 436, "seconds": 64}
+{"t": 1795507184.7, "kind": "llm_progress", "tokens": 514, "seconds": 74}
+{"t": 1795507194.9, "kind": "llm_progress", "tokens": 587, "seconds": 84}
+{"t": 1795507205.0, "kind": "llm_progress", "tokens": 668, "seconds": 95}
+{"t": 1795507215.9, "kind": "llm_progress", "tokens": 718, "seconds": 106}
+{"t": 1795507226.0, "kind": "llm_progress", "tokens": 794, "seconds": 116}
+{"t": 1795507236.1, "kind": "llm_progress", "tokens": 868, "seconds": 126}
+{"t": 1795507246.3, "kind": "llm_progress", "tokens": 941, "seconds": 136}
+{"t": 1795507255.5, "kind": "llm_done", "tokens": 1567, "seconds": 145.1}
+{"t": 1795507257.4, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 41, "failed": 28}
+{"t": 1795507257.4, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 1"}
+{"t": 1795507257.4, "kind": "llm_call", "prompt_tokens": 2478}
+{"t": 1795507267.7, "kind": "llm_progress", "tokens": 43, "seconds": 10}
+{"t": 1795507278.1, "kind": "llm_progress", "tokens": 120, "seconds": 21}
+{"t": 1795507288.2, "kind": "llm_progress", "tokens": 196, "seconds": 31}
+{"t": 1795507302.0, "kind": "llm_progress", "tokens": 266, "seconds": 45}
+{"t": 1795507312.4, "kind": "llm_progress", "tokens": 339, "seconds": 55}
+{"t": 1795507322.5, "kind": "llm_progress", "tokens": 415, "seconds": 65}
+{"t": 1795507332.6, "kind": "llm_progress", "tokens": 488, "seconds": 75}
+{"t": 1795507342.6, "kind": "llm_progress", "tokens": 542, "seconds": 85}
+{"t": 1795507352.7, "kind": "llm_progress", "tokens": 616, "seconds": 95}
+{"t": 1795507362.8, "kind": "llm_progress", "tokens": 689, "seconds": 105}
+{"t": 1795507372.9, "kind": "llm_progress", "tokens": 740, "seconds": 115}
+{"t": 1795507383.0, "kind": "llm_progress", "tokens": 813, "seconds": 126}
+{"t": 1795507393.7, "kind": "llm_progress", "tokens": 885, "seconds": 136}
+{"t": 1795507403.7, "kind": "llm_progress", "tokens": 964, "seconds": 146}
+{"t": 1795507410.5, "kind": "llm_done", "tokens": 3458, "seconds": 153.1}
+{"t": 1795507410.5, "kind": "progress", "round": 0, "tool": "generate", "step": "repair 2"}
+{"t": 1795507410.6, "kind": "llm_call", "prompt_tokens": 2478}
+{"t": 1795507420.6, "kind": "llm_progress", "tokens": 63, "seconds": 10}
+{"t": 1795507430.6, "kind": "llm_progress", "tokens": 136, "seconds": 20}
+{"t": 1795507442.3, "kind": "llm_progress", "tokens": 200, "seconds": 32}
+{"t": 1795507452.3, "kind": "llm_progress", "tokens": 272, "seconds": 42}
+{"t": 1795507462.4, "kind": "llm_progress", "tokens": 346, "seconds": 52}
+{"t": 1795507464.3, "kind": "llm_done", "tokens": 2823, "seconds": 53.7}
+{"t": 1795507465.8, "kind": "progress", "round": 0, "tool": "generate", "step": "ran tests", "passed": 15, "failed": 0}
+{"t": 1795507468.2, "kind": "stage", "stage": "measure", "round": 0, "detail": "coverage, real bug and mutation testing"}
+{"t": 1795507469.4, "kind": "progress", "round": 0, "tool": "coverage", "step": "running suite under coverage"}
+{"t": 1795507471.7, "kind": "progress", "round": 0, "tool": "mutmut", "step": "generating and running mutants", "patterns": 2}
+{"t": 1795507540.5, "kind": "progress", "round": 0, "tool": "mutmut", "step": "done", "mutants": 37, "killed": 33, "seconds": 69}
+{"t": 1795507540.5, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "init"}
+{"t": 1795507548.0, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "running mutants", "mutants": "33"}
+{"t": 1795507594.8, "kind": "progress", "round": 0, "tool": "cosmic_ray", "step": "done", "mutants": 33, "killed": 32, "seconds": 54}
+{"t": 1795507594.9, "kind": "round_done", "round": 0, "line": 88.2, "branch": 83.3, "mutmut": 89.2, "cosmic_ray": 97.0, "caught": null}
+{"t": 1795507595.0, "kind": "stage", "stage": "strengthen", "round": 1, "detail": "surviving mutants go back to the LLM"}
+{"t": 1795507595.0, "kind": "progress", "round": 1, "tool": "strengthen", "step": "start", "survivors": 4, "batches": 1}
+{"t": 1795507595.0, "kind": "llm_call", "prompt_tokens": 1415}
+{"t": 1795507605.3, "kind": "llm_progress", "tokens": 66, "seconds": 10}
+{"t": 1795507615.4, "kind": "llm_progress", "tokens": 142, "seconds": 20}
+{"t": 1795507625.6, "kind": "llm_progress", "tokens": 219, "seconds": 31}
+{"t": 1795507635.9, "kind": "llm_progress", "tokens": 297, "seconds": 41}
+{"t": 1795507646.1, "kind": "llm_progress", "tokens": 374, "seconds": 51}
+{"t": 1795507656.1, "kind": "llm_progress", "tokens": 444, "seconds": 61}
+{"t": 1795507666.3, "kind": "llm_progress", "tokens": 473, "seconds": 71}
+{"t": 1795507676.4, "kind": "llm_progress", "tokens": 537, "seconds": 81}
+{"t": 1795507686.5, "kind": "llm_progress", "tokens": 601, "seconds": 91}
+{"t": 1795507691.1, "kind": "llm_done", "tokens": 1679, "seconds": 96.1}
+{"t": 1795507692.4, "kind": "llm_call", "prompt_tokens": 1876}
+{"t": 1795507702.6, "kind": "llm_progress", "tokens": 58, "seconds": 10}
+{"t": 1795507712.8, "kind": "llm_progress", "tokens": 128, "seconds": 20}
+{"t": 1795507722.8, "kind": "llm_progress", "tokens": 217, "seconds": 30}
+{"t": 1795507732.8, "kind": "llm_progress", "tokens": 292, "seconds": 40}
+{"t": 1795507742.9, "kind": "llm_progress", "tokens": 363, "seconds": 50}
+{"t": 1795507753.0, "kind": "llm_progress", "tokens": 415, "seconds": 61}
+{"t": 1795507763.0, "kind": "llm_progress", "tokens": 466, "seconds": 71}
+{"t": 1795507763.2, "kind": "llm_done", "tokens": 2074, "seconds": 70.8}
+{"t": 1795507767.4, "kind": "progress", "round": 1, "tool": "strengthen", "step": "batch", "batch": 1, "of": 1, "status": "ok", "added": 6}
+{"t": 1795507768.8, "kind": "stage", "stage": "measure", "round": 1, "detail": "coverage, real bug and mutation testing"}
+{"t": 1795507770.0, "kind": "progress", "round": 1, "tool": "coverage", "step": "running suite under coverage"}
+{"t": 1795507772.5, "kind": "progress", "round": 1, "tool": "mutmut", "step": "generating and running mutants", "patterns": 2}
+{"t": 1795507841.7, "kind": "progress", "round": 1, "tool": "mutmut", "step": "done", "mutants": 37, "killed": 33, "seconds": 69}
+{"t": 1795507841.7, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "init"}
+{"t": 1795507846.4, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "running mutants", "mutants": "33"}
+{"t": 1795507896.0, "kind": "progress", "round": 1, "tool": "cosmic_ray", "step": "done", "mutants": 33, "killed": 32, "seconds": 54}
+{"t": 1795507896.1, "kind": "round_done", "round": 1, "line": 94.1, "branch": 91.7, "mutmut": 89.2, "cosmic_ray": 97.0, "caught": null}
+{"t": 1795507896.2, "kind": "stage", "stage": "strengthen", "round": 2, "detail": "surviving mutants go back to the LLM"}
+{"t": 1795507896.2, "kind": "progress", "round": 2, "tool": "strengthen", "step": "start", "survivors": 4, "batches": 1}
+{"t": 1795507896.2, "kind": "llm_call", "prompt_tokens": 1451}
+{"t": 1795507906.3, "kind": "llm_progress", "tokens": 69, "seconds": 10}
+{"t": 1795507916.7, "kind": "llm_progress", "tokens": 146, "seconds": 20}
+{"t": 1795507926.7, "kind": "llm_progress", "tokens": 223, "seconds": 30}
+{"t": 1795507937.5, "kind": "llm_progress", "tokens": 271, "seconds": 41}
+{"t": 1795507947.6, "kind": "llm_progress", "tokens": 342, "seconds": 51}
+{"t": 1795507957.7, "kind": "llm_progress", "tokens": 418, "seconds": 61}
+{"t": 1795507967.7, "kind": "llm_progress", "tokens": 493, "seconds": 72}
+{"t": 1795507977.8, "kind": "llm_progress", "tokens": 553, "seconds": 82}
+{"t": 1795507987.8, "kind": "llm_progress", "tokens": 628, "seconds": 92}
+{"t": 1795507997.9, "kind": "llm_progress", "tokens": 701, "seconds": 102}
+{"t": 1795508009.0, "kind": "llm_progress", "tokens": 753, "seconds": 113}
+{"t": 1795508019.3, "kind": "llm_progress", "tokens": 836, "seconds": 123}
+{"t": 1795508029.7, "kind": "llm_progress", "tokens": 910, "seconds": 133}
+{"t": 1795508039.8, "kind": "llm_progress", "tokens": 979, "seconds": 144}
+{"t": 1795508049.8, "kind": "llm_progress", "tokens": 1053, "seconds": 154}
+{"t": 1795508059.8, "kind": "llm_progress", "tokens": 1094, "seconds": 164}
+{"t": 1795508069.8, "kind": "llm_progress", "tokens": 1159, "seconds": 174}
+{"t": 1795508080.0, "kind": "llm_progress", "tokens": 1224, "seconds": 184}
+{"t": 1795508090.3, "kind": "llm_progress", "tokens": 1301, "seconds": 194}
+{"t": 1795508101.2, "kind": "llm_progress", "tokens": 1374, "seconds": 205}
+{"t": 1795508111.5, "kind": "llm_progress", "tokens": 1456, "seconds": 215}
+{"t": 1795508120.0, "kind": "llm_done", "tokens": 2971, "seconds": 223.8}
+{"t": 1795508121.8, "kind": "llm_call", "prompt_tokens": 1971}
+{"t": 1795508131.9, "kind": "llm_progress", "tokens": 24, "seconds": 10}
+{"t": 1795508142.1, "kind": "llm_progress", "tokens": 94, "seconds": 20}
+{"t": 1795508152.2, "kind": "llm_progress", "tokens": 168, "seconds": 30}
+{"t": 1795508162.3, "kind": "llm_progress", "tokens": 244, "seconds": 40}
+{"t": 1795508172.3, "kind": "llm_progress", "tokens": 313, "seconds": 50}
+{"t": 1795508180.0, "kind": "llm_done", "tokens": 2588, "seconds": 58.2}
+{"t": 1795508182.5, "kind": "progress", "round": 2, "tool": "strengthen", "step": "batch", "batch": 1, "of": 1, "status": "dropped", "added": 0}
+{"t": 1795508183.9, "kind": "stage", "stage": "measure", "round": 2, "detail": "coverage, real bug and mutation testing"}
+{"t": 1795508185.3, "kind": "progress", "round": 2, "tool": "coverage", "step": "running suite under coverage"}
+{"t": 1795508187.7, "kind": "progress", "round": 2, "tool": "mutmut", "step": "generating and running mutants", "patterns": 2}
+{"t": 1795508255.8, "kind": "progress", "round": 2, "tool": "mutmut", "step": "done", "mutants": 37, "killed": 33, "seconds": 68}
+{"t": 1795508255.8, "kind": "progress", "round": 2, "tool": "cosmic_ray", "step": "init"}
+{"t": 1795508260.8, "kind": "progress", "round": 2, "tool": "cosmic_ray", "step": "running mutants", "mutants": "33"}
+{"t": 1795508311.0, "kind": "progress", "round": 2, "tool": "cosmic_ray", "step": "done", "mutants": 33, "killed": 32, "seconds": 55}
+{"t": 1795508311.1, "kind": "round_done", "round": 2, "line": 94.1, "branch": 91.7, "mutmut": 89.2, "cosmic_ray": 97.0, "caught": null}
+{"t": 1795508311.2, "kind": "done"}

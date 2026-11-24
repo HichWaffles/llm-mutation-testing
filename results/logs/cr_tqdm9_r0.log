@@ -1,0 +1,6 @@
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=105 seconds=91
+tqdm-9: line 100.0% branch 100.0% | mutmut 88.0% (44/50) | cosmic-ray 100.0% (105/105) | real bug caught: True

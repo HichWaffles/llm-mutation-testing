@@ -1,0 +1,102 @@
+{
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "targets": [
+    "snippet.durations:parse_duration",
+    "snippet.durations:clamp"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 2240,
+        "total_tokens": 3037,
+        "eval_seconds": 0.0
+      },
+      "seconds": 325.9,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 2240,
+        "total_tokens": 3037,
+        "eval_seconds": 0.0
+      },
+      "seconds": 327.6,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 575,
+        "completion_tokens": 544,
+        "total_tokens": 1119,
+        "eval_seconds": 78.1
+      },
+      "seconds": 82.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "next": "fresh"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 2160,
+        "total_tokens": 2957,
+        "eval_seconds": 0.0
+      },
+      "seconds": 315.8,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "next": "fresh"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 2160,
+        "total_tokens": 2957,
+        "eval_seconds": 0.0
+      },
+      "seconds": 315.8,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "next": "fresh"
+    }
+  ],
+  "pruned": [],
+  "final_passed": 0,
+  "final_failed": 1,
+  "seconds": 1056.8,
+  "tokens": 13107,
+  "status": "collection_error"
+}

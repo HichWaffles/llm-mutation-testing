@@ -1,0 +1,161 @@
+{
+  "tests": 55,
+  "failing": [
+    "test_round1_b2.test_format_sizeof_zero",
+    "test_round1_b3.test_format_sizeof_zero",
+    "test_round1_b4.test_format_sizeof_hypothesis",
+    "test_round1_b4.test_format_sizeof_with_suffix_hypothesis",
+    "test_round1_b6.test_format_sizeof_zero",
+    "test_round2_b1.test_format_sizeof_small_numbers",
+    "test_round2_b1.test_format_sizeof_with_suffix_small_numbers",
+    "test_round2_b1.test_format_sizeof_zero",
+    "test_round2_b4.test_format_sizeof_with_suffix",
+    "test_round2_b4.test_format_sizeof_zero",
+    "test_round2_b4.test_format_sizeof_mutant_M33"
+  ],
+  "scope_lines": 97,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      44
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      44
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0103,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        44,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        42,
+        0.9778
+      ],
+      [
+        "tqdm/_tqdm.py",
+        43,
+        0.9778
+      ],
+      [
+        "tqdm/_tqdm.py",
+        47,
+        0.8889
+      ],
+      [
+        "tqdm/_tqdm.py",
+        40,
+        0.8302
+      ],
+      [
+        "tqdm/_tqdm.py",
+        41,
+        0.8302
+      ],
+      [
+        "tqdm/_tqdm.py",
+        45,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        64,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        65,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        66,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0103,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        44,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        42,
+        0.9574
+      ],
+      [
+        "tqdm/_tqdm.py",
+        43,
+        0.9574
+      ],
+      [
+        "tqdm/_tqdm.py",
+        40,
+        0.7416
+      ],
+      [
+        "tqdm/_tqdm.py",
+        41,
+        0.7416
+      ],
+      [
+        "tqdm/_tqdm.py",
+        47,
+        0.3482
+      ],
+      [
+        "tqdm/_tqdm.py",
+        45,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        64,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        65,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        66,
+        0.0
+      ]
+    ]
+  },
+  "status": "ok",
+  "bug": "tqdm-9",
+  "case": "mut-mutmut-tqdm._tqdm.x_format_sizeof__mutmut_26",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "tqdm._tqdm.x_format_sizeof__mutmut_26",
+    "function": "format_sizeof",
+    "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -18,7 +18,7 @@\n         if abs(num) < 999.95:\n             if abs(num) < 99.95:\n                 if abs(num) < 9.995:\n-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2f}'.format(num) + unit - suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix\n             return '{0:3.0f}'.format(num) + unit + suffix\n         num /= 1000.0"
+  },
+  "seconds": 12.6
+}
