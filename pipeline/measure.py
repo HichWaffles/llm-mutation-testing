@@ -161,24 +161,53 @@ def mutmut_patterns(t: Target) -> str:
     return f"{module}.{mangled}__mutmut_*"
 
 
-def run_mutmut(ws: Workspace, suite_dir: Path, mutmut_bin: Path) -> dict:
-    d = ws.work / "mutmut"
-    _copy_tree(ws, d, suite_dir)
-    files = sorted({t.file for t in ws.targets})
+# mutmut first runs the suite on its own rewritten copy of the code (every function goes through a
+# "trampoline"). A test can pass on the real code and still fail there (2026-11-26, youtube-dl-15: a
+# Hypothesis test of js_to_json failed on '00' only inside mutmut), and then mutmut refuses to test any
+# mutant. Such tests are set aside for mutmut only (named in the result), and mutmut is run again.
+_MUTMUT_CLEAN_FAILED = ("failed to collect stats. runner returned", "Failed to run clean test")
+_MUTMUT_MAX_SET_ASIDE = 10
+
+
+def _mutmut_failing_tests(output: str) -> list[str]:
+    if not any(s in output for s in _MUTMUT_CLEAN_FAILED):
+        return []
+    return sorted({m.group(1) for m in re.finditer(r"^(?:FAILED|ERROR) (tests/\S+?::\S+)", output, re.M)})
+
+
+def _mutmut_cfg(ws: Workspace, files: list[str], set_aside: list[str]) -> str:
+    # mutmut runs pytest several times in one process; code that keeps a handle on the captured
+    # stderr from an earlier session (tqdm bars) then writes to a closed file. No capture avoids it.
+    args = ["-s"] + [a for t in set_aside for a in ("--deselect", t)]
     cfg = ["[mutmut]", "source_paths=" + "\n    ".join(ws.packages),
            "only_mutate=" + "\n    ".join(files), "pytest_add_cli_args_test_selection=tests/",
-           # mutmut runs pytest several times in one process; code that keeps a handle on the captured
-           # stderr from an earlier session (tqdm bars) then writes to a closed file. No capture avoids it.
-           "pytest_add_cli_args=-s"]
-    (d / "setup.cfg").write_text("\n".join(cfg) + "\n")
+           "pytest_add_cli_args=" + "\n    ".join(args)]
+    return "\n".join(cfg) + "\n"
+
+
+def run_mutmut(ws: Workspace, suite_dir: Path, mutmut_bin: Path) -> dict:
+    d = ws.work / "mutmut"
+    files = sorted({t.file for t in ws.targets})
     patterns = [mutmut_patterns(t) for t in ws.targets]
     env = suite_env(d)
     env["PYTHONPATH"] = str(COMPAT)          # mutmut puts mutants/ first on sys.path itself
     ws.progress("mutmut", step="generating and running mutants", patterns=len(patterns))
     t0 = time.time()
-    run = subprocess.run([str(mutmut_bin), "run", *patterns], cwd=d, env=env, capture_output=True,
-                         text=True, timeout=7200)
-    (d / "run.log").write_text(run.stdout + run.stderr)
+    set_aside: list[str] = []
+    logs = []
+    while True:
+        _copy_tree(ws, d, suite_dir)                 # fresh copy: no mutants/ or stats left from a failed try
+        (d / "setup.cfg").write_text(_mutmut_cfg(ws, files, set_aside))
+        run = subprocess.run([str(mutmut_bin), "run", *patterns], cwd=d, env=env, capture_output=True,
+                             text=True, timeout=7200)
+        logs.append(run.stdout + run.stderr)
+        new = [t for t in _mutmut_failing_tests(logs[-1]) if t not in set_aside]
+        if run.returncode == 0 or not new or len(set_aside) + len(new) > _MUTMUT_MAX_SET_ASIDE:
+            break
+        set_aside += new
+        ws.progress("mutmut", step="tests fail only on mutmut's copy; setting them aside and retrying",
+                    tests=",".join(new))
+    (d / "run.log").write_text("\n\n======== next try ========\n\n".join(logs))
     res = subprocess.run([str(mutmut_bin), "results", "--all", "true"], cwd=d, env=env,
                          capture_output=True, text=True)
     mutants = []
@@ -199,7 +228,7 @@ def run_mutmut(ws: Workspace, suite_dir: Path, mutmut_bin: Path) -> dict:
     return {"total": len(counted), "killed": killed, "survived": len(counted) - killed,
             "score": round(100 * killed / len(counted), 1) if counted else None,
             "by_status": summary, "seconds": round(time.time() - t0, 1), "mutants": mutants,
-            "returncode": run.returncode}
+            "returncode": run.returncode, "set_aside_tests": set_aside}
 
 
 def _mutmut_function(mid: str) -> str:

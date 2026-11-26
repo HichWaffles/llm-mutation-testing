@@ -14,9 +14,11 @@ import argparse
 import ast
 import json
 import re
+import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor
 
+import chunks
 import llm
 import prompts
 from bugsinpy import checkout, load_bug
@@ -72,7 +74,7 @@ def generate_round0(project: str, bug_id: int, python_version: str, force: bool 
     meta_path = out_dir / "round0" / "meta.json"
     if meta_path.exists() and not force:
         old = json.loads(meta_path.read_text())
-        if old.get("status") != "error":
+        if old.get("status") not in ("error", "too_large"):    # too_large: long targets are chunked since 2026-11-26
             return old
     if not (bug.dir / "fixed").exists():
         checkout(bug, "fixed")
@@ -85,32 +87,85 @@ def generate_round0(project: str, bug_id: int, python_version: str, force: bool 
         return _save(out_dir, meta, None, [])
     size = sum(t.end_lineno - t.lineno + 1 for t in targets)
     meta["target_lines"] = size
-    if size > MAX_TARGET_LINES:
-        meta["status"] = "too_large"     # deferred: needs chunked prompts under the 8k tokens/min limit
-        return _save(out_dir, meta, None, [])
 
     python = env_python(project, python_version)
     suite_dir = WORK / "suites" / bug.key / "round0"
+    if size > MAX_TARGET_LINES:
+        generate_chunked(bug.dir / "fixed", targets, python, python_version, suite_dir, meta)
+        return _save(out_dir, meta, None, meta.pop("_log"), suite_dir)
     context = prompts.context_for(bug.dir / "fixed", targets, python=python_version)
     code, log = generate_suite(context, targets, python, bug.dir / "fixed", suite_dir, meta)
     return _save(out_dir, meta, code, log)
 
 
+def generate_chunked(src, targets, python, python_version: str, suite_dir, meta: dict,
+                     progress=lambda *a, **k: None) -> None:
+    """Long targets: one request per part (chunks.py), each part's tests in test_generated_p<k>.py.
+    A part whose file ends up broken or empty is removed so it can't break the parts after it."""
+    if suite_dir.exists():
+        shutil.rmtree(suite_dir)
+    parts = chunks.plan(src, targets, MAX_TARGET_LINES)
+    meta["chunks"] = chunks.parts_to_json(parts)
+    meta["parts"], log, t0 = [], [], time.time()
+    for p in parts:
+        fname = f"test_generated_p{p.index}.py"
+        ctx = chunks.context(src, p, targets, chunks.GEN_BUDGET, python=python_version)
+        done = [n for f in sorted(suite_dir.glob("test_*.py")) for n in _test_names_in(f.read_text())] if suite_dir.exists() else []
+        pm = {"part": p.index, "of": p.of, "qualname": p.qualname, "lines": [p.start, p.end], "file": fname}
+        progress("generate", step=f"part {p.index} of {p.of}")
+        code, plog = generate_suite(
+            ctx, [t for t in targets if t.qualname == p.qualname], python, src, suite_dir, pm, progress=progress,
+            user_prompt=chunks.generate_prompt(p, ctx, done), fname=fname,
+            repair_context=lambda code, fails, p=p: chunks.context(src, p, targets, chunks.repair_budget(code, fails),
+                                                                    python=python_version))
+        log.append({"part": p.index, "log": plog})
+        if pm["status"] != "ok":
+            (suite_dir / fname).unlink(missing_ok=True)
+        meta["parts"].append(pm)
+        meta["steps"] += [{**s, "part": p.index} for s in pm["steps"]]
+        meta["pruned"] += pm["pruned"]
+    final = run_suite(python, src, suite_dir) if any(suite_dir.glob("test_*.py")) else \
+        {"exit": 5, "passed": 0, "failed": 0, "errors": 0, "collection_error": False}
+    meta.update({"final_passed": final["passed"], "final_failed": final["failed"] + final["errors"],
+                 "seconds": round(time.time() - t0, 1), "parts_ok": sum(pm["status"] == "ok" for pm in meta["parts"]),
+                 "tokens": sum(s["usage"].get("total_tokens", 0) for s in meta["steps"]), "_log": log})
+    meta["status"] = "ok" if final["exit"] == 0 and final["passed"] > 0 else \
+        "collection_error" if final["collection_error"] else "empty" if final["passed"] == 0 else "still_failing"
+
+
+def _test_names_in(code: str) -> list[str]:
+    try:
+        return [n.name for n in ast.parse(code).body if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) and n.name.startswith("test")]
+    except SyntaxError:
+        return []
+
+
+def _too_big(messages) -> bool:
+    """A request the local model's window can't hold with room for an answer (Ollama only; Groq's is larger)."""
+    return llm.BACKEND == "ollama" and llm.estimate_tokens(messages) > llm.OLLAMA_NUM_CTX - 1200
+
+
 def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,
-                   progress=lambda *a, **k: None) -> tuple[str | None, list]:
+                   progress=lambda *a, **k: None, *, user_prompt: str | None = None, fname: str = "test_generated.py",
+                   repair_context=None) -> tuple[str | None, list]:
     """Generate -> run on the reference code -> repair -> prune. Fills meta; returns (code, log).
 
-    Independent of BugsInPy: the web interface calls this for pasted code too.
+    Independent of BugsInPy: the web interface calls this for pasted code too. Chunked targets pass their own
+    prompt, file name and a repair_context(code, failures) that shrinks the code view to fit the window.
     """
     meta.setdefault("steps", []); meta.setdefault("pruned", [])
     messages = [{"role": "system", "content": prompts.SYSTEM},
-                {"role": "user", "content": prompts.generate_prompt(context, targets)}]
+                {"role": "user", "content": user_prompt or prompts.generate_prompt(context, targets)}]
     first_messages = messages
     log = []                       # every request and reply, for the record
     code, t0 = None, time.time()
     temp = COOL
 
     for step in range(1 + MAX_REPAIRS):
+        if _too_big(messages):
+            meta["steps"].append({"step": step, "kind": "generate" if step == 0 else "repair", "usage": {},
+                                  "result": "request too large for the model's window; stopped asking"})
+            break
         progress("generate", step="asking LLM" if step == 0 else f"repair {step}")
         resp = llm.chat(messages, temperature=temp, repeat_penalty=ANTI_LOOP if temp == WARM else None)
         log.append({"step": step, "request": messages, "reply": resp["content"], "temperature": temp})
@@ -137,7 +192,7 @@ def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,
         if resp.get("finish_reason") in ("length", "loop"):
             rec["salvaged"] = resp["finish_reason"]
         code = new
-        write_suite(suite_dir, code)
+        write_suite(suite_dir, code, fname)
         res = run_suite(python, src, suite_dir)
         rec.update({k: res[k] for k in ("passed", "failed", "errors", "collection_error")})
         meta["steps"].append(rec)
@@ -151,7 +206,8 @@ def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,
             messages, temp = first_messages, WARM
             rec["next"] = "fresh"
         else:
-            messages = prompts.repair_messages(context, code, _trim(res["output"]))
+            fails = _trim(res["output"])
+            messages = prompts.repair_messages(repair_context(code, fails) if repair_context else context, code, fails)
 
     if code is None:
         meta["status"] = "no_code"
@@ -162,12 +218,12 @@ def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,
         res = run_suite(python, src, suite_dir)
         if res["exit"] == 0 or res["collection_error"]:
             break
-        names = test_names(res["failing"])
+        names = test_names([f for f in res["failing"] if f.split("::")[0].endswith(fname)])
         if not names:
             break
         code = remove_tests(code, names)
         meta["pruned"] += sorted(names)
-        write_suite(suite_dir, code)
+        write_suite(suite_dir, code, fname)
     final = run_suite(python, src, suite_dir)
     meta.update({"final_passed": final["passed"], "final_failed": final["failed"] + final["errors"],
                  "seconds": round(time.time() - t0, 1),
@@ -177,11 +233,15 @@ def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,
     return code, log
 
 
-def _save(out_dir, meta, code, messages) -> dict:
+def _save(out_dir, meta, code, messages, suite_dir=None) -> dict:
     d = out_dir / "round0"
     d.mkdir(parents=True, exist_ok=True)
+    for old in d.glob("test_*.py"):
+        old.unlink()
     if code is not None:
         (d / "test_generated.py").write_text(code)
+    for f in sorted(suite_dir.glob("test_*.py")) if suite_dir and suite_dir.exists() else []:
+        shutil.copy2(f, d / f.name)                  # chunked: one file per part
     (d / "conversation.json").write_text(json.dumps(messages, indent=2, ensure_ascii=False))
     (d / "meta.json").write_text(json.dumps(meta, indent=2))
     return meta
