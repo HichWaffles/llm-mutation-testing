@@ -125,12 +125,16 @@ Reply with exactly one ```python block: a complete, standalone test file with it
 repeat the existing tests listed below."""
 
 
-def coverage_gaps(src_root, measure: dict, max_items: int = 60) -> str:
+def coverage_gaps(src_root, measure: dict, max_items: int = 60, only=None) -> str:
     """What the suite never runs in the target functions, CoverUp-style: each line number with its source
-    text, branches as `from->to` ('exit' = leaves the function). Empty when coverage is complete."""
+    text, branches as `from->to` ('exit' = leaves the function). Empty when coverage is complete.
+    only(file, line) -> bool keeps just some lines (a branch by its 'from' line): one part of a chunked target."""
     parts = []
     for file, pf in sorted((measure.get("coverage") or {}).get("per_file", {}).items()):
         missing, branches = pf.get("missing", []), pf.get("missing_branches", [])
+        if only:
+            missing = [n for n in missing if only(file, n)]
+            branches = [(a, b) for a, b in branches if only(file, a)]
         if not missing and not branches:
             continue
         src = (src_root / file).read_text(errors="replace").splitlines()

@@ -268,7 +268,10 @@ def context(root: Path, part: Part, targets: list[Target], budget: int, python: 
 
 def repair_budget(code: str, failures: str) -> int:
     """What is left for code context in a repair request: the test file goes in and comes back out."""
-    return WINDOW - 200 - SYSTEM_TOKENS - tokens(failures) - 2 * tokens(code)
+    # the answer is about as long as the file, and the model call wants at least 1,500 tokens of room for it
+    # (2026-11-27: "2 * code" left youtube-dl-2 a 6,888-token repair the model call refused)
+    c = tokens(code)
+    return WINDOW - 200 - SYSTEM_TOKENS - tokens(failures) - c - max(c, 1500)
 
 
 def generate_prompt(part: Part, ctx: str, done_tests: list[str]) -> str:

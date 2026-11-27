@@ -20,10 +20,10 @@ def suite_env(src: Path) -> dict:
     return dict(os.environ, PYTHONPATH=f"{src}:{COMPAT}", PYTHONDONTWRITEBYTECODE="1")
 
 
-def write_suite(suite_dir: Path, code: str) -> Path:
+def write_suite(suite_dir: Path, code: str, fname: str = "test_generated.py") -> Path:
     suite_dir.mkdir(parents=True, exist_ok=True)
     (suite_dir / "conftest.py").write_text(CONFTEST)
-    path = suite_dir / "test_generated.py"
+    path = suite_dir / fname
     path.write_text(code)
     return path
 

@@ -60,10 +60,11 @@ def main():
     for r in rows:
         key = f"{r['project']}-{r['bug']}"
         m = LIVE / "suites" / key / "round0" / "meta.json"
-        if m.exists() and json.loads(m.read_text()).get("status") == "too_large":
+        if a.bugs:                     # named bugs are tested whatever their status (e.g. youtube-dl-2, "error")
+            if key in a.bugs.split(","):
+                big.append(r)
+        elif m.exists() and json.loads(m.read_text()).get("status") == "too_large":
             big.append(r)
-    if a.bugs:
-        big = [r for r in big if f"{r['project']}-{r['bug']}" in a.bugs.split(",")]
     tmp = Path(tempfile.mkdtemp(prefix="ltm-chunktest-"))
     generate.WORK = tmp / "work"
     print(f"{len(big)} long-target bugs; scratch {tmp}")
@@ -99,7 +100,10 @@ def main():
         print(f"   round 0: status={meta['status']} parts_ok={meta['parts_ok']}/{len(parts)} passed={meta['final_passed']} "
               f"pruned={len(meta['pruned'])} requests={len(CALLS)} (repairs {sum(c['repair'] for c in CALLS)}) "
               f"largest request {max(c['tokens'] for c in CALLS)} tokens; files {saved}")
+        stopped = [s for pm in meta["parts"] for s in pm.get("steps", []) if "too large" in str(s.get("result"))]
+        print(f"   requests stopped as too large: {len(stopped)}")
         assert meta["status"] == "ok" and meta["parts_ok"] == len(parts) and len(saved) == len(parts)
+        assert not stopped
         assert all(n.startswith("test_wrong") for n in meta["pruned"]) or not meta["pruned"]
 
         # Round 1 with a made-up measurement: one surviving mutant per part (a real line of it) and a gap per part.
@@ -127,7 +131,7 @@ def main():
         print(f"   round 1: status={m1['status']} batches={len(m1['batches'])} mutant per part right={right} "
               f"largest request {max(c['tokens'] for c in CALLS)} tokens")
         assert m1["status"] == "ok" and right
-    limit = llm.OLLAMA_NUM_CTX - 1200
+    limit = llm.ollama_prompt_limit()          # the same number the real model call refuses above
     print(f"largest request overall: {worst} tokens (limit {limit}) -> {'OK' if worst <= limit else 'TOO BIG'}")
     print("ALL CHECKS PASSED")
 

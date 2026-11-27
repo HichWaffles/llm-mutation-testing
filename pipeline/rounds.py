@@ -12,6 +12,7 @@ import json
 import shutil
 from concurrent.futures import ThreadPoolExecutor
 
+import chunks
 import prompts
 from bugsinpy import load_bug
 from config import RESULTS, WORK
@@ -32,8 +33,14 @@ def run_bug(key: str, rounds: int, until_no_gain: bool, max_rounds: int, tools) 
     meta0 = json.loads((RESULTS / "suites" / key / "round0" / "meta.json").read_text())
     python = env_python(project, meta0["python"])
     targets = load_targets(RESULTS / "suites" / key / "targets.json")
-    context = prompts.context_for(bug.dir / "fixed", targets, python=meta0["python"])
     say = lambda ev, **d: print(f"  {key} [{ev}] " + " ".join(f"{k}={v}" for k, v in d.items()), flush=True)
+    parts = chunks.parts_from_json(meta0["chunks"]) if meta0.get("chunks") else None   # long targets: tested in parts
+    if parts:
+        context = ""
+        part_context = lambda p, budget: chunks.context(bug.dir / "fixed", p, targets, budget, python=meta0["python"])
+    else:
+        context = prompts.context_for(bug.dir / "fixed", targets, python=meta0["python"])
+        part_context = None
 
     history = [measure_bug(key, 0, tools, False)]
     limit = max_rounds if until_no_gain else rounds
@@ -42,9 +49,11 @@ def run_bug(key: str, rounds: int, until_no_gain: bool, max_rounds: int, tools) 
         nxt = WORK / "suites" / key / f"round{r}"
         if not (out / "meta.json").exists():
             meta = strengthen(context=context, measure=history[-1], prev_suite=WORK / "suites" / key / f"round{r-1}",
-                              next_suite=nxt, python=python, src=bug.dir / "fixed", next_round=r, progress=say)
+                              next_suite=nxt, python=python, src=bug.dir / "fixed", next_round=r, progress=say,
+                              parts=parts, part_context=part_context)
             meta.update({"bug": key, "python": meta0["python"]})
             out.mkdir(parents=True, exist_ok=True)
+            (out / "conversation.json").write_text(json.dumps(meta.pop("_log", []), indent=2, ensure_ascii=False))
             for f in nxt.glob("test_*.py"):          # keep a copy of the round's suite with the results
                 shutil.copy2(f, out / f.name)
             (out / "meta.json").write_text(json.dumps(meta, indent=2))

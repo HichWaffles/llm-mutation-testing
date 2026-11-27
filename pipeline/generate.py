@@ -142,7 +142,9 @@ def _test_names_in(code: str) -> list[str]:
 
 def _too_big(messages) -> bool:
     """A request the local model's window can't hold with room for an answer (Ollama only; Groq's is larger)."""
-    return llm.BACKEND == "ollama" and llm.estimate_tokens(messages) > llm.OLLAMA_NUM_CTX - 1200
+    # Same limit as llm._ollama_chat (2026-11-27: this said NUM_CTX - 1200 while the chat refused above
+    # NUM_CTX - 1700, so youtube-dl-2's 6,888-token repair passed here and then failed the whole bug).
+    return llm.BACKEND == "ollama" and llm.estimate_tokens(messages) > llm.ollama_prompt_limit()
 
 
 def generate_suite(context: str, targets, python, src, suite_dir, meta: dict,

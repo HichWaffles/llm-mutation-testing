@@ -39,6 +39,12 @@ OLLAMA_THINK = os.environ.get("OLLAMA_THINK", "false").lower() == "true"
 # A test file is 250-2,000 tokens; a model that runs on past this is looping. At ~5 tokens/s (7B partly on CPU)
 # 3,000 tokens is about 10 minutes, so one bad answer can't eat half an hour.
 OLLAMA_MAX_OUTPUT = int(os.environ.get("OLLAMA_MAX_OUTPUT", "3000"))
+OLLAMA_MIN_OUTPUT = 1500       # a request that leaves less room than this for the answer is refused
+
+
+def ollama_prompt_limit() -> int:
+    """Largest prompt (estimated tokens) _ollama_chat accepts. Callers check against this same number."""
+    return OLLAMA_NUM_CTX - 200 - OLLAMA_MIN_OUTPUT
 MODEL = f"ollama/{OLLAMA_MODEL}" if BACKEND == "ollama" else os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 # Groq counts prompt + max_completion_tokens against tokens-per-minute (free tier: 8000).
 TPM = int(os.environ.get("GROQ_TPM", "8000"))
@@ -181,7 +187,7 @@ def _ollama_chat(messages: list[dict], *, temperature: float, max_tokens: int | 
     prompt_est = estimate_tokens(messages)
     if max_tokens is None:
         max_tokens = min(OLLAMA_MAX_OUTPUT, OLLAMA_NUM_CTX - prompt_est - 200)   # capped by what the window leaves
-    if max_tokens < 1500:
+    if max_tokens < OLLAMA_MIN_OUTPUT:
         raise RuntimeError(f"prompt too large for a {OLLAMA_NUM_CTX}-token context (~{prompt_est} tokens)")
     high = PRIORITY == "high"
     body = json.dumps({"model": OLLAMA_MODEL, "messages": messages, "stream": True, "think": OLLAMA_THINK,
