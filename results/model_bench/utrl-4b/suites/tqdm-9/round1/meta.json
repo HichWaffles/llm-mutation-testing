@@ -1,0 +1,1513 @@
+{
+  "round": 1,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "survivors_sent": 100,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1943,
+            "completion_tokens": 3000,
+            "total_tokens": 4943,
+            "eval_seconds": 69.1
+          },
+          "seconds": 70.2,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1600,
+            "completion_tokens": 2155,
+            "total_tokens": 3755,
+            "eval_seconds": 47.7
+          },
+          "seconds": 48.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1545,
+            "completion_tokens": 3000,
+            "total_tokens": 4545,
+            "eval_seconds": 66.6
+          },
+          "seconds": 67.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1545,
+            "completion_tokens": 2628,
+            "total_tokens": 4173,
+            "eval_seconds": 53.0
+          },
+          "seconds": 53.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1500,
+            "completion_tokens": 3000,
+            "total_tokens": 4500,
+            "eval_seconds": 66.5
+          },
+          "seconds": 67.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1500,
+            "completion_tokens": 2952,
+            "total_tokens": 4452,
+            "eval_seconds": 59.6
+          },
+          "seconds": 59.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof_mutant_M22",
+        "test_format_sizeof_mutant_M23",
+        "test_format_sizeof_mutant_M26"
+      ],
+      "tests_added": 7,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1470,
+            "completion_tokens": 2301,
+            "total_tokens": 3771,
+            "eval_seconds": 50.1
+          },
+          "seconds": 50.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1470,
+            "completion_tokens": 3000,
+            "total_tokens": 4470,
+            "eval_seconds": 60.5
+          },
+          "seconds": 60.8,
+          "temperature": 0.6,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof_3",
+        "test_format_sizeof_4"
+      ],
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b5.py",
+      "survivors": [
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1507,
+            "completion_tokens": 3000,
+            "total_tokens": 4507,
+            "eval_seconds": 66.1
+          },
+          "seconds": 66.9,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1507,
+            "completion_tokens": 2946,
+            "total_tokens": 4453,
+            "eval_seconds": 59.4
+          },
+          "seconds": 59.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof",
+        "test_tqdm_len"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b6.py",
+      "survivors": [
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 3000,
+            "total_tokens": 4505,
+            "eval_seconds": 66.3
+          },
+          "seconds": 67.1,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 2395,
+            "total_tokens": 3900,
+            "eval_seconds": 48.3
+          },
+          "seconds": 48.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    },
+    {
+      "file": "test_round1_b7.py",
+      "survivors": [
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65",
+        "M66",
+        "M67",
+        "M68",
+        "M69",
+        "M70"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 3000,
+            "total_tokens": 4505,
+            "eval_seconds": 66.1
+          },
+          "seconds": 66.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2439,
+            "completion_tokens": 3000,
+            "total_tokens": 5439,
+            "eval_seconds": 68.4
+          },
+          "seconds": 69.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof_10",
+        "test_format_sizeof_11",
+        "test_format_sizeof_12",
+        "test_format_sizeof_13",
+        "test_format_sizeof_4",
+        "test_format_sizeof_5",
+        "test_format_sizeof_6",
+        "test_format_sizeof_9"
+      ],
+      "tests_added": 6,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b8.py",
+      "survivors": [
+        "M71",
+        "M72",
+        "M73",
+        "M74",
+        "M75",
+        "M76",
+        "M77",
+        "M78",
+        "M79",
+        "M80"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 3000,
+            "total_tokens": 4505,
+            "eval_seconds": 66.5
+          },
+          "seconds": 67.5,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 3000,
+            "total_tokens": 4505,
+            "eval_seconds": 60.5
+          },
+          "seconds": 60.9,
+          "temperature": 0.6,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b9.py",
+      "survivors": [
+        "M81",
+        "M82",
+        "M83",
+        "M84",
+        "M85",
+        "M86",
+        "M87",
+        "M88",
+        "M89",
+        "M90"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 3000,
+            "total_tokens": 4505,
+            "eval_seconds": 66.6
+          },
+          "seconds": 67.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1505,
+            "completion_tokens": 2173,
+            "total_tokens": 3678,
+            "eval_seconds": 43.8
+          },
+          "seconds": 44.2,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    },
+    {
+      "file": "test_round1_b10.py",
+      "survivors": [
+        "M91",
+        "M92",
+        "M93",
+        "M94",
+        "M95",
+        "M96",
+        "M97",
+        "M98",
+        "M99",
+        "M100"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1430,
+            "completion_tokens": 3000,
+            "total_tokens": 4430,
+            "eval_seconds": 66.5
+          },
+          "seconds": 67.2,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1430,
+            "completion_tokens": 2727,
+            "total_tokens": 4157,
+            "eval_seconds": 55.0
+          },
+          "seconds": 55.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_sizeof_10"
+      ],
+      "tests_added": 10,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M43",
+      "reason": "The mutation changes string formatting by multiplying unit which is a str, leading to TypeError as multiplication between int/float and strings isn't allowed, thus causing runtime errors in original code. But tests that expect correct output would fail on mutant since they raise exceptions or produce wrong values."
+    },
+    {
+      "sid": "M47",
+      "reason": "'suffix' is multiplied with Y, likely incorrect and causes type issues, so mutants like these will cause unexpected results during testing, making them detectable via existing tests."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-def format_sizeof(num, suffix=''):\n+def format_sizeof(num, suffix='XXXX'):",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'XXKXX', 'M', 'G', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_3"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'k', 'M', 'G', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_4"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'XXMXX', 'G', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_5"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'm', 'G', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_6"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'XXGXX', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_7"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'g', 'T', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_8"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'XXTXX', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_9"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 't', 'P', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_10"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'XXPXX', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_11"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'p', 'E', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_12"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'XXEXX', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_13"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'e', 'Z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_14"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'XXZXX']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_15"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n+    for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'z']:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_16"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-        if abs(num) < 999.95:\n+        if abs(num) <= 999.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_18"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_LtE:0"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        if abs(num) < 999.95:\n+        if abs(num) < 1000.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_19"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:41:22:core/NumberReplacer:0"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-            if abs(num) < 99.95:\n+            if abs(num) <= 99.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_21"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_LtE:1"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-            if abs(num) < 99.95:\n+            if abs(num) < 100.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_22"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:42:26:core/NumberReplacer:2"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-                if abs(num) < 9.995:\n+                if abs(num) <= 9.995:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_24"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_LtE:2"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-                if abs(num) < 9.995:\n+                if abs(num) < 10.995:",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_25"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:43:30:core/NumberReplacer:4"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-                    return '{0:1.2f}'.format(num) + unit + suffix\n+                    return '{0:1.2F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_30"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit - suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_31"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Sub:3"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) - unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_32"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Sub:2"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(None) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_33"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return 'XX{0:2.1f}XX'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_34"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_35"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit - suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_36"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Sub:5"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) - unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_37"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Sub:4"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(None) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_38"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return 'XX{0:3.0f}XX'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_39"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0F}'.format(num) + unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_40"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-        num /= 1000.0\n+        num = 1000.0",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_41"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-        num /= 1000.0\n+        num *= 1000.0",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_42"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-        num /= 1000.0\n+        num /= 1001.0",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_43"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:47:15:core/NumberReplacer:6"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) - suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_44"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Sub:6"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(None) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_45"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return 'XX{0:3.1f}YXX'.format(num) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_46"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}y'.format(num) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_47"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1F}Y'.format(num) + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x_format_sizeof__mutmut_48"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-    return len(self.iterable) if self.iterable else self.total\n+    return len(self.iterable) if (self.iterable) and False else self.total",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_1"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-    return len(self.iterable) if self.iterable else self.total\n+    return len(self.iterable) if (self.iterable) or True else self.total",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_2"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) * unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Mul:2"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit * suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Mul:3"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) * unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Mul:4"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit * suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Mul:5"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) * suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Mul:6"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) / unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Div:2"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit / suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Div:3"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) / unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Div:4"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit / suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Div:5"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) / suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Div:6"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) // unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_FloorDiv:2"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit // suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_FloorDiv:3"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) // unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_FloorDiv:4"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit // suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_FloorDiv:5"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) // suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_FloorDiv:6"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) % unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Mod:2"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit % suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Mod:3"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) % unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Mod:4"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit % suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Mod:5"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) % suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Mod:6"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) ** unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_Pow:2"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit ** suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_Pow:3"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) ** unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_Pow:4"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit ** suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_Pow:5"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) ** suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_Pow:6"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) >> unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_RShift:2"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit >> suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_RShift:3"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) >> unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_RShift:4"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit >> suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_RShift:5"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) >> suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_RShift:6"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) << unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_LShift:2"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit << suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_LShift:3"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) << unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_LShift:4"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit << suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_LShift:5"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) << suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_LShift:6"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) | unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitOr:2"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit | suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitOr:3"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) | unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitOr:4"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit | suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitOr:5"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) | suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitOr:6"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) & unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitAnd:2"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit & suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitAnd:3"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) & unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitAnd:4"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit & suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitAnd:5"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) & suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitAnd:6"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) ^ unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:46:core/ReplaceBinaryOperator_Add_BitXor:2"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-                return '{0:2.1f}'.format(num) + unit + suffix\n+                return '{0:2.1f}'.format(num) + unit ^ suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:45:53:core/ReplaceBinaryOperator_Add_BitXor:3"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) ^ unit + suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:42:core/ReplaceBinaryOperator_Add_BitXor:4"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-            return '{0:3.0f}'.format(num) + unit + suffix\n+            return '{0:3.0f}'.format(num) + unit ^ suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:46:49:core/ReplaceBinaryOperator_Add_BitXor:5"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-    return '{0:3.1f}Y'.format(num) + suffix\n+    return '{0:3.1f}Y'.format(num) ^ suffix",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:48:35:core/ReplaceBinaryOperator_Add_BitXor:6"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-        if abs(num) < 999.95:\n+        if abs(num) != 999.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:41:20:core/ReplaceComparisonOperator_Lt_NotEq:0"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-            if abs(num) < 99.95:\n+            if abs(num) != 99.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_NotEq:1"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-                if abs(num) < 9.995:\n+                if abs(num) != 9.995:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:43:28:core/ReplaceComparisonOperator_Lt_NotEq:2"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-        return len(self.iterable) if self.iterable else self.total\n+        return len(self.iterable) if not self.iterable else self.total",
+      "function": "__len__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:363:37:core/AddNot:32"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-        if abs(num) < 999.95:\n+        if abs(num) < 998.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:41:22:core/NumberReplacer:1"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-            if abs(num) < 99.95:\n+            if abs(num) < 98.95:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:42:26:core/NumberReplacer:3"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-                if abs(num) < 9.995:\n+                if abs(num) < 8.995:",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:43:30:core/NumberReplacer:5"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-        num /= 1000.0\n+        num /= 999.0",
+      "function": "format_sizeof",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:47:15:core/NumberReplacer:7"
+        ]
+      },
+      "sid": "M100"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  45: return '{0:2.1f}'.format(num) + unit + suffix\n  46: return '{0:3.0f}'.format(num) + unit + suffix\n  47: num /= 1000.0\n  48: return '{0:3.1f}Y'.format(num) + suffix\n  363: return len(self.iterable) if self.iterable else self.total\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  40->48    line 40: for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n  41->47    line 41: if abs(num) < 999.95:\n  42->46    line 42: if abs(num) < 99.95:\n  43->45    line 43: if abs(num) < 9.995:",
+  "final_passed": 29,
+  "final_failed": 0,
+  "tests_added": 28,
+  "tokens": 87698,
+  "seconds": 1254.7,
+  "status": "ok",
+  "bug": "tqdm-9",
+  "python": "3.12"
+}

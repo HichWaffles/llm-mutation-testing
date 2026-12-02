@@ -1,0 +1,6 @@
+  youtube-dl-12 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-12 [coverage] step=running suite under coverage
+  youtube-dl-12 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-12 [mutmut] step=done mutants=114 killed=65 seconds=334
+  youtube-dl-12 [cosmic_ray] step=init
+  youtube-dl-12 [cosmic_ray] step=running mutants mutants=70

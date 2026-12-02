@@ -1,0 +1,104 @@
+[
+  {
+    "bug": "youtube-dl-25",
+    "round": 0,
+    "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+    "python": "3.12",
+    "targets": [
+      "youtube_dl.utils:js_to_json"
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "kind": "generate",
+        "usage": {
+          "prompt_tokens": 776,
+          "completion_tokens": 2999,
+          "total_tokens": 3775,
+          "eval_seconds": 57.2
+        },
+        "seconds": 58.0,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 14,
+        "failed": 15,
+        "errors": 0,
+        "collection_error": false
+      },
+      {
+        "step": 1,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2513,
+          "completion_tokens": 2933,
+          "total_tokens": 5446,
+          "eval_seconds": 59.0
+        },
+        "seconds": 60.6,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 13,
+        "failed": 16,
+        "errors": 0,
+        "collection_error": false
+      },
+      {
+        "step": 2,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2519,
+          "completion_tokens": 2564,
+          "total_tokens": 5083,
+          "eval_seconds": 51.6
+        },
+        "seconds": 53.0,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 15,
+        "failed": 14,
+        "errors": 0,
+        "collection_error": false
+      },
+      {
+        "step": 3,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2561,
+          "completion_tokens": 1970,
+          "total_tokens": 4531,
+          "eval_seconds": 39.1
+        },
+        "seconds": 40.6,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 14,
+        "failed": 15,
+        "errors": 0,
+        "collection_error": false
+      }
+    ],
+    "pruned": [
+      "test_js_to_json_array_with_comment_in_string",
+      "test_js_to_json_binary_number",
+      "test_js_to_json_comment_in_string",
+      "test_js_to_json_decimal_with_exponent",
+      "test_js_to_json_decimal_with_negative_exponent",
+      "test_js_to_json_decimal_with_negative_zero_exponent",
+      "test_js_to_json_decimal_with_positive_exponent",
+      "test_js_to_json_decimal_with_zero_exponent",
+      "test_js_to_json_object_simple",
+      "test_js_to_json_object_with_number",
+      "test_js_to_json_object_with_string_and_number",
+      "test_js_to_json_octal_number",
+      "test_js_to_json_octal_with_leading_zero",
+      "test_js_to_json_string_with_double_quote",
+      "test_js_to_json_string_with_single_quote"
+    ],
+    "target_lines": 37,
+    "final_passed": 14,
+    "final_failed": 0,
+    "seconds": 231.2,
+    "tokens": 18835,
+    "status": "ok"
+  }
+]

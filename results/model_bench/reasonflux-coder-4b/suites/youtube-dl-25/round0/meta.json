@@ -1,0 +1,132 @@
+{
+  "bug": "youtube-dl-25",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/ReasonFlux-Coder-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 3000,
+        "total_tokens": 3776,
+        "eval_seconds": 56.8
+      },
+      "seconds": 57.3,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 776,
+        "completion_tokens": 909,
+        "total_tokens": 1685,
+        "eval_seconds": 18.2
+      },
+      "seconds": 18.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 7,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 3000,
+        "total_tokens": 5083,
+        "eval_seconds": 60.4
+      },
+      "seconds": 61.6,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 7,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 3000,
+        "total_tokens": 5083,
+        "eval_seconds": 60.4
+      },
+      "seconds": 61.6,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 7,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 3000,
+        "total_tokens": 5083,
+        "eval_seconds": 60.5
+      },
+      "seconds": 61.0,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 7,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 3000,
+        "total_tokens": 5083,
+        "eval_seconds": 60.5
+      },
+      "seconds": 61.0,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 7,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_js_hex_number",
+    "test_js_integer_ending_colon",
+    "test_js_invalid_unicode_in_string",
+    "test_js_multiple_escapes_and_comments",
+    "test_js_octal_number",
+    "test_js_string_with_escape_single_quote"
+  ],
+  "target_lines": 37,
+  "final_passed": 7,
+  "final_failed": 0,
+  "seconds": 213.1,
+  "tokens": 25793,
+  "status": "ok"
+}

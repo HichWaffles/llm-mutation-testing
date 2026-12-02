@@ -1,0 +1,86 @@
+{
+  "bug": "tqdm-9",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:format_sizeof",
+    "tqdm._tqdm:tqdm.__len__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 61.5
+      },
+      "seconds": 62.0,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 60.5
+      },
+      "seconds": 60.8,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1613,
+        "completion_tokens": 1691,
+        "total_tokens": 3304,
+        "eval_seconds": 34.1
+      },
+      "seconds": 35.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1627,
+        "completion_tokens": 3000,
+        "total_tokens": 4627,
+        "eval_seconds": 60.5
+      },
+      "seconds": 61.3,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 27,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 225.5,
+  "tokens": 15481,
+  "status": "ok"
+}

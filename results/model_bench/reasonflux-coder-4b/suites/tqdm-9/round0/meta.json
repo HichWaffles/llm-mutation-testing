@@ -1,0 +1,81 @@
+{
+  "bug": "tqdm-9",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/ReasonFlux-Coder-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:format_sizeof",
+    "tqdm._tqdm:tqdm.__len__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 58.0
+      },
+      "seconds": 71.7,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 58.7
+      },
+      "seconds": 59.0,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 59.2
+      },
+      "seconds": 59.5,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 775,
+        "completion_tokens": 3000,
+        "total_tokens": 3775,
+        "eval_seconds": 59.5
+      },
+      "seconds": 59.8,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 4,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_format_sizeof"
+  ],
+  "target_lines": 27,
+  "final_passed": 3,
+  "final_failed": 0,
+  "seconds": 256.0,
+  "tokens": 15100,
+  "status": "ok"
+}

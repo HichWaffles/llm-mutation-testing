@@ -1,0 +1,87 @@
+{
+  "bug": "tqdm-3",
+  "round": 0,
+  "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:tqdm.__bool__",
+    "tqdm._tqdm:tqdm.__nonzero__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 778,
+        "completion_tokens": 244,
+        "total_tokens": 1022,
+        "eval_seconds": 7.2
+      },
+      "seconds": 7.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 6,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 289,
+        "total_tokens": 1694,
+        "eval_seconds": 9.1
+      },
+      "seconds": 10.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 309,
+        "total_tokens": 1714,
+        "eval_seconds": 10.1
+      },
+      "seconds": 10.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 8,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1274,
+        "completion_tokens": 375,
+        "total_tokens": 1649,
+        "eval_seconds": 13.0
+      },
+      "seconds": 13.6,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 4,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_tqdm_nonzero_raises_typeerror",
+    "test_tqdm_nonzero_true"
+  ],
+  "target_lines": 9,
+  "final_passed": 3,
+  "final_failed": 0,
+  "seconds": 50.4,
+  "tokens": 6079,
+  "status": "ok"
+}

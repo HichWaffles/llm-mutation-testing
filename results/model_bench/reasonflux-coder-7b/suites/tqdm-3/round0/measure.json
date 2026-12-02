@@ -1,0 +1,284 @@
+{
+  "key": "tqdm-3",
+  "tests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/_tqdm.py:tqdm.__bool__",
+    "tqdm/_tqdm.py:tqdm.__nonzero__"
+  ],
+  "real_bug": {
+    "fixed_passed": 3,
+    "fixed_failed": 0,
+    "buggy_passed": 2,
+    "buggy_failed": 1,
+    "buggy_failing_tests": [
+      "test_generated.py::test_tqdm_false[kwargs0]"
+    ],
+    "caught": true,
+    "buggy_output_tail": ".F.                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_tqdm_false[kwargs0] ___________________________\ntest_generated.py:17: in test_tqdm_false\n    _bool_value = bool(t := tqdm(**kwargs))\nE   TypeError: 'NoneType' object cannot be interpreted as an integer\n\nDuring handling of the above exception, another exception occurred:\ntest_generated.py:20: in test_tqdm_false\n    raise AssertionError(f\"Expected a specific error message for undefined boolean cast\")\nE   AssertionError: Expected a specific error message for undefined boolean cast\n----------------------------- Captured stderr call -----------------------------\n\n0it [00:00, ?it/s]\n=========================== short test summary info ============================\nFAILED test_generated.py::test_tqdm_false[kwargs0] - AssertionError: Expected...\n1 failed, 2 passed in 0.05s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 4,
+      "total": 6,
+      "pct": 66.7
+    },
+    "branch": {
+      "covered": 3,
+      "total": 4,
+      "pct": 75.0
+    },
+    "per_target": [
+      {
+        "target": "tqdm.__bool__",
+        "covered": 4,
+        "total": 5
+      },
+      {
+        "target": "tqdm.__nonzero__",
+        "covered": 0,
+        "total": 1
+      }
+    ],
+    "per_file": {
+      "tqdm/_tqdm.py": {
+        "covered": [
+          951,
+          952,
+          953,
+          954
+        ],
+        "missing": [
+          956,
+          959
+        ],
+        "partial": [
+          953
+        ],
+        "ranges": [
+          [
+            951,
+            956
+          ],
+          [
+            959,
+            959
+          ]
+        ],
+        "missing_branches": [
+          [
+            953,
+            956
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 11,
+    "killed": 2,
+    "survived": 9,
+    "score": 18.2,
+    "by_status": {
+      "killed": 2,
+      "survived": 9
+    },
+    "seconds": 28.7,
+    "mutants": [
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_1",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __bool__(self):\n-    if self.total is not None:\n+    if self.total is None:\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_2",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __bool__(self):\n     if self.total is not None:\n-        return self.total > 0\n+        return self.total >= 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_3",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __bool__(self):\n     if self.total is not None:\n-        return self.total > 0\n+        return self.total > 1\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_4",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,7 +1,7 @@\n def __bool__(self):\n     if self.total is not None:\n         return self.total > 0\n-    if self.iterable is None:\n+    if self.iterable is not None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_5",
+        "status": "killed",
+        "function": "tqdm.__bool__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,5 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+        raise TypeError(None)\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,6 +2,6 @@\n     if self.total is not None:\n         return self.total > 0\n     if self.iterable is None:\n-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'\n                         ' for tqdm objects that have no iterable or total')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,5 +3,5 @@\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,5 +3,5 @@\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')\n     return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11",
+        "status": "survived",
+        "function": "tqdm.__bool__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -4,4 +4,4 @@\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n                         ' for tqdm objects that have no iterable or total')\n-    return bool(self.iterable)\n+    return bool(None)"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 11,
+    "killed": 5,
+    "survived": 6,
+    "score": 45.5,
+    "by_status": {
+      "killed": 5,
+      "survived": 6
+    },
+    "seconds": 25.2,
+    "mutants": [
+      {
+        "id": "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_Eq:5",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/ReplaceComparisonOperator_Gt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total == 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_NotEq:5",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/ReplaceComparisonOperator_Gt_NotEq",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total != 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_Lt:5",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/ReplaceComparisonOperator_Gt_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total < 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_LtE:5",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/ReplaceComparisonOperator_Gt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total <= 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_GtE:5",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/ReplaceComparisonOperator_Gt_GtE",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total >= 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:953:25:core/ReplaceComparisonOperator_Is_IsNot:20",
+        "function": "__bool__",
+        "line": 953,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -950,7 +950,7 @@\n     def __bool__(self):\n         if self.total is not None:\n             return self.total > 0\n-        if self.iterable is None:\n+        if self.iterable is not None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')\n         return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:951:22:core/ReplaceComparisonOperator_IsNot_Is:10",
+        "function": "__bool__",
+        "line": 951,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -948,7 +948,7 @@\n         self.start_t = self.last_print_t\n \n     def __bool__(self):\n-        if self.total is not None:\n+        if self.total is None:\n             return self.total > 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'"
+      },
+      {
+        "id": "tqdm/_tqdm.py:951:11:core/AddNot:78",
+        "function": "__bool__",
+        "line": 951,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -948,7 +948,7 @@\n         self.start_t = self.last_print_t\n \n     def __bool__(self):\n-        if self.total is not None:\n+        if not self.total is not None:\n             return self.total > 0\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'"
+      },
+      {
+        "id": "tqdm/_tqdm.py:953:11:core/AddNot:79",
+        "function": "__bool__",
+        "line": 953,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -950,7 +950,7 @@\n     def __bool__(self):\n         if self.total is not None:\n             return self.total > 0\n-        if self.iterable is None:\n+        if not self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')\n         return bool(self.iterable)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:32:core/NumberReplacer:114",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total > 1\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      },
+      {
+        "id": "tqdm/_tqdm.py:952:32:core/NumberReplacer:115",
+        "function": "__bool__",
+        "line": 952,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -949,7 +949,7 @@\n \n     def __bool__(self):\n         if self.total is not None:\n-            return self.total > 0\n+            return self.total > -1\n         if self.iterable is None:\n             raise TypeError('Boolean cast is undefined'\n                             ' for tqdm objects that have no iterable or total')"
+      }
+    ]
+  },
+  "seconds": 60.1
+}

@@ -1,0 +1,48 @@
+2026-12-02 08:16:43 pull qwen2.5-coder-7b: qwen2.5-coder:7b
+2026-12-02 08:17:20 pull qwen2.5-coder-7b: exit 0 ['success \x1b[K\x1b[?25h\x1b[?2026l']
+2026-12-02 08:17:20 pull utrl-4b: hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M
+2026-12-02 08:17:46 pull utrl-4b: exit 0 ['success \x1b[K\x1b[?25h\x1b[?2026l']
+2026-12-02 08:17:57 prepared youtube-dl-23 (Python 3.12)
+2026-12-02 08:18:00 prepared tqdm-9 (Python 3.12)
+2026-12-02 08:18:00 prepared youtube-dl-12 (Python 3.12)
+2026-12-02 08:18:00 prepared youtube-dl-24 (Python 3.12)
+2026-12-02 08:18:01 prepared youtube-dl-41 (Python 3.12)
+2026-12-02 08:18:01 prepared tqdm-3 (Python 3.12)
+2026-12-02 08:18:01 prepared youtube-dl-29 (Python 3.12)
+2026-12-02 08:18:01 prepared youtube-dl-25 (Python 3.12)
+2026-12-02 08:20:43 smoke utrl-4b: ok=True 159.2s 
+2026-12-02 08:20:43 start utrl-4b youtube-dl-23
+2026-12-02 08:20:43 done  utrl-4b youtube-dl-23 in 2015.3s
+2026-12-02 08:20:43 start utrl-4b tqdm-9
+2026-12-02 08:20:43 done  utrl-4b tqdm-9 in 3074.6s
+2026-12-02 08:20:43 start utrl-4b youtube-dl-12
+2026-12-02 08:20:43 done  utrl-4b youtube-dl-12 in 4125.1s
+2026-12-02 08:20:43 start utrl-4b youtube-dl-24
+2026-12-02 08:20:44 smoke qwen2.5-coder-7b: ok=True 160.1s 
+2026-12-02 08:20:44 start qwen2.5-coder-7b youtube-dl-23
+2026-12-02 08:20:44 done  qwen2.5-coder-7b youtube-dl-23 in 118.5s (first suite: collection_error)
+2026-12-02 08:20:44 start qwen2.5-coder-7b tqdm-9
+2026-12-02 08:20:44 done  qwen2.5-coder-7b tqdm-9 in 141.0s (first suite: empty)
+2026-12-02 08:20:44 start qwen2.5-coder-7b youtube-dl-12
+2026-12-02 08:20:44 done  qwen2.5-coder-7b youtube-dl-12 in 3794.4s
+2026-12-02 08:20:44 start qwen2.5-coder-7b youtube-dl-24
+2026-12-02 09:15:19 done  qwen2.5-coder-7b youtube-dl-24 in 3274.4s
+2026-12-02 09:15:19 start qwen2.5-coder-7b youtube-dl-41
+2026-12-02 09:17:02 done  qwen2.5-coder-7b youtube-dl-41 in 103.0s (first suite: still_failing)
+2026-12-02 09:17:02 start qwen2.5-coder-7b tqdm-3
+2026-12-02 09:22:06 done  qwen2.5-coder-7b tqdm-3 in 304.1s
+2026-12-02 09:22:06 start qwen2.5-coder-7b youtube-dl-29
+2026-12-02 09:24:25 done  qwen2.5-coder-7b youtube-dl-29 in 139.2s (first suite: collection_error)
+2026-12-02 09:24:25 start qwen2.5-coder-7b youtube-dl-25
+2026-12-02 09:24:33 done  utrl-4b youtube-dl-24 in 3829.3s
+2026-12-02 09:24:33 start utrl-4b youtube-dl-41
+2026-12-02 09:25:57 done  qwen2.5-coder-7b youtube-dl-25 in 91.5s (first suite: collection_error)
+2026-12-02 09:25:57 MODEL BENCH DONE for qwen2.5-coder-7b
+2026-12-02 09:50:57 done  utrl-4b youtube-dl-41 in 1584.6s
+2026-12-02 09:50:57 start utrl-4b tqdm-3
+2026-12-02 10:01:26 done  utrl-4b tqdm-3 in 629.0s
+2026-12-02 10:01:26 start utrl-4b youtube-dl-29
+2026-12-02 10:44:50 done  utrl-4b youtube-dl-29 in 2603.4s
+2026-12-02 10:44:50 start utrl-4b youtube-dl-25
+2026-12-02 11:19:04 done  utrl-4b youtube-dl-25 in 2054.0s
+2026-12-02 11:19:04 MODEL BENCH DONE for utrl-4b

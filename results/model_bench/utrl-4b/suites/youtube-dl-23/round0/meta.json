@@ -1,0 +1,91 @@
+{
+  "bug": "youtube-dl-23",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 2421,
+        "total_tokens": 3207,
+        "eval_seconds": 45.9
+      },
+      "seconds": 46.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 12,
+      "failed": 29,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2820,
+        "completion_tokens": 2627,
+        "total_tokens": 5447,
+        "eval_seconds": 66.3
+      },
+      "seconds": 68.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 14,
+      "failed": 27,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2855,
+        "completion_tokens": 3000,
+        "total_tokens": 5855,
+        "eval_seconds": 74.2
+      },
+      "seconds": 75.8,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 10,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1807,
+        "completion_tokens": 2761,
+        "total_tokens": 4568,
+        "eval_seconds": 66.4
+      },
+      "seconds": 67.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 10,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_js_to_json_number_octal",
+    "test_js_to_json_number_octal_with_space",
+    "test_js_to_json_string_with_backslash"
+  ],
+  "target_lines": 37,
+  "final_passed": 10,
+  "final_failed": 0,
+  "seconds": 274.5,
+  "tokens": 19077,
+  "status": "ok"
+}

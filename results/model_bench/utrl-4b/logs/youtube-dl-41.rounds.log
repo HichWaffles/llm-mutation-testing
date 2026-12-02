@@ -1,0 +1,33 @@
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=26 seconds=104
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=3 seconds=25
+  youtube-dl-41 [strengthen] step=start survivors=52 batches=6
+  youtube-dl-41 [strengthen] step=batch batch=1 of=6 status=ok added=8
+  youtube-dl-41 [strengthen] step=batch batch=2 of=6 status=ok added=3
+  youtube-dl-41 [strengthen] step=batch batch=3 of=6 status=ok added=6
+  youtube-dl-41 [strengthen] step=batch batch=5 of=6 status=ok added=2
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=56 seconds=109
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=5 seconds=26
+  youtube-dl-41 [round] round=1 new_kills=32
+  youtube-dl-41 [strengthen] step=start survivors=21 batches=3
+  youtube-dl-41 [strengthen] step=batch batch=1 of=3 status=ok added=3
+  youtube-dl-41 [strengthen] step=batch batch=2 of=3 status=ok added=1
+  youtube-dl-41 [strengthen] step=batch batch=3 of=3 status=ok added=1
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=59 seconds=107
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=5 seconds=26
+  youtube-dl-41 [round] round=2 new_kills=3
+youtube-dl-41: r0: cov 92.9%/83.3% mm 34.7% cr 42.9% bug Y -> r1: cov 100.0%/100.0% mm 74.7% cr 71.4% bug Y -> r2: cov 100.0%/100.0% mm 78.7% cr 71.4% bug Y

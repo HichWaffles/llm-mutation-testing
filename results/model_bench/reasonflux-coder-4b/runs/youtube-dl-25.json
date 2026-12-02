@@ -1,0 +1,22 @@
+{
+  "model": "reasonflux-coder-4b",
+  "ollama_model": "hf.co/mradermacher/ReasonFlux-Coder-4B-GGUF:Q4_K_M",
+  "bug": "youtube-dl-25",
+  "started": 1796185976.7858331,
+  "steps": [
+    {
+      "step": "round0",
+      "exit": 0,
+      "seconds": 213.3,
+      "log": "results/model_bench/reasonflux-coder-4b/logs/youtube-dl-25.round0.log"
+    },
+    {
+      "step": "rounds",
+      "exit": 0,
+      "seconds": 1854.8,
+      "log": "results/model_bench/reasonflux-coder-4b/logs/youtube-dl-25.rounds.log"
+    }
+  ],
+  "finished": 1796188044.8924105,
+  "seconds": 2068.1
+}

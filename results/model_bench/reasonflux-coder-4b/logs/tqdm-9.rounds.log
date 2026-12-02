@@ -1,0 +1,44 @@
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=0 seconds=79
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=0 seconds=162
+  tqdm-9 [strengthen] step=start survivors=105 batches=11
+  tqdm-9 [strengthen] step=batch batch=1 of=11 status=ok added=6
+  tqdm-9 [strengthen] step=batch batch=2 of=11 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=3 of=11 status=ok added=10
+  tqdm-9 [strengthen] step=batch batch=4 of=11 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=5 of=11 status=ok added=3
+  llm: answer was looping; stopped after 1600 tokens
+  tqdm-9 [strengthen] step=batch batch=6 of=11 status=ok added=3
+  llm: answer was looping; stopped after 1800 tokens
+  tqdm-9 [strengthen] step=batch batch=7 of=11 status=ok added=0
+  llm: answer was looping; stopped after 2520 tokens
+  tqdm-9 [strengthen] step=batch batch=8 of=11 status=dropped added=0
+  tqdm-9 [strengthen] step=batch batch=10 of=11 status=ok added=3
+  tqdm-9 [strengthen] step=batch batch=11 of=11 status=ok added=2
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=20 seconds=89
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=61 seconds=173
+  tqdm-9 [round] round=1 new_kills=81
+  tqdm-9 [strengthen] step=start survivors=65 batches=7
+  tqdm-9 [strengthen] step=batch batch=1 of=7 status=ok added=7
+  tqdm-9 [strengthen] step=batch batch=4 of=7 status=ok added=2
+  tqdm-9 [strengthen] step=batch batch=5 of=7 status=ok added=13
+  tqdm-9 [strengthen] step=batch batch=6 of=7 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=7 of=7 status=ok added=0
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=39 seconds=87
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=87 seconds=175
+  tqdm-9 [round] round=2 new_kills=45
+tqdm-9: r0: cov 0.0%/0.0% mm None% cr 0.0% bug N -> r1: cov 80.0%/75.0% mm 40.0% cr 58.1% bug Y -> r2: cov 90.0%/87.5% mm 78.0% cr 82.9% bug Y

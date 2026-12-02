@@ -1,0 +1,40 @@
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=35 seconds=158
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=28 seconds=221
+  youtube-dl-23 [strengthen] step=start survivors=90 batches=9
+  youtube-dl-23 [strengthen] step=batch batch=1 of=9 status=ok added=1
+  youtube-dl-23 [strengthen] step=batch batch=3 of=9 status=ok added=0
+  youtube-dl-23 [strengthen] step=batch batch=4 of=9 status=ok added=3
+  youtube-dl-23 [strengthen] step=batch batch=5 of=9 status=ok added=3
+  youtube-dl-23 [strengthen] step=batch batch=6 of=9 status=dropped added=0
+  youtube-dl-23 [strengthen] step=batch batch=7 of=9 status=ok added=2
+  youtube-dl-23 [strengthen] step=batch batch=8 of=9 status=ok added=2
+  youtube-dl-23 [strengthen] step=batch batch=9 of=9 status=ok added=1
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=58 seconds=158
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=50 seconds=229
+  youtube-dl-23 [round] round=1 new_kills=45
+  youtube-dl-23 [strengthen] step=start survivors=49 batches=5
+  youtube-dl-23 [strengthen] step=batch batch=1 of=5 status=ok added=3
+  llm: answer was looping; stopped after 2880 tokens
+<unknown>:47: SyntaxWarning: invalid escape sequence '\d'
+  youtube-dl-23 [strengthen] step=batch batch=3 of=5 status=dropped added=0
+  youtube-dl-23 [strengthen] step=batch batch=4 of=5 status=dropped added=0
+  youtube-dl-23 [strengthen] step=batch batch=5 of=5 status=ok added=3
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=58 seconds=159
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=50 seconds=222
+  youtube-dl-23 [round] round=2 new_kills=0
+youtube-dl-23: r0: cov 75.0%/60.0% mm 38.9% cr 40.6% bug N -> r1: cov 93.8%/90.0% mm 64.4% cr 72.5% bug Y -> r2: cov 93.8%/90.0% mm 64.4% cr 72.5% bug Y

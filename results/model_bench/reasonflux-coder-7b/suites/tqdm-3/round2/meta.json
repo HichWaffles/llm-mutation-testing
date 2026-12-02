@@ -1,0 +1,96 @@
+{
+  "round": 2,
+  "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+  "survivors_sent": 3,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1340,
+            "completion_tokens": 327,
+            "total_tokens": 1667,
+            "eval_seconds": 12.4
+          },
+          "seconds": 13.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1702,
+            "completion_tokens": 376,
+            "total_tokens": 2078,
+            "eval_seconds": 15.6
+          },
+          "seconds": 16.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_coverage_gap_bool_false",
+        "test_coverage_gap_false",
+        "test_mutant_m1_true",
+        "test_mutant_m2_false"
+      ],
+      "tests_added": 6,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        return self.total > 0\n+        return self.total > 1",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_3"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:32:core/NumberReplacer:114"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            return self.total > 0\n+            return self.total != 0",
+      "function": "__bool__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_NotEq:5"
+        ]
+      },
+      "sid": "M3"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  956: return bool(self.iterable)\n  959: return self.__bool__()\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  953->956    line 953: if self.iterable is None:",
+  "final_passed": 24,
+  "final_failed": 0,
+  "tests_added": 6,
+  "tokens": 3745,
+  "seconds": 35.1,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

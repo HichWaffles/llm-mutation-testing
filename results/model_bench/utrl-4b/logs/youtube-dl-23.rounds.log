@@ -1,0 +1,32 @@
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=72 seconds=137
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=53 seconds=202
+  youtube-dl-23 [strengthen] step=start survivors=32 batches=4
+  youtube-dl-23 [strengthen] step=batch batch=1 of=4 status=ok added=9
+  youtube-dl-23 [strengthen] step=batch batch=2 of=4 status=ok added=12
+  youtube-dl-23 [strengthen] step=batch batch=3 of=4 status=ok added=12
+  youtube-dl-23 [strengthen] step=batch batch=4 of=4 status=ok added=6
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=79 seconds=137
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=67 seconds=205
+  youtube-dl-23 [round] round=1 new_kills=21
+  youtube-dl-23 [strengthen] step=start survivors=13 batches=2
+  youtube-dl-23 [strengthen] step=batch batch=1 of=2 status=ok added=19
+  youtube-dl-23 [strengthen] step=batch batch=2 of=2 status=ok added=8
+  youtube-dl-23 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-23 [coverage] step=running suite under coverage
+  youtube-dl-23 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-23 [mutmut] step=done mutants=90 killed=82 seconds=138
+  youtube-dl-23 [cosmic_ray] step=init
+  youtube-dl-23 [cosmic_ray] step=running mutants mutants=69
+  youtube-dl-23 [cosmic_ray] step=done mutants=69 killed=67 seconds=208
+  youtube-dl-23 [round] round=2 new_kills=3
+youtube-dl-23: r0: cov 100.0%/100.0% mm 80.0% cr 76.8% bug Y -> r1: cov 100.0%/100.0% mm 87.8% cr 97.1% bug Y -> r2: cov 100.0%/100.0% mm 91.1% cr 97.1% bug Y

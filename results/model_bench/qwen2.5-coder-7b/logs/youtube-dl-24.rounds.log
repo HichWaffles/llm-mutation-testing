@@ -1,0 +1,50 @@
+  youtube-dl-24 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-24 [coverage] step=running suite under coverage
+  youtube-dl-24 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-24 [mutmut] step=done mutants=130 killed=44 seconds=223
+  youtube-dl-24 [cosmic_ray] step=init
+  youtube-dl-24 [cosmic_ray] step=running mutants mutants=86
+  youtube-dl-24 [cosmic_ray] step=done mutants=86 killed=18 seconds=288
+  youtube-dl-24 [strengthen] step=start survivors=140 batches=14
+  youtube-dl-24 [strengthen] step=batch batch=1 of=14 status=ok added=16
+  youtube-dl-24 [strengthen] step=batch batch=2 of=14 status=ok added=5
+  youtube-dl-24 [strengthen] step=batch batch=3 of=14 status=ok added=3
+  youtube-dl-24 [strengthen] step=batch batch=4 of=14 status=ok added=7
+  youtube-dl-24 [strengthen] step=batch batch=5 of=14 status=ok added=4
+  youtube-dl-24 [strengthen] step=batch batch=6 of=14 status=ok added=1
+  llm: answer was looping; stopped after 1240 tokens
+  youtube-dl-24 [strengthen] step=batch batch=7 of=14 status=ok added=2
+  llm: answer was looping; stopped after 1360 tokens
+  youtube-dl-24 [strengthen] step=batch batch=8 of=14 status=ok added=0
+  youtube-dl-24 [strengthen] step=batch batch=9 of=14 status=ok added=2
+  youtube-dl-24 [strengthen] step=batch batch=10 of=14 status=ok added=3
+  youtube-dl-24 [strengthen] step=batch batch=11 of=14 status=ok added=3
+  youtube-dl-24 [strengthen] step=batch batch=12 of=14 status=ok added=4
+  youtube-dl-24 [strengthen] step=batch batch=13 of=14 status=ok added=3
+  youtube-dl-24 [strengthen] step=batch batch=14 of=14 status=ok added=4
+  youtube-dl-24 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-24 [coverage] step=running suite under coverage
+  youtube-dl-24 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-24 [mutmut] step=done mutants=130 killed=100 seconds=221
+  youtube-dl-24 [cosmic_ray] step=init
+  youtube-dl-24 [cosmic_ray] step=running mutants mutants=86
+  youtube-dl-24 [cosmic_ray] step=done mutants=86 killed=58 seconds=310
+  youtube-dl-24 [round] round=1 new_kills=96
+  youtube-dl-24 [strengthen] step=start survivors=52 batches=6
+  llm: answer was looping; stopped after 760 tokens
+  youtube-dl-24 [strengthen] step=batch batch=1 of=6 status=dropped added=0
+  youtube-dl-24 [strengthen] step=batch batch=2 of=6 status=ok added=9
+  youtube-dl-24 [strengthen] step=batch batch=3 of=6 status=ok added=0
+  youtube-dl-24 [strengthen] step=batch batch=4 of=6 status=ok added=10
+  llm: answer was looping; stopped after 800 tokens
+  youtube-dl-24 [strengthen] step=batch batch=5 of=6 status=ok added=1
+  youtube-dl-24 [strengthen] step=batch batch=6 of=6 status=ok added=6
+  youtube-dl-24 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-24 [coverage] step=running suite under coverage
+  youtube-dl-24 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-24 [mutmut] step=done mutants=130 killed=100 seconds=224
+  youtube-dl-24 [cosmic_ray] step=init
+  youtube-dl-24 [cosmic_ray] step=running mutants mutants=86
+  youtube-dl-24 [cosmic_ray] step=done mutants=86 killed=58 seconds=317
+  youtube-dl-24 [round] round=2 new_kills=0
+youtube-dl-24: r0: cov 37.9%/21.4% mm 33.8% cr 20.9% bug N -> r1: cov 75.9%/64.3% mm 76.9% cr 67.4% bug Y -> r2: cov 75.9%/64.3% mm 76.9% cr 67.4% bug Y

@@ -1,0 +1,66 @@
+{
+  "round": 2,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "survivors_sent": 1,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1233,
+            "completion_tokens": 2535,
+            "total_tokens": 3768,
+            "eval_seconds": 49.7
+          },
+          "seconds": 50.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2148,
+            "completion_tokens": 1536,
+            "total_tokens": 3684,
+            "eval_seconds": 29.4
+          },
+          "seconds": 30.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 19,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M1"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 39,
+  "final_failed": 0,
+  "tests_added": 19,
+  "tokens": 7452,
+  "seconds": 87.3,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

@@ -1,0 +1,22 @@
+{
+  "model": "utrl-4b",
+  "ollama_model": "hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "bug": "youtube-dl-24",
+  "started": 1796199643.851904,
+  "steps": [
+    {
+      "step": "round0",
+      "exit": 0,
+      "seconds": 258.6,
+      "log": "results/model_bench/utrl-4b/logs/youtube-dl-24.round0.log"
+    },
+    {
+      "step": "rounds",
+      "exit": 0,
+      "seconds": 3570.7,
+      "log": "results/model_bench/utrl-4b/logs/youtube-dl-24.rounds.log"
+    }
+  ],
+  "finished": 1796203473.1377442,
+  "seconds": 3829.3
+}

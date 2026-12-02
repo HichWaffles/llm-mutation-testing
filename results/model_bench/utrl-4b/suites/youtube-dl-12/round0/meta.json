@@ -1,0 +1,54 @@
+{
+  "bug": "youtube-dl-12",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.YoutubeDL:YoutubeDL._build_format_filter"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1043,
+        "completion_tokens": 3000,
+        "total_tokens": 4043,
+        "eval_seconds": 51.8
+      },
+      "seconds": 52.6,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 1,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1891,
+        "completion_tokens": 3000,
+        "total_tokens": 4891,
+        "eval_seconds": 57.5
+      },
+      "seconds": 58.8,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 3,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 62,
+  "final_passed": 3,
+  "final_failed": 0,
+  "seconds": 121.9,
+  "tokens": 8934,
+  "status": "ok"
+}

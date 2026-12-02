@@ -1,0 +1,111 @@
+{
+  "bug": "youtube-dl-24",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:_match_one"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1955,
+        "completion_tokens": 2840,
+        "total_tokens": 4795,
+        "eval_seconds": 0.0
+      },
+      "seconds": 89.6,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 55,
+      "failed": 70,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 5625,
+        "completion_tokens": 1271,
+        "total_tokens": 6896,
+        "eval_seconds": 40.4
+      },
+      "seconds": 45.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 27,
+      "failed": 33,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4088,
+        "completion_tokens": 560,
+        "total_tokens": 4648,
+        "eval_seconds": 18.2
+      },
+      "seconds": 20.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 27,
+      "failed": 33,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4088,
+        "completion_tokens": 560,
+        "total_tokens": 4648,
+        "eval_seconds": 18.2
+      },
+      "seconds": 20.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 27,
+      "failed": 33,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4088,
+        "completion_tokens": 916,
+        "total_tokens": 5004,
+        "eval_seconds": 29.1
+      },
+      "seconds": 29.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 18,
+      "failed": 22,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_match_one_G",
+    "test_match_one_M",
+    "test_match_one_float",
+    "test_match_one_k"
+  ],
+  "target_lines": 63,
+  "final_passed": 8,
+  "final_failed": 0,
+  "seconds": 212.5,
+  "tokens": 25991,
+  "status": "ok"
+}

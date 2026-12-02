@@ -1,0 +1,86 @@
+{
+  "bug": "youtube-dl-41",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/ReasonFlux-Coder-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:unified_strdate"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 3000,
+        "total_tokens": 3730,
+        "eval_seconds": 57.2
+      },
+      "seconds": 58.0,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 730,
+        "completion_tokens": 2049,
+        "total_tokens": 2779,
+        "eval_seconds": 41.1
+      },
+      "seconds": 41.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1634,
+        "completion_tokens": 1430,
+        "total_tokens": 3064,
+        "eval_seconds": 28.8
+      },
+      "seconds": 29.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2420,
+        "completion_tokens": 3000,
+        "total_tokens": 5420,
+        "eval_seconds": 61.5
+      },
+      "seconds": 62.8,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_unified_strdate"
+  ],
+  "target_lines": 32,
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 201.7,
+  "tokens": 14993,
+  "status": "empty"
+}

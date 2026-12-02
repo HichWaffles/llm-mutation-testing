@@ -1,0 +1,675 @@
+{
+  "round": 2,
+  "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+  "survivors_sent": 40,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1575,
+            "completion_tokens": 1680,
+            "total_tokens": 3255,
+            "eval_seconds": 0.0
+          },
+          "seconds": 64.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3446,
+            "completion_tokens": 874,
+            "total_tokens": 4320,
+            "eval_seconds": 32.1
+          },
+          "seconds": 34.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_expressions",
+        "test_hypothesis",
+        "test_unified_strdate_valid_dates"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1424,
+            "completion_tokens": 1124,
+            "total_tokens": 2548,
+            "eval_seconds": 43.9
+          },
+          "seconds": 44.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3123,
+            "completion_tokens": 1009,
+            "total_tokens": 4132,
+            "eval_seconds": 37.8
+          },
+          "seconds": 40.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_valid_dates"
+      ],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1476,
+            "completion_tokens": 930,
+            "total_tokens": 2406,
+            "eval_seconds": 35.7
+          },
+          "seconds": 36.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2824,
+            "completion_tokens": 697,
+            "total_tokens": 3521,
+            "eval_seconds": 26.6
+          },
+          "seconds": 28.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_invalid_dates",
+        "test_unified_strdate_valid_dates"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1710,
+            "completion_tokens": 2360,
+            "total_tokens": 4070,
+            "eval_seconds": 0.0
+          },
+          "seconds": 90.7,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1476,
+            "completion_tokens": 400,
+            "total_tokens": 1876,
+            "eval_seconds": 15.0
+          },
+          "seconds": 15.2,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M11",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M12",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M13",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M14",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M15",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M16",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M17",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M18",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M19",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M20",
+      "reason": "No change in format string"
+    },
+    {
+      "sid": "M21",
+      "reason": "%d.%m.%y %h:%m is not a valid date format"
+    },
+    {
+      "sid": "M22",
+      "reason": "%D.%M.%Y %H:%M is not a valid date format"
+    },
+    {
+      "sid": "M23",
+      "reason": "'XX%Y-%m-%dT%H:%M:%SZXX' is not a valid date format"
+    },
+    {
+      "sid": "M24",
+      "reason": "%y-%m-%dt%h:%m:%sz is not a valid date format"
+    },
+    {
+      "sid": "M25",
+      "reason": "%Y-%M-%DT%H:%M:%SZ is not a valid date format"
+    },
+    {
+      "sid": "M26",
+      "reason": "'XX%Y-%m-%dT%H:%M:%S.%fZXX' is not a valid date format"
+    },
+    {
+      "sid": "M27",
+      "reason": "%y-%m-%dt%h:%m:%s.%fz is not a valid date format"
+    },
+    {
+      "sid": "M28",
+      "reason": "%Y-%M-%DT%H:%M:%S.%FZ is not a valid date format"
+    },
+    {
+      "sid": "M30",
+      "reason": "'XX%Y-%m-%dT%H:%M:%S.%f0ZXX' is not a valid date format"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace('XX,XX', ' ')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_7"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        '%d %B %Y',\n+        'XX%d %B %YXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_19"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        '%d %B %Y',\n+        '%d %b %y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_20"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        '%d %B %Y',\n+        '%D %B %Y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_21"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        '%B %d %Y',\n+        'XX%B %d %YXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_22"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        '%B %d %Y',\n+        '%b %d %y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_23"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-        '%B %d %Y',\n+        '%B %D %Y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_24"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-        '%b %d %Y',\n+        'XX%b %d %YXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_25"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-        '%b %d %Y',\n+        '%b %d %y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_26"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        '%b %d %Y',\n+        '%B %D %Y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_27"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-        '%d/%m/%Y',\n+        'XX%d/%m/%YXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_31"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-        '%d/%m/%Y',\n+        '%d/%m/%y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_32"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-        '%d/%m/%Y',\n+        '%D/%M/%Y',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_33"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-        '%Y/%m/%d %H:%M:%S',\n+        'XX%Y/%m/%d %H:%M:%SXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_34"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-        '%Y/%m/%d %H:%M:%S',\n+        '%y/%m/%d %h:%m:%s',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_35"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-        '%Y/%m/%d %H:%M:%S',\n+        '%Y/%M/%D %H:%M:%S',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_36"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        '%Y-%m-%d %H:%M:%S',\n+        'XX%Y-%m-%d %H:%M:%SXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_37"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-        '%Y-%m-%d %H:%M:%S',\n+        '%y-%m-%d %h:%m:%s',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_38"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-        '%Y-%m-%d %H:%M:%S',\n+        '%Y-%M-%D %H:%M:%S',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_39"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-        '%d.%m.%Y %H:%M',\n+        'XX%d.%m.%Y %H:%MXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_40"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        '%d.%m.%Y %H:%M',\n+        '%d.%m.%y %h:%m',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_41"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-        '%d.%m.%Y %H:%M',\n+        '%D.%M.%Y %H:%M',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_42"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%SZ',\n+        'XX%Y-%m-%dT%H:%M:%SZXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_43"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%SZ',\n+        '%y-%m-%dt%h:%m:%sz',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_44"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%SZ',\n+        '%Y-%M-%DT%H:%M:%SZ',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_45"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        'XX%Y-%m-%dT%H:%M:%S.%fZXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_46"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        '%y-%m-%dt%h:%m:%s.%fz',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_47"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        '%Y-%M-%DT%H:%M:%S.%FZ',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_48"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        'XX%Y-%m-%dT%H:%M:%S.%f0ZXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_49"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%y-%m-%dt%h:%m:%s.%f0z',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_50"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%Y-%M-%DT%H:%M:%S.%F0Z',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_51"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S',\n+        'XX%Y-%m-%dT%H:%M:%SXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_52"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S',\n+        '%y-%m-%dt%h:%m:%s',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_53"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S',\n+        '%Y-%M-%DT%H:%M:%S',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_54"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M',\n+        'XX%Y-%m-%dT%H:%MXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_55"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M',\n+        '%y-%m-%dt%h:%m',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_56"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M',\n+        '%Y-%M-%DT%H:%M',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_57"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_72"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:785:56:core/NumberReplacer:154"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 5]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:785:56:core/NumberReplacer:155"
+        ]
+      },
+      "sid": "M40"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 30,
+  "final_failed": 0,
+  "tests_added": 2,
+  "tokens": 26128,
+  "seconds": 380.7,
+  "status": "ok",
+  "bug": "youtube-dl-41",
+  "python": "3.12"
+}

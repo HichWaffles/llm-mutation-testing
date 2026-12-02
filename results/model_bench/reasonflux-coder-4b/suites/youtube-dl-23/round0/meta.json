@@ -1,0 +1,113 @@
+{
+  "bug": "youtube-dl-23",
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/ReasonFlux-Coder-4B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 786,
+        "completion_tokens": 3000,
+        "total_tokens": 3786,
+        "eval_seconds": 57.9
+      },
+      "seconds": 58.6,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 8,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 3000,
+        "total_tokens": 5112,
+        "eval_seconds": 58.4
+      },
+      "seconds": 59.8,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 8,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 3000,
+        "total_tokens": 5112,
+        "eval_seconds": 58.4
+      },
+      "seconds": 59.8,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "salvaged": "length",
+      "passed": 8,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2112,
+        "completion_tokens": 2421,
+        "total_tokens": 4533,
+        "eval_seconds": 48.8
+      },
+      "seconds": 49.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 9,
+      "failed": 7,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2153,
+        "completion_tokens": 3000,
+        "total_tokens": 5153,
+        "eval_seconds": 60.7
+      },
+      "seconds": 61.9,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 1,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_string_with_backslash",
+    "test_string_with_double_quote",
+    "test_string_with_single_quote"
+  ],
+  "target_lines": 37,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 249.3,
+  "tokens": 23696,
+  "status": "ok"
+}

@@ -1,0 +1,113 @@
+{
+  "bug": "youtube-dl-24",
+  "round": 0,
+  "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:_match_one"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1895,
+        "completion_tokens": 1121,
+        "total_tokens": 3016,
+        "eval_seconds": 38.2
+      },
+      "seconds": 39.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 7,
+      "failed": 21,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 1156,
+        "total_tokens": 4983,
+        "eval_seconds": 41.0
+      },
+      "seconds": 44.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 779,
+        "total_tokens": 4606,
+        "eval_seconds": 27.6
+      },
+      "seconds": 27.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 7,
+      "failed": 21,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 779,
+        "total_tokens": 4606,
+        "eval_seconds": 27.6
+      },
+      "seconds": 27.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 7,
+      "failed": 21,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 901,
+        "total_tokens": 4728,
+        "eval_seconds": 32.3
+      },
+      "seconds": 32.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 11,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_hypothesis_example",
+    "test_match_one_equal",
+    "test_match_one_greater_than",
+    "test_match_one_invalid",
+    "test_match_one_less_than",
+    "test_match_one_not_equal",
+    "test_match_one_numeric_comparison",
+    "test_match_one_string",
+    "test_unary_and_binary",
+    "test_unary_operators"
+  ],
+  "target_lines": 63,
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 167.4,
+  "tokens": 21939,
+  "status": "empty"
+}

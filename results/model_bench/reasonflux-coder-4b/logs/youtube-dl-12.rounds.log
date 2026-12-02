@@ -1,0 +1,37 @@
+  youtube-dl-12 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-12 [coverage] step=running suite under coverage
+  youtube-dl-12 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-12 [mutmut] step=done mutants=114 killed=0 seconds=286
+  youtube-dl-12 [cosmic_ray] step=init
+  youtube-dl-12 [cosmic_ray] step=running mutants mutants=70
+  youtube-dl-12 [cosmic_ray] step=done mutants=70 killed=0 seconds=232
+  youtube-dl-12 [strengthen] step=start survivors=65 batches=7
+  youtube-dl-12 [strengthen] step=batch batch=1 of=7 status=dropped added=0
+  youtube-dl-12 [strengthen] step=batch batch=2 of=7 status=dropped added=0
+  youtube-dl-12 [strengthen] step=batch batch=3 of=7 status=ok added=0
+  youtube-dl-12 [strengthen] step=batch batch=4 of=7 status=ok added=1
+  youtube-dl-12 [strengthen] step=batch batch=6 of=7 status=dropped added=0
+  llm: answer was looping; stopped after 3000 tokens
+  youtube-dl-12 [strengthen] step=batch batch=7 of=7 status=ok added=1
+  youtube-dl-12 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-12 [coverage] step=running suite under coverage
+  youtube-dl-12 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-12 [mutmut] step=done mutants=114 killed=79 seconds=336
+  youtube-dl-12 [cosmic_ray] step=init
+  youtube-dl-12 [cosmic_ray] step=running mutants mutants=70
+  youtube-dl-12 [cosmic_ray] step=done mutants=70 killed=48 seconds=244
+  youtube-dl-12 [round] round=1 new_kills=127
+  youtube-dl-12 [strengthen] step=start survivors=55 batches=6
+  youtube-dl-12 [strengthen] step=batch batch=1 of=6 status=dropped added=0
+  youtube-dl-12 [strengthen] step=batch batch=4 of=6 status=ok added=2
+  youtube-dl-12 [strengthen] step=batch batch=5 of=6 status=ok added=1
+  youtube-dl-12 [strengthen] step=batch batch=6 of=6 status=ok added=1
+  youtube-dl-12 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-12 [coverage] step=running suite under coverage
+  youtube-dl-12 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-12 [mutmut] step=done mutants=114 killed=83 seconds=334
+  youtube-dl-12 [cosmic_ray] step=init
+  youtube-dl-12 [cosmic_ray] step=running mutants mutants=70
+  youtube-dl-12 [cosmic_ray] step=done mutants=70 killed=59 seconds=248
+  youtube-dl-12 [round] round=2 new_kills=15
+youtube-dl-12: r0: cov 0.0%/0.0% mm None% cr 0.0% bug N -> r1: cov 90.3%/68.8% mm 69.3% cr 68.6% bug Y -> r2: cov 93.5%/81.2% mm 72.8% cr 84.3% bug Y

@@ -1,0 +1,29 @@
+  tqdm-3 [real_bug] step=running suite on fixed and buggy
+  tqdm-3 [coverage] step=running suite under coverage
+  tqdm-3 [mutmut] step=generating and running mutants patterns=2
+  tqdm-3 [mutmut] step=done mutants=11 killed=2 seconds=29
+  tqdm-3 [cosmic_ray] step=init
+  tqdm-3 [cosmic_ray] step=running mutants mutants=11
+  tqdm-3 [cosmic_ray] step=done mutants=11 killed=5 seconds=25
+  tqdm-3 [strengthen] step=start survivors=12 batches=2
+  tqdm-3 [strengthen] step=batch batch=1 of=2 status=ok added=9
+  tqdm-3 [strengthen] step=batch batch=2 of=2 status=ok added=8
+  tqdm-3 [real_bug] step=running suite on fixed and buggy
+  tqdm-3 [coverage] step=running suite under coverage
+  tqdm-3 [mutmut] step=generating and running mutants patterns=2
+  tqdm-3 [mutmut] step=done mutants=11 killed=9 seconds=29
+  tqdm-3 [cosmic_ray] step=init
+  tqdm-3 [cosmic_ray] step=running mutants mutants=11
+  tqdm-3 [cosmic_ray] step=done mutants=11 killed=9 seconds=26
+  tqdm-3 [round] round=1 new_kills=11
+  tqdm-3 [strengthen] step=start survivors=3 batches=1
+  tqdm-3 [strengthen] step=batch batch=1 of=1 status=ok added=6
+  tqdm-3 [real_bug] step=running suite on fixed and buggy
+  tqdm-3 [coverage] step=running suite under coverage
+  tqdm-3 [mutmut] step=generating and running mutants patterns=2
+  tqdm-3 [mutmut] step=done mutants=11 killed=10 seconds=30
+  tqdm-3 [cosmic_ray] step=init
+  tqdm-3 [cosmic_ray] step=running mutants mutants=11
+  tqdm-3 [cosmic_ray] step=done mutants=11 killed=10 seconds=27
+  tqdm-3 [round] round=2 new_kills=2
+tqdm-3: r0: cov 66.7%/75.0% mm 18.2% cr 45.5% bug Y -> r1: cov 66.7%/75.0% mm 81.8% cr 81.8% bug Y -> r2: cov 66.7%/75.0% mm 90.9% cr 90.9% bug Y

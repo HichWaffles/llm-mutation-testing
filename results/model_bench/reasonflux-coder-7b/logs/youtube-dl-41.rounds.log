@@ -1,0 +1,36 @@
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=28 seconds=98
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=4 seconds=23
+  youtube-dl-41 [strengthen] step=start survivors=50 batches=5
+  youtube-dl-41 [strengthen] step=batch batch=1 of=5 status=ok added=3
+  youtube-dl-41 [strengthen] step=batch batch=2 of=5 status=dropped added=0
+  youtube-dl-41 [strengthen] step=batch batch=3 of=5 status=ok added=1
+  youtube-dl-41 [strengthen] step=batch batch=4 of=5 status=ok added=0
+  youtube-dl-41 [strengthen] step=batch batch=5 of=5 status=dropped added=0
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=37 seconds=102
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=5 seconds=23
+  youtube-dl-41 [round] round=1 new_kills=10
+  youtube-dl-41 [strengthen] step=start survivors=40 batches=4
+  llm: answer was looping; stopped after 1680 tokens
+  youtube-dl-41 [strengthen] step=batch batch=1 of=4 status=ok added=1
+  youtube-dl-41 [strengthen] step=batch batch=2 of=4 status=dropped added=0
+  youtube-dl-41 [strengthen] step=batch batch=3 of=4 status=ok added=1
+  llm: answer was looping; stopped after 2360 tokens
+  youtube-dl-41 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-41 [coverage] step=running suite under coverage
+  youtube-dl-41 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-41 [mutmut] step=done mutants=75 killed=37 seconds=101
+  youtube-dl-41 [cosmic_ray] step=init
+  youtube-dl-41 [cosmic_ray] step=running mutants mutants=7
+  youtube-dl-41 [cosmic_ray] step=done mutants=7 killed=5 seconds=23
+  youtube-dl-41 [round] round=2 new_kills=0
+youtube-dl-41: r0: cov 100.0%/83.3% mm 37.3% cr 57.1% bug N -> r1: cov 100.0%/100.0% mm 49.3% cr 71.4% bug Y -> r2: cov 100.0%/100.0% mm 49.3% cr 71.4% bug Y

@@ -1,0 +1,1738 @@
+{
+  "round": 1,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "survivors_sent": 120,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2884,
+            "completion_tokens": 2520,
+            "total_tokens": 5404,
+            "eval_seconds": 0.0
+          },
+          "seconds": 50.1,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2625,
+            "completion_tokens": 2971,
+            "total_tokens": 5596,
+            "eval_seconds": 61.0
+          },
+          "seconds": 62.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_numeric_filter_width_equal",
+        "test_numeric_filter_width_greater_equal",
+        "test_numeric_filter_width_greater_than",
+        "test_numeric_filter_width_less_equal",
+        "test_numeric_filter_width_less_than",
+        "test_numeric_filter_width_not_equal",
+        "test_numeric_filter_width_with_none_inclusive",
+        "test_string_operator_ext_equal"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2430,
+            "completion_tokens": 2800,
+            "total_tokens": 5230,
+            "eval_seconds": 0.0
+          },
+          "seconds": 61.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2876,
+            "completion_tokens": 2920,
+            "total_tokens": 5796,
+            "eval_seconds": 0.0
+          },
+          "seconds": 60.3,
+          "temperature": 0.6,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_string_filter_ext_equal_with_negation"
+      ],
+      "tests_added": 11,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1787,
+            "completion_tokens": 3000,
+            "total_tokens": 4787,
+            "eval_seconds": 67.9
+          },
+          "seconds": 68.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 9,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1950,
+            "completion_tokens": 3000,
+            "total_tokens": 4950,
+            "eval_seconds": 67.9
+          },
+          "seconds": 68.9,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b5.py",
+      "survivors": [
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1745,
+            "completion_tokens": 3000,
+            "total_tokens": 4745,
+            "eval_seconds": 67.0
+          },
+          "seconds": 67.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3058,
+            "completion_tokens": 3000,
+            "total_tokens": 6058,
+            "eval_seconds": 69.2
+          },
+          "seconds": 70.9,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_string_operator_key_with_negation",
+        "test_string_operator_key_with_none_inclusive"
+      ],
+      "tests_added": 13,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b6.py",
+      "survivors": [
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1690,
+            "completion_tokens": 2681,
+            "total_tokens": 4371,
+            "eval_seconds": 59.7
+          },
+          "seconds": 60.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1690,
+            "completion_tokens": 1869,
+            "total_tokens": 3559,
+            "eval_seconds": 37.7
+          },
+          "seconds": 38.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_mutant_m51",
+        "test_mutant_m54",
+        "test_numeric_filter_width_less_than"
+      ],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b7.py",
+      "survivors": [
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65",
+        "M66",
+        "M67",
+        "M68",
+        "M69",
+        "M70"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1745,
+            "completion_tokens": 2886,
+            "total_tokens": 4631,
+            "eval_seconds": 64.3
+          },
+          "seconds": 65.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1745,
+            "completion_tokens": 1819,
+            "total_tokens": 3564,
+            "eval_seconds": 36.7
+          },
+          "seconds": 37.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_numeric_filter_width_with_question_mark",
+        "test_string_operator_ext_startswith",
+        "test_string_operator_format_id_not_equal",
+        "test_string_operator_negated_ext_equals"
+      ],
+      "tests_added": 8,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b8.py",
+      "survivors": [
+        "M71",
+        "M72",
+        "M73",
+        "M74",
+        "M75",
+        "M76",
+        "M77",
+        "M78",
+        "M79",
+        "M80"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1752,
+            "completion_tokens": 3000,
+            "total_tokens": 4752,
+            "eval_seconds": 67.2
+          },
+          "seconds": 68.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 7,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b9.py",
+      "survivors": [
+        "M81",
+        "M82",
+        "M83",
+        "M84",
+        "M85",
+        "M86",
+        "M87",
+        "M88",
+        "M89",
+        "M90"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1772,
+            "completion_tokens": 2904,
+            "total_tokens": 4676,
+            "eval_seconds": 66.2
+          },
+          "seconds": 67.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3429,
+            "completion_tokens": 3000,
+            "total_tokens": 6429,
+            "eval_seconds": 70.4
+          },
+          "seconds": 72.3,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "TestYoutubeDLFormatFilter::test_numeric_filter_width_less_than_with_B"
+      ],
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b10.py",
+      "survivors": [
+        "M91",
+        "M92",
+        "M93",
+        "M94",
+        "M95",
+        "M96",
+        "M97",
+        "M98",
+        "M99",
+        "M100"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2439,
+            "completion_tokens": 2920,
+            "total_tokens": 5359,
+            "eval_seconds": 0.0
+          },
+          "seconds": 68.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3943,
+            "completion_tokens": 2734,
+            "total_tokens": 6677,
+            "eval_seconds": 61.1
+          },
+          "seconds": 63.3,
+          "temperature": 0.6,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "TestYoutubeDLFormatFilter::test_numeric_filter_width_with_B",
+        "TestYoutubeDLFormatFilter::test_string_filter_ext_in"
+      ],
+      "tests_added": 13,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b11.py",
+      "survivors": [
+        "M101",
+        "M102",
+        "M103",
+        "M104",
+        "M105",
+        "M106",
+        "M107",
+        "M108",
+        "M109",
+        "M110"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1762,
+            "completion_tokens": 3000,
+            "total_tokens": 4762,
+            "eval_seconds": 68.9
+          },
+          "seconds": 70.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b12.py",
+      "survivors": [
+        "M111",
+        "M112",
+        "M113",
+        "M114",
+        "M115",
+        "M116",
+        "M117",
+        "M118",
+        "M119",
+        "M120"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2350,
+            "completion_tokens": 2400,
+            "total_tokens": 4750,
+            "eval_seconds": 0.0
+          },
+          "seconds": 55.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3413,
+            "completion_tokens": 2640,
+            "total_tokens": 6053,
+            "eval_seconds": 0.0
+          },
+          "seconds": 56.1,
+          "temperature": 0.6,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_numeric_filter_width_equal",
+        "test_numeric_filter_width_greater_equal",
+        "test_numeric_filter_width_greater_than",
+        "test_numeric_filter_width_less_equal",
+        "test_numeric_filter_width_less_than"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \"XX Returns a function to filter the formats according to the filter_spec XX\"",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \" returns a function to filter the formats according to the filter_spec \"",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_2"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \" RETURNS A FUNCTION TO FILTER THE FORMATS ACCORDING TO THE FILTER_SPEC \"",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        '>=': operator.ge,\n+        'XX>=XX': operator.ge,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_8"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        '=': operator.eq,\n+        'XX=XX': operator.eq,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_9",
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_56"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        '!=': operator.ne,\n+        'XX!=XX': operator.ne,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_10"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_27"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_28"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group(None))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_29"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group('XXvalueXX'))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_30"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group('VALUE'))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_31"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            if comparison_value is None:\n+            if comparison_value is not None:",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_32",
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_41"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1055:36:core/ReplaceComparisonOperator_Is_IsNot:9",
+          "youtube_dl/YoutubeDL.py:1057:36:core/ReplaceComparisonOperator_Is_IsNot:10"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_33"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_34"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') - 'B')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_35"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Sub:25"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group(None) + 'B')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_36"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('XXvalueXX') + 'B')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_37"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('VALUE') + 'B')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_38"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') + 'XXBXX')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_39"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') + 'b')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_40"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-                    'Invalid value %r in format specification %r' % (\n-                        m.group('value'), filter_spec))\n+                    None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_42"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-                    'Invalid value %r in format specification %r' % (\n+                    'Invalid value %r in format specification %r' / (",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_43"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Div:26"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-                    'Invalid value %r in format specification %r' % (\n+                    'XXInvalid value %r in format specification %rXX' % (",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_44"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-                    'Invalid value %r in format specification %r' % (\n+                    'invalid value %r in format specification %r' % (",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_45"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-                    'Invalid value %r in format specification %r' % (\n+                    'INVALID VALUE %R IN FORMAT SPECIFICATION %R' % (",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_46"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-                        m.group('value'), filter_spec))\n+                        m.group(None), filter_spec))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_47"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-                        m.group('value'), filter_spec))\n+                        m.group('XXvalueXX'), filter_spec))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_48"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-                        m.group('value'), filter_spec))\n+                        m.group('VALUE'), filter_spec))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_49"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-        STR_OPERATORS = {\n-            '=': operator.eq,\n-            '^=': lambda attr, value: attr.startswith(value),\n-            '$=': lambda attr, value: attr.endswith(value),\n-            '*=': lambda attr, value: value in attr,\n-        }\n+        STR_OPERATORS = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_55"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-            '^=': lambda attr, value: attr.startswith(value),\n+            'XX^=XX': lambda attr, value: attr.startswith(value),",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_57"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-            '^=': lambda attr, value: attr.startswith(value),\n+            '^=': lambda attr, value: None,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_58"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-            '^=': lambda attr, value: attr.startswith(value),\n+            '^=': lambda attr, value: attr.startswith(None),",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_59"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-            '$=': lambda attr, value: attr.endswith(value),\n+            'XX$=XX': lambda attr, value: attr.endswith(value),",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_60"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-            '$=': lambda attr, value: attr.endswith(value),\n+            '$=': lambda attr, value: None,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_61"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-            '$=': lambda attr, value: attr.endswith(value),\n+            '$=': lambda attr, value: attr.endswith(None),",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_62"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-            '*=': lambda attr, value: value in attr,\n+            'XX*=XX': lambda attr, value: value in attr,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_63"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-            '*=': lambda attr, value: value in attr,\n+            '*=': lambda attr, value: None,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_64"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-            '*=': lambda attr, value: value in attr,\n+            '*=': lambda attr, value: value not in attr,",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_65"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-        str_operator_rex = re.compile(r'''(?x)\n-                \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)\n-                \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n-                \\s*(?P<value>[a-zA-Z0-9._-]+)\n-                \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+        str_operator_rex = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_66"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-        str_operator_rex = re.compile(r'''(?x)\n-                \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)\n-                \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n-                \\s*(?P<value>[a-zA-Z0-9._-]+)\n-                \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+        str_operator_rex = re.compile(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_67"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' / '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_68"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Div:27"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(None))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_69"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % 'XX|XX'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_70"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(None, STR_OPERATORS.keys())))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_71"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(re.escape, None)))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_72"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(STR_OPERATORS.keys())))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_73"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(re.escape, )))",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_74"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-        m = str_operator_rex.search(filter_spec)\n+        m = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_75"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-        m = str_operator_rex.search(filter_spec)\n+        m = str_operator_rex.search(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_76"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-            comparison_value = m.group('value')\n+            comparison_value = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_77"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-            comparison_value = m.group('value')\n+            comparison_value = m.group(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_78"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-            comparison_value = m.group('value')\n+            comparison_value = m.group('XXvalueXX')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_79"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-            comparison_value = m.group('value')\n+            comparison_value = m.group('VALUE')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_80"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_81"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group(None)]",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_82"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group('XXopXX')]",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_83"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group('OP')]",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_84"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-            if m.group('negation'):\n+            if m.group(None):",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_85"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-            if m.group('negation'):\n+            if m.group('XXnegationXX'):",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_86"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-            if m.group('negation'):\n+            if m.group('NEGATION'):",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_87"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_88"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_89"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: str_op(attr, value)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_90"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1081:45:core/ReplaceUnaryOperator_Delete_Not:19"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(None, value)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_91"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(attr, None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_92"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(value)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_93"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(attr, )",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_94"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-                op = str_op\n+                op = None",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_95"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_97"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('Invalid filter specification %r' / filter_spec)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_98"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Div:28"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('XXInvalid filter specification %rXX' % filter_spec)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_99"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('invalid filter specification %r' % filter_spec)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_100"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('INVALID FILTER SPECIFICATION %R' % filter_spec)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_101"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group(None)",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_108"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group('XXnone_inclusiveXX')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_109"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group('NONE_INCLUSIVE')",
+      "function": "YoutubeDL._build_format_filter",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_110"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') * 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Mul:25"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') / 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Div:25"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') // 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_FloorDiv:25"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') % 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Mod:25"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') ** 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Pow:25"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') >> 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_RShift:25"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') << 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_LShift:25"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') | 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitOr:25"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') & 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitAnd:25"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') ^ 'B')",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitXor:25"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' + (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Add:26"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' + '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Add:27"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' + filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Add:28"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' - (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Sub:26"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' - '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Sub:27"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' - filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Sub:28"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' * (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Mul:26"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' * '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Mul:27"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' * filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Mul:28"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' // (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_FloorDiv:26"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' // '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_FloorDiv:27"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' // filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_FloorDiv:28"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' ** (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Pow:26"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' ** '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Pow:27"
+        ]
+      },
+      "sid": "M100"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' ** filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Pow:28"
+        ]
+      },
+      "sid": "M101"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' >> (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_RShift:26"
+        ]
+      },
+      "sid": "M102"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' >> '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_RShift:27"
+        ]
+      },
+      "sid": "M103"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' >> filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_RShift:28"
+        ]
+      },
+      "sid": "M104"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' << (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_LShift:26"
+        ]
+      },
+      "sid": "M105"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' << '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_LShift:27"
+        ]
+      },
+      "sid": "M106"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' << filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_LShift:28"
+        ]
+      },
+      "sid": "M107"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' | (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitOr:26"
+        ]
+      },
+      "sid": "M108"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' | '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitOr:27"
+        ]
+      },
+      "sid": "M109"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' | filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitOr:28"
+        ]
+      },
+      "sid": "M110"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' & (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitAnd:26"
+        ]
+      },
+      "sid": "M111"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' & '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitAnd:27"
+        ]
+      },
+      "sid": "M112"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' & filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitAnd:28"
+        ]
+      },
+      "sid": "M113"
+    },
+    {
+      "diff": "-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' ^ (",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitXor:26"
+        ]
+      },
+      "sid": "M114"
+    },
+    {
+      "diff": "-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' ^ '|'.join(map(re.escape, STR_OPERATORS.keys())))",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitXor:27"
+        ]
+      },
+      "sid": "M115"
+    },
+    {
+      "diff": "-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' ^ filter_spec)",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitXor:28"
+        ]
+      },
+      "sid": "M116"
+    },
+    {
+      "diff": "-                if comparison_value is None:\n+                if not comparison_value is None:",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1055:19:core/AddNot:91",
+          "youtube_dl/YoutubeDL.py:1057:19:core/AddNot:92"
+        ]
+      },
+      "sid": "M117"
+    },
+    {
+      "diff": "-            if m:\n+            if not m:",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1077:15:core/AddNot:94"
+        ]
+      },
+      "sid": "M118"
+    },
+    {
+      "diff": "-                if m.group('negation'):\n+                if not m.group('negation'):",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1080:19:core/AddNot:95"
+        ]
+      },
+      "sid": "M119"
+    },
+    {
+      "diff": "-            except ValueError:\n+            except CosmicRayTestingException:",
+      "function": "_build_format_filter",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/YoutubeDL.py:1053:19:core/ExceptionReplacer:8"
+        ]
+      },
+      "sid": "M120"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/YoutubeDL.py:\nLines no test runs:\n  1053: except ValueError:\n  1054: comparison_value = parse_filesize(m.group('value'))\n  1055: if comparison_value is None:\n  1056: comparison_value = parse_filesize(m.group('value') + 'B')\n  1057: if comparison_value is None:\n  1058: raise ValueError(\n  1064: STR_OPERATORS = {\n  1070: str_operator_rex = re.compile(r'''(?x)\n  1076: m = str_operator_rex.search(filter_spec)\n  1077: if m:\n  1078: comparison_value = m.group('value')\n  1079: str_op = STR_OPERATORS[m.group('op')]\n  1080: if m.group('negation'):\n  1081: op = lambda attr, value: not str_op(attr, value)\n  1083: op = str_op\n  1086: raise ValueError('Invalid filter specification %r' % filter_spec)\n  1091: return m.group('none_inclusive')\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1050->1063    line 1050: if m:\n  1055->1056    line 1055: if comparison_value is None:\n  1055->1057    line 1055: if comparison_value is None:\n  1057->1058    line 1057: if comparison_value is None:\n  1057->1061    line 1057: if comparison_value is None:\n  1063->1064    line 1063: if not m:\n  1077->1078    line 1077: if m:\n  1077->1085    line 1077: if m:\n  1080->1081    line 1080: if m.group('negation'):\n  1080->1083    line 1080: if m.group('negation'):\n  1085->1086    line 1085: if not m:\n  1090->1091    line 1090: if actual_value is None:",
+  "final_passed": 78,
+  "final_failed": 0,
+  "tests_added": 75,
+  "tokens": 102149,
+  "seconds": 1388.2,
+  "status": "ok",
+  "bug": "youtube-dl-12",
+  "python": "3.12"
+}

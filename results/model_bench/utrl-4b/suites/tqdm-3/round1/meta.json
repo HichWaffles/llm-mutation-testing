@@ -1,0 +1,132 @@
+{
+  "round": 1,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "survivors_sent": 7,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1396,
+            "completion_tokens": 2839,
+            "total_tokens": 4235,
+            "eval_seconds": 56.1
+          },
+          "seconds": 57.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2039,
+            "completion_tokens": 3000,
+            "total_tokens": 5039,
+            "eval_seconds": 58.8
+          },
+          "seconds": 60.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 8,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+        raise TypeError(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_5"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M7"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 20,
+  "final_failed": 0,
+  "tests_added": 8,
+  "tokens": 9274,
+  "seconds": 123.1,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

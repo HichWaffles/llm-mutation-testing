@@ -1,0 +1,40 @@
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=8 seconds=75
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=35 seconds=146
+  tqdm-9 [strengthen] step=start survivors=100 batches=10
+  tqdm-9 [strengthen] step=batch batch=1 of=10 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=2 of=10 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=3 of=10 status=ok added=7
+  tqdm-9 [strengthen] step=batch batch=4 of=10 status=ok added=5
+  tqdm-9 [strengthen] step=batch batch=5 of=10 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=7 of=10 status=ok added=6
+  tqdm-9 [strengthen] step=batch batch=8 of=10 status=ok added=0
+  tqdm-9 [strengthen] step=batch batch=10 of=10 status=ok added=10
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=19 seconds=81
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=63 seconds=157
+  tqdm-9 [round] round=1 new_kills=39
+  tqdm-9 [strengthen] step=start survivors=64 batches=7
+  tqdm-9 [strengthen] step=batch batch=1 of=7 status=ok added=11
+  tqdm-9 [strengthen] step=batch batch=2 of=7 status=ok added=5
+  tqdm-9 [strengthen] step=batch batch=3 of=7 status=ok added=2
+  tqdm-9 [strengthen] step=batch batch=4 of=7 status=ok added=5
+  llm: answer was looping; stopped after 2400 tokens
+  tqdm-9 [strengthen] step=batch batch=6 of=7 status=ok added=2
+  tqdm-9 [real_bug] step=running suite on fixed and buggy
+  tqdm-9 [coverage] step=running suite under coverage
+  tqdm-9 [mutmut] step=generating and running mutants patterns=2
+  tqdm-9 [mutmut] step=done mutants=50 killed=31 seconds=78
+  tqdm-9 [cosmic_ray] step=init
+  tqdm-9 [cosmic_ray] step=running mutants mutants=105
+  tqdm-9 [cosmic_ray] step=done mutants=105 killed=100 seconds=162
+  tqdm-9 [round] round=2 new_kills=49
+tqdm-9: r0: cov 50.0%/50.0% mm 16.0% cr 33.3% bug N -> r1: cov 80.0%/75.0% mm 38.0% cr 60.0% bug Y -> r2: cov 100.0%/100.0% mm 62.0% cr 95.2% bug Y

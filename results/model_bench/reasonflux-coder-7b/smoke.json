@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "seconds": 135.0,
+  "reply_head": "```python\nimport pytest\n\ndef test_add():\n    assert add(1, 2) == 3\n    assert add(-1, 1) == 0\n    assert add(-1, -1) == -2\n    assert add(0, 0) == 0\n\ndef add(a, b):\n    return a + b\n```",
+  "eval_count": 76,
+  "eval_seconds": 22.0
+}

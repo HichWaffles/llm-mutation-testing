@@ -1,0 +1,85 @@
+[
+  {
+    "bug": "youtube-dl-25",
+    "round": 0,
+    "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+    "python": "3.12",
+    "targets": [
+      "youtube_dl.utils:js_to_json"
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "kind": "generate",
+        "usage": {
+          "prompt_tokens": 774,
+          "completion_tokens": 717,
+          "total_tokens": 1491,
+          "eval_seconds": 26.6
+        },
+        "seconds": 27.3,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 2,
+        "failed": 2,
+        "errors": 0,
+        "collection_error": false
+      },
+      {
+        "step": 1,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2446,
+          "completion_tokens": 664,
+          "total_tokens": 3110,
+          "eval_seconds": 25.7
+        },
+        "seconds": 27.7,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "passed": 2,
+        "failed": 2,
+        "errors": 0,
+        "collection_error": false
+      },
+      {
+        "step": 2,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2393,
+          "completion_tokens": 664,
+          "total_tokens": 3057,
+          "eval_seconds": 24.9
+        },
+        "seconds": 26.4,
+        "finish_reason": "stop",
+        "temperature": 0.2,
+        "result": "unchanged, retrying warmer"
+      },
+      {
+        "step": 3,
+        "kind": "repair",
+        "usage": {
+          "prompt_tokens": 2393,
+          "completion_tokens": 488,
+          "total_tokens": 2881,
+          "eval_seconds": 18.6
+        },
+        "seconds": 18.6,
+        "finish_reason": "stop",
+        "temperature": 0.6,
+        "passed": 0,
+        "failed": 0,
+        "errors": 1,
+        "collection_error": true
+      }
+    ],
+    "pruned": [],
+    "target_lines": 37,
+    "final_passed": 0,
+    "final_failed": 1,
+    "seconds": 112.2,
+    "tokens": 10539,
+    "status": "collection_error"
+  }
+]

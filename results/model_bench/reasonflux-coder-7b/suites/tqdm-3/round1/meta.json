@@ -1,0 +1,304 @@
+{
+  "round": 1,
+  "model": "ollama/hf.co/DevQuasar/Gen-Verse.ReasonFlux-Coder-7B-GGUF:Q4_K_M",
+  "survivors_sent": 12,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1490,
+            "completion_tokens": 951,
+            "total_tokens": 2441,
+            "eval_seconds": 38.3
+          },
+          "seconds": 39.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2569,
+            "completion_tokens": 945,
+            "total_tokens": 3514,
+            "eval_seconds": 34.6
+          },
+          "seconds": 36.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_tqdm_iterable",
+        "test_tqdm_nonzero",
+        "test_tqdm_true_m2",
+        "test_tqdm_true_m3",
+        "test_tqdm_true_m9"
+      ],
+      "tests_added": 9,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1022,
+            "completion_tokens": 625,
+            "total_tokens": 1647,
+            "eval_seconds": 23.8
+          },
+          "seconds": 24.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 8,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "total >= 0 is equivalent to total > 0 for positive totals"
+    },
+    {
+      "sid": "M2",
+      "reason": "total > 1 is equivalent to total > 0 for positive totals"
+    },
+    {
+      "sid": "M3",
+      "reason": "checking iterable is not None is equivalent to checking it is None"
+    },
+    {
+      "sid": "M4",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M5",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M6",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M7",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M8",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M9",
+      "reason": "return value change does not affect observable behaviour"
+    },
+    {
+      "sid": "M10",
+      "reason": "total != 0 is equivalent to total > 0 for positive totals"
+    },
+    {
+      "sid": "M1",
+      "reason": "total >= 0 is equivalent to total > 0 for positive totals"
+    },
+    {
+      "sid": "M2",
+      "reason": "total > 1 is equivalent to total > 0 for positive totals"
+    },
+    {
+      "sid": "M3",
+      "reason": "checking iterable is not None is equivalent to checking it is None"
+    },
+    {
+      "sid": "M4",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M5",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M6",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M7",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M8",
+      "reason": "error message change does not affect observable behaviour"
+    },
+    {
+      "sid": "M9",
+      "reason": "return value change does not affect observable behaviour"
+    },
+    {
+      "sid": "M10",
+      "reason": "total != 0 is equivalent to total > 0 for positive totals"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        return self.total > 0\n+        return self.total >= 0",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_2"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_GtE:5"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        return self.total > 0\n+        return self.total > 1",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_3"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:32:core/NumberReplacer:114"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    if self.iterable is None:\n+    if self.iterable is not None:",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_4"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:953:25:core/ReplaceComparisonOperator_Is_IsNot:20"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            return self.total > 0\n+            return self.total != 0",
+      "function": "__bool__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_NotEq:5"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-        if self.iterable is None:\n+        if not self.iterable is None:",
+      "function": "__bool__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:953:11:core/AddNot:79"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            return self.total > 0\n+            return self.total > -1",
+      "function": "__bool__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:32:core/NumberReplacer:115"
+        ]
+      },
+      "sid": "M12"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  956: return bool(self.iterable)\n  959: return self.__bool__()\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  953->956    line 953: if self.iterable is None:",
+  "final_passed": 18,
+  "final_failed": 0,
+  "tests_added": 17,
+  "tokens": 7602,
+  "seconds": 109.0,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

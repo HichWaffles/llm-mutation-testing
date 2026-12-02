@@ -1,0 +1,44 @@
+  youtube-dl-29 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-29 [coverage] step=running suite under coverage
+  youtube-dl-29 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-29 [mutmut] step=done mutants=150 killed=73 seconds=213
+  youtube-dl-29 [cosmic_ray] step=init
+  youtube-dl-29 [cosmic_ray] step=running mutants mutants=15
+  youtube-dl-29 [cosmic_ray] step=done mutants=15 killed=12 seconds=53
+  youtube-dl-29 [strengthen] step=start survivors=79 batches=8
+  youtube-dl-29 [strengthen] step=batch batch=1 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=2 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=3 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=4 of=8 status=ok added=7
+  llm: answer was looping; stopped after 2800 tokens
+  youtube-dl-29 [strengthen] step=batch batch=5 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=6 of=8 status=dropped added=0
+  youtube-dl-29 [strengthen] step=batch batch=7 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=8 of=8 status=ok added=2
+  youtube-dl-29 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-29 [coverage] step=running suite under coverage
+  youtube-dl-29 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-29 [mutmut] step=done mutants=150 killed=77 seconds=206
+  youtube-dl-29 [cosmic_ray] step=init
+  youtube-dl-29 [cosmic_ray] step=running mutants mutants=15
+  youtube-dl-29 [cosmic_ray] step=done mutants=15 killed=13 seconds=52
+  youtube-dl-29 [round] round=1 new_kills=5
+  youtube-dl-29 [strengthen] step=start survivors=75 batches=8
+  youtube-dl-29 [strengthen] step=batch batch=1 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=2 of=8 status=ok added=0
+  llm: answer was looping; stopped after 1720 tokens
+  youtube-dl-29 [strengthen] step=batch batch=3 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=4 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=5 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=6 of=8 status=ok added=7
+  youtube-dl-29 [strengthen] step=batch batch=7 of=8 status=ok added=0
+  youtube-dl-29 [strengthen] step=batch batch=8 of=8 status=dropped added=0
+  youtube-dl-29 [real_bug] step=running suite on fixed and buggy
+  youtube-dl-29 [coverage] step=running suite under coverage
+  youtube-dl-29 [mutmut] step=generating and running mutants patterns=1
+  youtube-dl-29 [mutmut] step=done mutants=150 killed=83 seconds=206
+  youtube-dl-29 [cosmic_ray] step=init
+  youtube-dl-29 [cosmic_ray] step=running mutants mutants=15
+  youtube-dl-29 [cosmic_ray] step=done mutants=15 killed=13 seconds=52
+  youtube-dl-29 [round] round=2 new_kills=6
+youtube-dl-29: r0: cov 100.0%/100.0% mm 48.7% cr 80.0% bug Y -> r1: cov 100.0%/100.0% mm 51.3% cr 86.7% bug Y -> r2: cov 100.0%/100.0% mm 55.3% cr 86.7% bug Y

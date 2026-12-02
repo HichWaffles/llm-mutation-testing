@@ -1,0 +1,2089 @@
+[
+  {
+    "project": "tqdm",
+    "bug": 1,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/contrib/__init__.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_contrib.py::test_enumerate"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 3.0,
+          "log": "logs/tqdm-1-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.9,
+          "log": "logs/tqdm-1-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 2,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/std.py",
+      "tqdm/utils.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_format_meter"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.8,
+          "log": "logs/tqdm-2-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.5,
+          "log": "logs/tqdm-2-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 3,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_bool"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.9,
+          "log": "logs/tqdm-3-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.7,
+          "log": "logs/tqdm-3-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 4,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_nototal"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.7,
+          "log": "logs/tqdm-4-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.5,
+          "log": "logs/tqdm-4-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 5,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_bool"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "total"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 3.1,
+          "log": "logs/tqdm-5-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 5.3,
+          "log": "logs/tqdm-5-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 6,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_synchronisation.py::test_imap"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "total"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.5,
+          "log": "logs/tqdm-6-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.2,
+          "log": "logs/tqdm-6-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 7,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_main.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_main.py::test_main"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.9,
+          "log": "logs/tqdm-7-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.3,
+          "log": "logs/tqdm-7-py3.12-fixed.log"
+        },
+        "status": "both_fail"
+      },
+      {
+        "python": "3.10",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 3.5,
+          "log": "logs/tqdm-7-py3.10-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.7,
+          "log": "logs/tqdm-7-py3.10-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.10"
+  },
+  {
+    "project": "tqdm",
+    "bug": 8,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_format_meter"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/tqdm-8-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.6,
+          "log": "logs/tqdm-8-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "tqdm",
+    "bug": 9,
+    "bugsinpy_python": "3.6.9",
+    "patched_files": [
+      "tqdm/_tqdm.py"
+    ],
+    "tests": [
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_si_format",
+      "python3 -m pytest tqdm/tests/tests_tqdm.py::test_update"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1,
+            1
+          ],
+          "seconds": 4.1,
+          "log": "logs/tqdm-9-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0,
+            0
+          ],
+          "seconds": 4.0,
+          "log": "logs/tqdm-9-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 1,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_match_str"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-1-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.3,
+          "log": "logs/youtube-dl-1-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 2,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/extractor/common.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_InfoExtractor.TestInfoExtractor.test_parse_mpd_formats"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-2-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-2-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 3,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unescape_html"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.5,
+          "log": "logs/youtube-dl-3-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-3-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 4,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/jsinterp.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_jsinterp.TestJSInterpreter.test_call"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-4-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-4-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 5,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unified_timestamps"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "timetuple"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.6,
+          "log": "logs/youtube-dl-5-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-5-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 6,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_parse_dfxp_time_expr"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-6-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.7,
+          "log": "logs/youtube-dl-6-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 7,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_realworld"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.7,
+          "log": "logs/youtube-dl-7-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 4.1,
+          "log": "logs/youtube-dl-7-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 8,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestFormatSelection.test_youtube_format_selection"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "type"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-8-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 3.9,
+          "log": "logs/youtube-dl-8-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 9,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestFormatSelection.test_youtube_format_selection"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.3,
+          "log": "logs/youtube-dl-9-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 3.6,
+          "log": "logs/youtube-dl-9-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 10,
+    "bugsinpy_python": "3.7.0",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_realworld"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 29.5,
+          "log": "logs/youtube-dl-10-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.6,
+          "log": "logs/youtube-dl-10-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 11,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_str_to_int"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-11-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-11-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 12,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestFormatSelection.test_format_selection_string_ops"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-12-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.4,
+          "log": "logs/youtube-dl-12-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 13,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_urljoin"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-13-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.5,
+          "log": "logs/youtube-dl-13-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 14,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/youtube.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_youtube_chapters.TestYoutubeChapters.test_youtube_chapters"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "_extract_chapters_from_description"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-14-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-14-py3.12-fixed.log"
+        },
+        "status": "missing_api"
+      }
+    ],
+    "status": "missing_api",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 15,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_edgecases test.test_utils.TestUtil.test_js_to_json_realworld"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-15-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 4.8,
+          "log": "logs/youtube-dl-15-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 16,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/postprocessor/ffmpeg.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_dfxp2srt"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.5,
+          "log": "logs/youtube-dl-16-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-16-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 17,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_cli_bool_option"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-17-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.7,
+          "log": "logs/youtube-dl-17-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 18,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_do_not_override_ie_key_in_url_transparent"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-18-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-18-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 19,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_prepare_filename"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.5,
+          "log": "logs/youtube-dl-19-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.6,
+          "log": "logs/youtube-dl-19-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 20,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_get_element_by_attribute"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-20-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-20-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 21,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_urljoin"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-21-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-21-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 22,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_match_filter"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.3,
+          "log": "logs/youtube-dl-22-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 5.1,
+          "log": "logs/youtube-dl-22-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 23,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_edgecases"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-23-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.6,
+          "log": "logs/youtube-dl-23-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 24,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestYoutubeDL.test_match_filter"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.3,
+          "log": "logs/youtube-dl-24-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-24-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 25,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_realworld"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-25-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-25-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 26,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json_realworld"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.3,
+          "log": "logs/youtube-dl-26-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-26-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 27,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_parse_dfxp_time_expr"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-27-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.2,
+          "log": "logs/youtube-dl-27-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 28,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unescape_html"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-28-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.8,
+          "log": "logs/youtube-dl-28-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 29,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unified_dates"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.6,
+          "log": "logs/youtube-dl-29-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 2.1,
+          "log": "logs/youtube-dl-29-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 30,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_YoutubeDL.TestFormatSelection.test_format_filtering"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 4.1,
+          "log": "logs/youtube-dl-30-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-30-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 31,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/minhateca.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_parse_duration"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.2,
+          "log": "logs/youtube-dl-31-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.7,
+          "log": "logs/youtube-dl-31-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 32,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/npo.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_strip_jsonp"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.4,
+          "log": "logs/youtube-dl-32-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.2,
+          "log": "logs/youtube-dl-32-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 33,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/drtv.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_parse_iso8601"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 2.0,
+          "log": "logs/youtube-dl-33-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.9,
+          "log": "logs/youtube-dl-33-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 34,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_js_to_json"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.3,
+          "log": "logs/youtube-dl-34-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.4,
+          "log": "logs/youtube-dl-34-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 35,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/arte.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unified_dates"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.6,
+          "log": "logs/youtube-dl-35-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.5,
+          "log": "logs/youtube-dl-35-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 36,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/facebook.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_all_urls.TestAllURLsMatching.test_facebook_matching"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.3,
+          "log": "logs/youtube-dl-36-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.4,
+          "log": "logs/youtube-dl-36-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 37,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_uppercase_escpae"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "decode"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.1,
+          "log": "logs/youtube-dl-37-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.4,
+          "log": "logs/youtube-dl-37-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 38,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/facebook.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_urlencode_postdata"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "urlencode_postdata"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.0,
+          "log": "logs/youtube-dl-38-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.6,
+          "log": "logs/youtube-dl-38-py3.12-fixed.log"
+        },
+        "status": "missing_api"
+      }
+    ],
+    "status": "missing_api",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 39,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/facebook.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_limit_length"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "limit_length"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.5,
+          "log": "logs/youtube-dl-39-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.5,
+          "log": "logs/youtube-dl-39-py3.12-fixed.log"
+        },
+        "status": "missing_api"
+      }
+    ],
+    "status": "missing_api",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 40,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/downloader/f4m.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_struct_unpack"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "struct_unpack"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 3.8,
+          "log": "logs/youtube-dl-40-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.1,
+          "log": "logs/youtube-dl-40-py3.12-fixed.log"
+        },
+        "status": "missing_api"
+      }
+    ],
+    "status": "missing_api",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 41,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_unified_dates"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.5,
+          "log": "logs/youtube-dl-41-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.4,
+          "log": "logs/youtube-dl-41-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 42,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/extractor/clipsyndicate.py",
+      "youtube_dl/extractor/metacritic.py",
+      "youtube_dl/extractor/mtv.py",
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_fix_xml_ampersands"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "exception",
+          "missing_names": [
+            "fix_xml_ampersands"
+          ],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.1,
+          "log": "logs/youtube-dl-42-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.2,
+          "log": "logs/youtube-dl-42-py3.12-fixed.log"
+        },
+        "status": "missing_api"
+      }
+    ],
+    "status": "missing_api",
+    "python": "3.12"
+  },
+  {
+    "project": "youtube-dl",
+    "bug": 43,
+    "bugsinpy_python": "3.7.4",
+    "patched_files": [
+      "youtube_dl/utils.py"
+    ],
+    "tests": [
+      "python -m unittest -q test.test_utils.TestUtil.test_url_basename"
+    ],
+    "attempts": [
+      {
+        "python": "3.12",
+        "buggy": {
+          "passed": false,
+          "failure": "assertion",
+          "missing_names": [],
+          "exit_codes": [
+            1
+          ],
+          "seconds": 1.1,
+          "log": "logs/youtube-dl-43-py3.12-buggy.log"
+        },
+        "fixed": {
+          "passed": true,
+          "failure": null,
+          "missing_names": [],
+          "exit_codes": [
+            0
+          ],
+          "seconds": 1.2,
+          "log": "logs/youtube-dl-43-py3.12-fixed.log"
+        },
+        "status": "reproduced"
+      }
+    ],
+    "status": "reproduced",
+    "python": "3.12"
+  }
+]

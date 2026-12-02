@@ -1,0 +1,176 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 8,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1445,
+            "completion_tokens": 637,
+            "total_tokens": 2082,
+            "eval_seconds": 21.4
+          },
+          "seconds": 22.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2182,
+            "completion_tokens": 478,
+            "total_tokens": 2660,
+            "eval_seconds": 16.5
+          },
+          "seconds": 17.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 10,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The exception message is None, which is not a string."
+    },
+    {
+      "sid": "M2",
+      "reason": "The exception message contains 'XX', which is not the original message."
+    },
+    {
+      "sid": "M3",
+      "reason": "The exception message is lowercase, which is not the original message."
+    },
+    {
+      "sid": "M4",
+      "reason": "The exception message is uppercase, which is not the original message."
+    },
+    {
+      "sid": "M5",
+      "reason": "The exception message contains 'XX', which is not the original message."
+    },
+    {
+      "sid": "M6",
+      "reason": "The exception message is uppercase, which is not the original message."
+    },
+    {
+      "sid": "M7",
+      "reason": "The return value is always False, which is not the original behaviour."
+    },
+    {
+      "sid": "M8",
+      "reason": "The condition checks for inequality instead of greater than, which is not the original behaviour."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+        raise TypeError(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_5"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            return self.total > 0\n+            return self.total != 0",
+      "function": "__bool__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:952:30:core/ReplaceComparisonOperator_Gt_NotEq:5"
+        ]
+      },
+      "sid": "M8"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  956: return bool(self.iterable)\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  953->956    line 953: if self.iterable is None:",
+  "final_passed": 16,
+  "final_failed": 0,
+  "tests_added": 10,
+  "tokens": 4742,
+  "seconds": 46.9,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

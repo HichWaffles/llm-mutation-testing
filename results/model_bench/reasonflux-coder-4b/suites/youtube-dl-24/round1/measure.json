@@ -1,0 +1,1822 @@
+{
+  "key": "youtube-dl-24",
+  "tests": {
+    "passed": 17,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:_match_one"
+  ],
+  "real_bug": {
+    "fixed_passed": 17,
+    "fixed_failed": 0,
+    "buggy_passed": 15,
+    "buggy_failed": 2,
+    "buggy_failing_tests": [
+      "test_round1_b2.py::test_match_one_compare_str_op",
+      "test_round1_b8.py::test_match_one_comparison_string_with_incorrect_operator"
+    ],
+    "caught": true,
+    "buggy_output_tail": "nail': 're:http://.*\\.jpg',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/xfileshare.py:59\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/xfileshare.py:59: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/xfileshare.py:70\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/xfileshare.py:70: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:27\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:43\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:43: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:61\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/xuite.py:61: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/yesjapan.py:24\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/yesjapan.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/yinyuetai.py:21\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/yinyuetai.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/ynet.py:20\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/ynet.py:28\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/youporn.py:27\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/youporn.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/youporn.py:46\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/youporn.py:46: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/yourupload.py:22\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/yourupload.py:22: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/zapiks.py:27\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/zapiks.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/extractor/zingmp3.py:98\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/extractor/zingmp3.py:98: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../../../bugs/youtube-dl/24/buggy/youtube_dl/YoutubeDL.py:1342\n  /root/work/ltm/bugs/youtube-dl/24/buggy/youtube_dl/YoutubeDL.py:1342: SyntaxWarning: invalid escape sequence '\\s'\n    format['format_id'] = re.sub('[\\s,/+\\[\\]()]', '_', format['format_id'])\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_round1_b2.py::test_match_one_compare_str_op - TypeError: '>' not ...\nFAILED test_round1_b8.py::test_match_one_comparison_string_with_incorrect_operator\n2 failed, 15 passed, 529 warnings in 1.20s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 22,
+      "total": 29,
+      "pct": 75.9
+    },
+    "branch": {
+      "covered": 9,
+      "total": 14,
+      "pct": 64.3
+    },
+    "per_target": [
+      {
+        "target": "_match_one",
+        "covered": 22,
+        "total": 29
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          2328,
+          2336,
+          2345,
+          2346,
+          2347,
+          2348,
+          2349,
+          2356,
+          2357,
+          2359,
+          2361,
+          2362,
+          2371,
+          2373,
+          2375,
+          2379,
+          2383,
+          2384,
+          2385,
+          2386,
+          2387,
+          2389
+        ],
+        "missing": [
+          2363,
+          2364,
+          2365,
+          2366,
+          2367,
+          2368,
+          2372
+        ],
+        "partial": [
+          2371
+        ],
+        "ranges": [
+          [
+            2328,
+            2389
+          ]
+        ],
+        "missing_branches": [
+          [
+            2365,
+            2366
+          ],
+          [
+            2365,
+            2367
+          ],
+          [
+            2367,
+            2368
+          ],
+          [
+            2367,
+            2371
+          ],
+          [
+            2371,
+            2372
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 130,
+    "killed": 97,
+    "survived": 33,
+    "score": 74.6,
+    "by_status": {
+      "killed": 97,
+      "survived": 33
+    },
+    "seconds": 197.1,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_1",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,12 +1,5 @@\n def _match_one(filter_part, dct):\n-    COMPARISON_OPERATORS = {\n-        '<': operator.lt,\n-        '<=': operator.le,\n-        '>': operator.gt,\n-        '>=': operator.ge,\n-        '=': operator.eq,\n-        '!=': operator.ne,\n-    }\n+    COMPARISON_OPERATORS = None\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<key>[a-z_]+)\n         \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_2",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def _match_one(filter_part, dct):\n     COMPARISON_OPERATORS = {\n-        '<': operator.lt,\n+        'XX<XX': operator.lt,\n         '<=': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_3",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def _match_one(filter_part, dct):\n     COMPARISON_OPERATORS = {\n         '<': operator.lt,\n-        '<=': operator.le,\n+        'XX<=XX': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_4",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     COMPARISON_OPERATORS = {\n         '<': operator.lt,\n         '<=': operator.le,\n-        '>': operator.gt,\n+        'XX>XX': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,\n         '!=': operator.ne,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_5",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         '<': operator.lt,\n         '<=': operator.le,\n         '>': operator.gt,\n-        '>=': operator.ge,\n+        'XX>=XX': operator.ge,\n         '=': operator.eq,\n         '!=': operator.ne,\n     }"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_6",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         '<=': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,\n-        '=': operator.eq,\n+        'XX=XX': operator.eq,\n         '!=': operator.ne,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_7",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n         '>': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,\n-        '!=': operator.ne,\n+        'XX!=XX': operator.ne,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<key>[a-z_]+)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_8",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,15 +7,7 @@\n         '=': operator.eq,\n         '!=': operator.ne,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-        (?P<key>[a-z_]+)\n-        \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n-        (?:\n-            (?P<intval>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)|\n-            (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n-        )\n-        \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+    operator_rex = None\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_9",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,15 +7,7 @@\n         '=': operator.eq,\n         '!=': operator.ne,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-        (?P<key>[a-z_]+)\n-        \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n-        (?:\n-            (?P<intval>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)|\n-            (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n-        )\n-        \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+    operator_rex = re.compile(None)\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_10",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' / '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_11",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % '|'.join(None))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_12",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % 'XX|XX'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_13",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % '|'.join(map(None, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_14",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % '|'.join(map(re.escape, None)))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_15",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % '|'.join(map(COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_16",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' % '|'.join(map(re.escape, )))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_17",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         )\n         \\s*$\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n-    m = operator_rex.search(filter_part)\n+    m = None\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_18",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         )\n         \\s*$\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n-    m = operator_rex.search(filter_part)\n+    m = operator_rex.search(None)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_19",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = COMPARISON_OPERATORS[m.group('op')]\n+        op = None\n         actual_value = dct.get(m.group('key'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_20",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = COMPARISON_OPERATORS[m.group('op')]\n+        op = COMPARISON_OPERATORS[m.group(None)]\n         actual_value = dct.get(m.group('key'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_21",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = COMPARISON_OPERATORS[m.group('op')]\n+        op = COMPARISON_OPERATORS[m.group('XXopXX')]\n         actual_value = dct.get(m.group('key'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_22",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = COMPARISON_OPERATORS[m.group('op')]\n+        op = COMPARISON_OPERATORS[m.group('OP')]\n         actual_value = dct.get(m.group('key'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_23",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = None\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_24",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(None)\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_25",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group(None))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_26",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group('XXkeyXX'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_27",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group('KEY'))\n         if (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_28",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,12 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n-            # If the original field is a string and matching comparisonvalue is\n-            # a number we should respect the origin of the original field\n-            # and process comparison value as a string (see\n-            # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+        if (m.group('strval') is not None and actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_29",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group(None) is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_30",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group('XXstrvalXX') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_31",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group('STRVAL') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_32",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group('strval') is None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_33",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,8 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n-                isinstance(actual_value, compat_str)):\n+            actual_value is not None and m.group('intval') is not None or isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_34",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None or m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_35",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_36",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group(None) is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_37",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group('XXintvalXX') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_38",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group('INTVAL') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_39",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group('intval') is None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_40",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group(None) not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_41",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group('XXopXX') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_42",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group('OP') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_43",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group('op') in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_44",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group('op') not in ('XX=XX', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_45",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if m.group('op') not in ('=', 'XX!=XX'):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_46",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    None)\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_47",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' / m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_48",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'XXOperator %s does not support string values!XX' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_49",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_50",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'OPERATOR %S DOES NOT SUPPORT STRING VALUES!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_51",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' % m.group(None))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_52",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' % m.group('XXopXX'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_53",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,7 +29,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' % m.group('OP'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_54",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = None\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_55",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') and m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_56",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group(None) or m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_57",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('XXstrvalXX') or m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_58",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('STRVAL') or m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_59",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group(None)\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_60",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group('XXintvalXX')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_61",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group('INTVAL')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_62",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:\n-                comparison_value = int(m.group('intval'))\n+                comparison_value = None\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_63",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:\n-                comparison_value = int(m.group('intval'))\n+                comparison_value = int(None)\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_64",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:\n-                comparison_value = int(m.group('intval'))\n+                comparison_value = int(m.group(None))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_65",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:\n-                comparison_value = int(m.group('intval'))\n+                comparison_value = int(m.group('XXintvalXX'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_66",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -33,7 +33,7 @@\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:\n-                comparison_value = int(m.group('intval'))\n+                comparison_value = int(m.group('INTVAL'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_67",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n             try:\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = None\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_68",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n             try:\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(None)\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_69",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n             try:\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group(None))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_70",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n             try:\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group('XXintvalXX'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_71",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -35,7 +35,7 @@\n             try:\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group('INTVAL'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_72",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,7 +36,7 @@\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_73",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = None\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_74",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(None)\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_75",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') - 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_76",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group(None) + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_77",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('XXintvalXX') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_78",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('INTVAL') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_79",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') + 'XXBXX')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_80",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -37,7 +37,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') + 'b')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_81",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -38,7 +38,7 @@\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_82",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,8 +40,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n-                            m.group('intval'), filter_part))\n+                        None)\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_83",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,7 +40,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' / (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_84",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,7 +40,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'XXInvalid integer value %r in filter part %rXX' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_85",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,7 +40,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_86",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -40,7 +40,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'INVALID INTEGER VALUE %R IN FILTER PART %R' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_87",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -41,7 +41,7 @@\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n-                            m.group('intval'), filter_part))\n+                            m.group(None), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_88",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -41,7 +41,7 @@\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n-                            m.group('intval'), filter_part))\n+                            m.group('XXintvalXX'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_89",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -41,7 +41,7 @@\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n-                            m.group('intval'), filter_part))\n+                            m.group('INTVAL'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_90",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -42,7 +42,7 @@\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n-        if actual_value is None:\n+        if actual_value is not None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_91",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -43,7 +43,7 @@\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group(None)\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_92",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -43,7 +43,7 @@\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group('XXnone_inclusiveXX')\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_93",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -43,7 +43,7 @@\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group('NONE_INCLUSIVE')\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_94",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -44,7 +44,7 @@\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(None, comparison_value)\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_95",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -44,7 +44,7 @@\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(actual_value, None)\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_96",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -44,7 +44,7 @@\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(comparison_value)\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_97",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -44,7 +44,7 @@\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(actual_value, )\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_98",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -46,10 +46,7 @@\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)\n \n-    UNARY_OPERATORS = {\n-        '': lambda v: v is not None,\n-        '!': lambda v: v is None,\n-    }\n+    UNARY_OPERATORS = None\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_99",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -47,7 +47,7 @@\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {\n-        '': lambda v: v is not None,\n+        'XXXX': lambda v: v is not None,\n         '!': lambda v: v is None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_100",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -47,7 +47,7 @@\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {\n-        '': lambda v: v is not None,\n+        '': lambda v: None,\n         '!': lambda v: v is None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_101",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -47,7 +47,7 @@\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {\n-        '': lambda v: v is not None,\n+        '': lambda v: v is None,\n         '!': lambda v: v is None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_102",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -48,7 +48,7 @@\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,\n-        '!': lambda v: v is None,\n+        'XX!XX': lambda v: v is None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_103",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -48,7 +48,7 @@\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,\n-        '!': lambda v: v is None,\n+        '!': lambda v: None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_104",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -48,7 +48,7 @@\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,\n-        '!': lambda v: v is None,\n+        '!': lambda v: v is not None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_105",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -50,10 +50,7 @@\n         '': lambda v: v is not None,\n         '!': lambda v: v is None,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-        (?P<op>%s)\\s*(?P<key>[a-z_]+)\n-        \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+    operator_rex = None\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_106",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -50,10 +50,7 @@\n         '': lambda v: v is not None,\n         '!': lambda v: v is None,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-        (?P<op>%s)\\s*(?P<key>[a-z_]+)\n-        \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+    operator_rex = re.compile(None)\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_107",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' / '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_108",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % '|'.join(None))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_109",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % 'XX|XX'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_110",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % '|'.join(map(None, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_111",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % '|'.join(map(re.escape, None)))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_112",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % '|'.join(map(UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_113",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -53,7 +53,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' % '|'.join(map(re.escape, )))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_114",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -54,7 +54,7 @@\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n-    m = operator_rex.search(filter_part)\n+    m = None\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_115",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -54,7 +54,7 @@\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n-    m = operator_rex.search(filter_part)\n+    m = operator_rex.search(None)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_116",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -56,7 +56,7 @@\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = UNARY_OPERATORS[m.group('op')]\n+        op = None\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_117",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -56,7 +56,7 @@\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = UNARY_OPERATORS[m.group('op')]\n+        op = UNARY_OPERATORS[m.group(None)]\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_118",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -56,7 +56,7 @@\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = UNARY_OPERATORS[m.group('op')]\n+        op = UNARY_OPERATORS[m.group('XXopXX')]\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_119",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -56,7 +56,7 @@\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n-        op = UNARY_OPERATORS[m.group('op')]\n+        op = UNARY_OPERATORS[m.group('OP')]\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_120",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -57,7 +57,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = None\n         return op(actual_value)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_121",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -57,7 +57,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(None)\n         return op(actual_value)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_122",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -57,7 +57,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group(None))\n         return op(actual_value)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_123",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -57,7 +57,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group('XXkeyXX'))\n         return op(actual_value)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_124",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -57,7 +57,7 @@\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n-        actual_value = dct.get(m.group('key'))\n+        actual_value = dct.get(m.group('KEY'))\n         return op(actual_value)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_125",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -58,6 +58,6 @@\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        return op(actual_value)\n+        return op(None)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_126",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -60,4 +60,4 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError(None)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_127",
+        "status": "killed",
+        "function": "_match_one",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -60,4 +60,4 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' / filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_128",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -60,4 +60,4 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('XXInvalid filter part %rXX' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_129",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -60,4 +60,4 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('invalid filter part %r' % filter_part)"
+      },
+      {
+        "id": "youtube_dl.utils.x__match_one__mutmut_130",
+        "status": "survived",
+        "function": "_match_one",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -60,4 +60,4 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('INVALID FILTER PART %R' % filter_part)"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 86,
+    "killed": 58,
+    "survived": 28,
+    "score": 67.4,
+    "by_status": {
+      "survived": 28,
+      "killed": 58
+    },
+    "seconds": 266.2,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Sub:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') - 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Mul:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') * 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Div:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') / 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_FloorDiv:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') // 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Mod:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') % 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Pow:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') ** 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_RShift:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') >> 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_LShift:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') << 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitOr:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') | 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitAnd:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') & 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitXor:29",
+        "function": "_match_one",
+        "line": 2366,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2363,7 +2363,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') ^ 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % ("
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_Add:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' + '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_Add:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' + m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Add:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' + (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_Add:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' + '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_Add:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' + filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_Sub:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' - '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_Sub:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' - m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Sub:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' - (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_Sub:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' - '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_Sub:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' - filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_Mul:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' * '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_Mul:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' * m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Mul:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' * (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_Mul:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' * '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_Mul:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' * filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_Div:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' / '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_Div:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' / m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Div:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' / (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_Div:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' / '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_Div:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' / filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_FloorDiv:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' // '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_FloorDiv:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' // m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_FloorDiv:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' // (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_FloorDiv:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' // '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_FloorDiv:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' // filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_Pow:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' ** '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_Pow:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' ** m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Pow:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' ** (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_Pow:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' ** '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_Pow:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' ** filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_RShift:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' >> '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_RShift:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' >> m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_RShift:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' >> (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_RShift:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' >> '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_RShift:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' >> filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_LShift:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' << '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_LShift:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' << m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_LShift:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' << (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_LShift:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' << '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_LShift:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' << filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_BitOr:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' | '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_BitOr:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' | m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitOr:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' | (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_BitOr:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' | '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_BitOr:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' | filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_BitAnd:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' & '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_BitAnd:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' & m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitAnd:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' & (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_BitAnd:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' & '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_BitAnd:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' & filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2344:12:core/ReplaceBinaryOperator_Mod_BitXor:36",
+        "function": "_match_one",
+        "line": 2344,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2341,7 +2341,7 @@\n             (?P<strval>(?![0-9.])[a-z0-9A-Z]*)\n         )\n         \\s*$\n-        ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n+        ''' ^ '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2358:66:core/ReplaceBinaryOperator_Mod_BitXor:37",
+        "function": "_match_one",
+        "line": 2358,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2355,7 +2355,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' ^ m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')\n         else:\n             try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitXor:38",
+        "function": "_match_one",
+        "line": 2369,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2366,7 +2366,7 @@\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' ^ (\n                             m.group('intval'), filter_part))\n         if actual_value is None:\n             return m.group('none_inclusive')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2382:12:core/ReplaceBinaryOperator_Mod_BitXor:39",
+        "function": "_match_one",
+        "line": 2382,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2379,7 +2379,7 @@\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)\n         \\s*$\n-        ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n+        ''' ^ '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2389:46:core/ReplaceBinaryOperator_Mod_BitXor:40",
+        "function": "_match_one",
+        "line": 2389,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2386,7 +2386,7 @@\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)\n \n-    raise ValueError('Invalid filter part %r' % filter_part)\n+    raise ValueError('Invalid filter part %r' ^ filter_part)\n \n \n def match_str(filter_str, dct):"
+      },
+      {
+        "id": "youtube_dl/utils.py:2365:36:core/ReplaceComparisonOperator_Is_IsNot:43",
+        "function": "_match_one",
+        "line": 2365,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2362,7 +2362,7 @@\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2367:36:core/ReplaceComparisonOperator_Is_IsNot:44",
+        "function": "_match_one",
+        "line": 2367,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2364,7 +2364,7 @@\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2371:24:core/ReplaceComparisonOperator_Is_IsNot:45",
+        "function": "_match_one",
+        "line": 2371,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2368,7 +2368,7 @@\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n-        if actual_value is None:\n+        if actual_value is not None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl/utils.py:2377:25:core/ReplaceComparisonOperator_Is_IsNot:46",
+        "function": "_match_one",
+        "line": 2377,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2374,7 +2374,7 @@\n \n     UNARY_OPERATORS = {\n         '': lambda v: v is not None,\n-        '!': lambda v: v is None,\n+        '!': lambda v: v is not None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n         (?P<op>%s)\\s*(?P<key>[a-z_]+)"
+      },
+      {
+        "id": "youtube_dl/utils.py:2349:30:core/ReplaceComparisonOperator_IsNot_Is:22",
+        "function": "_match_one",
+        "line": 2349,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2346,7 +2346,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group('strval') is None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl/utils.py:2354:25:core/ReplaceComparisonOperator_IsNot_Is:23",
+        "function": "_match_one",
+        "line": 2354,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2351,7 +2351,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2354:59:core/ReplaceComparisonOperator_IsNot_Is:24",
+        "function": "_match_one",
+        "line": 2354,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2351,7 +2351,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group('intval') is None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2376:24:core/ReplaceComparisonOperator_IsNot_Is:25",
+        "function": "_match_one",
+        "line": 2376,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2373,7 +2373,7 @@\n         return op(actual_value, comparison_value)\n \n     UNARY_OPERATORS = {\n-        '': lambda v: v is not None,\n+        '': lambda v: v is None,\n         '!': lambda v: v is None,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl/utils.py:2346:7:core/AddNot:252",
+        "function": "_match_one",
+        "line": 2346,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2343,7 +2343,7 @@\n         \\s*$\n         ''' % '|'.join(map(re.escape, COMPARISON_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n-    if m:\n+    if not m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n         if (m.group('strval') is not None or"
+      },
+      {
+        "id": "youtube_dl/utils.py:2349:11:core/AddNot:253",
+        "function": "_match_one",
+        "line": 2349,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2346,7 +2346,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if not (m.group('strval') is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl/utils.py:2356:15:core/AddNot:254",
+        "function": "_match_one",
+        "line": 2356,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2353,7 +2353,7 @@\n             # https://github.com/rg3/youtube-dl/issues/11082).\n             actual_value is not None and m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n-            if m.group('op') not in ('=', '!='):\n+            if not m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n             comparison_value = m.group('strval') or m.group('intval')"
+      },
+      {
+        "id": "youtube_dl/utils.py:2365:19:core/AddNot:255",
+        "function": "_match_one",
+        "line": 2365,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2362,7 +2362,7 @@\n                 comparison_value = int(m.group('intval'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('intval'))\n-                if comparison_value is None:\n+                if not comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n                 if comparison_value is None:\n                     raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2367:19:core/AddNot:256",
+        "function": "_match_one",
+        "line": 2367,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2364,7 +2364,7 @@\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')\n-                if comparison_value is None:\n+                if not comparison_value is None:\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2371:11:core/AddNot:257",
+        "function": "_match_one",
+        "line": 2371,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2368,7 +2368,7 @@\n                     raise ValueError(\n                         'Invalid integer value %r in filter part %r' % (\n                             m.group('intval'), filter_part))\n-        if actual_value is None:\n+        if not actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl/utils.py:2384:7:core/AddNot:258",
+        "function": "_match_one",
+        "line": 2384,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2381,7 +2381,7 @@\n         \\s*$\n         ''' % '|'.join(map(re.escape, UNARY_OPERATORS.keys())))\n     m = operator_rex.search(filter_part)\n-    if m:\n+    if not m:\n         op = UNARY_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n         return op(actual_value)"
+      },
+      {
+        "id": "youtube_dl/utils.py:2354:37:core/ReplaceAndWithOr:19",
+        "function": "_match_one",
+        "line": 2354,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2351,7 +2351,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None or m.group('intval') is not None and\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2354:71:core/ReplaceAndWithOr:20",
+        "function": "_match_one",
+        "line": 2354,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2351,7 +2351,7 @@\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see\n             # https://github.com/rg3/youtube-dl/issues/11082).\n-            actual_value is not None and m.group('intval') is not None and\n+            actual_value is not None and m.group('intval') is not None or\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl/utils.py:2349:42:core/ReplaceOrWithAnd:30",
+        "function": "_match_one",
+        "line": 2349,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2346,7 +2346,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group('strval') is not None and\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+      },
+      {
+        "id": "youtube_dl/utils.py:2359:49:core/ReplaceOrWithAnd:31",
+        "function": "_match_one",
+        "line": 2359,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2356,7 +2356,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') and m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:2363:19:core/ExceptionReplacer:34",
+        "function": "_match_one",
+        "line": 2363,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2360,7 +2360,7 @@\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))\n-            except ValueError:\n+            except CosmicRayTestingException:\n                 comparison_value = parse_filesize(m.group('intval'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('intval') + 'B')"
+      }
+    ]
+  },
+  "seconds": 475.7
+}
