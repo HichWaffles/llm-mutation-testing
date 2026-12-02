@@ -1,0 +1,200 @@
+{
+  "sha": "da7d84d55df24a08d9282b08d36188de200fc595",
+  "head_passed": 118,
+  "head_failed": 0,
+  "commit_url": "https://github.com/python-discord/sir-lancebot/commit/",
+  "fixes": [
+    {
+      "sha": "f3b80006af9f6c7afec19f635ae3ab67f029ef77",
+      "short": "f3b80006af",
+      "date": "2025-03-27",
+      "subject": "Fix emoji replacement in UwU cog (#1634)",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "EMOJI_REPLACE was keyed on ':shortcode:' text, but Discord messages carry the emoji characters, so no emoji was ever replaced",
+      "how": "reverted",
+      "status": "caught",
+      "functions": [
+        "Uwu._uwu_emojis"
+      ],
+      "lines": {},
+      "failing_tests": [
+        "test_generated_p13.py::test_uwu_emojis_multiple_replacements",
+        "test_generated_p13.py::test_uwu_emojis_replaces_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_kiss_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_laugh_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_love_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_pleading_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_pouting_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_sad_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_scream_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_smile_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_smiley_emoji",
+        "test_generated_p13.py::test_uwu_emojis_replaces_smiley_emoji_2",
+        "test_generated_p13.py::test_uwu_emojis_replaces_smirk_emoji",
+        "test_generated_p13.py::test_uwu_emojis_with_multiple_occurrences",
+        "test_generated_p13.py::test_uwu_emojis_with_newline_and_emoji",
+        "test_generated_p13.py::test_uwu_emojis_with_other_characters",
+        "test_generated_p13.py::test_uwu_emojis_with_space_and_emoji",
+        "test_generated_p13.py::test_uwu_emojis_with_tab_and_emoji"
+      ],
+      "output_tail": " == \" a :cat: b \"\nE   AssertionError: assert ' a \ud83d\ude10 b ' == ' a :cat: b '\nE     \nE     -  a :cat: b \nE     +  a \ud83d\ude10 b\n____________________ test_uwu_emojis_with_newline_and_emoji ____________________\ntest_generated_p13.py:123: in test_uwu_emojis_with_newline_and_emoji\n    assert result == \"a\\n :cat:\\nb\"\nE   AssertionError: assert 'a\\n \ud83d\ude10\\nb' == 'a\\n :cat:\\nb'\nE     \nE       a\nE     -  :cat:\nE     +  \ud83d\ude10\nE       b\n______________________ test_uwu_emojis_with_tab_and_emoji ______________________\ntest_generated_p13.py:129: in test_uwu_emojis_with_tab_and_emoji\n    assert result == \"a\\t :cat: \\tb\"\nE   AssertionError: assert 'a\\t \ud83d\ude10 \\tb' == 'a\\t :cat: \\tb'\nE     \nE     - a\t :cat: \tb\nE     + a\t \ud83d\ude10 \tb\n=========================== short test summary info ============================\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_emoji - AssertionError...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_sad_emoji - AssertionE...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_love_emoji - Assertion...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_laugh_emoji - Assertio...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_kiss_emoji - Assertion...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_pouting_emoji - Assert...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_scream_emoji - Asserti...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_smile_emoji - Assertio...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_smiley_emoji - Asserti...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_smiley_emoji_2 - Asser...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_smirk_emoji - Assertio...\nFAILED test_generated_p13.py::test_uwu_emojis_replaces_pleading_emoji - Asser...\nFAILED test_generated_p13.py::test_uwu_emojis_multiple_replacements - Asserti...\nFAILED test_generated_p13.py::test_uwu_emojis_with_other_characters - Asserti...\nFAILED test_generated_p13.py::test_uwu_emojis_with_multiple_occurrences - Ass...\nFAILED test_generated_p13.py::test_uwu_emojis_with_space_and_emoji - Assertio...\nFAILED test_generated_p13.py::test_uwu_emojis_with_newline_and_emoji - Assert...\nFAILED test_generated_p13.py::test_uwu_emojis_with_tab_and_emoji - AssertionE...\n18 failed, 100 passed in 1.38s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "a5adaf03e5f6066342c982ecbe516bc0aea50b93",
+      "short": "a5adaf03e5",
+      "date": "2024-11-23",
+      "subject": "Wrong function called in UwU cog (#1633)",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "_uwuify called self._emoji_replace, which doesn't exist: every uwu command raised AttributeError (introduced by e186bfef, released)",
+      "how": "reverted",
+      "status": "caught",
+      "functions": [
+        "Uwu._uwuify"
+      ],
+      "lines": {
+        "bot/exts/fun/uwu.py": [
+          175
+        ]
+      },
+      "failing_tests": [
+        "test_generated_p14.py::test_uwuify_default_parameters",
+        "test_generated_p14.py::test_uwuify_empty_string",
+        "test_generated_p14.py::test_uwuify_single_char",
+        "test_generated_p14.py::test_uwuify_with_both_parameters",
+        "test_generated_p14.py::test_uwuify_with_custom_string",
+        "test_generated_p14.py::test_uwuify_with_emoji_strength",
+        "test_generated_p14.py::test_uwuify_with_multiple_words",
+        "test_generated_p14.py::test_uwuify_with_numbers",
+        "test_generated_p14.py::test_uwuify_with_punctuation",
+        "test_generated_p14.py::test_uwuify_with_spaces",
+        "test_generated_p14.py::test_uwuify_with_special_characters",
+        "test_generated_p14.py::test_uwuify_with_stutter_strength"
+      ],
+      "output_tail": "^^^^^^^^^^^^^^^^^^^^\n../../../20261202-191036-python_discord_sir_lancebot_uwu/history/a5adaf03e5-r0/bot/exts/fun/uwu.py:175: in _uwuify\n    input_string = self._emoji_replace(input_string)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../20261202-191036-python_discord_sir_lancebot_uwu/history/a5adaf03e5-r0/bot/exts/fun/uwu.py:135: in _emoji_replace\n    match_string = match.group()\n                   ^^^^^^^^^^^\nE   AttributeError: 'str' object has no attribute 'group'\n_______________________ test_uwuify_with_multiple_words ________________________\ntest_generated_p14.py:76: in test_uwuify_with_multiple_words\n    result = uwu._uwuify(\"this is a test\")\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../20261202-191036-python_discord_sir_lancebot_uwu/history/a5adaf03e5-r0/bot/exts/fun/uwu.py:175: in _uwuify\n    input_string = self._emoji_replace(input_string)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../20261202-191036-python_discord_sir_lancebot_uwu/history/a5adaf03e5-r0/bot/exts/fun/uwu.py:135: in _emoji_replace\n    match_string = match.group()\n                   ^^^^^^^^^^^\nE   AttributeError: 'str' object has no attribute 'group'\n=========================== short test summary info ============================\nFAILED test_generated_p14.py::test_uwuify_default_parameters - AttributeError...\nFAILED test_generated_p14.py::test_uwuify_empty_string - AttributeError: 'str...\nFAILED test_generated_p14.py::test_uwuify_single_char - AttributeError: 'str'...\nFAILED test_generated_p14.py::test_uwuify_with_stutter_strength - AttributeEr...\nFAILED test_generated_p14.py::test_uwuify_with_emoji_strength - AttributeErro...\nFAILED test_generated_p14.py::test_uwuify_with_both_parameters - AttributeErr...\nFAILED test_generated_p14.py::test_uwuify_with_custom_string - AttributeError...\nFAILED test_generated_p14.py::test_uwuify_with_special_characters - Attribute...\nFAILED test_generated_p14.py::test_uwuify_with_numbers - AttributeError: 'str...\nFAILED test_generated_p14.py::test_uwuify_with_punctuation - AttributeError: ...\nFAILED test_generated_p14.py::test_uwuify_with_spaces - AttributeError: 'str'...\nFAILED test_generated_p14.py::test_uwuify_with_multiple_words - AttributeErro...\n12 failed, 106 passed in 1.47s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "1cf62552f77955c89fd9dd1631e0efa6391ad74c",
+      "short": "1cf62552f7",
+      "date": "2024-09-13",
+      "subject": "Use the cleaned content in the uwu command (#1606)",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "the result of clean_content(...).convert was thrown away, so mentions in the uwuified text were not cleaned",
+      "how": "reverted",
+      "status": "missed",
+      "functions": [
+        "Uwu.uwu_command"
+      ],
+      "lines": {
+        "bot/exts/fun/uwu.py": [
+          199
+        ]
+      },
+      "failing_tests": [],
+      "output_tail": "........................................................................ [ 61%]\n..............................................                           [100%]\n118 passed in 1.34s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "1f50781638f634c6c3d8a780bba0573f7696b0c2",
+      "short": "1f50781638",
+      "date": "2022-07-20",
+      "subject": "Improved REGEX Emoji match",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "REGEX_EMOJI required exactly 18 digits; custom emoji IDs of 15-21 digits were not recognised",
+      "how": "reverted",
+      "status": "missed",
+      "functions": [
+        "Uwu._ext_emoji_replace"
+      ],
+      "lines": {},
+      "failing_tests": [],
+      "output_tail": "........................................................................ [ 61%]\n..............................................                           [100%]\n118 passed in 1.37s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "1fc0bcf09c8c1cef7698c84e05d39fee909310be",
+      "short": "1fc0bcf09c",
+      "date": "2022-07-14",
+      "subject": "Improved numerical matching safety",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "\\d without re.ASCII and str.isdigit accepted non-ASCII digits (e.g. Arabic-Indic) as custom emoji IDs",
+      "how": "ported by hand",
+      "status": "missed",
+      "functions": [
+        "Emoji.from_match",
+        "Uwu._ext_emoji_replace"
+      ],
+      "lines": {
+        "bot/exts/fun/uwu.py": [
+          93
+        ]
+      },
+      "failing_tests": [],
+      "output_tail": "........................................................................ [ 61%]\n..............................................                           [100%]\n118 passed in 1.32s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "9d3ae7f11c86e918c7c5dcb25c3b12b68a0ab09a",
+      "short": "9d3ae7f11c",
+      "date": "2022-07-13",
+      "subject": "Fix issue with .uwu failing to uwuify embeds in replies",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": ".uwu on a reply ignored the replied message's embeds, so they were not uwuified",
+      "how": "ported by hand",
+      "status": "missed",
+      "functions": [
+        "Uwu.uwu_command"
+      ],
+      "lines": {
+        "bot/exts/fun/uwu.py": [
+          190
+        ]
+      },
+      "failing_tests": [],
+      "output_tail": "........................................................................ [ 61%]\n..............................................                           [100%]\n118 passed in 1.36s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    {
+      "sha": "57ea1dc0d077fe02801b32691989aadbefe6a908",
+      "short": "57ea1dc0d0",
+      "date": "2022-02-23",
+      "subject": "Fix invalid regex",
+      "files": [
+        "bot/exts/fun/uwu.py"
+      ],
+      "why": "the nya substitution was a compiled pattern with \\g<2> backreferences that didn't exist: re.sub fails",
+      "how": "ported by hand",
+      "status": "caught",
+      "functions": [
+        "Uwu._nyaify"
+      ],
+      "lines": {},
+      "failing_tests": [
+        "test_generated_p10.py",
+        "test_generated_p11.py",
+        "test_generated_p13.py",
+        "test_generated_p14.py",
+        "test_generated_p16.py",
+        "test_generated_p2.py",
+        "test_generated_p3.py",
+        "test_generated_p4.py",
+        "test_generated_p5.py",
+        "test_generated_p6.py",
+        "test_generated_p7.py",
+        "test_generated_p8.py"
+      ],
+      "output_tail": ".local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py:350: in _compile\n    p = _compiler.compile(pattern, flags)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/home/hicc/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py:748: in compile\n    p = _parser.parse(p, flags)\n        ^^^^^^^^^^^^^^^^^^^^^^^\n/home/hicc/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py:980: in parse\n    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/home/hicc/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py:459: in _parse_sub\n    itemsappend(_parse(source, state, verbose, nested + 1,\n/home/hicc/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py:543: in _parse\n    code = _escape(source, this, state)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/home/hicc/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py:442: in _escape\n    raise source.error(\"bad escape %s\" % escape, len(escape))\nE   re.PatternError: bad escape \\g at position 2\n=========================== short test summary info ============================\nERROR test_generated_p10.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p11.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p13.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p14.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p16.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p2.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p3.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p4.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p5.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p6.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p7.py - re.PatternError: bad escape \\g at position 2\nERROR test_generated_p8.py - re.PatternError: bad escape \\g at position 2\n!!!!!!!!!!!!!!!!!!! Interrupted: 12 errors during collection !!!!!!!!!!!!!!!!!!!\n12 errors in 1.70s\n/home/hicc/work/ltm/envs/proj-python-discord-sir-lancebot-9d6933-py3.13/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to \"function\" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\". Set it to \"fixture-scope\" to keep the current behavior.\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    }
+  ],
+  "labelled": "2026-12-02, by hand from each commit's diff (every commit that touched the two files was read; the ones below change behaviour)",
+  "caught": 3,
+  "checked": 7,
+  "round": 0
+}

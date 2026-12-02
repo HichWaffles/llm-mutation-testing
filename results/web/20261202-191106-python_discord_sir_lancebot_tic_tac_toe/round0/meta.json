@@ -1,0 +1,2700 @@
+{
+  "round": 0,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "targets": [
+    "bot.exts.fun.tic_tac_toe:check_win",
+    "bot.exts.fun.tic_tac_toe:Player.__init__",
+    "bot.exts.fun.tic_tac_toe:Player.get_move",
+    "bot.exts.fun.tic_tac_toe:Player.__str__",
+    "bot.exts.fun.tic_tac_toe:AI.__init__",
+    "bot.exts.fun.tic_tac_toe:AI.get_move",
+    "bot.exts.fun.tic_tac_toe:AI.__str__",
+    "bot.exts.fun.tic_tac_toe:Game.__init__",
+    "bot.exts.fun.tic_tac_toe:Game.get_confirmation",
+    "bot.exts.fun.tic_tac_toe:Game.add_reactions",
+    "bot.exts.fun.tic_tac_toe:Game.format_board",
+    "bot.exts.fun.tic_tac_toe:Game.play",
+    "bot.exts.fun.tic_tac_toe:is_channel_free",
+    "bot.exts.fun.tic_tac_toe:is_requester_free",
+    "bot.exts.fun.tic_tac_toe:TicTacToe.__init__",
+    "bot.exts.fun.tic_tac_toe:TicTacToe.tic_tac_toe",
+    "bot.exts.fun.tic_tac_toe:TicTacToe.tic_tac_toe_logs",
+    "bot.exts.fun.tic_tac_toe:TicTacToe.show_tic_tac_toe_board",
+    "bot.exts.fun.tic_tac_toe:setup"
+  ],
+  "chunks": [
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "check_win",
+      "start": 17,
+      "end": 33,
+      "index": 1,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.__init__",
+      "start": 39,
+      "end": 42,
+      "index": 2,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.get_move",
+      "start": 44,
+      "end": 64,
+      "index": 3,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.__str__",
+      "start": 66,
+      "end": 68,
+      "index": 4,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.__init__",
+      "start": 74,
+      "end": 76,
+      "index": 5,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.get_move",
+      "start": 78,
+      "end": 98,
+      "index": 6,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.__str__",
+      "start": 100,
+      "end": 102,
+      "index": 7,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.__init__",
+      "start": 108,
+      "end": 131,
+      "index": 8,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.get_confirmation",
+      "start": 133,
+      "end": 176,
+      "index": 9,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.add_reactions",
+      "start": 178,
+      "end": 182,
+      "index": 10,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.format_board",
+      "start": 184,
+      "end": 190,
+      "index": 11,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.play",
+      "start": 192,
+      "end": 231,
+      "index": 12,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "is_channel_free",
+      "start": 234,
+      "end": 238,
+      "index": 13,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "is_requester_free",
+      "start": 241,
+      "end": 247,
+      "index": 14,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.__init__",
+      "start": 253,
+      "end": 254,
+      "index": 15,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.tic_tac_toe",
+      "start": 256,
+      "end": 291,
+      "index": 16,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.tic_tac_toe_logs",
+      "start": 293,
+      "end": 314,
+      "index": 17,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.show_tic_tac_toe_board",
+      "start": 316,
+      "end": 333,
+      "index": 18,
+      "of": 19,
+      "whole": true
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "setup",
+      "start": 336,
+      "end": 338,
+      "index": 19,
+      "of": 19,
+      "whole": true
+    }
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "of": 19,
+      "qualname": "check_win",
+      "lines": [
+        17,
+        33
+      ],
+      "file": "test_generated_p1.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 639,
+            "completion_tokens": 3000,
+            "total_tokens": 3639,
+            "eval_seconds": 50.4
+          },
+          "seconds": 151.7,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 639,
+            "completion_tokens": 3000,
+            "total_tokens": 3639,
+            "eval_seconds": 57.7
+          },
+          "seconds": 58.0,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 639,
+            "completion_tokens": 2400,
+            "total_tokens": 3039,
+            "eval_seconds": 46.3
+          },
+          "seconds": 46.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 15,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2847,
+            "completion_tokens": 2024,
+            "total_tokens": 4871,
+            "eval_seconds": 40.8
+          },
+          "seconds": 42.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 12,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_check_win_no_winning_condition",
+        "test_check_win_one_x_and_rest_empty",
+        "test_check_win_two_in_a_line_and_one_diff"
+      ],
+      "final_passed": 12,
+      "final_failed": 0,
+      "seconds": 313.7,
+      "tokens": 15188,
+      "status": "ok"
+    },
+    {
+      "part": 2,
+      "of": 19,
+      "qualname": "Player.__init__",
+      "lines": [
+        39,
+        42
+      ],
+      "file": "test_generated_p2.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 675,
+            "completion_tokens": 1735,
+            "total_tokens": 2410,
+            "eval_seconds": 31.3
+          },
+          "seconds": 32.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 21,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1334,
+            "completion_tokens": 936,
+            "total_tokens": 2270,
+            "eval_seconds": 16.9
+          },
+          "seconds": 17.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 22,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 22,
+      "final_failed": 0,
+      "seconds": 63.5,
+      "tokens": 4680,
+      "status": "ok"
+    },
+    {
+      "part": 3,
+      "of": 19,
+      "qualname": "Player.get_move",
+      "lines": [
+        44,
+        64
+      ],
+      "file": "test_generated_p3.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 951,
+            "completion_tokens": 3000,
+            "total_tokens": 3951,
+            "eval_seconds": 55.3
+          },
+          "seconds": 55.9,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 951,
+            "completion_tokens": 3000,
+            "total_tokens": 3951,
+            "eval_seconds": 59.4
+          },
+          "seconds": 59.7,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "salvaged": "length",
+          "passed": 22,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1681,
+            "completion_tokens": 1247,
+            "total_tokens": 2928,
+            "eval_seconds": 24.9
+          },
+          "seconds": 26.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 22,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1818,
+            "completion_tokens": 2667,
+            "total_tokens": 4485,
+            "eval_seconds": 53.6
+          },
+          "seconds": 54.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 23,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_get_move_valid_reaction_with_emoji_mapping"
+      ],
+      "final_passed": 23,
+      "final_failed": 0,
+      "seconds": 216.3,
+      "tokens": 15315,
+      "status": "ok"
+    },
+    {
+      "part": 4,
+      "of": 19,
+      "qualname": "Player.__str__",
+      "lines": [
+        66,
+        68
+      ],
+      "file": "test_generated_p4.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 763,
+            "completion_tokens": 1042,
+            "total_tokens": 1805,
+            "eval_seconds": 18.4
+          },
+          "seconds": 19.1,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 27,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1627,
+            "completion_tokens": 2640,
+            "total_tokens": 4267,
+            "eval_seconds": 0.0
+          },
+          "seconds": 49.8,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "salvaged": "loop",
+          "passed": 27,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 27,
+      "final_failed": 0,
+      "seconds": 82.3,
+      "tokens": 6072,
+      "status": "ok"
+    },
+    {
+      "part": 5,
+      "of": 19,
+      "qualname": "AI.__init__",
+      "lines": [
+        74,
+        76
+      ],
+      "file": "test_generated_p5.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 771,
+            "completion_tokens": 1262,
+            "total_tokens": 2033,
+            "eval_seconds": 22.2
+          },
+          "seconds": 22.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 27,
+          "failed": 7,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1694,
+            "completion_tokens": 1033,
+            "total_tokens": 2727,
+            "eval_seconds": 19.1
+          },
+          "seconds": 20.2,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 34,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 34,
+      "final_failed": 0,
+      "seconds": 56.8,
+      "tokens": 4760,
+      "status": "ok"
+    },
+    {
+      "part": 6,
+      "of": 19,
+      "qualname": "AI.get_move",
+      "lines": [
+        78,
+        98
+      ],
+      "file": "test_generated_p6.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1220,
+            "completion_tokens": 3000,
+            "total_tokens": 4220,
+            "eval_seconds": 55.7
+          },
+          "seconds": 56.5,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1220,
+            "completion_tokens": 3000,
+            "total_tokens": 4220,
+            "eval_seconds": 59.6
+          },
+          "seconds": 60.0,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1220,
+            "completion_tokens": 3000,
+            "total_tokens": 4220,
+            "eval_seconds": 59.8
+          },
+          "seconds": 60.2,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "salvaged": "length",
+          "passed": 34,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2258,
+            "completion_tokens": 1678,
+            "total_tokens": 3936,
+            "eval_seconds": 33.9
+          },
+          "seconds": 35.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 34,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_get_move_center_available",
+        "test_get_move_corner_available",
+        "test_get_move_edge_available",
+        "test_get_move_immediate_win_with_o",
+        "test_get_move_immediate_win_with_x"
+      ],
+      "final_passed": 34,
+      "final_failed": 0,
+      "seconds": 229.2,
+      "tokens": 16596,
+      "status": "ok"
+    },
+    {
+      "part": 7,
+      "of": 19,
+      "qualname": "AI.__str__",
+      "lines": [
+        100,
+        102
+      ],
+      "file": "test_generated_p7.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 848,
+            "completion_tokens": 1247,
+            "total_tokens": 2095,
+            "eval_seconds": 22.2
+          },
+          "seconds": 23.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 38,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 998,
+            "completion_tokens": 1859,
+            "total_tokens": 2857,
+            "eval_seconds": 33.8
+          },
+          "seconds": 34.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 38,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 38,
+      "final_failed": 0,
+      "seconds": 70.8,
+      "tokens": 4952,
+      "status": "ok"
+    },
+    {
+      "part": 8,
+      "of": 19,
+      "qualname": "Game.__init__",
+      "lines": [
+        108,
+        131
+      ],
+      "file": "test_generated_p8.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1632,
+            "completion_tokens": 3000,
+            "total_tokens": 4632,
+            "eval_seconds": 56.6
+          },
+          "seconds": 57.7,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 42,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 42,
+      "final_failed": 0,
+      "seconds": 67.8,
+      "tokens": 4632,
+      "status": "ok"
+    },
+    {
+      "part": 9,
+      "of": 19,
+      "qualname": "Game.get_confirmation",
+      "lines": [
+        133,
+        176
+      ],
+      "file": "test_generated_p9.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1268,
+            "completion_tokens": 3000,
+            "total_tokens": 4268,
+            "eval_seconds": 56.5
+          },
+          "seconds": 57.5,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1938,
+            "completion_tokens": 1502,
+            "total_tokens": 3440,
+            "eval_seconds": 27.6
+          },
+          "seconds": 29.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 42,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2211,
+            "completion_tokens": 1560,
+            "total_tokens": 3771,
+            "eval_seconds": 29.2
+          },
+          "seconds": 30.3,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 45,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 45,
+      "final_failed": 0,
+      "seconds": 133.5,
+      "tokens": 11479,
+      "status": "ok"
+    },
+    {
+      "part": 10,
+      "of": 19,
+      "qualname": "Game.add_reactions",
+      "lines": [
+        178,
+        182
+      ],
+      "file": "test_generated_p10.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 917,
+            "completion_tokens": 3000,
+            "total_tokens": 3917,
+            "eval_seconds": 55.3
+          },
+          "seconds": 56.0,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 45,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1386,
+            "completion_tokens": 1570,
+            "total_tokens": 2956,
+            "eval_seconds": 28.4
+          },
+          "seconds": 29.4,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 45,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1827,
+            "completion_tokens": 2344,
+            "total_tokens": 4171,
+            "eval_seconds": 43.9
+          },
+          "seconds": 44.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 46,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1767,
+            "completion_tokens": 1050,
+            "total_tokens": 2817,
+            "eval_seconds": 19.2
+          },
+          "seconds": 20.2,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 49,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 49,
+      "final_failed": 0,
+      "seconds": 171.1,
+      "tokens": 13861,
+      "status": "ok"
+    },
+    {
+      "part": 11,
+      "of": 19,
+      "qualname": "Game.format_board",
+      "lines": [
+        184,
+        190
+      ],
+      "file": "test_generated_p11.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 3000,
+            "total_tokens": 3993,
+            "eval_seconds": 55.7
+          },
+          "seconds": 56.4,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 3000,
+            "total_tokens": 3993,
+            "eval_seconds": 59.0
+          },
+          "seconds": 59.3,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 3000,
+            "total_tokens": 3993,
+            "eval_seconds": 59.5
+          },
+          "seconds": 59.9,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 993,
+            "completion_tokens": 3000,
+            "total_tokens": 3993,
+            "eval_seconds": 59.5
+          },
+          "seconds": 59.8,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "salvaged": "length",
+          "passed": 50,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 50,
+      "final_failed": 5,
+      "seconds": 246.4,
+      "tokens": 15972,
+      "status": "still_failing"
+    },
+    {
+      "part": 12,
+      "of": 19,
+      "qualname": "Game.play",
+      "lines": [
+        192,
+        231
+      ],
+      "file": "test_generated_p12.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1730,
+            "completion_tokens": 3000,
+            "total_tokens": 4730,
+            "eval_seconds": 56.8
+          },
+          "seconds": 57.9,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1730,
+            "completion_tokens": 2080,
+            "total_tokens": 3810,
+            "eval_seconds": 41.4
+          },
+          "seconds": 41.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1730,
+            "completion_tokens": 2126,
+            "total_tokens": 3856,
+            "eval_seconds": 42.7
+          },
+          "seconds": 43.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 49,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2779,
+            "completion_tokens": 2301,
+            "total_tokens": 5080,
+            "eval_seconds": 46.5
+          },
+          "seconds": 48.3,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 205.4,
+      "tokens": 17476,
+      "status": "collection_error"
+    },
+    {
+      "part": 13,
+      "of": 19,
+      "qualname": "is_channel_free",
+      "lines": [
+        234,
+        238
+      ],
+      "file": "test_generated_p13.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 935,
+            "completion_tokens": 2373,
+            "total_tokens": 3308,
+            "eval_seconds": 43.4
+          },
+          "seconds": 44.2,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 49,
+          "failed": 8,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2052,
+            "completion_tokens": 3000,
+            "total_tokens": 5052,
+            "eval_seconds": 56.9
+          },
+          "seconds": 58.1,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 50,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1633,
+            "completion_tokens": 1560,
+            "total_tokens": 3193,
+            "eval_seconds": 0.0
+          },
+          "seconds": 29.1,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "result": "no_parseable_code",
+          "salvaged": "loop",
+          "passed": 50,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1633,
+            "completion_tokens": 1560,
+            "total_tokens": 3193,
+            "eval_seconds": 0.0
+          },
+          "seconds": 29.1,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "result": "no_parseable_code",
+          "salvaged": "loop",
+          "passed": 50,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1142,
+            "completion_tokens": 2868,
+            "total_tokens": 4010,
+            "eval_seconds": 57.0
+          },
+          "seconds": 57.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 49,
+          "failed": 6,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_is_channel_free_no_games",
+        "test_is_channel_free_one_game_not_over_different_channel",
+        "test_is_channel_free_one_game_not_over_same_channel",
+        "test_is_channel_free_one_game_over",
+        "test_is_channel_free_two_games_one_over_different_channel",
+        "test_is_channel_free_two_games_one_over_one_not_over_same_channel"
+      ],
+      "final_passed": 49,
+      "final_failed": 0,
+      "seconds": 213.0,
+      "tokens": 18756,
+      "status": "ok"
+    },
+    {
+      "part": 14,
+      "of": 19,
+      "qualname": "is_requester_free",
+      "lines": [
+        241,
+        247
+      ],
+      "file": "test_generated_p14.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1320,
+            "completion_tokens": 2400,
+            "total_tokens": 3720,
+            "eval_seconds": 0.0
+          },
+          "seconds": 45.2,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "salvaged": "loop",
+          "passed": 50,
+          "failed": 7,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2051,
+            "completion_tokens": 2918,
+            "total_tokens": 4969,
+            "eval_seconds": 58.7
+          },
+          "seconds": 60.1,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 49,
+          "failed": 8,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2776,
+            "completion_tokens": 2200,
+            "total_tokens": 4976,
+            "eval_seconds": 0.0
+          },
+          "seconds": 45.6,
+          "finish_reason": "loop",
+          "temperature": 0.6,
+          "salvaged": "loop",
+          "passed": 49,
+          "failed": 8,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2080,
+            "completion_tokens": 3000,
+            "total_tokens": 5080,
+            "eval_seconds": 60.5
+          },
+          "seconds": 61.8,
+          "finish_reason": "length",
+          "temperature": 0.6,
+          "salvaged": "length",
+          "passed": 49,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_is_requester_free_no_games",
+        "test_is_requester_free_one_game_not_over_author_in_players",
+        "test_is_requester_free_one_game_not_over_author_not_in_players",
+        "test_is_requester_free_one_game_over_no_other_games"
+      ],
+      "final_passed": 49,
+      "final_failed": 0,
+      "seconds": 237.5,
+      "tokens": 18745,
+      "status": "ok"
+    },
+    {
+      "part": 15,
+      "of": 19,
+      "qualname": "TicTacToe.__init__",
+      "lines": [
+        253,
+        254
+      ],
+      "file": "test_generated_p15.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 953,
+            "completion_tokens": 1107,
+            "total_tokens": 2060,
+            "eval_seconds": 19.6
+          },
+          "seconds": 20.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 0,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 52,
+      "final_failed": 0,
+      "seconds": 30.5,
+      "tokens": 2060,
+      "status": "ok"
+    },
+    {
+      "part": 16,
+      "of": 19,
+      "qualname": "TicTacToe.tic_tac_toe",
+      "lines": [
+        256,
+        291
+      ],
+      "file": "test_generated_p16.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 3000,
+            "total_tokens": 5004,
+            "eval_seconds": 57.3
+          },
+          "seconds": 58.5,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 2246,
+            "total_tokens": 4250,
+            "eval_seconds": 45.0
+          },
+          "seconds": 45.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 2755,
+            "total_tokens": 4759,
+            "eval_seconds": 55.6
+          },
+          "seconds": 56.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 1938,
+            "total_tokens": 3942,
+            "eval_seconds": 38.9
+          },
+          "seconds": 39.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    },
+    {
+      "part": 17,
+      "of": 19,
+      "qualname": "TicTacToe.tic_tac_toe_logs",
+      "lines": [
+        293,
+        314
+      ],
+      "file": "test_generated_p17.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1150,
+            "completion_tokens": 3000,
+            "total_tokens": 4150,
+            "eval_seconds": 55.5
+          },
+          "seconds": 56.3,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1150,
+            "completion_tokens": 2347,
+            "total_tokens": 3497,
+            "eval_seconds": 46.5
+          },
+          "seconds": 46.9,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1150,
+            "completion_tokens": 2752,
+            "total_tokens": 3902,
+            "eval_seconds": 54.8
+          },
+          "seconds": 55.1,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1150,
+            "completion_tokens": 1810,
+            "total_tokens": 2960,
+            "eval_seconds": 35.7
+          },
+          "seconds": 36.1,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    },
+    {
+      "part": 18,
+      "of": 19,
+      "qualname": "TicTacToe.show_tic_tac_toe_board",
+      "lines": [
+        316,
+        333
+      ],
+      "file": "test_generated_p18.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1148,
+            "completion_tokens": 3000,
+            "total_tokens": 4148,
+            "eval_seconds": 55.6
+          },
+          "seconds": 56.3,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1163,
+            "completion_tokens": 1229,
+            "total_tokens": 2392,
+            "eval_seconds": 22.1
+          },
+          "seconds": 23.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1579,
+            "completion_tokens": 2732,
+            "total_tokens": 4311,
+            "eval_seconds": 51.0
+          },
+          "seconds": 51.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1421,
+            "completion_tokens": 2683,
+            "total_tokens": 4104,
+            "eval_seconds": 49.7
+          },
+          "seconds": 50.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        }
+      ],
+      "pruned": [
+        "TestShowTicTacToeBoard::test_game_id_does_not_exist"
+      ],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 202.7,
+      "tokens": 14955,
+      "status": "collection_error"
+    },
+    {
+      "part": 19,
+      "of": 19,
+      "qualname": "setup",
+      "lines": [
+        336,
+        338
+      ],
+      "file": "test_generated_p19.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 962,
+            "completion_tokens": 923,
+            "total_tokens": 1885,
+            "eval_seconds": 16.4
+          },
+          "seconds": 17.1,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 911,
+            "completion_tokens": 683,
+            "total_tokens": 1594,
+            "eval_seconds": 12.3
+          },
+          "seconds": 12.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 954,
+            "completion_tokens": 1228,
+            "total_tokens": 2182,
+            "eval_seconds": 22.1
+          },
+          "seconds": 22.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 939,
+            "completion_tokens": 1798,
+            "total_tokens": 2737,
+            "eval_seconds": 32.4
+          },
+          "seconds": 32.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 52,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_setup_calls_add_cog"
+      ],
+      "final_passed": 52,
+      "final_failed": 0,
+      "seconds": 109.4,
+      "tokens": 8398,
+      "status": "ok"
+    }
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 639,
+        "completion_tokens": 3000,
+        "total_tokens": 3639,
+        "eval_seconds": 50.4
+      },
+      "seconds": 151.7,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 1
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 639,
+        "completion_tokens": 3000,
+        "total_tokens": 3639,
+        "eval_seconds": 57.7
+      },
+      "seconds": 58.0,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 1
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 639,
+        "completion_tokens": 2400,
+        "total_tokens": 3039,
+        "eval_seconds": 46.3
+      },
+      "seconds": 46.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 15,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2847,
+        "completion_tokens": 2024,
+        "total_tokens": 4871,
+        "eval_seconds": 40.8
+      },
+      "seconds": 42.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 12,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 675,
+        "completion_tokens": 1735,
+        "total_tokens": 2410,
+        "eval_seconds": 31.3
+      },
+      "seconds": 32.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 21,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1334,
+        "completion_tokens": 936,
+        "total_tokens": 2270,
+        "eval_seconds": 16.9
+      },
+      "seconds": 17.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 22,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 951,
+        "completion_tokens": 3000,
+        "total_tokens": 3951,
+        "eval_seconds": 55.3
+      },
+      "seconds": 55.9,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 3
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 951,
+        "completion_tokens": 3000,
+        "total_tokens": 3951,
+        "eval_seconds": 59.4
+      },
+      "seconds": 59.7,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 22,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1681,
+        "completion_tokens": 1247,
+        "total_tokens": 2928,
+        "eval_seconds": 24.9
+      },
+      "seconds": 26.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 22,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1818,
+        "completion_tokens": 2667,
+        "total_tokens": 4485,
+        "eval_seconds": 53.6
+      },
+      "seconds": 54.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 23,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 763,
+        "completion_tokens": 1042,
+        "total_tokens": 1805,
+        "eval_seconds": 18.4
+      },
+      "seconds": 19.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 27,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1627,
+        "completion_tokens": 2640,
+        "total_tokens": 4267,
+        "eval_seconds": 0.0
+      },
+      "seconds": 49.8,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 27,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 771,
+        "completion_tokens": 1262,
+        "total_tokens": 2033,
+        "eval_seconds": 22.2
+      },
+      "seconds": 22.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 27,
+      "failed": 7,
+      "errors": 0,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1694,
+        "completion_tokens": 1033,
+        "total_tokens": 2727,
+        "eval_seconds": 19.1
+      },
+      "seconds": 20.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 34,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1220,
+        "completion_tokens": 3000,
+        "total_tokens": 4220,
+        "eval_seconds": 55.7
+      },
+      "seconds": 56.5,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 6
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1220,
+        "completion_tokens": 3000,
+        "total_tokens": 4220,
+        "eval_seconds": 59.6
+      },
+      "seconds": 60.0,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 6
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1220,
+        "completion_tokens": 3000,
+        "total_tokens": 4220,
+        "eval_seconds": 59.8
+      },
+      "seconds": 60.2,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 34,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2258,
+        "completion_tokens": 1678,
+        "total_tokens": 3936,
+        "eval_seconds": 33.9
+      },
+      "seconds": 35.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 34,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 848,
+        "completion_tokens": 1247,
+        "total_tokens": 2095,
+        "eval_seconds": 22.2
+      },
+      "seconds": 23.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 38,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 7
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 998,
+        "completion_tokens": 1859,
+        "total_tokens": 2857,
+        "eval_seconds": 33.8
+      },
+      "seconds": 34.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 38,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 7
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1632,
+        "completion_tokens": 3000,
+        "total_tokens": 4632,
+        "eval_seconds": 56.6
+      },
+      "seconds": 57.7,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 42,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 8
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1268,
+        "completion_tokens": 3000,
+        "total_tokens": 4268,
+        "eval_seconds": 56.5
+      },
+      "seconds": 57.5,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 9
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1938,
+        "completion_tokens": 1502,
+        "total_tokens": 3440,
+        "eval_seconds": 27.6
+      },
+      "seconds": 29.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 42,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 9
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2211,
+        "completion_tokens": 1560,
+        "total_tokens": 3771,
+        "eval_seconds": 29.2
+      },
+      "seconds": 30.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 45,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 9
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 917,
+        "completion_tokens": 3000,
+        "total_tokens": 3917,
+        "eval_seconds": 55.3
+      },
+      "seconds": 56.0,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 45,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 10
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1386,
+        "completion_tokens": 1570,
+        "total_tokens": 2956,
+        "eval_seconds": 28.4
+      },
+      "seconds": 29.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 45,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 10
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1827,
+        "completion_tokens": 2344,
+        "total_tokens": 4171,
+        "eval_seconds": 43.9
+      },
+      "seconds": 44.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 46,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 10
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1767,
+        "completion_tokens": 1050,
+        "total_tokens": 2817,
+        "eval_seconds": 19.2
+      },
+      "seconds": 20.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 49,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 10
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 3000,
+        "total_tokens": 3993,
+        "eval_seconds": 55.7
+      },
+      "seconds": 56.4,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 11
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 3000,
+        "total_tokens": 3993,
+        "eval_seconds": 59.0
+      },
+      "seconds": 59.3,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 11
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 3000,
+        "total_tokens": 3993,
+        "eval_seconds": 59.5
+      },
+      "seconds": 59.9,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 11
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 993,
+        "completion_tokens": 3000,
+        "total_tokens": 3993,
+        "eval_seconds": 59.5
+      },
+      "seconds": 59.8,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 50,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 11
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1730,
+        "completion_tokens": 3000,
+        "total_tokens": 4730,
+        "eval_seconds": 56.8
+      },
+      "seconds": 57.9,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 12
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1730,
+        "completion_tokens": 2080,
+        "total_tokens": 3810,
+        "eval_seconds": 41.4
+      },
+      "seconds": 41.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 12
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1730,
+        "completion_tokens": 2126,
+        "total_tokens": 3856,
+        "eval_seconds": 42.7
+      },
+      "seconds": 43.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 49,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 12
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2779,
+        "completion_tokens": 2301,
+        "total_tokens": 5080,
+        "eval_seconds": 46.5
+      },
+      "seconds": 48.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 12
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 935,
+        "completion_tokens": 2373,
+        "total_tokens": 3308,
+        "eval_seconds": 43.4
+      },
+      "seconds": 44.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 49,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false,
+      "part": 13
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2052,
+        "completion_tokens": 3000,
+        "total_tokens": 5052,
+        "eval_seconds": 56.9
+      },
+      "seconds": 58.1,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 50,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 13
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1633,
+        "completion_tokens": 1560,
+        "total_tokens": 3193,
+        "eval_seconds": 0.0
+      },
+      "seconds": 29.1,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "salvaged": "loop",
+      "passed": 50,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 13
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1633,
+        "completion_tokens": 1560,
+        "total_tokens": 3193,
+        "eval_seconds": 0.0
+      },
+      "seconds": 29.1,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "salvaged": "loop",
+      "passed": 50,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 13
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1142,
+        "completion_tokens": 2868,
+        "total_tokens": 4010,
+        "eval_seconds": 57.0
+      },
+      "seconds": 57.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 49,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false,
+      "part": 13
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1320,
+        "completion_tokens": 2400,
+        "total_tokens": 3720,
+        "eval_seconds": 0.0
+      },
+      "seconds": 45.2,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 50,
+      "failed": 7,
+      "errors": 0,
+      "collection_error": false,
+      "part": 14
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2051,
+        "completion_tokens": 2918,
+        "total_tokens": 4969,
+        "eval_seconds": 58.7
+      },
+      "seconds": 60.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 49,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false,
+      "part": 14
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2776,
+        "completion_tokens": 2200,
+        "total_tokens": 4976,
+        "eval_seconds": 0.0
+      },
+      "seconds": 45.6,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "salvaged": "loop",
+      "passed": 49,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false,
+      "part": 14
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2080,
+        "completion_tokens": 3000,
+        "total_tokens": 5080,
+        "eval_seconds": 60.5
+      },
+      "seconds": 61.8,
+      "finish_reason": "length",
+      "temperature": 0.6,
+      "salvaged": "length",
+      "passed": 49,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 14
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 953,
+        "completion_tokens": 1107,
+        "total_tokens": 2060,
+        "eval_seconds": 19.6
+      },
+      "seconds": 20.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false,
+      "part": 15
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2004,
+        "completion_tokens": 3000,
+        "total_tokens": 5004,
+        "eval_seconds": 57.3
+      },
+      "seconds": 58.5,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 16
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2004,
+        "completion_tokens": 2246,
+        "total_tokens": 4250,
+        "eval_seconds": 45.0
+      },
+      "seconds": 45.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 16
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2004,
+        "completion_tokens": 2755,
+        "total_tokens": 4759,
+        "eval_seconds": 55.6
+      },
+      "seconds": 56.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 16
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2004,
+        "completion_tokens": 1938,
+        "total_tokens": 3942,
+        "eval_seconds": 38.9
+      },
+      "seconds": 39.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 16
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1150,
+        "completion_tokens": 3000,
+        "total_tokens": 4150,
+        "eval_seconds": 55.5
+      },
+      "seconds": 56.3,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 17
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1150,
+        "completion_tokens": 2347,
+        "total_tokens": 3497,
+        "eval_seconds": 46.5
+      },
+      "seconds": 46.9,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 17
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1150,
+        "completion_tokens": 2752,
+        "total_tokens": 3902,
+        "eval_seconds": 54.8
+      },
+      "seconds": 55.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 17
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1150,
+        "completion_tokens": 1810,
+        "total_tokens": 2960,
+        "eval_seconds": 35.7
+      },
+      "seconds": 36.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "part": 17
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1148,
+        "completion_tokens": 3000,
+        "total_tokens": 4148,
+        "eval_seconds": 55.6
+      },
+      "seconds": 56.3,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 18
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1163,
+        "completion_tokens": 1229,
+        "total_tokens": 2392,
+        "eval_seconds": 22.1
+      },
+      "seconds": 23.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 18
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1579,
+        "completion_tokens": 2732,
+        "total_tokens": 4311,
+        "eval_seconds": 51.0
+      },
+      "seconds": 51.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 18
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1421,
+        "completion_tokens": 2683,
+        "total_tokens": 4104,
+        "eval_seconds": 49.7
+      },
+      "seconds": 50.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 18
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 962,
+        "completion_tokens": 923,
+        "total_tokens": 1885,
+        "eval_seconds": 16.4
+      },
+      "seconds": 17.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 19
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 911,
+        "completion_tokens": 683,
+        "total_tokens": 1594,
+        "eval_seconds": 12.3
+      },
+      "seconds": 12.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 19
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 954,
+        "completion_tokens": 1228,
+        "total_tokens": 2182,
+        "eval_seconds": 22.1
+      },
+      "seconds": 22.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 19
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 939,
+        "completion_tokens": 1798,
+        "total_tokens": 2737,
+        "eval_seconds": 32.4
+      },
+      "seconds": 32.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 52,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 19
+    }
+  ],
+  "pruned": [
+    "test_check_win_no_winning_condition",
+    "test_check_win_one_x_and_rest_empty",
+    "test_check_win_two_in_a_line_and_one_diff",
+    "test_get_move_valid_reaction_with_emoji_mapping",
+    "test_get_move_center_available",
+    "test_get_move_corner_available",
+    "test_get_move_edge_available",
+    "test_get_move_immediate_win_with_o",
+    "test_get_move_immediate_win_with_x",
+    "test_is_channel_free_no_games",
+    "test_is_channel_free_one_game_not_over_different_channel",
+    "test_is_channel_free_one_game_not_over_same_channel",
+    "test_is_channel_free_one_game_over",
+    "test_is_channel_free_two_games_one_over_different_channel",
+    "test_is_channel_free_two_games_one_over_one_not_over_same_channel",
+    "test_is_requester_free_no_games",
+    "test_is_requester_free_one_game_not_over_author_in_players",
+    "test_is_requester_free_one_game_not_over_author_not_in_players",
+    "test_is_requester_free_one_game_over_no_other_games",
+    "TestShowTicTacToeBoard::test_game_id_does_not_exist",
+    "test_setup_calls_add_cog"
+  ],
+  "final_passed": 52,
+  "final_failed": 0,
+  "seconds": 3047.1,
+  "parts_ok": 14,
+  "tokens": 226361,
+  "status": "ok"
+}

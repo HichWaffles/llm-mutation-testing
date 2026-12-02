@@ -13,6 +13,20 @@ CONFTEST = '''from hypothesis import HealthCheck, settings
 settings.register_profile("ltm", derandomize=True, deadline=None, max_examples=50,
                           database=None, suppress_health_check=list(HealthCheck))
 settings.load_profile("ltm")
+
+# Async code under test (2026-12-02, Discord bots): `async def test_...` runs under pytest-asyncio when the env
+# has it (project runs install it). Without the plugin nothing changes.
+try:
+    import inspect as _inspect
+    import pytest as _pytest
+    import pytest_asyncio as _pytest_asyncio  # noqa: F401
+except ImportError:
+    pass
+else:
+    def pytest_collection_modifyitems(items):
+        for item in items:
+            if _inspect.iscoroutinefunction(getattr(item, "function", None)):
+                item.add_marker(_pytest.mark.asyncio)
 '''
 
 

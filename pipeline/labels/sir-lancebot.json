@@ -1,0 +1,40 @@
+{
+  "repo": "python-discord/sir-lancebot",
+  "files": ["bot/exts/fun/uwu.py", "bot/exts/fun/tic_tac_toe.py"],
+  "env": {"CLIENT_TOKEN": "not-a-real-token-tests-only"},
+  "env_why": "bot/constants.py requires CLIENT_TOKEN at import (pydantic settings); nothing connects to Discord in the tests",
+  "labelled": "2026-12-02, by hand from each commit's diff (every commit that touched the two files was read; the ones below change behaviour)",
+  "ports": "A fix whose patch no longer applies to today's code (the lines around it changed) is re-introduced by hand: 'port' lists the exact edit that puts the old bug back into today's code. Such bugs are marked 'ported' in the results, apart from clean reverts.",
+  "branches": "checked 2026-12-02: none of the 18 branches not merged into main touches these two files",
+  "bugs": [
+    {"sha": "a5adaf03", "why": "_uwuify called self._emoji_replace, which doesn't exist: every uwu command raised AttributeError (introduced by e186bfef, released)"},
+    {"sha": "f3b80006", "why": "EMOJI_REPLACE was keyed on ':shortcode:' text, but Discord messages carry the emoji characters, so no emoji was ever replaced"},
+    {"sha": "1cf62552", "why": "the result of clean_content(...).convert was thrown away, so mentions in the uwuified text were not cleaned"},
+    {"sha": "1f507816", "why": "REGEX_EMOJI required exactly 18 digits; custom emoji IDs of 15-21 digits were not recognised"},
+    {"sha": "1fc0bcf0", "why": "\\d without re.ASCII and str.isdigit accepted non-ASCII digits (e.g. Arabic-Indic) as custom emoji IDs",
+     "port": [{"file": "bot/exts/fun/uwu.py", "old": "(\\d{15,21}?)>\", re.ASCII)", "new": "(\\d{15,21}?)>\")"},
+              {"file": "bot/exts/fun/uwu.py", "old": "not match[2].isdecimal()", "new": "not match[2].isdigit()"}]},
+    {"sha": "57ea1dc0", "why": "the nya substitution was a compiled pattern with \\g<2> backreferences that didn't exist: re.sub fails",
+     "port": [{"file": "bot/exts/fun/uwu.py", "old": "REGEX_NYA = re.compile(r\"n([aeou][^aeiou])\")\nSUBSTITUTE_NYA = r\"ny\\1\"",
+               "new": "REGEX_NYA = re.compile(r\"n([aeou])([^aeiou])\")\nSUBSTITUTE_NYA = re.compile(r\"ny\\g<1>\\g<2>\")"}]},
+    {"sha": "9d3ae7f1", "why": ".uwu on a reply ignored the replied message's embeds, so they were not uwuified",
+     "port": [{"file": "bot/exts/fun/uwu.py", "old": "            embeds = text.embeds\n", "new": "            embeds = None\n"}]},
+    {"sha": "af6357c4", "why": "the AI tried to block the opponent before taking its own winning move",
+     "port": [{"file": "bot/exts/fun/tic_tac_toe.py", "old": "for symbol in (Emojis.o_square, Emojis.x_square):",
+               "new": "for symbol in (Emojis.x_square, Emojis.o_square):"}]},
+    {"sha": "462b83c8", "why": "Game used self.channel (in the channel-free check) but never set it: AttributeError",
+     "port": [{"file": "bot/exts/fun/tic_tac_toe.py", "old": "        self.channel = ctx.channel\n", "new": ""}]},
+    {"sha": "70be524b", "why": "the history show command displayed a drawn game as a win (trophy for the 'winner')",
+     "port": [{"file": "bot/exts/fun/tic_tac_toe.py",
+               "old": "        if game.draw:\n            description = f\"{game.players[0]} vs {game.players[1]} (draw)\\n\\n{game.format_board()}\"\n        else:\n            description = f\"{game.winner} :trophy: vs {game.loser}\\n\\n{game.format_board()}\"\n",
+               "new": "        description = f\"{game.winner} :trophy: vs {game.loser}\\n\\n{game.format_board()}\"\n"}]},
+    {"sha": "bc35c934", "why": "a drawn game was shown as 'None vs None' because winner and loser are unset in a draw"}
+  ],
+  "not_bugs": {
+    "style, lint, formatting": ["a6a8f8ed", "428c8def", "613840eb", "d7ab3ea4", "51aa4bb5", "86222007", "76819000", "1d6912ca", "b5490070", "674147c2", "766a0e31", "a6cc40ff", "c051abf4", "ae1b43e1", "54b9b03c", "3e795bb8"],
+    "text, grammar, docstrings": ["e2878ab6", "fb09472d", "3fcddb2e", "6a3366a0", "fa7c5c68", "1358a251", "3252f411", "fff84427", "d7c215e7", "88c5270c", "e6ca49b4", "11bf3700"],
+    "refactors with the same behaviour": ["48103a60", "860c137f", "0a275c90", "fdc4cbd2", "8df212d6", "f0455f9a", "6be0e91d", "e19bd743", "086103cd", "d41fd3e3", "ca2d1823", "21194a88", "94ece2c6", "617ed4e6", "5ce796c2", "e5d86a18"],
+    "features and changes of intent": ["0c814ceb", "e186bfef", "7cdf8003", "97ef76a6", "8f340189", "c6544d0f", "377dcf96", "2993a3e1", "6db84b38", "1cd363ee", "7a41518c", "0794f26e", "9585c5fe"],
+    "fixes of a mistake from the same pull request, never released": ["29cf2b8f", "37390bde", "eb6d711f", "4a5d3557"]
+  }
+}
