@@ -1,0 +1,112 @@
+{
+  "bug": "youtube-dl-28",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:_htmlentity_transform"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 539,
+        "completion_tokens": 791,
+        "total_tokens": 1330,
+        "eval_seconds": 117.4
+      },
+      "seconds": 116.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 4,
+      "failed": 27,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2761,
+        "completion_tokens": 760,
+        "total_tokens": 3521,
+        "eval_seconds": 0.0
+      },
+      "seconds": 133.5,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 4,
+      "failed": 26,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1984,
+        "completion_tokens": 817,
+        "total_tokens": 2801,
+        "eval_seconds": 140.0
+      },
+      "seconds": 144.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 3,
+      "failed": 27,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2047,
+        "completion_tokens": 837,
+        "total_tokens": 2884,
+        "eval_seconds": 144.9
+      },
+      "seconds": 146.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 6,
+      "failed": 24,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_empty_entity",
+    "test_entity_with_space",
+    "test_entity_with_space_and_empty",
+    "test_entity_with_space_and_entity_with_space",
+    "test_entity_with_space_and_entity_with_space_and_empty",
+    "test_entity_with_space_and_entity_with_space_and_hex",
+    "test_entity_with_space_and_entity_with_space_and_invalid_decimal",
+    "test_entity_with_space_and_entity_with_space_and_invalid_hex",
+    "test_entity_with_space_and_entity_with_space_and_leading_and_trailing_space",
+    "test_entity_with_space_and_entity_with_space_and_leading_space",
+    "test_entity_with_space_and_entity_with_space_and_number",
+    "test_entity_with_space_and_entity_with_space_and_trailing_space",
+    "test_entity_with_space_and_hex",
+    "test_entity_with_space_and_invalid_decimal",
+    "test_entity_with_space_and_invalid_hex",
+    "test_entity_with_space_and_leading_and_trailing_space",
+    "test_entity_with_space_and_leading_space",
+    "test_entity_with_space_and_non_entity",
+    "test_entity_with_space_and_number",
+    "test_entity_with_space_and_trailing_space",
+    "test_leading_and_trailing_space",
+    "test_non_entity",
+    "test_trailing_space",
+    "test_unknown_entity"
+  ],
+  "target_lines": 22,
+  "final_passed": 6,
+  "final_failed": 0,
+  "seconds": 551.2,
+  "tokens": 10536,
+  "status": "ok"
+}

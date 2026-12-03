@@ -1,0 +1,385 @@
+{
+  "tests": 233,
+  "failing": [
+    "test_generated_p1.test_init_with_iterable",
+    "test_generated_p1.test_init_with_total",
+    "test_generated_p1.test_init_with_leave_false",
+    "test_generated_p1.test_init_with_ncols",
+    "test_generated_p1.test_init_with_mininterval",
+    "test_generated_p1.test_init_with_maxinterval",
+    "test_generated_p1.test_init_with_miniters",
+    "test_generated_p1.test_init_with_ascii",
+    "test_generated_p1.test_init_with_unit",
+    "test_generated_p1.test_init_with_unit_scale",
+    "test_generated_p1.test_init_with_bar_format",
+    "test_generated_p1.test_init_with_unit_divisor",
+    "test_generated_p2.test_init_with_gui_true",
+    "test_round1_b1.test_init_with_leave_false",
+    "test_round1_b1.test_init_with_mininterval",
+    "test_round1_b1.test_init_with_maxinterval",
+    "test_round1_b1.test_init_with_unit",
+    "test_round1_b1.test_init_with_unit_uppercase",
+    "test_round1_b1.test_init_with_unit_scale_true",
+    "test_round1_b1.test_init_with_smoothing",
+    "test_round1_b1.test_init_with_unit_divisor",
+    "test_round1_b1.test_init_with_gui_true",
+    "test_round1_b10.test_valid_initialization",
+    "test_round1_b12.test_smoothing_none",
+    "test_round1_b12.test_smoothing_not_none",
+    "test_round1_b12.test_postfix_none",
+    "test_round1_b12.test_position_not_none",
+    "test_round1_b13.test_init_with_dynamic_ncols_none",
+    "test_round1_b13.test_init_with_smoothing_none",
+    "test_round1_b15.test_init_with_non_integer_position",
+    "test_round1_b15.test_init_with_postfix_as_string",
+    "test_round1_b15.test_init_with_postfix_as_dict",
+    "test_round1_b15.test_init_with_ascii_true",
+    "test_round1_b15.test_init_with_ascii_false",
+    "test_round1_b15.test_init_with_smoothing_zero",
+    "test_round1_b15.test_init_with_smoothing_non_zero",
+    "test_round1_b15.test_init_with_bar_format_none",
+    "test_round1_b15.test_init_with_bar_format_unicode",
+    "test_round1_b15.test_init_with_bar_format_ascii",
+    "test_round1_b15.test_init_with_unit_default",
+    "test_round1_b15.test_init_with_unit_custom",
+    "test_round1_b15.test_init_with_unit_scale_true",
+    "test_round1_b15.test_init_with_unit_scale_false",
+    "test_round1_b15.test_init_with_unit_divisor_default",
+    "test_round1_b15.test_init_with_unit_divisor_custom",
+    "test_round1_b15.test_init_with_gui_true",
+    "test_round1_b15.test_init_with_gui_false",
+    "test_round1_b3.test_init_with_total_from_iterable",
+    "test_round1_b3.test_init_with_mininterval_zero",
+    "test_round1_b3.test_init_with_maxinterval_zero",
+    "test_round1_b3.test_init_with_ascii_true",
+    "test_round1_b3.test_init_with_ascii_false",
+    "test_round1_b3.test_init_with_bar_format",
+    "test_round1_b3.test_init_with_unit_divisor",
+    "test_round1_b3.test_init_with_postfix",
+    "test_round1_b3.test_init_with_dynamic_ncols_false",
+    "test_round1_b3.test_init_with_smoothing",
+    "test_round1_b3.test_init_with_initial",
+    "test_round1_b3.test_init_with_miniters_zero",
+    "test_round1_b3.test_init_with_miniters_nonzero",
+    "test_round1_b3.test_init_with_ascii_none",
+    "test_round1_b3.test_init_with_ascii_empty",
+    "test_round1_b3.test_init_with_ascii_nonascii",
+    "test_round1_b4.test_init_with_ncols_none",
+    "test_round1_b4.test_init_with_mininterval_none",
+    "test_round1_b4.test_init_with_maxinterval_none",
+    "test_round1_b4.test_init_with_ascii_none",
+    "test_round1_b4.test_init_with_none_iterable",
+    "test_round1_b4.test_init_with_false_disable",
+    "test_round2_b1.test_init_with_leave_false",
+    "test_round2_b1.test_init_with_mininterval_1_1",
+    "test_round2_b1.test_init_with_mininterval_11_0",
+    "test_round2_b11.test_init_with_miniters_zero",
+    "test_round2_b11.test_init_with_miniters_positive",
+    "test_round2_b12.test_bar_format_and_ascii",
+    "test_round2_b12.test_desc_default",
+    "test_round2_b12.test_dynamic_ncols_none",
+    "test_round2_b12.test_avg_time_string",
+    "test_round2_b13.test_moveto_abs_pos",
+    "test_round2_b13.test_moveto_abs_neg_pos",
+    "test_round2_b13.test_postfix_none",
+    "test_round2_b13.test_position_none",
+    "test_round2_b13.test_ascii_true",
+    "test_round2_b13.test_ascii_false",
+    "test_round2_b13.test_smoothing_zero",
+    "test_round2_b13.test_smoothing_non_zero",
+    "test_round2_b13.test_bar_format_unicode",
+    "test_round2_b13.test_bar_format_ascii",
+    "test_round2_b13.test_unit_default",
+    "test_round2_b13.test_unit_custom",
+    "test_round2_b13.test_unit_scale_true",
+    "test_round2_b13.test_unit_scale_false",
+    "test_round2_b13.test_unit_divisor_default",
+    "test_round2_b13.test_unit_divisor_custom",
+    "test_round2_b13.test_gui_true",
+    "test_round2_b13.test_gui_false",
+    "test_round2_b13.test_total_from_iterable",
+    "test_round2_b13.test_mininterval_zero",
+    "test_round2_b13.test_maxinterval_zero",
+    "test_round2_b13.test_bar_format",
+    "test_round2_b13.test_unit_divisor",
+    "test_round2_b13.test_dynamic_ncols_false",
+    "test_round2_b13.test_smoothing",
+    "test_round2_b13.test_initial",
+    "test_round2_b13.test_miniters_zero",
+    "test_round2_b13.test_miniters_nonzero",
+    "test_round2_b13.test_ascii_nonascii",
+    "test_round2_b13.test_ncols_none",
+    "test_round2_b13.test_ascii_true_in_kwargs",
+    "test_round2_b13.test_ascii_false_in_kwargs",
+    "test_round2_b2.test_unit_custom",
+    "test_round2_b2.test_unit_uppercase",
+    "test_round2_b2.test_unit_scale_true",
+    "test_round2_b2.test_dynamic_ncols_false",
+    "test_round2_b2.test_smoothing_zero",
+    "test_round2_b2.test_smoothing_non_zero",
+    "test_round2_b2.test_bar_format",
+    "test_round2_b2.test_unit_divisor_custom",
+    "test_round2_b2.test_ascii_true",
+    "test_round2_b2.test_ascii_false",
+    "test_round2_b2.test_ascii_nonascii",
+    "test_round2_b2.test_ncols_none",
+    "test_round2_b2.test_mininterval_zero",
+    "test_round2_b2.test_maxinterval_zero",
+    "test_round2_b2.test_ascii_true_in_kwargs",
+    "test_round2_b2.test_ascii_false_in_kwargs",
+    "test_round2_b3.test_leave_false",
+    "test_round2_b4.test_mininterval_large",
+    "test_round2_b4.test_maxinterval_large",
+    "test_round2_b6.test_unit_divisor_default",
+    "test_round2_b6.test_mininterval_default",
+    "test_round2_b6.test_mininterval_0_1",
+    "test_round2_b6.test_mininterval_10",
+    "test_round2_b6.test_maxinterval_default",
+    "test_round2_b6.test_maxinterval_0_1",
+    "test_round2_b6.test_maxinterval_10",
+    "test_round2_b6.test_miniters_default",
+    "test_round2_b6.test_miniters_1",
+    "test_round2_b6.test_miniters_10",
+    "test_round2_b6.test_ascii_true",
+    "test_round2_b6.test_ascii_false",
+    "test_round2_b6.test_disable_false",
+    "test_round2_b6.test_unit_it",
+    "test_round2_b6.test_unit_s",
+    "test_round2_b6.test_unit_scale_true",
+    "test_round2_b6.test_unit_scale_false",
+    "test_round2_b6.test_dynamic_ncols_false",
+    "test_round2_b6.test_smoothing_0",
+    "test_round2_b6.test_smoothing_0_1",
+    "test_round2_b6.test_smoothing_1",
+    "test_round2_b6.test_bar_format_none",
+    "test_round2_b6.test_bar_format_custom",
+    "test_round2_b6.test_postfix_none",
+    "test_round2_b6.test_postfix_str",
+    "test_round2_b6.test_unit_divisor_unit_scale",
+    "test_round2_b6.test_mininterval_maxinterval",
+    "test_round2_b6.test_ascii_unit_scale",
+    "test_round2_b6.test_unit_unit_scale",
+    "test_round2_b6.test_unit_scale_unit_divisor",
+    "test_round2_b6.test_mininterval_maxinterval_unit_scale",
+    "test_round2_b6.test_ascii_unit_scale_unit_divisor",
+    "test_round2_b6.test_unit_unit_scale_unit_divisor",
+    "test_round2_b6.test_mininterval_maxinterval_unit_scale_unit_divisor",
+    "test_round2_b6.test_ascii_unit_scale_unit_divisor_mininterval",
+    "test_round2_b6.test_unit_unit_scale_unit_divisor_mininterval",
+    "test_round2_b7.test_total_none_and_iterable",
+    "test_round2_b7.test_total_none_or_iterable",
+    "test_round2_b7.test_total_none_and_iterable_empty",
+    "test_round2_b7.test_total_none_or_iterable_empty",
+    "test_round2_b7.test_iterable_none",
+    "test_round2_b7.test_iterable_none_with_total",
+    "test_round2_b7.test_pos_none",
+    "test_round2_b7.test_n_none",
+    "test_round2_b7.test_n_none_with_initial",
+    "test_round2_b7.test_total_none",
+    "test_round2_b7.test_total_none_with_iterable",
+    "test_round2_b7.test_total_none_or_iterable_none",
+    "test_round2_b7.test_total_none_or_iterable_none_with_initial",
+    "test_round2_b9.test_init_without_arguments"
+  ],
+  "scope_lines": 219,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      849
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      849
+    ]
+  ],
+  "tarantula": {
+    "rank": 45.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.2078,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        277,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        777,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        795,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        798,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        801,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        808,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        811,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        837,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        838,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        839,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 18.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.0845,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        852,
+        0.9888
+      ],
+      [
+        "tqdm/_tqdm.py",
+        776,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        791,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        797,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        800,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        803,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        806,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        810,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        814,
+        0.9863
+      ],
+      [
+        "tqdm/_tqdm.py",
+        815,
+        0.9863
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0091,
+    "named_rank": 2,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        852
+      ],
+      [
+        "tqdm/_tqdm.py",
+        849
+      ],
+      [
+        "tqdm/_tqdm.py",
+        851
+      ],
+      [
+        "tqdm/_tqdm.py",
+        850
+      ],
+      [
+        "tqdm/_tqdm.py",
+        848
+      ],
+      [
+        "tqdm/_tqdm.py",
+        847
+      ],
+      [
+        "tqdm/_tqdm.py",
+        846
+      ],
+      [
+        "tqdm/_tqdm.py",
+        845
+      ],
+      [
+        "tqdm/_tqdm.py",
+        844
+      ],
+      [
+        "tqdm/_tqdm.py",
+        843
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 20,
+    "functions_cut": 12,
+    "tokens": 4417,
+    "seconds": 122.8
+  },
+  "status": "ok",
+  "bug": "tqdm-5",
+  "case": "mut-cosmic_ray-m__tqdm.py_849_24_core_ReplaceComparisonOperator_Is_IsNot_13",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:849:24:core/ReplaceComparisonOperator_Is_IsNot:13",
+    "function": "__init__",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -846,7 +846,7 @@\n         # if nested, at initial sp() call we replace '\\r' by '\\n' to\n         # not overwrite the outer progress bar\n         with self._lock:\n-            if position is None:\n+            if position is not None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n                 self.pos = -position"
+  },
+  "seconds": 131.5
+}

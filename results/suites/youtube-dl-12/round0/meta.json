@@ -1,0 +1,97 @@
+{
+  "bug": "youtube-dl-12",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.YoutubeDL:YoutubeDL._build_format_filter"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1379,
+        "completion_tokens": 880,
+        "total_tokens": 2259,
+        "eval_seconds": 0.0
+      },
+      "seconds": 137.5,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 4,
+      "failed": 12,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2581,
+        "completion_tokens": 877,
+        "total_tokens": 3458,
+        "eval_seconds": 159.9
+      },
+      "seconds": 164.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 4,
+      "failed": 12,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2579,
+        "completion_tokens": 877,
+        "total_tokens": 3456,
+        "eval_seconds": 158.2
+      },
+      "seconds": 161.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 4,
+      "failed": 12,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2583,
+        "completion_tokens": 877,
+        "total_tokens": 3460,
+        "eval_seconds": 158.1
+      },
+      "seconds": 161.2,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_prefix",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_prefix_suffix",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_prefix_suffix_suffix",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_prefix_suffix_suffix_suffix",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_prefix_suffix_suffix_suffix_suffix",
+    "TestYoutubeDL::test_build_format_filter_invalid_value_with_unit_suffix",
+    "TestYoutubeDL::test_build_format_filter_numeric",
+    "TestYoutubeDL::test_build_format_filter_numeric_none_inclusive",
+    "TestYoutubeDL::test_build_format_filter_string",
+    "TestYoutubeDL::test_build_format_filter_string_negation",
+    "TestYoutubeDL::test_build_format_filter_string_none_inclusive"
+  ],
+  "target_lines": 62,
+  "final_passed": 4,
+  "final_failed": 0,
+  "seconds": 636.5,
+  "tokens": 12633,
+  "status": "ok"
+}

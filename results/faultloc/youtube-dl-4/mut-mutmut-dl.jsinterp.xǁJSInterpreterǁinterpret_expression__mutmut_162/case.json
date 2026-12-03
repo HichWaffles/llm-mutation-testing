@@ -1,0 +1,219 @@
+{
+  "tests": 1076,
+  "failing": [
+    "test_round2_b103.test_splice_with_negative_index",
+    "test_round2_b103.test_splice_with_negative_index_and_count",
+    "test_round2_b103.test_splice_with_negative_index_and_zero_count",
+    "test_round2_b112.test_splice_method",
+    "test_round2_b145.test_splice_method",
+    "test_round2_b16.test_member_function_call_with_index_and_count",
+    "test_round2_b16.test_member_function_call_with_index_and_count_and_args_and_no_return_and_no_args",
+    "test_round2_b18.test_member_access_splice",
+    "test_round2_b69.test_member_access_with_valid_expression_with_local_vars_and_method_with_args",
+    "test_round2_b81.test_array_splice",
+    "test_round2_b86.test_splice",
+    "test_round2_b90.test_splice",
+    "test_round2_b90.test_member_access_with_method_and_multiple_args"
+  ],
+  "scope_lines": 174,
+  "faulty": [
+    [
+      "youtube_dl/jsinterp.py",
+      151
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/jsinterp.py",
+      151
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0115,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        149,
+        0.9806
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        150,
+        0.9806
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        151,
+        0.9806
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        144,
+        0.9717
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        146,
+        0.9717
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        157,
+        0.9534
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        158,
+        0.9534
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        132,
+        0.9284
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        138,
+        0.9268
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        127,
+        0.926
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0115,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        149,
+        0.6183
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        150,
+        0.6183
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        151,
+        0.6183
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        144,
+        0.5436
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        146,
+        0.5436
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        132,
+        0.3699
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        138,
+        0.3661
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        127,
+        0.3642
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        128,
+        0.3642
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        129,
+        0.3642
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 92,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5287,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/jsinterp.py",
+        211
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        167
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        168
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        169
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        170
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        171
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        172
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        173
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        174
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        175
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 5,
+    "functions_cut": 0,
+    "tokens": 4409,
+    "seconds": 426.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-4",
+  "case": "mut-mutmut-dl.jsinterp.x\u01c1JSInterpreter\u01c1interpret_expression__mutmut_162",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.jsinterp.x\u01c1JSInterpreter\u01c1interpret_expression__mutmut_162",
+    "function": "JSInterpreter.interpret_expression",
+    "diff": "--- youtube_dl/jsinterp.py\n+++ youtube_dl/jsinterp.py\n@@ -91,7 +91,7 @@\n         else:\n             argvals = tuple([\n                 self.interpret_expression(v, local_vars, allow_recursion)\n-                for v in arg_str.split(',')])\n+                for v in arg_str.split(None)])\n \n         if member == 'split':\n             assert argvals == ('',)"
+  },
+  "seconds": 452.9
+}

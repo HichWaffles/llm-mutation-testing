@@ -1,0 +1,207 @@
+{
+  "tests": 29,
+  "failing": [
+    "test_round1_b9.test_process_ie_result_url_transparent_with_extract_flat_in_playlist"
+  ],
+  "scope_lines": 1151,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      833
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      833
+    ]
+  ],
+  "tarantula": {
+    "rank": 1035.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.8997,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        570,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        573,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        574,
+        1.0
+      ],
+      [
+        "youtube_dl/extractor/common.py",
+        370,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        785,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        786,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        440,
+        0.9655
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        441,
+        0.9655
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        449,
+        0.9655
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        450,
+        0.9655
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1035.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.8997,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        570,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        573,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        574,
+        1.0
+      ],
+      [
+        "youtube_dl/extractor/common.py",
+        370,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        785,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        786,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        440,
+        0.7071
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        441,
+        0.7071
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        449,
+        0.7071
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        450,
+        0.7071
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 96,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.0834,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        574
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        573
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        572
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        571
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        570
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        569
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        568
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        567
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        566
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        565
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 17,
+    "functions_cut": 171,
+    "tokens": 4416,
+    "seconds": 84.1
+  },
+  "status": "ok",
+  "bug": "youtube-dl-18",
+  "case": "mut-cosmic_ray-outubeDL.py_833_30_core_ReplaceComparisonOperator_Eq_IsNot_5",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/YoutubeDL.py:833:30:core/ReplaceComparisonOperator_Eq_IsNot:5",
+    "function": "process_ie_result",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -830,7 +830,7 @@\n         if result_type in ('url', 'url_transparent'):\n             ie_result['url'] = sanitize_url(ie_result['url'])\n             extract_flat = self.params.get('extract_flat', False)\n-            if ((extract_flat == 'in_playlist' and 'playlist' in extra_info) or\n+            if ((extract_flat is not 'in_playlist' and 'playlist' in extra_info) or\n                     extract_flat is True):\n                 if self.params.get('forcejson', False):\n                     self.to_stdout(json.dumps(ie_result))"
+  },
+  "seconds": 94.5
+}

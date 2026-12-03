@@ -1,0 +1,160 @@
+{
+  "tests": 51,
+  "failing": [
+    "test_generated.test_get_elements_by_attribute_normal",
+    "test_generated.test_get_elements_by_attribute_normal_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_quotes",
+    "test_generated.test_get_elements_by_attribute_normal_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_single_quote_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_single_quote_no_escape",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M1",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M2",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M3",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M4",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M5",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M6",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M7",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M8",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M9",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M10",
+    "test_round1_b1.test_get_elements_by_attribute_coverage_gap",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M11",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M12",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M13",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M14",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M15",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M16",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M17",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M18",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M1",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M2",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M3",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M4",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M5",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M6",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M7",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M8",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M9",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M10",
+    "test_round2_b1.test_get_elements_by_attribute_coverage_gap",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M11",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M12",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M13",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M14",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M15",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M16",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M17",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M18"
+  ],
+  "scope_lines": 4,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      374
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      374
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        363,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        365,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        366,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        374,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        363,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        365,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        366,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        374,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.25,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        374
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1827,
+    "seconds": 63.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-20",
+  "case": "mut-cosmic_ray-be_dl_utils.py_374_8_core_ReplaceBinaryOperator_Mod_BitXor_8",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_BitXor:8",
+    "function": "get_elements_by_attribute",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' ^ (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+  },
+  "seconds": 83.2
+}

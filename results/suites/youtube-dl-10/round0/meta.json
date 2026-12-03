@@ -1,0 +1,87 @@
+{
+  "bug": "youtube-dl-10",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 481,
+        "total_tokens": 1041,
+        "eval_seconds": 70.0
+      },
+      "seconds": 70.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2017,
+        "completion_tokens": 491,
+        "total_tokens": 2508,
+        "eval_seconds": 83.2
+      },
+      "seconds": 84.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 2,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1874,
+        "completion_tokens": 380,
+        "total_tokens": 2254,
+        "eval_seconds": 63.8
+      },
+      "seconds": 66.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 2,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1790,
+        "completion_tokens": 380,
+        "total_tokens": 2170,
+        "eval_seconds": 63.6
+      },
+      "seconds": 66.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    }
+  ],
+  "pruned": [
+    "test_js_to_json_hypothesis",
+    "test_js_to_json_invalid_json",
+    "test_js_to_json_normal"
+  ],
+  "target_lines": 23,
+  "final_passed": 2,
+  "final_failed": 0,
+  "seconds": 304.1,
+  "tokens": 7973,
+  "status": "ok"
+}

@@ -1,0 +1,738 @@
+{
+  "key": "youtube-dl-10",
+  "tests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:js_to_json"
+  ],
+  "real_bug": {
+    "fixed_passed": 5,
+    "fixed_failed": 0,
+    "buggy_passed": 5,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "youtube-dl/10/buggy/youtube_dl/extractor/walla.py:23: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:182\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:182: SyntaxWarning: invalid escape sequence '\\.'\n    _VALID_URL = 'http://(?:www\\.)?wdrmaus\\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\\.php5|(?<!index)\\.php5|/(?:$|[?#]))'\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:189\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:189: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:199\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/wdr.py:199: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/webofstories.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/webofstories.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/webofstories.py:33\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/webofstories.py:33: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/xbef.py:19\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/xbef.py:19: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:26\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:26: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:42\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:42: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:59\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/xuite.py:59: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/yesjapan.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/yesjapan.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/ynet.py:20\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/ynet.py:28\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/youku.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/youku.py:45: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/yourupload.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/yourupload.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n../../../bugs/youtube-dl/10/buggy/youtube_dl/extractor/zingmp3.py:61\n  /home/hicc/work/ltm/bugs/youtube-dl/10/buggy/youtube_dl/extractor/zingmp3.py:61: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n<unknown>:785\n  <unknown>:785: SyntaxWarning: invalid escape sequence '\\d'\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n5 passed, 256 warnings in 1.01s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 13,
+      "total": 13,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 6,
+      "total": 6,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "js_to_json",
+        "covered": 13,
+        "total": 13
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1547,
+          1548,
+          1549,
+          1550,
+          1551,
+          1552,
+          1553,
+          1554,
+          1555,
+          1560,
+          1562,
+          1567,
+          1568
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            1547,
+            1568
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 56,
+    "killed": 42,
+    "survived": 14,
+    "score": 75.0,
+    "by_status": {
+      "killed": 42,
+      "survived": 14
+    },
+    "seconds": 65.2,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_1",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = None\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_2",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = m.group(None)\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_3",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = m.group(1)\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_4",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v not in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_5",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('XXtrueXX', 'false', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_6",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('TRUE', 'false', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_7",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'XXfalseXX', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_8",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'FALSE', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_9",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'false', 'XXnullXX'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_10",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'false', 'NULL'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_11",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         v = m.group(0)\n         if v in ('true', 'false', 'null'):\n             return v\n-        if v.startswith('\"'):\n+        if v.startswith(None):\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_12",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         v = m.group(0)\n         if v in ('true', 'false', 'null'):\n             return v\n-        if v.startswith('\"'):\n+        if v.startswith('XX\"XX'):\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_13",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n             return v\n         if v.startswith('\"'):\n             return v\n-        if v.startswith(\"'\"):\n+        if v.startswith(None):\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_14",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n             return v\n         if v.startswith('\"'):\n             return v\n-        if v.startswith(\"'\"):\n+        if v.startswith(\"XX'XX\"):\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_15",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = None\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_16",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[2:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_17",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:+1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_18",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:-2]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_19",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,11 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            v = None\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_20",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n+            v = re.sub(None, lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_21",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,11 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", None, v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_22",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group(0)], None)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_23",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n+            v = re.sub(lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_24",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,11 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_25",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group(0)], )\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_26",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n+            v = re.sub(r\"XX\\\\\\\\|\\\\'|\\\"XX\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_27",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,11 +7,7 @@\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: None, v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_28",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n+                'XX\\\\\\\\XX': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_29",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         if v.startswith(\"'\"):\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n+                '\\\\\\\\': 'XX\\\\\\\\XX',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_30",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n+                \"XX\\\\'XX\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n         return '\"%s\"' % v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_31",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n+                \"\\\\'\": \"XX'XX\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n         return '\"%s\"' % v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_32",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n+                'XX\"XX': '\\\\\"',\n             }[m.group(0)], v)\n         return '\"%s\"' % v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_33",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n+                '\"': 'XX\\\\\"XX',\n             }[m.group(0)], v)\n         return '\"%s\"' % v"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_34",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group(None)], v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_35",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group(1)], v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_36",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' / v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_37",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return 'XX\"%s\"XX' % v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_38",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%S\"' % v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_39",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,10 +14,6 @@\n             }[m.group(0)], v)\n         return '\"%s\"' % v\n \n-    res = re.sub(r'''(?x)\n-        \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n-        '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n-        [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+    res = None\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_40",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,10 +14,6 @@\n             }[m.group(0)], v)\n         return '\"%s\"' % v\n \n-    res = re.sub(r'''(?x)\n-        \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n-        '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n-        [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+    res = re.sub(None, fix_kv, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_41",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+        ''', None, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_42",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+        ''', fix_kv, None)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_43",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,10 +14,6 @@\n             }[m.group(0)], v)\n         return '\"%s\"' % v\n \n-    res = re.sub(r'''(?x)\n-        \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n-        '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n-        [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+    res = re.sub(fix_kv, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_44",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+        ''', code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_45",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n-        ''', fix_kv, code)\n+        ''', fix_kv, )\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_46",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = None\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_47",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(None, lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_48",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', None, res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_49",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), None)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_50",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_51",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_52",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), )\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_53",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r'XX,(\\s*\\])XX', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_54",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: None, res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_55",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(None), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_56",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(2), res)\n     return res"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 28,
+    "killed": 24,
+    "survived": 4,
+    "score": 85.7,
+    "by_status": {
+      "killed": 24,
+      "survived": 4
+    },
+    "seconds": 72.1,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_Add:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' + v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_Sub:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' - v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_Mul:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' * v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_Div:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' / v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_FloorDiv:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' // v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_Pow:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' ** v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_RShift:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' >> v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_LShift:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' << v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_BitOr:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' | v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_BitAnd:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' & v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1560:22:core/ReplaceBinaryOperator_Mod_BitXor:24",
+        "function": "fix_kv",
+        "line": 1560,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1557,7 +1557,7 @@\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n             }[m.group(0)], v)\n-        return '\"%s\"' % v\n+        return '\"%s\"' ^ v\n \n     res = re.sub(r'''(?x)\n         \"(?:[^\"\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^\"\\\\]*\"|"
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:20:core/ReplaceUnaryOperator_USub_UAdd:11",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:+1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:20:core/ReplaceUnaryOperator_USub_Invert:11",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:~1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:20:core/ReplaceUnaryOperator_USub_Not:11",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:not 1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:20:core/ReplaceUnaryOperator_Delete_USub:11",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1549:11:core/AddNot:172",
+        "function": "fix_kv",
+        "line": 1549,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1546,7 +1546,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if not v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):\n             return v"
+      },
+      {
+        "id": "youtube_dl/utils.py:1551:11:core/AddNot:173",
+        "function": "fix_kv",
+        "line": 1551,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1548,7 +1548,7 @@\n         v = m.group(0)\n         if v in ('true', 'false', 'null'):\n             return v\n-        if v.startswith('\"'):\n+        if not v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n             v = v[1:-1]"
+      },
+      {
+        "id": "youtube_dl/utils.py:1553:11:core/AddNot:174",
+        "function": "fix_kv",
+        "line": 1553,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1550,7 +1550,7 @@\n             return v\n         if v.startswith('\"'):\n             return v\n-        if v.startswith(\"'\"):\n+        if not v.startswith(\"'\"):\n             v = v[1:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',"
+      },
+      {
+        "id": "youtube_dl/utils.py:1548:20:core/NumberReplacer:388",
+        "function": "fix_kv",
+        "line": 1548,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1545,7 +1545,7 @@\n \n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = m.group( 1)\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1548:20:core/NumberReplacer:389",
+        "function": "fix_kv",
+        "line": 1548,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1545,7 +1545,7 @@\n \n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = m.group( -1)\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:18:core/NumberReplacer:390",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[ 2:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:18:core/NumberReplacer:391",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[ 0:-1]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:21:core/NumberReplacer:392",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:- 2]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1554:21:core/NumberReplacer:393",
+        "function": "fix_kv",
+        "line": 1554,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1551,7 +1551,7 @@\n         if v.startswith('\"'):\n             return v\n         if v.startswith(\"'\"):\n-            v = v[1:-1]\n+            v = v[1:- 0]\n             v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\","
+      },
+      {
+        "id": "youtube_dl/utils.py:1559:22:core/NumberReplacer:394",
+        "function": "fix_kv",
+        "line": 1559,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1556,7 +1556,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group( 1)], v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1559:22:core/NumberReplacer:395",
+        "function": "fix_kv",
+        "line": 1559,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1556,7 +1556,7 @@\n                 '\\\\\\\\': '\\\\\\\\',\n                 \"\\\\'\": \"'\",\n                 '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            }[m.group( -1)], v)\n         return '\"%s\"' % v\n \n     res = re.sub(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1567:48:core/NumberReplacer:396",
+        "function": "js_to_json",
+        "line": 1567,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1564,7 +1564,7 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 2), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1567:48:core/NumberReplacer:397",
+        "function": "js_to_json",
+        "line": 1567,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1564,7 +1564,7 @@\n         '(?:[^'\\\\]*(?:\\\\\\\\|\\\\['\"nu]))*[^'\\\\]*'|\n         [a-zA-Z_][.a-zA-Z_0-9]*\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 0), res)\n     return res"
+      }
+    ]
+  },
+  "seconds": 146.9
+}

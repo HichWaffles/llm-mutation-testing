@@ -1,0 +1,233 @@
+{
+  "tests": 67,
+  "failing": [
+    "test_round1_b1.test_match_one_comparison_operators",
+    "test_round1_b1.test_match_one_parse_filesize_with_string",
+    "test_round1_b4.test_match_one_mutant_M31",
+    "test_round1_b4.test_match_one_mutant_M32",
+    "test_round1_b4.test_match_one_mutant_M33",
+    "test_round1_b4.test_match_one_mutant_M34",
+    "test_round1_b4.test_match_one_mutant_M35",
+    "test_round1_b4.test_match_one_mutant_M36",
+    "test_round1_b4.test_match_one_mutant_M37",
+    "test_round1_b4.test_match_one_mutant_M38",
+    "test_round1_b4.test_match_one_mutant_M39",
+    "test_round1_b4.test_match_one_mutant_M40",
+    "test_round1_b7.test_match_one_invalid_integer_value",
+    "test_round1_b9.test_match_one_invalid_comparison",
+    "test_round1_b9.test_match_one_invalid_none_inclusive",
+    "test_round2_b1.test_match_one_comparison_operator_string_value_failure",
+    "test_round2_b1.test_match_one_invalid_integer_value_failure",
+    "test_round2_b1.test_match_one_invalid_filter_part_failure",
+    "test_round2_b1.test_match_one_operator_none_inclusive_with_string_failure",
+    "test_round2_b1.test_match_one_comparison_operator_number_failure",
+    "test_round2_b1.test_match_one_unary_operator_failure",
+    "test_round2_b1.test_match_one_string_comparison_failure",
+    "test_round2_b1.test_match_one_unary_and_string_operators_failure",
+    "test_round2_b1.test_match_one_integer_comparison_failure",
+    "test_round2_b1.test_match_one_invalid_comparison_failure",
+    "test_round2_b1.test_match_one_invalid_operator_failure",
+    "test_round2_b1.test_match_one_invalid_none_inclusive_failure"
+  ],
+  "scope_lines": 114,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2556
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2556
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0132,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2555,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2556,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2554,
+        0.7692
+      ],
+      [
+        "youtube_dl/utils.py",
+        2547,
+        0.7547
+      ],
+      [
+        "youtube_dl/utils.py",
+        2544,
+        0.6557
+      ],
+      [
+        "youtube_dl/utils.py",
+        2545,
+        0.6557
+      ],
+      [
+        "youtube_dl/utils.py",
+        2546,
+        0.6557
+      ],
+      [
+        "youtube_dl/utils.py",
+        2552,
+        0.64
+      ],
+      [
+        "youtube_dl/utils.py",
+        2553,
+        0.64
+      ],
+      [
+        "youtube_dl/utils.py",
+        2524,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0132,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2555,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2556,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2554,
+        0.8321
+      ],
+      [
+        "youtube_dl/utils.py",
+        2547,
+        0.8216
+      ],
+      [
+        "youtube_dl/utils.py",
+        2544,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2545,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2546,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2524,
+        0.6348
+      ],
+      [
+        "youtube_dl/utils.py",
+        2525,
+        0.6348
+      ],
+      [
+        "youtube_dl/utils.py",
+        2526,
+        0.6348
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0088,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2556
+      ],
+      [
+        "youtube_dl/utils.py",
+        2555
+      ],
+      [
+        "youtube_dl/utils.py",
+        2554
+      ],
+      [
+        "youtube_dl/utils.py",
+        2553
+      ],
+      [
+        "youtube_dl/utils.py",
+        2552
+      ],
+      [
+        "youtube_dl/utils.py",
+        2551
+      ],
+      [
+        "youtube_dl/utils.py",
+        2550
+      ],
+      [
+        "youtube_dl/utils.py",
+        2549
+      ],
+      [
+        "youtube_dl/utils.py",
+        2548
+      ],
+      [
+        "youtube_dl/utils.py",
+        2547
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 2427,
+    "seconds": 44.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-1",
+  "case": "mut-cosmic_ray-dl_utils.py_2556_66_core_ReplaceBinaryOperator_Mod_LShift_38",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:2556:66:core/ReplaceBinaryOperator_Mod_LShift:38",
+    "function": "_match_one",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2553,7 +2553,7 @@\n                 isinstance(actual_value, compat_str)):\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n-                    'Operator %s does not support string values!' % m.group('op'))\n+                    'Operator %s does not support string values!' << m.group('op'))\n             comparison_value = m.group('quotedstrval') or m.group('strval') or m.group('intval')\n             quote = m.group('quote')\n             if quote is not None:"
+  },
+  "seconds": 53.6
+}

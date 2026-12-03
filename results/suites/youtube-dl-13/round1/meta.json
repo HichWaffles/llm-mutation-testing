@@ -1,0 +1,274 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 16,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1405,
+            "completion_tokens": 1274,
+            "total_tokens": 2679,
+            "eval_seconds": 239.6
+          },
+          "seconds": 243.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2665,
+            "completion_tokens": 1274,
+            "total_tokens": 3939,
+            "eval_seconds": 256.6
+          },
+          "seconds": 262.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_urljoin_coverage_gap_1",
+        "test_urljoin_coverage_gap_2",
+        "test_urljoin_coverage_gap_3",
+        "test_urljoin_coverage_gap_4",
+        "test_urljoin_mutant_M10"
+      ],
+      "tests_added": 10,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1019,
+            "completion_tokens": 633,
+            "total_tokens": 1652,
+            "eval_seconds": 114.8
+          },
+          "seconds": 117.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1984,
+            "completion_tokens": 683,
+            "total_tokens": 2667,
+            "eval_seconds": 132.7
+          },
+          "seconds": 135.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_urljoin_invalid_base"
+      ],
+      "tests_added": 16,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = None",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = path.decode(None)",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_2"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = path.decode('XXutf-8XX')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = path.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_4"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) and not path:",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_5"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1869:40:core/ReplaceOrWithAnd:19"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[a-za-z][a-za-z0-9+-.]*:)?//', path):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_13"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = None",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_15"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = base.decode(None)",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_16"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = base.decode('XXutf-8XX')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_17"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = base.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_18"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-            r'^(?:https?:)?//', base):\n+            r'XX^(?:https?:)?//XX', base):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_26"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            r'^(?:https?:)?//', base):\n+            r'^(?:HTTPS?:)?//', base):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_27"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(None, path)",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_28"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(base, None)",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_29"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(path)",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_30"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-    return compat_urlparse.urljoin(base, path)\n+    return compat_urlparse.urljoin(base, )",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_31"
+        ]
+      },
+      "sid": "M16"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  1868: path = path.decode('utf-8')\n  1874: base = base.decode('utf-8')\n  1878: return compat_urlparse.urljoin(base, path)\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1867->1868    line 1867: if isinstance(path, bytes):\n  1873->1874    line 1873: if isinstance(base, bytes):\n  1875->1878    line 1875: if not isinstance(base, compat_str) or not re.match(",
+  "final_passed": 37,
+  "final_failed": 0,
+  "tests_added": 26,
+  "tokens": 10937,
+  "seconds": 792.3,
+  "status": "ok",
+  "bug": "youtube-dl-13",
+  "python": "3.12"
+}

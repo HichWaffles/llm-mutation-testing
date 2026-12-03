@@ -1,0 +1,230 @@
+{
+  "tests": 64,
+  "failing": [
+    "test_generated_p1.test_format_meter_with_total",
+    "test_round1_b13.test_format_meter_with_total_and_rate",
+    "test_round1_b4.test_format_meter_n_equal_to_total",
+    "test_round1_b9.test_format_meter_rate_fmt_uppercase",
+    "test_round1_b9.test_format_meter_elapsed_uppercase",
+    "test_round1_b9.test_format_meter_remaining_uppercase",
+    "test_round1_b9.test_format_meter_l_bar_uppercase",
+    "test_round1_b9.test_format_meter_r_bar_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_rate",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_specified",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_rate_fmt_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_elapsed_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_remaining_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_l_bar_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_r_bar_uppercase",
+    "test_round2_b14.test_format_meter_unicode_char_multiplication",
+    "test_round2_b14.test_format_meter_unicode_char_division",
+    "test_round2_b14.test_format_meter_unicode_char_integer_division",
+    "test_round2_b14.test_format_meter_unicode_char_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_power",
+    "test_round2_b14.test_format_meter_whitespace_padding_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_right_shift",
+    "test_round2_b14.test_format_meter_whitespace_padding_right_shift"
+  ],
+  "scope_lines": 76,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      245
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      245
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0132,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        245,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        232,
+        0.7843
+      ],
+      [
+        "tqdm/_tqdm.py",
+        236,
+        0.7843
+      ],
+      [
+        "tqdm/_tqdm.py",
+        233,
+        0.6471
+      ],
+      [
+        "tqdm/_tqdm.py",
+        224,
+        0.625
+      ],
+      [
+        "tqdm/_tqdm.py",
+        225,
+        0.625
+      ],
+      [
+        "tqdm/_tqdm.py",
+        168,
+        0.5714
+      ],
+      [
+        "tqdm/_tqdm.py",
+        176,
+        0.5405
+      ],
+      [
+        "tqdm/_tqdm.py",
+        177,
+        0.5405
+      ],
+      [
+        "tqdm/_tqdm.py",
+        182,
+        0.5405
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0132,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        245,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        232,
+        0.8281
+      ],
+      [
+        "tqdm/_tqdm.py",
+        236,
+        0.8281
+      ],
+      [
+        "tqdm/_tqdm.py",
+        168,
+        0.6667
+      ],
+      [
+        "tqdm/_tqdm.py",
+        176,
+        0.6433
+      ],
+      [
+        "tqdm/_tqdm.py",
+        177,
+        0.6433
+      ],
+      [
+        "tqdm/_tqdm.py",
+        182,
+        0.6433
+      ],
+      [
+        "tqdm/_tqdm.py",
+        183,
+        0.6433
+      ],
+      [
+        "tqdm/_tqdm.py",
+        185,
+        0.6433
+      ],
+      [
+        "tqdm/_tqdm.py",
+        186,
+        0.6433
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0132,
+    "named_rank": 1,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        245
+      ],
+      [
+        "tqdm/_tqdm.py",
+        244
+      ],
+      [
+        "tqdm/_tqdm.py",
+        243
+      ],
+      [
+        "tqdm/_tqdm.py",
+        242
+      ],
+      [
+        "tqdm/_tqdm.py",
+        241
+      ],
+      [
+        "tqdm/_tqdm.py",
+        240
+      ],
+      [
+        "tqdm/_tqdm.py",
+        239
+      ],
+      [
+        "tqdm/_tqdm.py",
+        238
+      ],
+      [
+        "tqdm/_tqdm.py",
+        237
+      ],
+      [
+        "tqdm/_tqdm.py",
+        236
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 4177,
+    "seconds": 605.9
+  },
+  "status": "ok",
+  "bug": "tqdm-8",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_245_62_core_ReplaceBinaryOperator_Mul_BitOr_5",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:245:62:core/ReplaceBinaryOperator_Mul_BitOr:5",
+    "function": "format_meter",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -242,7 +242,7 @@\n                     else ' '\n \n             else:\n-                bar_length, frac_bar_length = divmod(int(frac * N_BARS * 8), 8)\n+                bar_length, frac_bar_length = divmod(int(frac | N_BARS * 8), 8)\n \n                 bar = _unich(0x2588) * bar_length\n                 frac_bar = _unich(0x2590 - frac_bar_length) \\"
+  },
+  "seconds": 706.8
+}

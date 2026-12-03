@@ -1,0 +1,222 @@
+{
+  "tests": 67,
+  "failing": [
+    "test_generated.test_match_one_unary_operators",
+    "test_round1_b1.test_match_one_unary_operators",
+    "test_round1_b10.test_match_one_unary_operator_true",
+    "test_round1_b11.test_match_one_invalid_filter_part_success",
+    "test_round1_b11.test_match_one_invalid_filter_part_success_mutant_M101",
+    "test_round1_b11.test_match_one_invalid_filter_part_success_mutant_M105",
+    "test_round1_b11.test_match_one_invalid_filter_part_success_mutant_M109",
+    "test_round1_b11.test_match_one_invalid_filter_part_success_mutant_M113",
+    "test_round1_b13.test_match_one_unary_operators",
+    "test_round1_b2.test_match_one_unary_operators",
+    "test_round1_b3.test_match_one_unary_operator",
+    "test_round1_b4.test_match_one_unary_operators",
+    "test_round1_b5.test_match_one_unary_and_string_operators",
+    "test_round1_b8.test_match_one_unary_operators",
+    "test_round1_b9.test_match_one_unary_operators",
+    "test_round2_b3.test_match_one_unary_operator_mutant_M24"
+  ],
+  "scope_lines": 114,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2588
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2588
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0175,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2586,
+        0.9623
+      ],
+      [
+        "youtube_dl/utils.py",
+        2587,
+        0.9623
+      ],
+      [
+        "youtube_dl/utils.py",
+        2588,
+        0.9623
+      ],
+      [
+        "youtube_dl/utils.py",
+        2576,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2577,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2578,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2580,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2583,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2584,
+        0.9273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2585,
+        0.9273
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0175,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2586,
+        0.9428
+      ],
+      [
+        "youtube_dl/utils.py",
+        2587,
+        0.9428
+      ],
+      [
+        "youtube_dl/utils.py",
+        2588,
+        0.9428
+      ],
+      [
+        "youtube_dl/utils.py",
+        2576,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2577,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2578,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2580,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2583,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2584,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        2585,
+        0.8944
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 4,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0351,
+    "named_rank": 4,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2576
+      ],
+      [
+        "youtube_dl/utils.py",
+        2580
+      ],
+      [
+        "youtube_dl/utils.py",
+        2584
+      ],
+      [
+        "youtube_dl/utils.py",
+        2588
+      ],
+      [
+        "youtube_dl/utils.py",
+        2590
+      ],
+      [
+        "youtube_dl/utils.py",
+        2543
+      ],
+      [
+        "youtube_dl/utils.py",
+        2545
+      ],
+      [
+        "youtube_dl/utils.py",
+        2546
+      ],
+      [
+        "youtube_dl/utils.py",
+        2548
+      ],
+      [
+        "youtube_dl/utils.py",
+        2550
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 2087,
+    "seconds": 46.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-1",
+  "case": "mut-mutmut-youtube_dl.utils.x__match_one__mutmut_155",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x__match_one__mutmut_155",
+    "function": "_match_one",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -63,6 +63,6 @@\n     if m:\n         op = UNARY_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        return op(actual_value)\n+        return op(None)\n \n     raise ValueError('Invalid filter part %r' % filter_part)"
+  },
+  "seconds": 53.2
+}

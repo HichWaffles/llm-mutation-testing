@@ -1,0 +1,1049 @@
+{
+  "key": "youtube-dl-33",
+  "tests": {
+    "passed": 43,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:parse_iso8601"
+  ],
+  "real_bug": {
+    "fixed_passed": 43,
+    "fixed_failed": 0,
+    "buggy_passed": 43,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "be_dl/extractor/vporn.py:44\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vporn.py:44: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:45: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102e7e63057-5ebc-4f5c-4065-6ce4ebde131f\\.jpg$',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:65\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:65: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102265d5a9f-0f17-4f6b-5753-adf08484ee1e\\.jpg$',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:84\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vube.py:84: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/10283ab622a-86c9-4681-51f2-30d1f65774af\\.jpg$',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/vulture.py:25\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/vulture.py:25: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg$',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/walla.py:23\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/walla.py:23: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:150\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:150: SyntaxWarning: invalid escape sequence '\\.'\n    _VALID_URL = 'http://(?:www\\.)?wdrmaus\\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\\.php5|(?<!index)\\.php5|/(?:$|[?#]))'\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:157\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:157: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:167\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/wdr.py:167: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/xbef.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/xbef.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/ynet.py:20\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/ynet.py:28\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/youku.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/youku.py:45: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n../../../bugs/youtube-dl/33/buggy/youtube_dl/extractor/yourupload.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/33/buggy/youtube_dl/extractor/yourupload.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n<unknown>:1013\n  <unknown>:1013: SyntaxWarning: invalid escape sequence '\\d'\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n43 passed, 173 warnings in 1.13s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 13,
+      "total": 13,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 6,
+      "total": 6,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "parse_iso8601",
+        "covered": 13,
+        "total": 13
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          924,
+          925,
+          927,
+          930,
+          931,
+          933,
+          934,
+          935,
+          937,
+          938,
+          941,
+          942,
+          943
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            924,
+            943
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 58,
+    "killed": 56,
+    "survived": 2,
+    "score": 96.6,
+    "by_status": {
+      "killed": 56,
+      "survived": 2
+    },
+    "seconds": 50.0,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_1",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def parse_iso8601(date_str, delimiter='T'):\n+def parse_iso8601(date_str, delimiter='XXTXX'):\n     \"\"\" Return a UNIX timestamp from the given date \"\"\"\n \n     if date_str is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_2",
+        "status": "survived",
+        "function": "parse_iso8601",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def parse_iso8601(date_str, delimiter='T'):\n+def parse_iso8601(date_str, delimiter='t'):\n     \"\"\" Return a UNIX timestamp from the given date \"\"\"\n \n     if date_str is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_3",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def parse_iso8601(date_str, delimiter='T'):\n     \"\"\" Return a UNIX timestamp from the given date \"\"\"\n \n-    if date_str is None:\n+    if date_str is not None:\n         return None\n \n     m = re.search("
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_4",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,9 +4,7 @@\n     if date_str is None:\n         return None\n \n-    m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n-        date_str)\n+    m = None\n     if not m:\n         timezone = datetime.timedelta()\n     else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_5",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n         return None\n \n     m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n+        None,\n         date_str)\n     if not m:\n         timezone = datetime.timedelta()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_6",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n \n     m = re.search(\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n-        date_str)\n+        None)\n     if not m:\n         timezone = datetime.timedelta()\n     else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_7",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,6 @@\n         return None\n \n     m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n         date_str)\n     if not m:\n         timezone = datetime.timedelta()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_8",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n \n     m = re.search(\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n-        date_str)\n+        )\n     if not m:\n         timezone = datetime.timedelta()\n     else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_9",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n         return None\n \n     m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n+        r'XX(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)XX',\n         date_str)\n     if not m:\n         timezone = datetime.timedelta()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_10",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n         return None\n \n     m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n+        r'(\\.[0-9]+)?(?:z$| ?(?p<sign>\\+|-)(?p<hours>[0-9]{2}):?(?p<minutes>[0-9]{2})$)',\n         date_str)\n     if not m:\n         timezone = datetime.timedelta()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_11",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n         return None\n \n     m = re.search(\n-        r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n+        r'(\\.[0-9]+)?(?:Z$| ?(?P<SIGN>\\+|-)(?P<HOURS>[0-9]{2}):?(?P<MINUTES>[0-9]{2})$)',\n         date_str)\n     if not m:\n         timezone = datetime.timedelta()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_12",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     m = re.search(\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n         date_str)\n-    if not m:\n+    if m:\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_13",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n         date_str)\n     if not m:\n-        timezone = datetime.timedelta()\n+        timezone = None\n     else:\n         date_str = date_str[:-len(m.group(0))]\n         if not m.group('sign'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_14",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = None\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_15",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:+len(m.group(0))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_16",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_17",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if not m.group(None):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_18",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if not m.group('XXsignXX'):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_19",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if not m.group('SIGN'):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_20",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n     else:\n         date_str = date_str[:-len(m.group(0))]\n         if not m.group('sign'):\n-            timezone = datetime.timedelta()\n+            timezone = None\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta("
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_21",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = None\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_22",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if (m.group('sign') == '+') and False else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_23",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if (m.group('sign') == '+') or True else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_24",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 2 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_25",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group(None) == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_26",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('XXsignXX') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_27",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('SIGN') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_28",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') != '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_29",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == 'XX+XX' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_30",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else +1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_31",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else -2\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_32",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,9 +15,7 @@\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n-            timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+            timezone = None\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_33",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=None,\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_34",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=None)\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_35",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,6 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_36",
+        "status": "survived",
+        "function": "parse_iso8601",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                )\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_37",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign / int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_38",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign * int(None),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_39",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign * int(m.group(None)),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_40",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign * int(m.group('XXhoursXX')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_41",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign * int(m.group('HOURS')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_42",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign / int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_43",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign * int(None))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_44",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign * int(m.group(None)))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_45",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign * int(m.group('XXminutesXX')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_46",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign * int(m.group('MINUTES')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_47",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n-    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n+    date_format = None\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_48",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n-    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n+    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(None)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_49",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n-    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n+    date_format = 'XX%Y-%m-%d{0}%H:%M:%SXX'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_50",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n-    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n+    date_format = '%y-%m-%d{0}%h:%m:%s'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_51",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n-    date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n+    date_format = '%Y-%M-%D{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_52",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = None\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_53",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) + timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_54",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(None, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_55",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, None) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_56",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_57",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,5 +19,5 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, ) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_iso8601__mutmut_58",
+        "status": "killed",
+        "function": "parse_iso8601",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,4 +20,4 @@\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n-    return calendar.timegm(dt.timetuple())\n+    return calendar.timegm(None)"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 61,
+    "killed": 58,
+    "survived": 3,
+    "score": 95.1,
+    "by_status": {
+      "killed": 58,
+      "survived": 3
+    },
+    "seconds": 117.0,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_Add:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) + timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_Mul:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) * timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_Div:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) / timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_FloorDiv:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) // timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_Mod:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) % timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_Pow:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) ** timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_RShift:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) >> timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_LShift:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) << timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_BitOr:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) | timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_BitAnd:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) & timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:942:59:core/ReplaceBinaryOperator_Sub_BitXor:2",
+        "function": "parse_iso8601",
+        "line": 942,
+        "operator": "core/ReplaceBinaryOperator_Sub_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -939,7 +939,7 @@\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n-    dt = datetime.datetime.strptime(date_str, date_format) - timezone\n+    dt = datetime.datetime.strptime(date_str, date_format) ^ timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_Add:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign + int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_Add:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign + int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_Sub:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign - int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_Sub:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign - int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_Div:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign / int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_Div:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign / int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_FloorDiv:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign // int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_FloorDiv:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign // int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_Mod:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign % int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_Mod:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign % int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_Pow:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign ** int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_Pow:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign ** int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_RShift:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign >> int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_RShift:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign >> int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_LShift:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign << int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_LShift:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign << int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_BitOr:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign | int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_BitOr:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign | int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_BitAnd:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign & int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_BitAnd:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign & int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:939:27:core/ReplaceBinaryOperator_Mul_BitXor:0",
+        "function": "parse_iso8601",
+        "line": 939,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -936,7 +936,7 @@\n         else:\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n-                hours=sign * int(m.group('hours')),\n+                hours=sign ^ int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone"
+      },
+      {
+        "id": "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_BitXor:1",
+        "function": "parse_iso8601",
+        "line": 940,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -937,7 +937,7 @@\n             sign = 1 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign ^ int(m.group('minutes')))\n     date_format = '%Y-%m-%d{0}%H:%M:%S'.format(delimiter)\n     dt = datetime.datetime.strptime(date_str, date_format) - timezone\n     return calendar.timegm(dt.timetuple())"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_NotEq:25",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') != '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_Lt:25",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') < '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_LtE:25",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_LtE",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') <= '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_Gt:25",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') > '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_GtE:25",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') >= '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_Is:19",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_Is",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') is '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_IsNot:19",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceComparisonOperator_Eq_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') is not '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:924:16:core/ReplaceComparisonOperator_Is_IsNot:10",
+        "function": "parse_iso8601",
+        "line": 924,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -921,7 +921,7 @@\n def parse_iso8601(date_str, delimiter='T'):\n     \"\"\" Return a UNIX timestamp from the given date \"\"\"\n \n-    if date_str is None:\n+    if date_str is not None:\n         return None\n \n     m = re.search("
+      },
+      {
+        "id": "youtube_dl/utils.py:933:29:core/ReplaceUnaryOperator_USub_UAdd:6",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:+len(m.group(0))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:52:core/ReplaceUnaryOperator_USub_UAdd:7",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else +1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:933:29:core/ReplaceUnaryOperator_USub_Invert:6",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:~len(m.group(0))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:52:core/ReplaceUnaryOperator_USub_Invert:7",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else ~1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:933:29:core/ReplaceUnaryOperator_USub_Not:6",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:not len(m.group(0))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:52:core/ReplaceUnaryOperator_USub_Not:7",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else not 1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:933:29:core/ReplaceUnaryOperator_Delete_USub:6",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:len(m.group(0))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:52:core/ReplaceUnaryOperator_Delete_USub:7",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else 1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:930:7:core/ReplaceUnaryOperator_Delete_Not:12",
+        "function": "parse_iso8601",
+        "line": 930,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -927,7 +927,7 @@\n     m = re.search(\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n         date_str)\n-    if not m:\n+    if  m:\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]"
+      },
+      {
+        "id": "youtube_dl/utils.py:934:11:core/ReplaceUnaryOperator_Delete_Not:13",
+        "function": "parse_iso8601",
+        "line": 934,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -931,7 +931,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if  m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl/utils.py:924:7:core/AddNot:103",
+        "function": "parse_iso8601",
+        "line": 924,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -921,7 +921,7 @@\n def parse_iso8601(date_str, delimiter='T'):\n     \"\"\" Return a UNIX timestamp from the given date \"\"\"\n \n-    if date_str is None:\n+    if not date_str is None:\n         return None\n \n     m = re.search("
+      },
+      {
+        "id": "youtube_dl/utils.py:930:7:core/AddNot:104",
+        "function": "parse_iso8601",
+        "line": 930,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -927,7 +927,7 @@\n     m = re.search(\n         r'(\\.[0-9]+)?(?:Z$| ?(?P<sign>\\+|-)(?P<hours>[0-9]{2}):?(?P<minutes>[0-9]{2})$)',\n         date_str)\n-    if not m:\n+    if not not m:\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]"
+      },
+      {
+        "id": "youtube_dl/utils.py:934:11:core/AddNot:105",
+        "function": "parse_iso8601",
+        "line": 934,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -931,7 +931,7 @@\n         timezone = datetime.timedelta()\n     else:\n         date_str = date_str[:-len(m.group(0))]\n-        if not m.group('sign'):\n+        if not not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n             sign = 1 if m.group('sign') == '+' else -1"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:24:core/AddNot:106",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if not m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:933:42:core/NumberReplacer:188",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:-len(m.group( 1))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:933:42:core/NumberReplacer:189",
+        "function": "parse_iso8601",
+        "line": 933,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -930,7 +930,7 @@\n     if not m:\n         timezone = datetime.timedelta()\n     else:\n-        date_str = date_str[:-len(m.group(0))]\n+        date_str = date_str[:-len(m.group( -1))]\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:19:core/NumberReplacer:190",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 2 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:19:core/NumberReplacer:191",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 0 if m.group('sign') == '+' else -1\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:53:core/NumberReplacer:192",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else - 2\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      },
+      {
+        "id": "youtube_dl/utils.py:937:53:core/NumberReplacer:193",
+        "function": "parse_iso8601",
+        "line": 937,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -934,7 +934,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else - 0\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+      }
+    ]
+  },
+  "seconds": 175.4
+}

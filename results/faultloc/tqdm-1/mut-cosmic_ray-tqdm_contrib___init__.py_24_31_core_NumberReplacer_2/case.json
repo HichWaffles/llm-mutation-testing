@@ -1,0 +1,220 @@
+{
+  "tests": 28,
+  "failing": [
+    "test_generated.test_tenumerate_normal",
+    "test_generated.test_tenumerate_total",
+    "test_generated.test_tenumerate_round_trip",
+    "test_round1_b1.test_tenumerate_no_numpy",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total",
+    "test_round1_b1.test_tenumerate_no_numpy_with_custom_tqdm",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total_none",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total_zero",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total_large",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total_large_positive",
+    "test_round1_b1.test_tenumerate_no_numpy_with_total_large_zero",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total",
+    "test_round2_b1.test_tenumerate_no_numpy_with_custom_tqdm",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_none",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_zero",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_large",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_large_positive",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_large_zero",
+    "test_round2_b1.test_tenumerate_no_numpy_with_total_large_positive_zero"
+  ],
+  "scope_lines": 318,
+  "faulty": [
+    [
+      "tqdm/contrib/__init__.py",
+      24
+    ]
+  ],
+  "faulty_executed": [],
+  "tarantula": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        82,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        83,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        84,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        85,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        103,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        104,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        105,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        106,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        114,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        518,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        146,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        149,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        150,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        151,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        152,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        155,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        170,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        171,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        173,
+        0.9512
+      ],
+      [
+        "tqdm/std.py",
+        174,
+        0.9512
+      ]
+    ]
+  },
+  "llm": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "named_rank": 1,
+    "picks": [
+      [
+        "tqdm/contrib/__init__.py",
+        24
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        33
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        34
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        35
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        36
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        37
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        38
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        39
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        40
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        41
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 19,
+    "functions_cut": 23,
+    "tokens": 4545,
+    "seconds": 62.6
+  },
+  "status": "ok",
+  "bug": "tqdm-1",
+  "case": "mut-cosmic_ray-tqdm_contrib___init__.py_24_31_core_NumberReplacer_2",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/contrib/__init__.py:24:31:core/NumberReplacer:2",
+    "function": "tenumerate",
+    "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -21,7 +21,7 @@\n             tqdm.write(x, file=self._wrapped, nolock=nolock)\n \n \n-def tenumerate(iterable, start=0, total=None, tqdm_class=tqdm_auto,\n+def tenumerate(iterable, start= 1, total=None, tqdm_class=tqdm_auto,\n                **tqdm_kwargs):\n     \"\"\"\n     Equivalent of `numpy.ndenumerate` or builtin `enumerate`."
+  },
+  "seconds": 68.0
+}

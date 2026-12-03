@@ -1,0 +1,904 @@
+{
+  "key": "youtube-dl-27",
+  "tests": {
+    "passed": 1,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:parse_dfxp_time_expr"
+  ],
+  "real_bug": {
+    "fixed_passed": 1,
+    "fixed_failed": 0,
+    "buggy_passed": 1,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "rning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:55\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:55: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:64\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:64: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:75\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xfileshare.py:75: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:43\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:43: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:60\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xuite.py:60: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/xvideos.py:55\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/xvideos.py:55: SyntaxWarning: invalid escape sequence '\\('\n    'mobileReplacePlayerDivTwoQual\\(([^)]+)\\)',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/yesjapan.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/yesjapan.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/yinyuetai.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/yinyuetai.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/ynet.py:20\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/ynet.py:28\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/youporn.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/youporn.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/youporn.py:46\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/youporn.py:46: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/yourupload.py:22\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/yourupload.py:22: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/zapiks.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/zapiks.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n../../../bugs/youtube-dl/27/buggy/youtube_dl/extractor/zingmp3.py:71\n  /home/hicc/work/ltm/bugs/youtube-dl/27/buggy/youtube_dl/extractor/zingmp3.py:71: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 413 warnings in 0.61s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 7,
+      "total": 8,
+      "pct": 87.5
+    },
+    "branch": {
+      "covered": 4,
+      "total": 6,
+      "pct": 66.7
+    },
+    "per_target": [
+      {
+        "target": "parse_dfxp_time_expr",
+        "covered": 7,
+        "total": 8
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1978,
+          1981,
+          1982,
+          1983,
+          1985,
+          1986,
+          1987
+        ],
+        "missing": [
+          1979
+        ],
+        "partial": [
+          1978,
+          1986
+        ],
+        "ranges": [
+          [
+            1978,
+            1987
+          ]
+        ],
+        "missing_branches": [
+          [
+            1978,
+            1979
+          ],
+          [
+            1986,
+            -1977
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 40,
+    "killed": 37,
+    "survived": 3,
+    "score": 92.5,
+    "by_status": {
+      "killed": 37,
+      "survived": 3
+    },
+    "seconds": 51.6,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_1",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_2",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = None\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_3",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(None, time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_4",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', None)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_5",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_6",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', )\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_7",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'XX^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$XX', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_8",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?p<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_9",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if not time_expr:\n         return\n \n-    mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n+    mobj = re.match(r'^(?P<TIME_OFFSET>\\d+(?:\\.\\d+)?)S?$', time_expr)\n     if mobj:\n         return float(mobj.group('time_offset'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_10",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(None)\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_11",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group(None))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_12",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group('XXtime_offsetXX'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_13",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n     if mobj:\n-        return float(mobj.group('time_offset'))\n+        return float(mobj.group('TIME_OFFSET'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_14",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = None\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_15",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(None, time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_16",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', None)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_17",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_18",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', )\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_19",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(r'XX^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$XX', time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_20",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) - float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_21",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) - 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_22",
+        "status": "survived",
+        "function": "parse_dfxp_time_expr",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 / int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_23",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3601 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_24",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(None) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_25",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(None)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_26",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(2)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_27",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 / int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_28",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 61 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_29",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(None) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_30",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(None)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_31",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(3)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_32",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_33",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(None, '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_34",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', None))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_35",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace('.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_36",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', ))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_37",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(None).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_38",
+        "status": "killed",
+        "function": "parse_dfxp_time_expr",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(4).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_39",
+        "status": "survived",
+        "function": "parse_dfxp_time_expr",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace('XX:XX', '.'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_40",
+        "status": "survived",
+        "function": "parse_dfxp_time_expr",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,4 +8,4 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', 'XX.XX'))"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 58,
+    "killed": 55,
+    "survived": 3,
+    "score": 94.8,
+    "by_status": {
+      "killed": 55,
+      "survived": 3
+    },
+    "seconds": 116.7,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Sub:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) - 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Sub:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) - float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Mul:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) * 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Mul:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) * float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Div:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) / 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Div:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) / float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_FloorDiv:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) // 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_FloorDiv:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) // float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Mod:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) % 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Mod:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) % float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_Pow:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) ** 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_Pow:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) ** float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_RShift:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) >> 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_RShift:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) >> float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_LShift:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) << 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_LShift:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) << float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitOr:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) | 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitOr:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) | float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitAnd:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) & 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitAnd:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) & float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:41:core/ReplaceBinaryOperator_Add_BitXor:28",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) ^ 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:67:core/ReplaceBinaryOperator_Add_BitXor:29",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) ^ float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Add:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 + int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Add:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 + int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Sub:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 - int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Sub:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 - int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Div:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 / int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Div:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 / int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_FloorDiv:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 // int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_FloorDiv:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 // int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Mod:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 % int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Mod:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 % int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Pow:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 ** int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_Pow:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 ** int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_RShift:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 >> int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_RShift:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 >> int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_LShift:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 << int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_LShift:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 << int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitOr:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 | int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitOr:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 | int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitAnd:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 & int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitAnd:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 & int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_BitXor:18",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 ^ int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:46:core/ReplaceBinaryOperator_Mul_BitXor:19",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 ^ int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1978:7:core/ReplaceUnaryOperator_Delete_Not:26",
+        "function": "parse_dfxp_time_expr",
+        "line": 1978,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1975,7 +1975,7 @@\n \n \n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if  time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1978:7:core/AddNot:224",
+        "function": "parse_dfxp_time_expr",
+        "line": 1978,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1975,7 +1975,7 @@\n \n \n def parse_dfxp_time_expr(time_expr):\n-    if not time_expr:\n+    if not not time_expr:\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1982:7:core/AddNot:225",
+        "function": "parse_dfxp_time_expr",
+        "line": 1982,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1979,7 +1979,7 @@\n         return\n \n     mobj = re.match(r'^(?P<time_offset>\\d+(?:\\.\\d+)?)s?$', time_expr)\n-    if mobj:\n+    if not mobj:\n         return float(mobj.group('time_offset'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1986:7:core/AddNot:226",
+        "function": "parse_dfxp_time_expr",
+        "line": 1986,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1983,7 +1983,7 @@\n         return float(mobj.group('time_offset'))\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n-    if mobj:\n+    if not mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:15:core/NumberReplacer:450",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3601 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:15:core/NumberReplacer:451",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3599 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:37:core/NumberReplacer:452",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group( 2)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:37:core/NumberReplacer:453",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group( 0)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:43:core/NumberReplacer:454",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 61 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:43:core/NumberReplacer:455",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 59 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:63:core/NumberReplacer:456",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group( 3)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:63:core/NumberReplacer:457",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group( 1)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:86:core/NumberReplacer:458",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group( 4).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1987:86:core/NumberReplacer:459",
+        "function": "parse_dfxp_time_expr",
+        "line": 1987,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group( 2).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+      }
+    ]
+  },
+  "seconds": 175.6
+}

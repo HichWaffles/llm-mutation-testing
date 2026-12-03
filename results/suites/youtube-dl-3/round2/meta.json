@@ -1,0 +1,112 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 1,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1001,
+            "completion_tokens": 776,
+            "total_tokens": 1777,
+            "eval_seconds": 137.5
+          },
+          "seconds": 137.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 14,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    },
+    {
+      "sid": "M1",
+      "reason": "The type check uses 'is' instead of '=='"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    assert type(s) == compat_str\n+    assert type(s) is compat_str",
+      "function": "unescapeHTML",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_Is:9"
+        ]
+      },
+      "sid": "M1"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 18,
+  "final_failed": 0,
+  "tests_added": 14,
+  "tokens": 1777,
+  "seconds": 142.9,
+  "status": "ok",
+  "bug": "youtube-dl-3",
+  "python": "3.12"
+}

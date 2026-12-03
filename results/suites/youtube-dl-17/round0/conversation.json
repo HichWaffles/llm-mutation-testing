@@ -1,0 +1,17 @@
+[
+  {
+    "step": 0,
+    "request": [
+      {
+        "role": "system",
+        "content": "You are an expert Python test engineer. You write pytest test suites that pin down the exact behaviour of existing code, so that any change to that behaviour makes a test fail.\n\nRules:\n- The code you are given is the reference implementation. Every test must PASS on it exactly as written.\n- Import the code under test from its module path as given. Do not copy or re-implement it.\n- Cover normal inputs, edge cases, boundary values, error paths (pytest.raises) and every branch you can see.\n- Assert exact return values. Avoid weak checks such as `is not None` or `isinstance` alone.\n- Where a function has a natural general property (round trip, idempotence, monotonicity, output always valid JSON, never raises on a class of inputs, ...), add Hypothesis property tests with @given. Do not use @settings; a profile is configured for you.\n- No network, no sleeping, no writing outside pytest's tmp_path. No print statements.\n- Environment: the Python version stated with the code, with pytest, hypothesis and the third-party packages the module under test imports (for example numpy or pandas) installed. Do not install anything.\n- Reply with exactly one ```python code block containing the complete test file, and nothing else."
+      },
+      {
+        "role": "user",
+        "content": "Write a pytest test file for `youtube_dl.utils.cli_bool_option`.\n\nThe tests run on Python 3.12.\n\n## Module `youtube_dl.utils` (file youtube_dl/utils.py)\n\n### Target: `cli_bool_option`\n```python\ndef cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n    param = params.get(param)\n    if param is None:\n        return []\n    assert isinstance(param, bool)\n    if separator:\n        return [command_option + separator + (true_value if param else false_value)]\n    return [command_option, true_value if param else false_value]\n```\n\nReturn the complete test file in one ```python block."
+      }
+    ],
+    "reply": "```python\nimport pytest\nfrom youtube_dl.utils import cli_bool_option\n\ndef test_cli_bool_option_true_no_separator():\n    params = {'option': True}\n    result = cli_bool_option(params, '--option', 'option')\n    assert result == ['--option', 'true']\n\ndef test_cli_bool_option_false_no_separator():\n    params = {'option': False}\n    result = cli_bool_option(params, '--option', 'option')\n    assert result == ['--option', 'false']\n\ndef test_cli_bool_option_true_with_separator():\n    params = {'option': True}\n    result = cli_bool_option(params, '--option', 'option', separator='=')\n    assert result == ['--option=true']\n\ndef test_cli_bool_option_false_with_separator():\n    params = {'option': False}\n    result = cli_bool_option(params, '--option', 'option', separator='=')\n    assert result == ['--option=false']\n\ndef test_cli_bool_option_missing_param():\n    params = {}\n    result = cli_bool_option(params, '--option', 'option')\n    assert result == []\n\ndef test_cli_bool_option_non_bool_param():\n    params = {'option': 'true'}\n    with pytest.raises(AssertionError):\n        cli_bool_option(params, '--option', 'option')\n```",
+    "temperature": 0.2
+  }
+]

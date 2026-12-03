@@ -1,0 +1,55 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 0,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 648,
+            "completion_tokens": 351,
+            "total_tokens": 999,
+            "eval_seconds": 58.1
+          },
+          "seconds": 70.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1123,
+            "completion_tokens": 339,
+            "total_tokens": 1462,
+            "eval_seconds": 62.5
+          },
+          "seconds": 64.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_str_to_int_empty_string"
+      ],
+      "tests_added": 5,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  3523: return int_str\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  3522->3523    line 3522: if not isinstance(int_str, compat_str):",
+  "final_passed": 9,
+  "final_failed": 0,
+  "tests_added": 5,
+  "tokens": 2461,
+  "seconds": 152.6,
+  "status": "ok",
+  "bug": "youtube-dl-11",
+  "python": "3.12"
+}

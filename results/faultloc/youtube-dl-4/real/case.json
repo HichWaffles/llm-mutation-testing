@@ -1,0 +1,214 @@
+{
+  "tests": 1076,
+  "failing": [
+    "test_generated_p3.test_member_access_with_invalid_function_name_error_message",
+    "test_round1_b17.test_function_call_without_arguments",
+    "test_round2_b232.test_function_call_without_arguments",
+    "test_round2_b237.test_function_call_with_empty_args",
+    "test_round2_b238.test_function_call_with_empty_args"
+  ],
+  "scope_lines": 168,
+  "faulty": [
+    [
+      "youtube_dl/jsinterp.py",
+      201
+    ],
+    [
+      "youtube_dl/jsinterp.py",
+      206
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/jsinterp.py",
+      201
+    ],
+    [
+      "youtube_dl/jsinterp.py",
+      206
+    ]
+  ],
+  "tarantula": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0179,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        211,
+        0.7432
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        200,
+        0.7371
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        201,
+        0.7371
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        202,
+        0.7371
+      ],
+      [
+        "youtube_dl/utils.py",
+        670,
+        0.6946
+      ],
+      [
+        "youtube_dl/utils.py",
+        673,
+        0.6946
+      ],
+      [
+        "youtube_dl/utils.py",
+        674,
+        0.6946
+      ],
+      [
+        "youtube_dl/utils.py",
+        675,
+        0.6946
+      ],
+      [
+        "youtube_dl/utils.py",
+        676,
+        0.6946
+      ],
+      [
+        "youtube_dl/utils.py",
+        677,
+        0.6946
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0179,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        211,
+        0.1155
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        200,
+        0.1137
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        201,
+        0.1137
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        202,
+        0.1137
+      ],
+      [
+        "youtube_dl/utils.py",
+        670,
+        0.1025
+      ],
+      [
+        "youtube_dl/utils.py",
+        673,
+        0.1025
+      ],
+      [
+        "youtube_dl/utils.py",
+        674,
+        0.1025
+      ],
+      [
+        "youtube_dl/utils.py",
+        675,
+        0.1025
+      ],
+      [
+        "youtube_dl/utils.py",
+        676,
+        0.1025
+      ],
+      [
+        "youtube_dl/utils.py",
+        677,
+        0.1025
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 130,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.7738,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/jsinterp.py",
+        211
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        146
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        152
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        153
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        154
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        155
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        156
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        157
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        158
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        159
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 5,
+    "functions_cut": 0,
+    "tokens": 4360,
+    "seconds": 267.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-4",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 359.4
+}

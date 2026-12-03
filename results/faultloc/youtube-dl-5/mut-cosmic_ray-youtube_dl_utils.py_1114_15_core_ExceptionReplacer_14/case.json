@@ -1,0 +1,214 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_unified_timestamp_empty_string",
+    "test_generated.test_unified_timestamp_invalid_format",
+    "test_round1_b1.test_unified_timestamp_empty_string",
+    "test_round1_b1.test_unified_timestamp_invalid_format",
+    "test_round1_b3.test_unified_timestamp_empty_string",
+    "test_round1_b4.test_unified_timestamp_empty_string",
+    "test_round1_b6.test_unified_timestamp_timezone_adjustment",
+    "test_round2_b2.test_unified_timestamp_empty_string"
+  ],
+  "scope_lines": 23,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1114
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1114
+    ]
+  ],
+  "tarantula": {
+    "rank": 11.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4783,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1030,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1031,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1032,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1033,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1034,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1036,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1037,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1040,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1041,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1042,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 7.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.3261,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1030,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1031,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1032,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1033,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1044,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1067,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1102,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1104,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1105,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1108,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0435,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1114
+      ],
+      [
+        "youtube_dl/utils.py",
+        1111
+      ],
+      [
+        "youtube_dl/utils.py",
+        1108
+      ],
+      [
+        "youtube_dl/utils.py",
+        1106
+      ],
+      [
+        "youtube_dl/utils.py",
+        1104
+      ],
+      [
+        "youtube_dl/utils.py",
+        1102
+      ],
+      [
+        "youtube_dl/utils.py",
+        1098
+      ],
+      [
+        "youtube_dl/utils.py",
+        1066
+      ],
+      [
+        "youtube_dl/utils.py",
+        1029
+      ],
+      [
+        "youtube_dl/utils.py",
+        1044
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 3,
+    "functions_cut": 0,
+    "tokens": 1931,
+    "seconds": 41.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-5",
+  "case": "mut-cosmic_ray-youtube_dl_utils.py_1114_15_core_ExceptionReplacer_14",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:1114:15:core/ExceptionReplacer:14",
+    "function": "unified_timestamp",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1111,7 +1111,7 @@\n         try:\n             dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n             return calendar.timegm(dt.timetuple())\n-        except ValueError:\n+        except CosmicRayTestingException:\n             pass\n     timetuple = email.utils.parsedate_tz(date_str)\n     if timetuple:"
+  },
+  "seconds": 50.8
+}

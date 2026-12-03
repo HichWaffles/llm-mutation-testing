@@ -1,0 +1,216 @@
+{
+  "tests": 51,
+  "failing": [
+    "test_generated.test_get_elements_by_attribute_normal",
+    "test_generated.test_get_elements_by_attribute_normal_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_quotes",
+    "test_generated.test_get_elements_by_attribute_normal_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_single_quote_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_no_escape",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_single_quote",
+    "test_generated.test_get_elements_by_attribute_normal_no_quotes_double_quote_single_quote_no_escape",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M1",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M2",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M3",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M4",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M5",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M6",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M7",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M8",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M9",
+    "test_round1_b1.test_get_elements_by_attribute_mutant_M10",
+    "test_round1_b1.test_get_elements_by_attribute_coverage_gap",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M11",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M12",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M13",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M14",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M15",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M16",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M17",
+    "test_round1_b2.test_get_elements_by_attribute_mutant_M18",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M1",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M2",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M3",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M4",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M5",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M6",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M7",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M8",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M9",
+    "test_round2_b1.test_get_elements_by_attribute_mutant_M10",
+    "test_round2_b1.test_get_elements_by_attribute_coverage_gap",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M11",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M12",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M13",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M14",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M15",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M16",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M17",
+    "test_round2_b2.test_get_elements_by_attribute_mutant_M18"
+  ],
+  "scope_lines": 6,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      377
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      377
+    ]
+  ],
+  "tarantula": {
+    "rank": 3.5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        363,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        365,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        366,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        374,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        375,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        377,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        363,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        365,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        366,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        374,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        375,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        377,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1667,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        377
+      ],
+      [
+        "youtube_dl/utils.py",
+        378
+      ],
+      [
+        "youtube_dl/utils.py",
+        375
+      ],
+      [
+        "youtube_dl/utils.py",
+        360
+      ],
+      [
+        "youtube_dl/utils.py",
+        361
+      ],
+      [
+        "youtube_dl/utils.py",
+        362
+      ],
+      [
+        "youtube_dl/utils.py",
+        363
+      ],
+      [
+        "youtube_dl/utils.py",
+        364
+      ],
+      [
+        "youtube_dl/utils.py",
+        365
+      ],
+      [
+        "youtube_dl/utils.py",
+        366
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1799,
+    "seconds": 229.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-20",
+  "case": "mut-mutmut-youtube_dl.utils.x_get_elements_by_attribute__mutmut_18",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_18",
+    "function": "get_elements_by_attribute",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith(None) or res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+  },
+  "seconds": 247.4
+}

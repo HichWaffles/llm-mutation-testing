@@ -1,0 +1,250 @@
+{
+  "key": "tqdm-1",
+  "tests": {
+    "passed": 28,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/contrib/__init__.py:tenumerate"
+  ],
+  "real_bug": {
+    "fixed_passed": 28,
+    "fixed_failed": 0,
+    "buggy_passed": 25,
+    "buggy_failed": 3,
+    "buggy_failing_tests": [
+      "test_generated.py::test_tenumerate_start_1",
+      "test_round1_b1.py::test_tenumerate_no_numpy_with_start",
+      "test_round2_b1.py::test_tenumerate_no_numpy_with_start"
+    ],
+    "caught": true,
+    "buggy_output_tail": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n=============================== warnings summary ===============================\ntest_generated.py::test_tenumerate_round_trip\ntest_round2_b1.py::test_tenumerate_no_numpy_with_start\ntest_round2_b1.py::test_tenumerate_no_numpy_with_total_none\n  /home/hicc/work/ltm/envs/tqdm-py3.12/lib/python3.12/site-packages/_pytest/unraisableexception.py:78: PytestUnraisableExceptionWarning: Exception ignored in: <function tqdm.__del__ at 0x75e56281db20>\n  \n  Traceback (most recent call last):\n    File \"/home/hicc/work/ltm/bugs/tqdm/1/buggy/tqdm/std.py\", line 1062, in __del__\n      self.close()\n    File \"/home/hicc/work/ltm/bugs/tqdm/1/buggy/tqdm/std.py\", line 1268, in close\n      self.display(pos=0)\n    File \"/home/hicc/work/ltm/bugs/tqdm/1/buggy/tqdm/std.py\", line 1435, in display\n      self.sp(self.__repr__() if msg is None else msg)\n              ^^^^^^^^^^^^^^^\n    File \"/home/hicc/work/ltm/bugs/tqdm/1/buggy/tqdm/std.py\", line 1065, in __repr__\n      return self.format_meter(**self.format_dict)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    File \"/home/hicc/work/ltm/bugs/tqdm/1/buggy/tqdm/std.py\", line 423, in format_meter\n      bool_prefix_colon_already = (prefix[-2:] == \": \")\n                                   ~~~~~~^^^^^\n  TypeError: 'int' object is not subscriptable\n  \n    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n================================== Hypothesis ==================================\n`git apply .hypothesis/patches/2026-11-24--47b9a4f2.patch` to add failing test cases to your code.\n=========================== short test summary info ============================\nFAILED test_generated.py::test_tenumerate_start_1 - TypeError: 'int' object i...\nFAILED test_round1_b1.py::test_tenumerate_no_numpy_with_start - TypeError: 'i...\nFAILED test_round2_b1.py::test_tenumerate_no_numpy_with_start - TypeError: 'i...\n3 failed, 25 passed, 3 warnings in 2.01s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 4,
+      "total": 7,
+      "pct": 57.1
+    },
+    "branch": {
+      "covered": 1,
+      "total": 2,
+      "pct": 50.0
+    },
+    "per_target": [
+      {
+        "target": "tenumerate",
+        "covered": 4,
+        "total": 7
+      }
+    ],
+    "per_file": {
+      "tqdm/contrib/__init__.py": {
+        "covered": [
+          33,
+          34,
+          38,
+          41
+        ],
+        "missing": [
+          35,
+          36,
+          39
+        ],
+        "partial": [
+          38
+        ],
+        "ranges": [
+          [
+            33,
+            41
+          ]
+        ],
+        "missing_branches": [
+          [
+            38,
+            39
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 15,
+    "killed": 7,
+    "survived": 8,
+    "score": 46.7,
+    "by_status": {
+      "killed": 7,
+      "survived": 8
+    },
+    "seconds": 28.1,
+    "mutants": [
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_1",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -1,4 +1,4 @@\n-def tenumerate(iterable, start=0, total=None, tqdm_class=tqdm_auto,\n+def tenumerate(iterable, start=1, total=None, tqdm_class=tqdm_auto,\n                **tqdm_kwargs):\n     \"\"\"\n     Equivalent of `numpy.ndenumerate` or builtin `enumerate`."
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_2",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -13,6 +13,6 @@\n         pass\n     else:\n         if isinstance(iterable, np.ndarray):\n-            return tqdm_class(np.ndenumerate(iterable),\n+            return tqdm_class(None,\n                               total=total or len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_3",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -14,5 +14,5 @@\n     else:\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=None, **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_4",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -13,6 +13,5 @@\n         pass\n     else:\n         if isinstance(iterable, np.ndarray):\n-            return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+            return tqdm_class(total=total or len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_5",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -14,5 +14,5 @@\n     else:\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+                              **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_6",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -14,5 +14,5 @@\n     else:\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=total or len(iterable), )\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_7",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -13,6 +13,6 @@\n         pass\n     else:\n         if isinstance(iterable, np.ndarray):\n-            return tqdm_class(np.ndenumerate(iterable),\n+            return tqdm_class(np.ndenumerate(None),\n                               total=total or len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_8",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -14,5 +14,5 @@\n     else:\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=total and len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_9",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(None, start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_10",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(iterable, **tqdm_kwargs), None)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_11",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_12",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(iterable, **tqdm_kwargs), )"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_13",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(None, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_14",
+        "status": "killed",
+        "function": "tenumerate",
+        "killed": true,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(**tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm.contrib.x_tenumerate__mutmut_15",
+        "status": "survived",
+        "function": "tenumerate",
+        "killed": false,
+        "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(iterable, ), start)"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 5,
+    "killed": 3,
+    "survived": 2,
+    "score": 60.0,
+    "by_status": {
+      "killed": 3,
+      "survived": 2
+    },
+    "seconds": 16.5,
+    "mutants": [
+      {
+        "id": "tqdm/contrib/__init__.py:38:11:core/AddNot:1",
+        "function": "tenumerate",
+        "line": 38,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -35,7 +35,7 @@\n     except ImportError:\n         pass\n     else:\n-        if isinstance(iterable, np.ndarray):\n+        if not isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm/contrib/__init__.py:40:42:core/ReplaceOrWithAnd:0",
+        "function": "tenumerate",
+        "line": 40,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -37,7 +37,7 @@\n     else:\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=total and len(iterable), **tqdm_kwargs)\n     return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)"
+      },
+      {
+        "id": "tqdm/contrib/__init__.py:35:11:core/ExceptionReplacer:0",
+        "function": "tenumerate",
+        "line": 35,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -32,7 +32,7 @@\n     \"\"\"\n     try:\n         import numpy as np\n-    except ImportError:\n+    except CosmicRayTestingException:\n         pass\n     else:\n         if isinstance(iterable, np.ndarray):"
+      },
+      {
+        "id": "tqdm/contrib/__init__.py:24:31:core/NumberReplacer:2",
+        "function": "tenumerate",
+        "line": 24,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -21,7 +21,7 @@\n             tqdm.write(x, file=self._wrapped, nolock=nolock)\n \n \n-def tenumerate(iterable, start=0, total=None, tqdm_class=tqdm_auto,\n+def tenumerate(iterable, start= 1, total=None, tqdm_class=tqdm_auto,\n                **tqdm_kwargs):\n     \"\"\"\n     Equivalent of `numpy.ndenumerate` or builtin `enumerate`."
+      },
+      {
+        "id": "tqdm/contrib/__init__.py:24:31:core/NumberReplacer:3",
+        "function": "tenumerate",
+        "line": 24,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/contrib/__init__.py\n+++ b/tqdm/contrib/__init__.py\n@@ -21,7 +21,7 @@\n             tqdm.write(x, file=self._wrapped, nolock=nolock)\n \n \n-def tenumerate(iterable, start=0, total=None, tqdm_class=tqdm_auto,\n+def tenumerate(iterable, start= -1, total=None, tqdm_class=tqdm_auto,\n                **tqdm_kwargs):\n     \"\"\"\n     Equivalent of `numpy.ndenumerate` or builtin `enumerate`."
+      }
+    ]
+  },
+  "seconds": 56.2
+}

@@ -1,0 +1,924 @@
+{
+  "bug": "youtube-dl-30",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.YoutubeDL:YoutubeDL.build_format_selector"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2433,
+        "completion_tokens": 738,
+        "total_tokens": 3171,
+        "eval_seconds": 120.3
+      },
+      "seconds": 147.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 2,
+      "failed": 7,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3976,
+        "completion_tokens": 744,
+        "total_tokens": 4720,
+        "eval_seconds": 131.2
+      },
+      "seconds": 182.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 5,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4011,
+        "completion_tokens": 744,
+        "total_tokens": 4755,
+        "eval_seconds": 134.9
+      },
+      "seconds": 138.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 1
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4011,
+        "completion_tokens": 475,
+        "total_tokens": 4486,
+        "eval_seconds": 88.0
+      },
+      "seconds": 88.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 3,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2459,
+        "completion_tokens": 1212,
+        "total_tokens": 3671,
+        "eval_seconds": 199.3
+      },
+      "seconds": 280.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4499,
+        "completion_tokens": 1207,
+        "total_tokens": 5706,
+        "eval_seconds": 229.2
+      },
+      "seconds": 238.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 4,
+      "failed": 9,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4317,
+        "completion_tokens": 1207,
+        "total_tokens": 5524,
+        "eval_seconds": 226.8
+      },
+      "seconds": 367.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 2
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4317,
+        "completion_tokens": 704,
+        "total_tokens": 5021,
+        "eval_seconds": 130.2
+      },
+      "seconds": 130.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 4,
+      "failed": 9,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4317,
+        "completion_tokens": 704,
+        "total_tokens": 5021,
+        "eval_seconds": 130.2
+      },
+      "seconds": 130.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 4,
+      "failed": 9,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2480,
+        "completion_tokens": 535,
+        "total_tokens": 3015,
+        "eval_seconds": 89.1
+      },
+      "seconds": 127.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 7,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3762,
+        "completion_tokens": 535,
+        "total_tokens": 4297,
+        "eval_seconds": 93.8
+      },
+      "seconds": 220.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 3
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3762,
+        "completion_tokens": 551,
+        "total_tokens": 4313,
+        "eval_seconds": 98.3
+      },
+      "seconds": 98.6,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 13,
+      "failed": 20,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3658,
+        "completion_tokens": 558,
+        "total_tokens": 4216,
+        "eval_seconds": 97.5
+      },
+      "seconds": 100.2,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 13,
+      "failed": 20,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2487,
+        "completion_tokens": 682,
+        "total_tokens": 3169,
+        "eval_seconds": 116.1
+      },
+      "seconds": 148.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 4
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3978,
+        "completion_tokens": 678,
+        "total_tokens": 4656,
+        "eval_seconds": 123.6
+      },
+      "seconds": 163.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 5,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 678,
+        "total_tokens": 4505,
+        "eval_seconds": 118.9
+      },
+      "seconds": 121.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 4
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3827,
+        "completion_tokens": 706,
+        "total_tokens": 4533,
+        "eval_seconds": 125.6
+      },
+      "seconds": 125.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 6,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2493,
+        "completion_tokens": 1042,
+        "total_tokens": 3535,
+        "eval_seconds": 179.1
+      },
+      "seconds": 243.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 10,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4278,
+        "completion_tokens": 1256,
+        "total_tokens": 5534,
+        "eval_seconds": 232.3
+      },
+      "seconds": 286.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 12,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2855,
+        "completion_tokens": 1256,
+        "total_tokens": 4111,
+        "eval_seconds": 220.6
+      },
+      "seconds": 245.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 5
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2855,
+        "completion_tokens": 933,
+        "total_tokens": 3788,
+        "eval_seconds": 164.7
+      },
+      "seconds": 165.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 9,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 5
+    }
+  ],
+  "pruned": [
+    "test_build_format_selector_complex",
+    "test_build_format_selector_merge",
+    "test_build_format_selector_merge",
+    "test_build_format_selector_merge_custom_output_format",
+    "test_build_format_selector_merge_invalid",
+    "test_build_format_selector_merge_with_complex_filter",
+    "test_build_format_selector_merge_with_complex_filter_empty",
+    "test_build_format_selector_merge_with_complex_filter_invalid",
+    "test_build_format_selector_merge_with_empty_filter",
+    "test_build_format_selector_merge_with_filters",
+    "test_build_format_selector_merge_with_invalid_filter",
+    "test_build_format_selector_single_extension",
+    "test_build_format_selector_single_format_id",
+    "test_build_format_selector_single_priority",
+    "test_build_format_selector_merge_custom_output_ext",
+    "test_build_format_selector_merge_invalid_no_audio",
+    "test_build_format_selector_merge_invalid_no_video",
+    "test_build_format_selector_merge_valid",
+    "test_build_format_selector_group",
+    "test_build_format_selector_group_no_video",
+    "test_build_format_selector_group_with_filters",
+    "test_build_format_selector_group_with_invalid_filter",
+    "test_build_format_selector_group_with_single_format_no_video"
+  ],
+  "target_lines": 219,
+  "chunks": [
+    {
+      "file": "youtube_dl/YoutubeDL.py",
+      "module": "youtube_dl.YoutubeDL",
+      "qualname": "YoutubeDL.build_format_selector",
+      "start": 913,
+      "end": 932,
+      "index": 1,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/YoutubeDL.py",
+      "module": "youtube_dl.YoutubeDL",
+      "qualname": "YoutubeDL.build_format_selector",
+      "start": 933,
+      "end": 1003,
+      "index": 2,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/YoutubeDL.py",
+      "module": "youtube_dl.YoutubeDL",
+      "qualname": "YoutubeDL.build_format_selector",
+      "start": 1004,
+      "end": 1057,
+      "index": 3,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/YoutubeDL.py",
+      "module": "youtube_dl.YoutubeDL",
+      "qualname": "YoutubeDL.build_format_selector",
+      "start": 1058,
+      "end": 1102,
+      "index": 4,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/YoutubeDL.py",
+      "module": "youtube_dl.YoutubeDL",
+      "qualname": "YoutubeDL.build_format_selector",
+      "start": 1103,
+      "end": 1131,
+      "index": 5,
+      "of": 5,
+      "whole": false
+    }
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "of": 5,
+      "qualname": "YoutubeDL.build_format_selector",
+      "lines": [
+        913,
+        932
+      ],
+      "file": "test_generated_p1.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2433,
+            "completion_tokens": 738,
+            "total_tokens": 3171,
+            "eval_seconds": 120.3
+          },
+          "seconds": 147.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 2,
+          "failed": 7,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3976,
+            "completion_tokens": 744,
+            "total_tokens": 4720,
+            "eval_seconds": 131.2
+          },
+          "seconds": 182.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 5,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4011,
+            "completion_tokens": 744,
+            "total_tokens": 4755,
+            "eval_seconds": 134.9
+          },
+          "seconds": 138.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4011,
+            "completion_tokens": 475,
+            "total_tokens": 4486,
+            "eval_seconds": 88.0
+          },
+          "seconds": 88.3,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 3,
+          "failed": 2,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_build_format_selector_complex",
+        "test_build_format_selector_merge"
+      ],
+      "final_passed": 2,
+      "final_failed": 0,
+      "seconds": 567.9,
+      "tokens": 17132,
+      "status": "ok"
+    },
+    {
+      "part": 2,
+      "of": 5,
+      "qualname": "YoutubeDL.build_format_selector",
+      "lines": [
+        933,
+        1003
+      ],
+      "file": "test_generated_p2.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2459,
+            "completion_tokens": 1212,
+            "total_tokens": 3671,
+            "eval_seconds": 199.3
+          },
+          "seconds": 280.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4499,
+            "completion_tokens": 1207,
+            "total_tokens": 5706,
+            "eval_seconds": 229.2
+          },
+          "seconds": 238.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 4,
+          "failed": 9,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4317,
+            "completion_tokens": 1207,
+            "total_tokens": 5524,
+            "eval_seconds": 226.8
+          },
+          "seconds": 367.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4317,
+            "completion_tokens": 704,
+            "total_tokens": 5021,
+            "eval_seconds": 130.2
+          },
+          "seconds": 130.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code",
+          "passed": 4,
+          "failed": 9,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4317,
+            "completion_tokens": 704,
+            "total_tokens": 5021,
+            "eval_seconds": 130.2
+          },
+          "seconds": 130.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code",
+          "passed": 4,
+          "failed": 9,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_build_format_selector_merge",
+        "test_build_format_selector_merge_custom_output_format",
+        "test_build_format_selector_merge_invalid",
+        "test_build_format_selector_merge_with_complex_filter",
+        "test_build_format_selector_merge_with_complex_filter_empty",
+        "test_build_format_selector_merge_with_complex_filter_invalid",
+        "test_build_format_selector_merge_with_empty_filter",
+        "test_build_format_selector_merge_with_filters",
+        "test_build_format_selector_merge_with_invalid_filter"
+      ],
+      "final_passed": 4,
+      "final_failed": 0,
+      "seconds": 1026.8,
+      "tokens": 24943,
+      "status": "ok"
+    },
+    {
+      "part": 3,
+      "of": 5,
+      "qualname": "YoutubeDL.build_format_selector",
+      "lines": [
+        1004,
+        1057
+      ],
+      "file": "test_generated_p3.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2480,
+            "completion_tokens": 535,
+            "total_tokens": 3015,
+            "eval_seconds": 89.1
+          },
+          "seconds": 127.2,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 7,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3762,
+            "completion_tokens": 535,
+            "total_tokens": 4297,
+            "eval_seconds": 93.8
+          },
+          "seconds": 220.4,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3762,
+            "completion_tokens": 551,
+            "total_tokens": 4313,
+            "eval_seconds": 98.3
+          },
+          "seconds": 98.6,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 13,
+          "failed": 20,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3658,
+            "completion_tokens": 558,
+            "total_tokens": 4216,
+            "eval_seconds": 97.5
+          },
+          "seconds": 100.2,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 13,
+          "failed": 20,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_build_format_selector_single_extension",
+        "test_build_format_selector_single_format_id",
+        "test_build_format_selector_single_priority"
+      ],
+      "final_passed": 5,
+      "final_failed": 0,
+      "seconds": 556.2,
+      "tokens": 15841,
+      "status": "ok"
+    },
+    {
+      "part": 4,
+      "of": 5,
+      "qualname": "YoutubeDL.build_format_selector",
+      "lines": [
+        1058,
+        1102
+      ],
+      "file": "test_generated_p4.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2487,
+            "completion_tokens": 682,
+            "total_tokens": 3169,
+            "eval_seconds": 116.1
+          },
+          "seconds": 148.1,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3978,
+            "completion_tokens": 678,
+            "total_tokens": 4656,
+            "eval_seconds": 123.6
+          },
+          "seconds": 163.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 5,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3827,
+            "completion_tokens": 678,
+            "total_tokens": 4505,
+            "eval_seconds": 118.9
+          },
+          "seconds": 121.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3827,
+            "completion_tokens": 706,
+            "total_tokens": 4533,
+            "eval_seconds": 125.6
+          },
+          "seconds": 125.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 6,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_build_format_selector_merge_custom_output_ext",
+        "test_build_format_selector_merge_invalid_no_audio",
+        "test_build_format_selector_merge_invalid_no_video",
+        "test_build_format_selector_merge_valid"
+      ],
+      "final_passed": 6,
+      "final_failed": 0,
+      "seconds": 569.1,
+      "tokens": 16863,
+      "status": "ok"
+    },
+    {
+      "part": 5,
+      "of": 5,
+      "qualname": "YoutubeDL.build_format_selector",
+      "lines": [
+        1103,
+        1131
+      ],
+      "file": "test_generated_p5.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2493,
+            "completion_tokens": 1042,
+            "total_tokens": 3535,
+            "eval_seconds": 179.1
+          },
+          "seconds": 243.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 10,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4278,
+            "completion_tokens": 1256,
+            "total_tokens": 5534,
+            "eval_seconds": 232.3
+          },
+          "seconds": 286.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 12,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2855,
+            "completion_tokens": 1256,
+            "total_tokens": 4111,
+            "eval_seconds": 220.6
+          },
+          "seconds": 245.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2855,
+            "completion_tokens": 933,
+            "total_tokens": 3788,
+            "eval_seconds": 164.7
+          },
+          "seconds": 165.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 9,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_build_format_selector_group",
+        "test_build_format_selector_group_no_video",
+        "test_build_format_selector_group_with_filters",
+        "test_build_format_selector_group_with_invalid_filter",
+        "test_build_format_selector_group_with_single_format_no_video"
+      ],
+      "final_passed": 9,
+      "final_failed": 0,
+      "seconds": 964.1,
+      "tokens": 16968,
+      "status": "ok"
+    }
+  ],
+  "final_passed": 9,
+  "final_failed": 0,
+  "seconds": 3685.6,
+  "parts_ok": 5,
+  "tokens": 91747,
+  "status": "ok"
+}

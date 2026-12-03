@@ -1,0 +1,76 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 2,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1152,
+            "completion_tokens": 600,
+            "total_tokens": 1752,
+            "eval_seconds": 0.0
+          },
+          "seconds": 107.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2004,
+            "completion_tokens": 481,
+            "total_tokens": 2485,
+            "eval_seconds": 89.0
+          },
+          "seconds": 92.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder('UNICODE_ESCAPE')",
+      "function": "uppercase_escape",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_uppercase_escape__mutmut_4"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        r'\\\\U[0-9a-fA-F]{8}',\n+        r'\\\\U[0-9A-FA-F]{8}',",
+      "function": "uppercase_escape",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_uppercase_escape__mutmut_13"
+        ]
+      },
+      "sid": "M2"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 14,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 4237,
+  "seconds": 204.0,
+  "status": "ok",
+  "bug": "youtube-dl-37",
+  "python": "3.12"
+}

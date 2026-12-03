@@ -1,0 +1,216 @@
+{
+  "tests": 1076,
+  "failing": [
+    "test_round2_b103.test_splice_with_negative_index_and_zero_count",
+    "test_round2_b112.test_splice_method",
+    "test_round2_b145.test_splice_method",
+    "test_round2_b16.test_member_function_call_with_index_and_count",
+    "test_round2_b16.test_member_function_call_with_index_and_count_and_args_and_no_return_and_no_args",
+    "test_round2_b18.test_member_access_splice",
+    "test_round2_b81.test_array_splice",
+    "test_round2_b86.test_splice",
+    "test_round2_b90.test_splice",
+    "test_round2_b90.test_member_access_with_method_and_multiple_args"
+  ],
+  "scope_lines": 181,
+  "faulty": [
+    [
+      "youtube_dl/jsinterp.py",
+      170
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/jsinterp.py",
+      170
+    ]
+  ],
+  "tarantula": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0166,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        166,
+        0.9981
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        167,
+        0.9981
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        168,
+        0.9981
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        169,
+        0.9981
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        170,
+        0.9981
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        172,
+        0.9979
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        163,
+        0.9916
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        159,
+        0.9825
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        156,
+        0.9789
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        149,
+        0.978
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0166,
+    "top_lines": [
+      [
+        "youtube_dl/jsinterp.py",
+        166,
+        0.9129
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        167,
+        0.9129
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        168,
+        0.9129
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        169,
+        0.9129
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        170,
+        0.9129
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        172,
+        0.8581
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        163,
+        0.7255
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        159,
+        0.5872
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        156,
+        0.5505
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        149,
+        0.5423
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0055,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/jsinterp.py",
+        170
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        168
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        169
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        171
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        172
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        173
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        174
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        175
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        176
+      ],
+      [
+        "youtube_dl/jsinterp.py",
+        177
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 3491,
+    "seconds": 168.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-4",
+  "case": "mut-cosmic_ray-e_dl_jsinterp.py_170_48_core_ReplaceBinaryOperator_Add_Mod_2",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/jsinterp.py:170:48:core/ReplaceBinaryOperator_Add_Mod:2",
+    "function": "interpret_expression",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/jsinterp.py\n+++ b/youtube_dl/jsinterp.py\n@@ -167,7 +167,7 @@\n                 assert isinstance(obj, list)\n                 index, howMany = argvals\n                 res = []\n-                for i in range(index, min(index + howMany, len(obj))):\n+                for i in range(index, min(index % howMany, len(obj))):\n                     res.append(obj.pop(index))\n                 return res"
+  },
+  "seconds": 192.1
+}

@@ -1,0 +1,255 @@
+{
+  "key": "youtube-dl-37",
+  "tests": {
+    "passed": 14,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:uppercase_escape"
+  ],
+  "real_bug": {
+    "fixed_passed": 14,
+    "fixed_failed": 0,
+    "buggy_passed": 5,
+    "buggy_failed": 9,
+    "buggy_failing_tests": [
+      "test_generated.py::test_uppercase_escape_boundary_values",
+      "test_generated.py::test_uppercase_escape_edge_case",
+      "test_generated.py::test_uppercase_escape_mixed",
+      "test_generated.py::test_uppercase_escape_multiple",
+      "test_generated.py::test_uppercase_escape_normal",
+      "test_round1_b1.py::test_uppercase_escape_boundary_value",
+      "test_round1_b1.py::test_uppercase_escape_boundary_value_max",
+      "test_round1_b1.py::test_uppercase_escape_multiple",
+      "test_round1_b1.py::test_uppercase_escape_normal"
+    ],
+    "caught": true,
+    "buggy_output_tail": "Page.php\\?[^\"]+)\">', coursepage))\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/stanfordoc.py:93\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/stanfordoc.py:93: SyntaxWarning: invalid escape sequence '\\?'\n    links = orderedSet(re.findall('<a href=\"(CoursePage.php\\?[^\"]+)\">', rootpage))\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/ted.py:48\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/ted.py:48: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.+\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/tinypic.py:31\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/tinypic.py:31: SyntaxWarning: invalid escape sequence '\\s'\n    '\\s+fo\\.addVariable\\(\"s\",\\s\"(?P<serverid>\\d+)\"\\);', webpage)\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/trutube.py:17\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/trutube.py:17: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http:.*\\.jpg$',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/urort.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/urort.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.+\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/videolecturesnet.py:27\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/videolecturesnet.py:27: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:http://.*\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/vimeo.py:213\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/vimeo.py:213: SyntaxWarning: invalid escape sequence '\\w'\n    m_variable_name = re.search('(\\w)\\.video\\.id', webpage)\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:119\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:119: SyntaxWarning: invalid escape sequence '\\.'\n    _VALID_URL = 'http://(?:www\\.)?wdrmaus\\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\\.php5|(?<!index)\\.php5|/(?:$|[?#]))'\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:126\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:126: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:136\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/wdr.py:136: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/xbef.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/xbef.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg',\n\n../../../bugs/youtube-dl/37/buggy/youtube_dl/extractor/youku.py:37\n  /home/hicc/work/ltm/bugs/youtube-dl/37/buggy/youtube_dl/extractor/youku.py:37: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_uppercase_escape_normal - AttributeError: 'str...\nFAILED test_generated.py::test_uppercase_escape_multiple - AttributeError: 's...\nFAILED test_generated.py::test_uppercase_escape_mixed - AttributeError: 'str'...\nFAILED test_generated.py::test_uppercase_escape_edge_case - AttributeError: '...\nFAILED test_generated.py::test_uppercase_escape_boundary_values - AttributeEr...\nFAILED test_round1_b1.py::test_uppercase_escape_normal - AttributeError: 'str...\nFAILED test_round1_b1.py::test_uppercase_escape_multiple - AttributeError: 's...\nFAILED test_round1_b1.py::test_uppercase_escape_boundary_value - AttributeErr...\nFAILED test_round1_b1.py::test_uppercase_escape_boundary_value_max - Attribut...\n9 failed, 5 passed, 34 warnings in 0.39s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 2,
+      "total": 2,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 0,
+      "total": 0,
+      "pct": null
+    },
+    "per_target": [
+      {
+        "target": "uppercase_escape",
+        "covered": 2,
+        "total": 2
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1267,
+          1268
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            1267,
+            1271
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 18,
+    "killed": 16,
+    "survived": 2,
+    "score": 88.9,
+    "by_status": {
+      "killed": 16,
+      "survived": 2
+    },
+    "seconds": 17.6,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_1",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def uppercase_escape(s):\n-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = None\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_2",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def uppercase_escape(s):\n-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder(None)\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_3",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def uppercase_escape(s):\n-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder('XXunicode_escapeXX')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_4",
+        "status": "survived",
+        "function": "uppercase_escape",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def uppercase_escape(s):\n-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder('UNICODE_ESCAPE')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_5",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n+        None,\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_6",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        None,\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_7",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,4 +3,4 @@\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],\n-        s)\n+        None)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_8",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,5 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_9",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,4 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_10",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,4 +3,4 @@\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],\n-        s)\n+        )"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_11",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n+        r'XX\\\\U[0-9a-fA-F]{8}XX',\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_12",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n+        r'\\\\U[0-9a-fa-f]{8}',\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_13",
+        "status": "survived",
+        "function": "uppercase_escape",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n+        r'\\\\U[0-9A-FA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_14",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: None,\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_15",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(None)[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_16",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group(None))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_17",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group(1))[0],\n         s)"
+      },
+      {
+        "id": "youtube_dl.utils.x_uppercase_escape__mutmut_18",
+        "status": "killed",
+        "function": "uppercase_escape",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group(0))[1],\n         s)"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 4,
+    "killed": 4,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 4
+    },
+    "seconds": 11.0,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1270:41:core/NumberReplacer:244",
+        "function": "uppercase_escape",
+        "line": 1270,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1267,7 +1267,7 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group( 1))[0],\n         s)\n \n try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:1270:41:core/NumberReplacer:245",
+        "function": "uppercase_escape",
+        "line": 1270,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1267,7 +1267,7 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group( -1))[0],\n         s)\n \n try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:1270:45:core/NumberReplacer:246",
+        "function": "uppercase_escape",
+        "line": 1270,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1267,7 +1267,7 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group(0))[ 1],\n         s)\n \n try:"
+      },
+      {
+        "id": "youtube_dl/utils.py:1270:45:core/NumberReplacer:247",
+        "function": "uppercase_escape",
+        "line": 1270,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1267,7 +1267,7 @@\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n-        lambda m: unicode_escape(m.group(0))[0],\n+        lambda m: unicode_escape(m.group(0))[ -1],\n         s)\n \n try:"
+      }
+    ]
+  },
+  "seconds": 33.3
+}

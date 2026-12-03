@@ -1,0 +1,207 @@
+{
+  "tests": 68,
+  "failing": [
+    "test_round1_b23.test_dfxp2srt_with_style_inheritance"
+  ],
+  "scope_lines": 136,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2648
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2648
+    ]
+  ],
+  "tarantula": {
+    "rank": 16.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.1176,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2635,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2638,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2639,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2640,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2634,
+        0.9853
+      ],
+      [
+        "youtube_dl/utils.py",
+        2636,
+        0.9853
+      ],
+      [
+        "youtube_dl/utils.py",
+        2694,
+        0.9853
+      ],
+      [
+        "youtube_dl/utils.py",
+        2697,
+        0.9853
+      ],
+      [
+        "youtube_dl/utils.py",
+        2628,
+        0.9571
+      ],
+      [
+        "youtube_dl/utils.py",
+        2629,
+        0.9571
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 16.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.1176,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2635,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2638,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2639,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2640,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2634,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        2636,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        2694,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        2697,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        2628,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        2629,
+        0.5
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 71,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5221,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2628
+      ],
+      [
+        "youtube_dl/utils.py",
+        2630
+      ],
+      [
+        "youtube_dl/utils.py",
+        2632
+      ],
+      [
+        "youtube_dl/utils.py",
+        2634
+      ],
+      [
+        "youtube_dl/utils.py",
+        2636
+      ],
+      [
+        "youtube_dl/utils.py",
+        2638
+      ],
+      [
+        "youtube_dl/utils.py",
+        2640
+      ],
+      [
+        "youtube_dl/utils.py",
+        2642
+      ],
+      [
+        "youtube_dl/utils.py",
+        2644
+      ],
+      [
+        "youtube_dl/utils.py",
+        2646
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 12,
+    "functions_cut": 0,
+    "tokens": 4848,
+    "seconds": 66.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-16",
+  "case": "mut-mutmut-youtube_dl.utils.x_dfxp2srt__mutmut_159",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_dfxp2srt__mutmut_159",
+    "function": "dfxp2srt",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -72,7 +72,7 @@\n                             self._out += '<u>'\n                             unclosed_elements.append('u')\n                     if font:\n-                        self._out += '<font' + font + '>'\n+                        self._out = '<font' + font + '>'\n                         unclosed_elements.append('font')\n                     applied_style = {}\n                     if self._applied_styles:"
+  },
+  "seconds": 182.7
+}

@@ -1,0 +1,79 @@
+import pytest
+from tqdm._tqdm import tqdm, TqdmDeprecationWarning, TqdmKeyError
+import sys
+
+
+def test_init_with_miniters_zero():
+    tqdm(miniters=0)
+
+def test_init_with_miniters_positive():
+    tqdm(miniters=1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

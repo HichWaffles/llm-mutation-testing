@@ -1,0 +1,2102 @@
+{
+  "key": "tqdm-5",
+  "tests": {
+    "passed": 15,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/_tqdm.py:tqdm.__init__"
+  ],
+  "real_bug": {
+    "fixed_passed": 15,
+    "fixed_failed": 0,
+    "buggy_passed": 15,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "...............                                                          [100%]\n15 passed in 0.08s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 62,
+      "total": 79,
+      "pct": 78.5
+    },
+    "branch": {
+      "covered": 22,
+      "total": 30,
+      "pct": 73.3
+    },
+    "per_target": [
+      {
+        "target": "tqdm.__init__",
+        "covered": 62,
+        "total": 79
+      }
+    ],
+    "per_file": {
+      "tqdm/_tqdm.py": {
+        "covered": [
+          745,
+          746,
+          748,
+          751,
+          752,
+          753,
+          757,
+          758,
+          759,
+          760,
+          761,
+          762,
+          763,
+          764,
+          766,
+          791,
+          792,
+          793,
+          795,
+          797,
+          800,
+          803,
+          804,
+          806,
+          808,
+          810,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          820,
+          821,
+          822,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832,
+          833,
+          834,
+          835,
+          836,
+          843,
+          844,
+          848,
+          849,
+          850,
+          854,
+          856,
+          857,
+          858,
+          860,
+          861,
+          865,
+          867
+        ],
+        "missing": [
+          749,
+          754,
+          755,
+          767,
+          768,
+          769,
+          770,
+          798,
+          801,
+          811,
+          837,
+          838,
+          839,
+          840,
+          852,
+          859,
+          862
+        ],
+        "partial": [
+          748,
+          797,
+          800,
+          810,
+          836,
+          849,
+          858,
+          861
+        ],
+        "ranges": [
+          [
+            745,
+            867
+          ]
+        ],
+        "missing_branches": [
+          [
+            748,
+            749
+          ],
+          [
+            797,
+            798
+          ],
+          [
+            800,
+            801
+          ],
+          [
+            810,
+            811
+          ],
+          [
+            836,
+            837
+          ],
+          [
+            849,
+            852
+          ],
+          [
+            858,
+            859
+          ],
+          [
+            861,
+            862
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 149,
+    "killed": 42,
+    "survived": 107,
+    "score": 28.2,
+    "by_status": {
+      "survived": 107,
+      "killed": 42
+    },
+    "seconds": 202.0,
+    "mutants": [
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_1",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,4 +1,4 @@\n-def __init__(self, iterable=None, desc=None, total=None, leave=True,\n+def __init__(self, iterable=None, desc=None, total=None, leave=False,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_2",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-             file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+             file=None, ncols=None, mininterval=1.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_3",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-             file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+             file=None, ncols=None, mininterval=0.1, maxinterval=11.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_4",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n-             miniters=None, ascii=None, disable=False, unit='it',\n+             miniters=None, ascii=None, disable=True, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_5",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n-             miniters=None, ascii=None, disable=False, unit='it',\n+             miniters=None, ascii=None, disable=False, unit='XXitXX',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_6",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,6 +1,6 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n-             miniters=None, ascii=None, disable=False, unit='it',\n+             miniters=None, ascii=None, disable=False, unit='IT',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_7",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,7 +1,7 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n-             unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+             unit_scale=True, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):\n     \"\"\""
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_8",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,7 +1,7 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n-             unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+             unit_scale=False, dynamic_ncols=True, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):\n     \"\"\""
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_9",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,7 +1,7 @@\n def __init__(self, iterable=None, desc=None, total=None, leave=True,\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n-             unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+             unit_scale=False, dynamic_ncols=False, smoothing=1.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):\n     \"\"\""
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_10",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,7 +2,7 @@\n              file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n-             bar_format=None, initial=0, position=None, postfix=None,\n+             bar_format=None, initial=1, position=None, postfix=None,\n              unit_divisor=1000, gui=False, **kwargs):\n     \"\"\"\n         Parameters"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_11",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,7 +3,7 @@\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n-             unit_divisor=1000, gui=False, **kwargs):\n+             unit_divisor=1001, gui=False, **kwargs):\n     \"\"\"\n         Parameters\n         ----------"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_12",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,7 +3,7 @@\n              miniters=None, ascii=None, disable=False, unit='it',\n              unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n              bar_format=None, initial=0, position=None, postfix=None,\n-             unit_divisor=1000, gui=False, **kwargs):\n+             unit_divisor=1000, gui=True, **kwargs):\n     \"\"\"\n         Parameters\n         ----------"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_13",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -102,7 +102,7 @@\n         out  : decorated iterator.\n         \"\"\"\n \n-    if file is None:\n+    if file is not None:\n         file = sys.stderr\n \n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_14",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -103,7 +103,7 @@\n         \"\"\"\n \n     if file is None:\n-        file = sys.stderr\n+        file = None\n \n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n         disable = True"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_15",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"isatty\") or not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_16",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None or hasattr(file, \"isatty\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_17",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is not None and hasattr(file, \"isatty\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_18",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(None, \"isatty\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_19",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, None) and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_20",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(\"isatty\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_21",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, ) and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_22",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"XXisattyXX\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_23",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"ISATTY\") and not file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_24",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -105,7 +105,7 @@\n     if file is None:\n         file = sys.stderr\n \n-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"isatty\") and file.isatty():\n         disable = True\n \n     if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_25",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -106,7 +106,7 @@\n         file = sys.stderr\n \n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n-        disable = True\n+        disable = None\n \n     if total is None and iterable is not None:\n         try:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_26",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -106,7 +106,7 @@\n         file = sys.stderr\n \n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n-        disable = True\n+        disable = False\n \n     if total is None and iterable is not None:\n         try:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_27",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -108,7 +108,7 @@\n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n         disable = True\n \n-    if total is None and iterable is not None:\n+    if total is None or iterable is not None:\n         try:\n             total = len(iterable)\n         except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_28",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -108,7 +108,7 @@\n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n         disable = True\n \n-    if total is None and iterable is not None:\n+    if total is not None and iterable is not None:\n         try:\n             total = len(iterable)\n         except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_29",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -108,7 +108,7 @@\n     if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n         disable = True\n \n-    if total is None and iterable is not None:\n+    if total is None and iterable is None:\n         try:\n             total = len(iterable)\n         except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_30",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -110,7 +110,7 @@\n \n     if total is None and iterable is not None:\n         try:\n-            total = len(iterable)\n+            total = None\n         except (TypeError, AttributeError):\n             total = None"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_31",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -112,7 +112,7 @@\n         try:\n             total = len(iterable)\n         except (TypeError, AttributeError):\n-            total = None\n+            total = \"\"\n \n     if disable:\n         self.iterable = iterable"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_32",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -115,7 +115,7 @@\n             total = None\n \n     if disable:\n-        self.iterable = iterable\n+        self.iterable = None\n         self.disable = disable\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_33",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -116,7 +116,7 @@\n \n     if disable:\n         self.iterable = iterable\n-        self.disable = disable\n+        self.disable = None\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n         self.n = initial"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_34",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -117,7 +117,7 @@\n     if disable:\n         self.iterable = iterable\n         self.disable = disable\n-        self.pos = self._get_free_pos(self)\n+        self.pos = None\n         self._instances.remove(self)\n         self.n = initial\n         self.total = total"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_35",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -117,7 +117,7 @@\n     if disable:\n         self.iterable = iterable\n         self.disable = disable\n-        self.pos = self._get_free_pos(self)\n+        self.pos = self._get_free_pos(None)\n         self._instances.remove(self)\n         self.n = initial\n         self.total = total"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_36",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -118,7 +118,7 @@\n         self.iterable = iterable\n         self.disable = disable\n         self.pos = self._get_free_pos(self)\n-        self._instances.remove(self)\n+        self._instances.remove(None)\n         self.n = initial\n         self.total = total\n         return"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_37",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -119,7 +119,7 @@\n         self.disable = disable\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n-        self.n = initial\n+        self.n = None\n         self.total = total\n         return"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_38",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -120,7 +120,7 @@\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n         self.n = initial\n-        self.total = total\n+        self.total = None\n         return\n \n     if kwargs:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_39",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -124,7 +124,7 @@\n         return\n \n     if kwargs:\n-        self.disable = True\n+        self.disable = None\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_40",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -124,7 +124,7 @@\n         return\n \n     if kwargs:\n-        self.disable = True\n+        self.disable = False\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_41",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -125,7 +125,7 @@\n \n     if kwargs:\n         self.disable = True\n-        self.pos = self._get_free_pos(self)\n+        self.pos = None\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control."
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_42",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -125,7 +125,7 @@\n \n     if kwargs:\n         self.disable = True\n-        self.pos = self._get_free_pos(self)\n+        self.pos = self._get_free_pos(None)\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control."
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_43",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -126,7 +126,7 @@\n     if kwargs:\n         self.disable = True\n         self.pos = self._get_free_pos(self)\n-        self._instances.remove(self)\n+        self._instances.remove(None)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_44",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if (\"nested\" in kwargs) and False\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_45",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if (\"nested\" in kwargs) or True\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_46",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -127,9 +127,7 @@\n         self.disable = True\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n-        raise (TqdmDeprecationWarning(\"\"\"\\\n-`nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+        raise (TqdmDeprecationWarning(None, fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_47",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=None) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_48",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -127,9 +127,7 @@\n         self.disable = True\n         self.pos = self._get_free_pos(self)\n         self._instances.remove(self)\n-        raise (TqdmDeprecationWarning(\"\"\"\\\n-`nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+        raise (TqdmDeprecationWarning(fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_49",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", ) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_50",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(None, 'write', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_51",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, None, sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_52",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', None)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_53",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr('write', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_54",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_55",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', )) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_56",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'XXwriteXX', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_57",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'WRITE', sys.stderr.write)) if \"nested\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_58",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"XXnestedXX\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_59",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"NESTED\" in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_60",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -129,7 +129,7 @@\n         self._instances.remove(self)\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" not in kwargs\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_61",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(None))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_62",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"Unknown argument(s): \" - str(kwargs)))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_63",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"XXUnknown argument(s): XX\" + str(kwargs)))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_64",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_65",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"UNKNOWN ARGUMENT(S): \" + str(kwargs)))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_66",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -130,7 +130,7 @@\n         raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"Unknown argument(s): \" + str(None)))\n \n     # Preprocess the arguments\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_67",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -133,8 +133,7 @@\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments\n-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n-                dynamic_ncols:  # pragma: no cover\n+    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) and dynamic_ncols:  # pragma: no cover\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()\n             if dynamic_ncols:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_68",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -133,7 +133,7 @@\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments\n-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+    if ((ncols is None) or (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_69",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -133,7 +133,7 @@\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments\n-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+    if ((ncols is not None) and (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_70",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -133,7 +133,7 @@\n             else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n     # Preprocess the arguments\n-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+    if ((ncols is None) and (file not in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_71",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -136,7 +136,7 @@\n     if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n         if dynamic_ncols:\n-            dynamic_ncols = _environ_cols_wrapper()\n+            dynamic_ncols = None\n             if dynamic_ncols:\n                 ncols = dynamic_ncols(file)\n             # elif ncols is not None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_72",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -138,7 +138,7 @@\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()\n             if dynamic_ncols:\n-                ncols = dynamic_ncols(file)\n+                ncols = None\n             # elif ncols is not None:\n             #     ncols = 79\n         else:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_73",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -138,7 +138,7 @@\n         if dynamic_ncols:\n             dynamic_ncols = _environ_cols_wrapper()\n             if dynamic_ncols:\n-                ncols = dynamic_ncols(file)\n+                ncols = dynamic_ncols(None)\n             # elif ncols is not None:\n             #     ncols = 79\n         else:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_74",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -142,7 +142,7 @@\n             # elif ncols is not None:\n             #     ncols = 79\n         else:\n-            _dynamic_ncols = _environ_cols_wrapper()\n+            _dynamic_ncols = None\n             if _dynamic_ncols:\n                 ncols = _dynamic_ncols(file)\n             # else:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_75",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -144,7 +144,7 @@\n         else:\n             _dynamic_ncols = _environ_cols_wrapper()\n             if _dynamic_ncols:\n-                ncols = _dynamic_ncols(file)\n+                ncols = None\n             # else:\n             #     ncols = 79"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_76",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -144,7 +144,7 @@\n         else:\n             _dynamic_ncols = _environ_cols_wrapper()\n             if _dynamic_ncols:\n-                ncols = _dynamic_ncols(file)\n+                ncols = _dynamic_ncols(None)\n             # else:\n             #     ncols = 79"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_77",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -148,7 +148,7 @@\n             # else:\n             #     ncols = 79\n \n-    if miniters is None:\n+    if miniters is not None:\n         miniters = 0\n         dynamic_miniters = True\n     else:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_78",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -149,7 +149,7 @@\n             #     ncols = 79\n \n     if miniters is None:\n-        miniters = 0\n+        miniters = None\n         dynamic_miniters = True\n     else:\n         dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_79",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -149,7 +149,7 @@\n             #     ncols = 79\n \n     if miniters is None:\n-        miniters = 0\n+        miniters = 1\n         dynamic_miniters = True\n     else:\n         dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_80",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -150,7 +150,7 @@\n \n     if miniters is None:\n         miniters = 0\n-        dynamic_miniters = True\n+        dynamic_miniters = None\n     else:\n         dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_81",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -150,7 +150,7 @@\n \n     if miniters is None:\n         miniters = 0\n-        dynamic_miniters = True\n+        dynamic_miniters = False\n     else:\n         dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_82",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -152,7 +152,7 @@\n         miniters = 0\n         dynamic_miniters = True\n     else:\n-        dynamic_miniters = False\n+        dynamic_miniters = None\n \n     if mininterval is None:\n         mininterval = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_83",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -152,7 +152,7 @@\n         miniters = 0\n         dynamic_miniters = True\n     else:\n-        dynamic_miniters = False\n+        dynamic_miniters = True\n \n     if mininterval is None:\n         mininterval = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_84",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -154,7 +154,7 @@\n     else:\n         dynamic_miniters = False\n \n-    if mininterval is None:\n+    if mininterval is not None:\n         mininterval = 0\n \n     if maxinterval is None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_85",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -155,7 +155,7 @@\n         dynamic_miniters = False\n \n     if mininterval is None:\n-        mininterval = 0\n+        mininterval = None\n \n     if maxinterval is None:\n         maxinterval = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_86",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -155,7 +155,7 @@\n         dynamic_miniters = False\n \n     if mininterval is None:\n-        mininterval = 0\n+        mininterval = 1\n \n     if maxinterval is None:\n         maxinterval = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_87",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -157,7 +157,7 @@\n     if mininterval is None:\n         mininterval = 0\n \n-    if maxinterval is None:\n+    if maxinterval is not None:\n         maxinterval = 0\n \n     if ascii is None:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_88",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -158,7 +158,7 @@\n         mininterval = 0\n \n     if maxinterval is None:\n-        maxinterval = 0\n+        maxinterval = None\n \n     if ascii is None:\n         ascii = not _supports_unicode(file)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_89",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -158,7 +158,7 @@\n         mininterval = 0\n \n     if maxinterval is None:\n-        maxinterval = 0\n+        maxinterval = 1\n \n     if ascii is None:\n         ascii = not _supports_unicode(file)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_90",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -160,7 +160,7 @@\n     if maxinterval is None:\n         maxinterval = 0\n \n-    if ascii is None:\n+    if ascii is not None:\n         ascii = not _supports_unicode(file)\n \n     if bar_format and not ascii:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_91",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -161,7 +161,7 @@\n         maxinterval = 0\n \n     if ascii is None:\n-        ascii = not _supports_unicode(file)\n+        ascii = None\n \n     if bar_format and not ascii:\n         # Convert bar format into unicode since terminal uses unicode"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_92",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -161,7 +161,7 @@\n         maxinterval = 0\n \n     if ascii is None:\n-        ascii = not _supports_unicode(file)\n+        ascii = _supports_unicode(file)\n \n     if bar_format and not ascii:\n         # Convert bar format into unicode since terminal uses unicode"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_93",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -161,7 +161,7 @@\n         maxinterval = 0\n \n     if ascii is None:\n-        ascii = not _supports_unicode(file)\n+        ascii = not _supports_unicode(None)\n \n     if bar_format and not ascii:\n         # Convert bar format into unicode since terminal uses unicode"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_94",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -163,7 +163,7 @@\n     if ascii is None:\n         ascii = not _supports_unicode(file)\n \n-    if bar_format and not ascii:\n+    if bar_format or not ascii:\n         # Convert bar format into unicode since terminal uses unicode\n         bar_format = _unicode(bar_format)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_95",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -163,7 +163,7 @@\n     if ascii is None:\n         ascii = not _supports_unicode(file)\n \n-    if bar_format and not ascii:\n+    if bar_format and ascii:\n         # Convert bar format into unicode since terminal uses unicode\n         bar_format = _unicode(bar_format)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_96",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -165,7 +165,7 @@\n \n     if bar_format and not ascii:\n         # Convert bar format into unicode since terminal uses unicode\n-        bar_format = _unicode(bar_format)\n+        bar_format = None\n \n     if smoothing is None:\n         smoothing = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_97",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -165,7 +165,7 @@\n \n     if bar_format and not ascii:\n         # Convert bar format into unicode since terminal uses unicode\n-        bar_format = _unicode(bar_format)\n+        bar_format = _unicode(None)\n \n     if smoothing is None:\n         smoothing = 0"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_98",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -167,7 +167,7 @@\n         # Convert bar format into unicode since terminal uses unicode\n         bar_format = _unicode(bar_format)\n \n-    if smoothing is None:\n+    if smoothing is not None:\n         smoothing = 0\n \n     # Store the arguments"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_99",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -168,7 +168,7 @@\n         bar_format = _unicode(bar_format)\n \n     if smoothing is None:\n-        smoothing = 0\n+        smoothing = None\n \n     # Store the arguments\n     self.iterable = iterable"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_100",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -168,7 +168,7 @@\n         bar_format = _unicode(bar_format)\n \n     if smoothing is None:\n-        smoothing = 0\n+        smoothing = 1\n \n     # Store the arguments\n     self.iterable = iterable"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_101",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -171,7 +171,7 @@\n         smoothing = 0\n \n     # Store the arguments\n-    self.iterable = iterable\n+    self.iterable = None\n     self.desc = desc or ''\n     self.total = total\n     self.leave = leave"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_102",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -172,7 +172,7 @@\n \n     # Store the arguments\n     self.iterable = iterable\n-    self.desc = desc or ''\n+    self.desc = None\n     self.total = total\n     self.leave = leave\n     self.fp = file"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_103",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -172,7 +172,7 @@\n \n     # Store the arguments\n     self.iterable = iterable\n-    self.desc = desc or ''\n+    self.desc = desc and ''\n     self.total = total\n     self.leave = leave\n     self.fp = file"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_104",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -172,7 +172,7 @@\n \n     # Store the arguments\n     self.iterable = iterable\n-    self.desc = desc or ''\n+    self.desc = desc or 'XXXX'\n     self.total = total\n     self.leave = leave\n     self.fp = file"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_105",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -173,7 +173,7 @@\n     # Store the arguments\n     self.iterable = iterable\n     self.desc = desc or ''\n-    self.total = total\n+    self.total = None\n     self.leave = leave\n     self.fp = file\n     self.ncols = ncols"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_106",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -174,7 +174,7 @@\n     self.iterable = iterable\n     self.desc = desc or ''\n     self.total = total\n-    self.leave = leave\n+    self.leave = None\n     self.fp = file\n     self.ncols = ncols\n     self.mininterval = mininterval"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_107",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -175,7 +175,7 @@\n     self.desc = desc or ''\n     self.total = total\n     self.leave = leave\n-    self.fp = file\n+    self.fp = None\n     self.ncols = ncols\n     self.mininterval = mininterval\n     self.maxinterval = maxinterval"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_108",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -176,7 +176,7 @@\n     self.total = total\n     self.leave = leave\n     self.fp = file\n-    self.ncols = ncols\n+    self.ncols = None\n     self.mininterval = mininterval\n     self.maxinterval = maxinterval\n     self.miniters = miniters"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_109",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -177,7 +177,7 @@\n     self.leave = leave\n     self.fp = file\n     self.ncols = ncols\n-    self.mininterval = mininterval\n+    self.mininterval = None\n     self.maxinterval = maxinterval\n     self.miniters = miniters\n     self.dynamic_miniters = dynamic_miniters"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_110",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -178,7 +178,7 @@\n     self.fp = file\n     self.ncols = ncols\n     self.mininterval = mininterval\n-    self.maxinterval = maxinterval\n+    self.maxinterval = None\n     self.miniters = miniters\n     self.dynamic_miniters = dynamic_miniters\n     self.ascii = ascii"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_111",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -179,7 +179,7 @@\n     self.ncols = ncols\n     self.mininterval = mininterval\n     self.maxinterval = maxinterval\n-    self.miniters = miniters\n+    self.miniters = None\n     self.dynamic_miniters = dynamic_miniters\n     self.ascii = ascii\n     self.disable = disable"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_112",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -180,7 +180,7 @@\n     self.mininterval = mininterval\n     self.maxinterval = maxinterval\n     self.miniters = miniters\n-    self.dynamic_miniters = dynamic_miniters\n+    self.dynamic_miniters = None\n     self.ascii = ascii\n     self.disable = disable\n     self.unit = unit"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_113",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -181,7 +181,7 @@\n     self.maxinterval = maxinterval\n     self.miniters = miniters\n     self.dynamic_miniters = dynamic_miniters\n-    self.ascii = ascii\n+    self.ascii = None\n     self.disable = disable\n     self.unit = unit\n     self.unit_scale = unit_scale"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_114",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -182,7 +182,7 @@\n     self.miniters = miniters\n     self.dynamic_miniters = dynamic_miniters\n     self.ascii = ascii\n-    self.disable = disable\n+    self.disable = None\n     self.unit = unit\n     self.unit_scale = unit_scale\n     self.unit_divisor = unit_divisor"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_115",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -183,7 +183,7 @@\n     self.dynamic_miniters = dynamic_miniters\n     self.ascii = ascii\n     self.disable = disable\n-    self.unit = unit\n+    self.unit = None\n     self.unit_scale = unit_scale\n     self.unit_divisor = unit_divisor\n     self.gui = gui"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_116",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -184,7 +184,7 @@\n     self.ascii = ascii\n     self.disable = disable\n     self.unit = unit\n-    self.unit_scale = unit_scale\n+    self.unit_scale = None\n     self.unit_divisor = unit_divisor\n     self.gui = gui\n     self.dynamic_ncols = dynamic_ncols"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_117",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -185,7 +185,7 @@\n     self.disable = disable\n     self.unit = unit\n     self.unit_scale = unit_scale\n-    self.unit_divisor = unit_divisor\n+    self.unit_divisor = None\n     self.gui = gui\n     self.dynamic_ncols = dynamic_ncols\n     self.smoothing = smoothing"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_118",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -186,7 +186,7 @@\n     self.unit = unit\n     self.unit_scale = unit_scale\n     self.unit_divisor = unit_divisor\n-    self.gui = gui\n+    self.gui = None\n     self.dynamic_ncols = dynamic_ncols\n     self.smoothing = smoothing\n     self.avg_time = None"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_119",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -187,7 +187,7 @@\n     self.unit_scale = unit_scale\n     self.unit_divisor = unit_divisor\n     self.gui = gui\n-    self.dynamic_ncols = dynamic_ncols\n+    self.dynamic_ncols = None\n     self.smoothing = smoothing\n     self.avg_time = None\n     self._time = time"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_120",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -188,7 +188,7 @@\n     self.unit_divisor = unit_divisor\n     self.gui = gui\n     self.dynamic_ncols = dynamic_ncols\n-    self.smoothing = smoothing\n+    self.smoothing = None\n     self.avg_time = None\n     self._time = time\n     self.bar_format = bar_format"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_121",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -189,7 +189,7 @@\n     self.gui = gui\n     self.dynamic_ncols = dynamic_ncols\n     self.smoothing = smoothing\n-    self.avg_time = None\n+    self.avg_time = \"\"\n     self._time = time\n     self.bar_format = bar_format\n     self.postfix = None"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_122",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -190,7 +190,7 @@\n     self.dynamic_ncols = dynamic_ncols\n     self.smoothing = smoothing\n     self.avg_time = None\n-    self._time = time\n+    self._time = None\n     self.bar_format = bar_format\n     self.postfix = None\n     if postfix:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_123",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -191,7 +191,7 @@\n     self.smoothing = smoothing\n     self.avg_time = None\n     self._time = time\n-    self.bar_format = bar_format\n+    self.bar_format = None\n     self.postfix = None\n     if postfix:\n         try:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_124",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -192,7 +192,7 @@\n     self.avg_time = None\n     self._time = time\n     self.bar_format = bar_format\n-    self.postfix = None\n+    self.postfix = \"\"\n     if postfix:\n         try:\n             self.set_postfix(refresh=False, **postfix)"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_125",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -195,7 +195,7 @@\n     self.postfix = None\n     if postfix:\n         try:\n-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=None, **postfix)\n         except TypeError:\n             self.postfix = postfix"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_126",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -195,7 +195,7 @@\n     self.postfix = None\n     if postfix:\n         try:\n-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(**postfix)\n         except TypeError:\n             self.postfix = postfix"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_127",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -195,7 +195,7 @@\n     self.postfix = None\n     if postfix:\n         try:\n-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=False, )\n         except TypeError:\n             self.postfix = postfix"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_128",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -195,7 +195,7 @@\n     self.postfix = None\n     if postfix:\n         try:\n-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=True, **postfix)\n         except TypeError:\n             self.postfix = postfix"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_129",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -197,7 +197,7 @@\n         try:\n             self.set_postfix(refresh=False, **postfix)\n         except TypeError:\n-            self.postfix = postfix\n+            self.postfix = None\n \n     # Init the iterations counters\n     self.last_print_n = initial"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_130",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -200,7 +200,7 @@\n             self.postfix = postfix\n \n     # Init the iterations counters\n-    self.last_print_n = initial\n+    self.last_print_n = None\n     self.n = initial\n \n     # if nested, at initial sp() call we replace '\\r' by '\\n' to"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_131",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -201,7 +201,7 @@\n \n     # Init the iterations counters\n     self.last_print_n = initial\n-    self.n = initial\n+    self.n = None\n \n     # if nested, at initial sp() call we replace '\\r' by '\\n' to\n     # not overwrite the outer progress bar"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_132",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -206,7 +206,7 @@\n     # if nested, at initial sp() call we replace '\\r' by '\\n' to\n     # not overwrite the outer progress bar\n     with self._lock:\n-        if position is None:\n+        if position is not None:\n             self.pos = self._get_free_pos(self)\n         else:  # mark fixed positions as negative\n             self.pos = -position"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_133",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -207,7 +207,7 @@\n     # not overwrite the outer progress bar\n     with self._lock:\n         if position is None:\n-            self.pos = self._get_free_pos(self)\n+            self.pos = None\n         else:  # mark fixed positions as negative\n             self.pos = -position"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_134",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -207,7 +207,7 @@\n     # not overwrite the outer progress bar\n     with self._lock:\n         if position is None:\n-            self.pos = self._get_free_pos(self)\n+            self.pos = self._get_free_pos(None)\n         else:  # mark fixed positions as negative\n             self.pos = -position"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_135",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -209,7 +209,7 @@\n         if position is None:\n             self.pos = self._get_free_pos(self)\n         else:  # mark fixed positions as negative\n-            self.pos = -position\n+            self.pos = None\n \n     if not gui:\n         # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_136",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -209,7 +209,7 @@\n         if position is None:\n             self.pos = self._get_free_pos(self)\n         else:  # mark fixed positions as negative\n-            self.pos = -position\n+            self.pos = +position\n \n     if not gui:\n         # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_137",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -211,7 +211,7 @@\n         else:  # mark fixed positions as negative\n             self.pos = -position\n \n-    if not gui:\n+    if gui:\n         # Initialize the screen printer\n         self.sp = self.status_printer(self.fp)\n         with self._lock:"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_138",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -213,7 +213,7 @@\n \n     if not gui:\n         # Initialize the screen printer\n-        self.sp = self.status_printer(self.fp)\n+        self.sp = None\n         with self._lock:\n             if self.pos:\n                 self.moveto(abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_139",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -213,7 +213,7 @@\n \n     if not gui:\n         # Initialize the screen printer\n-        self.sp = self.status_printer(self.fp)\n+        self.sp = self.status_printer(None)\n         with self._lock:\n             if self.pos:\n                 self.moveto(abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_140",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -216,7 +216,7 @@\n         self.sp = self.status_printer(self.fp)\n         with self._lock:\n             if self.pos:\n-                self.moveto(abs(self.pos))\n+                self.moveto(None)\n             self.sp(self.__repr__(elapsed=0))\n             if self.pos:\n                 self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_141",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -216,7 +216,7 @@\n         self.sp = self.status_printer(self.fp)\n         with self._lock:\n             if self.pos:\n-                self.moveto(abs(self.pos))\n+                self.moveto(abs(None))\n             self.sp(self.__repr__(elapsed=0))\n             if self.pos:\n                 self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_142",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -217,7 +217,7 @@\n         with self._lock:\n             if self.pos:\n                 self.moveto(abs(self.pos))\n-            self.sp(self.__repr__(elapsed=0))\n+            self.sp(None)\n             if self.pos:\n                 self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_143",
+        "status": "killed",
+        "function": "tqdm.__init__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -217,7 +217,7 @@\n         with self._lock:\n             if self.pos:\n                 self.moveto(abs(self.pos))\n-            self.sp(self.__repr__(elapsed=0))\n+            self.sp(self.__repr__(elapsed=None))\n             if self.pos:\n                 self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_144",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -217,7 +217,7 @@\n         with self._lock:\n             if self.pos:\n                 self.moveto(abs(self.pos))\n-            self.sp(self.__repr__(elapsed=0))\n+            self.sp(self.__repr__(elapsed=1))\n             if self.pos:\n                 self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_145",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -219,7 +219,7 @@\n                 self.moveto(abs(self.pos))\n             self.sp(self.__repr__(elapsed=0))\n             if self.pos:\n-                self.moveto(-abs(self.pos))\n+                self.moveto(None)\n \n     # Init the time counter\n     self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_146",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -219,7 +219,7 @@\n                 self.moveto(abs(self.pos))\n             self.sp(self.__repr__(elapsed=0))\n             if self.pos:\n-                self.moveto(-abs(self.pos))\n+                self.moveto(+abs(self.pos))\n \n     # Init the time counter\n     self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_147",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -219,7 +219,7 @@\n                 self.moveto(abs(self.pos))\n             self.sp(self.__repr__(elapsed=0))\n             if self.pos:\n-                self.moveto(-abs(self.pos))\n+                self.moveto(-abs(None))\n \n     # Init the time counter\n     self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_148",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -222,6 +222,6 @@\n                 self.moveto(-abs(self.pos))\n \n     # Init the time counter\n-    self.last_print_t = self._time()\n+    self.last_print_t = None\n     # NB: Avoid race conditions by setting start_t at the very end of init\n     self.start_t = self.last_print_t"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_149",
+        "status": "survived",
+        "function": "tqdm.__init__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -224,4 +224,4 @@\n     # Init the time counter\n     self.last_print_t = self._time()\n     # NB: Avoid race conditions by setting start_t at the very end of init\n-    self.start_t = self.last_print_t\n+    self.start_t = None"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 95,
+    "killed": 30,
+    "survived": 65,
+    "score": 31.6,
+    "by_status": {
+      "survived": 65,
+      "killed": 30
+    },
+    "seconds": 171.1,
+    "mutants": [
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Sub:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" - str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Mul:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" * str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Div:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" / str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_FloorDiv:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" // str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Mod:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" % str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Pow:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" ** str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_RShift:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" >> str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_LShift:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" << str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitOr:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" | str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitAnd:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" & str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitXor:33",
+        "function": "__init__",
+        "line": 773,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -770,7 +770,7 @@\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n \"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" ^ str(kwargs)))\n \n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:745:16:core/ReplaceComparisonOperator_Is_IsNot:4",
+        "function": "__init__",
+        "line": 745,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -742,7 +742,7 @@\n         out  : decorated iterator.\n         \"\"\"\n \n-        if file is None:\n+        if file is not None:\n             file = sys.stderr\n \n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():"
+      },
+      {
+        "id": "tqdm/_tqdm.py:748:19:core/ReplaceComparisonOperator_Is_IsNot:5",
+        "function": "__init__",
+        "line": 748,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -745,7 +745,7 @@\n         if file is None:\n             file = sys.stderr\n \n-        if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+        if disable is not None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n         if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:751:17:core/ReplaceComparisonOperator_Is_IsNot:6",
+        "function": "__init__",
+        "line": 751,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -748,7 +748,7 @@\n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n-        if total is None and iterable is not None:\n+        if total is not None and iterable is not None:\n             try:\n                 total = len(iterable)\n             except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:776:19:core/ReplaceComparisonOperator_Is_IsNot:7",
+        "function": "__init__",
+        "line": 776,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -773,7 +773,7 @@\n                 else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n         # Preprocess the arguments\n-        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+        if ((ncols is not None) and (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n             if dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:791:20:core/ReplaceComparisonOperator_Is_IsNot:8",
+        "function": "__init__",
+        "line": 791,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -788,7 +788,7 @@\n                 # else:\n                 #     ncols = 79\n \n-        if miniters is None:\n+        if miniters is not None:\n             miniters = 0\n             dynamic_miniters = True\n         else:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:797:23:core/ReplaceComparisonOperator_Is_IsNot:9",
+        "function": "__init__",
+        "line": 797,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -794,7 +794,7 @@\n         else:\n             dynamic_miniters = False\n \n-        if mininterval is None:\n+        if mininterval is not None:\n             mininterval = 0\n \n         if maxinterval is None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:800:23:core/ReplaceComparisonOperator_Is_IsNot:10",
+        "function": "__init__",
+        "line": 800,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -797,7 +797,7 @@\n         if mininterval is None:\n             mininterval = 0\n \n-        if maxinterval is None:\n+        if maxinterval is not None:\n             maxinterval = 0\n \n         if ascii is None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:803:17:core/ReplaceComparisonOperator_Is_IsNot:11",
+        "function": "__init__",
+        "line": 803,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -800,7 +800,7 @@\n         if maxinterval is None:\n             maxinterval = 0\n \n-        if ascii is None:\n+        if ascii is not None:\n             ascii = not _supports_unicode(file)\n \n         if bar_format and not ascii:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:810:21:core/ReplaceComparisonOperator_Is_IsNot:12",
+        "function": "__init__",
+        "line": 810,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -807,7 +807,7 @@\n             # Convert bar format into unicode since terminal uses unicode\n             bar_format = _unicode(bar_format)\n \n-        if smoothing is None:\n+        if smoothing is not None:\n             smoothing = 0\n \n         # Store the arguments"
+      },
+      {
+        "id": "tqdm/_tqdm.py:849:24:core/ReplaceComparisonOperator_Is_IsNot:13",
+        "function": "__init__",
+        "line": 849,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -846,7 +846,7 @@\n         # if nested, at initial sp() call we replace '\\r' by '\\n' to\n         # not overwrite the outer progress bar\n         with self._lock:\n-            if position is None:\n+            if position is not None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n                 self.pos = -position"
+      },
+      {
+        "id": "tqdm/_tqdm.py:751:38:core/ReplaceComparisonOperator_IsNot_Is:7",
+        "function": "__init__",
+        "line": 751,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -748,7 +748,7 @@\n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n-        if total is None and iterable is not None:\n+        if total is None and iterable is None:\n             try:\n                 total = len(iterable)\n             except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_UAdd:3",
+        "function": "__init__",
+        "line": 852,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -849,7 +849,7 @@\n             if position is None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n-                self.pos = -position\n+                self.pos = +position\n \n         if not gui:\n             # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_UAdd:4",
+        "function": "__init__",
+        "line": 862,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -859,7 +859,7 @@\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n                 if self.pos:\n-                    self.moveto(-abs(self.pos))\n+                    self.moveto(+abs(self.pos))\n \n         # Init the time counter\n         self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_Invert:3",
+        "function": "__init__",
+        "line": 852,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -849,7 +849,7 @@\n             if position is None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n-                self.pos = -position\n+                self.pos = ~position\n \n         if not gui:\n             # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_Invert:4",
+        "function": "__init__",
+        "line": 862,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -859,7 +859,7 @@\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n                 if self.pos:\n-                    self.moveto(-abs(self.pos))\n+                    self.moveto(~abs(self.pos))\n \n         # Init the time counter\n         self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_Not:3",
+        "function": "__init__",
+        "line": 852,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -849,7 +849,7 @@\n             if position is None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n-                self.pos = -position\n+                self.pos = not position\n \n         if not gui:\n             # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_Not:4",
+        "function": "__init__",
+        "line": 862,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -859,7 +859,7 @@\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n                 if self.pos:\n-                    self.moveto(-abs(self.pos))\n+                    self.moveto(not abs(self.pos))\n \n         # Init the time counter\n         self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_Delete_USub:3",
+        "function": "__init__",
+        "line": 852,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -849,7 +849,7 @@\n             if position is None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n-                self.pos = -position\n+                self.pos = position\n \n         if not gui:\n             # Initialize the screen printer"
+      },
+      {
+        "id": "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_Delete_USub:4",
+        "function": "__init__",
+        "line": 862,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -859,7 +859,7 @@\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n                 if self.pos:\n-                    self.moveto(-abs(self.pos))\n+                    self.moveto(abs(self.pos))\n \n         # Init the time counter\n         self.last_print_t = self._time()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:748:59:core/ReplaceUnaryOperator_Delete_Not:8",
+        "function": "__init__",
+        "line": 748,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -745,7 +745,7 @@\n         if file is None:\n             file = sys.stderr\n \n-        if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+        if disable is None and hasattr(file, \"isatty\") and  file.isatty():\n             disable = True\n \n         if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:804:20:core/ReplaceUnaryOperator_Delete_Not:9",
+        "function": "__init__",
+        "line": 804,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -801,7 +801,7 @@\n             maxinterval = 0\n \n         if ascii is None:\n-            ascii = not _supports_unicode(file)\n+            ascii =  _supports_unicode(file)\n \n         if bar_format and not ascii:\n             # Convert bar format into unicode since terminal uses unicode"
+      },
+      {
+        "id": "tqdm/_tqdm.py:806:26:core/ReplaceUnaryOperator_Delete_Not:10",
+        "function": "__init__",
+        "line": 806,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -803,7 +803,7 @@\n         if ascii is None:\n             ascii = not _supports_unicode(file)\n \n-        if bar_format and not ascii:\n+        if bar_format and  ascii:\n             # Convert bar format into unicode since terminal uses unicode\n             bar_format = _unicode(bar_format)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:854:11:core/ReplaceUnaryOperator_Delete_Not:11",
+        "function": "__init__",
+        "line": 854,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -851,7 +851,7 @@\n             else:  # mark fixed positions as negative\n                 self.pos = -position\n \n-        if not gui:\n+        if  gui:\n             # Initialize the screen printer\n             self.sp = self.status_printer(self.fp)\n             with self._lock:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:745:11:core/AddNot:49",
+        "function": "__init__",
+        "line": 745,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -742,7 +742,7 @@\n         out  : decorated iterator.\n         \"\"\"\n \n-        if file is None:\n+        if not file is None:\n             file = sys.stderr\n \n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():"
+      },
+      {
+        "id": "tqdm/_tqdm.py:748:11:core/AddNot:50",
+        "function": "__init__",
+        "line": 748,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -745,7 +745,7 @@\n         if file is None:\n             file = sys.stderr\n \n-        if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+        if not disable is None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n         if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:751:11:core/AddNot:51",
+        "function": "__init__",
+        "line": 751,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -748,7 +748,7 @@\n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n-        if total is None and iterable is not None:\n+        if not total is None and iterable is not None:\n             try:\n                 total = len(iterable)\n             except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:757:11:core/AddNot:52",
+        "function": "__init__",
+        "line": 757,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -754,7 +754,7 @@\n             except (TypeError, AttributeError):\n                 total = None\n \n-        if disable:\n+        if not disable:\n             self.iterable = iterable\n             self.disable = disable\n             self.pos = self._get_free_pos(self)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:766:11:core/AddNot:53",
+        "function": "__init__",
+        "line": 766,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -763,7 +763,7 @@\n             self.total = total\n             return\n \n-        if kwargs:\n+        if not kwargs:\n             self.disable = True\n             self.pos = self._get_free_pos(self)\n             self._instances.remove(self)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:772:59:core/AddNot:54",
+        "function": "__init__",
+        "line": 772,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -769,7 +769,7 @@\n             self._instances.remove(self)\n             raise (TqdmDeprecationWarning(\"\"\"\\\n `nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if not \"nested\" in kwargs\n                 else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n         # Preprocess the arguments"
+      },
+      {
+        "id": "tqdm/_tqdm.py:776:11:core/AddNot:55",
+        "function": "__init__",
+        "line": 776,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -773,7 +773,7 @@\n                 else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n         # Preprocess the arguments\n-        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+        if not ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n             if dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:778:15:core/AddNot:56",
+        "function": "__init__",
+        "line": 778,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -775,7 +775,7 @@\n         # Preprocess the arguments\n         if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n-            if dynamic_ncols:\n+            if not dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()\n                 if dynamic_ncols:\n                     ncols = dynamic_ncols(file)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:780:19:core/AddNot:57",
+        "function": "__init__",
+        "line": 780,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -777,7 +777,7 @@\n                 dynamic_ncols:  # pragma: no cover\n             if dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()\n-                if dynamic_ncols:\n+                if not dynamic_ncols:\n                     ncols = dynamic_ncols(file)\n                 # elif ncols is not None:\n                 #     ncols = 79"
+      },
+      {
+        "id": "tqdm/_tqdm.py:786:19:core/AddNot:58",
+        "function": "__init__",
+        "line": 786,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -783,7 +783,7 @@\n                 #     ncols = 79\n             else:\n                 _dynamic_ncols = _environ_cols_wrapper()\n-                if _dynamic_ncols:\n+                if not _dynamic_ncols:\n                     ncols = _dynamic_ncols(file)\n                 # else:\n                 #     ncols = 79"
+      },
+      {
+        "id": "tqdm/_tqdm.py:791:11:core/AddNot:59",
+        "function": "__init__",
+        "line": 791,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -788,7 +788,7 @@\n                 # else:\n                 #     ncols = 79\n \n-        if miniters is None:\n+        if not miniters is None:\n             miniters = 0\n             dynamic_miniters = True\n         else:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:797:11:core/AddNot:60",
+        "function": "__init__",
+        "line": 797,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -794,7 +794,7 @@\n         else:\n             dynamic_miniters = False\n \n-        if mininterval is None:\n+        if not mininterval is None:\n             mininterval = 0\n \n         if maxinterval is None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:800:11:core/AddNot:61",
+        "function": "__init__",
+        "line": 800,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -797,7 +797,7 @@\n         if mininterval is None:\n             mininterval = 0\n \n-        if maxinterval is None:\n+        if not maxinterval is None:\n             maxinterval = 0\n \n         if ascii is None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:803:11:core/AddNot:62",
+        "function": "__init__",
+        "line": 803,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -800,7 +800,7 @@\n         if maxinterval is None:\n             maxinterval = 0\n \n-        if ascii is None:\n+        if not ascii is None:\n             ascii = not _supports_unicode(file)\n \n         if bar_format and not ascii:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:806:11:core/AddNot:63",
+        "function": "__init__",
+        "line": 806,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -803,7 +803,7 @@\n         if ascii is None:\n             ascii = not _supports_unicode(file)\n \n-        if bar_format and not ascii:\n+        if not bar_format and not ascii:\n             # Convert bar format into unicode since terminal uses unicode\n             bar_format = _unicode(bar_format)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:810:11:core/AddNot:64",
+        "function": "__init__",
+        "line": 810,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -807,7 +807,7 @@\n             # Convert bar format into unicode since terminal uses unicode\n             bar_format = _unicode(bar_format)\n \n-        if smoothing is None:\n+        if not smoothing is None:\n             smoothing = 0\n \n         # Store the arguments"
+      },
+      {
+        "id": "tqdm/_tqdm.py:836:11:core/AddNot:65",
+        "function": "__init__",
+        "line": 836,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -833,7 +833,7 @@\n         self._time = time\n         self.bar_format = bar_format\n         self.postfix = None\n-        if postfix:\n+        if not postfix:\n             try:\n                 self.set_postfix(refresh=False, **postfix)\n             except TypeError:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:849:15:core/AddNot:66",
+        "function": "__init__",
+        "line": 849,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -846,7 +846,7 @@\n         # if nested, at initial sp() call we replace '\\r' by '\\n' to\n         # not overwrite the outer progress bar\n         with self._lock:\n-            if position is None:\n+            if not position is None:\n                 self.pos = self._get_free_pos(self)\n             else:  # mark fixed positions as negative\n                 self.pos = -position"
+      },
+      {
+        "id": "tqdm/_tqdm.py:854:11:core/AddNot:67",
+        "function": "__init__",
+        "line": 854,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -851,7 +851,7 @@\n             else:  # mark fixed positions as negative\n                 self.pos = -position\n \n-        if not gui:\n+        if not not gui:\n             # Initialize the screen printer\n             self.sp = self.status_printer(self.fp)\n             with self._lock:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:858:19:core/AddNot:68",
+        "function": "__init__",
+        "line": 858,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -855,7 +855,7 @@\n             # Initialize the screen printer\n             self.sp = self.status_printer(self.fp)\n             with self._lock:\n-                if self.pos:\n+                if not self.pos:\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n                 if self.pos:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:861:19:core/AddNot:69",
+        "function": "__init__",
+        "line": 861,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -858,7 +858,7 @@\n                 if self.pos:\n                     self.moveto(abs(self.pos))\n                 self.sp(self.__repr__(elapsed=0))\n-                if self.pos:\n+                if not self.pos:\n                     self.moveto(-abs(self.pos))\n \n         # Init the time counter"
+      },
+      {
+        "id": "tqdm/_tqdm.py:641:67:core/ReplaceTrueWithFalse:3",
+        "function": "__init__",
+        "line": 641,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -638,7 +638,7 @@\n         if _Rolling_and_Expanding is not None:  # pragma: no cover\n             _Rolling_and_Expanding.progress_apply = inner_generator()\n \n-    def __init__(self, iterable=None, desc=None, total=None, leave=True,\n+    def __init__(self, iterable=None, desc=None, total=None, leave=False,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,"
+      },
+      {
+        "id": "tqdm/_tqdm.py:749:22:core/ReplaceTrueWithFalse:4",
+        "function": "__init__",
+        "line": 749,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -746,7 +746,7 @@\n             file = sys.stderr\n \n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n-            disable = True\n+            disable = False\n \n         if total is None and iterable is not None:\n             try:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:767:27:core/ReplaceTrueWithFalse:5",
+        "function": "__init__",
+        "line": 767,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -764,7 +764,7 @@\n             return\n \n         if kwargs:\n-            self.disable = True\n+            self.disable = False\n             self.pos = self._get_free_pos(self)\n             self._instances.remove(self)\n             raise (TqdmDeprecationWarning(\"\"\"\\"
+      },
+      {
+        "id": "tqdm/_tqdm.py:793:31:core/ReplaceTrueWithFalse:6",
+        "function": "__init__",
+        "line": 793,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -790,7 +790,7 @@\n \n         if miniters is None:\n             miniters = 0\n-            dynamic_miniters = True\n+            dynamic_miniters = False\n         else:\n             dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm/_tqdm.py:643:52:core/ReplaceFalseWithTrue:5",
+        "function": "__init__",
+        "line": 643,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -640,7 +640,7 @@\n \n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n-                 miniters=None, ascii=None, disable=False, unit='it',\n+                 miniters=None, ascii=None, disable=True, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:644:28:core/ReplaceFalseWithTrue:6",
+        "function": "__init__",
+        "line": 644,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -641,7 +641,7 @@\n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=True, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\""
+      },
+      {
+        "id": "tqdm/_tqdm.py:644:49:core/ReplaceFalseWithTrue:7",
+        "function": "__init__",
+        "line": 644,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -641,7 +641,7 @@\n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=False, dynamic_ncols=True, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\""
+      },
+      {
+        "id": "tqdm/_tqdm.py:646:40:core/ReplaceFalseWithTrue:8",
+        "function": "__init__",
+        "line": 646,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -643,7 +643,7 @@\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor=1000, gui=True, **kwargs):\n         \"\"\"\n         Parameters\n         ----------"
+      },
+      {
+        "id": "tqdm/_tqdm.py:795:31:core/ReplaceFalseWithTrue:9",
+        "function": "__init__",
+        "line": 795,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -792,7 +792,7 @@\n             miniters = 0\n             dynamic_miniters = True\n         else:\n-            dynamic_miniters = False\n+            dynamic_miniters = True\n \n         if mininterval is None:\n             mininterval = 0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:838:41:core/ReplaceFalseWithTrue:10",
+        "function": "__init__",
+        "line": 838,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -835,7 +835,7 @@\n         self.postfix = None\n         if postfix:\n             try:\n-                self.set_postfix(refresh=False, **postfix)\n+                self.set_postfix(refresh=True, **postfix)\n             except TypeError:\n                 self.postfix = postfix"
+      },
+      {
+        "id": "tqdm/_tqdm.py:748:27:core/ReplaceAndWithOr:9",
+        "function": "__init__",
+        "line": 748,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -745,7 +745,7 @@\n         if file is None:\n             file = sys.stderr\n \n-        if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+        if disable is None or hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n         if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:748:55:core/ReplaceAndWithOr:10",
+        "function": "__init__",
+        "line": 748,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -745,7 +745,7 @@\n         if file is None:\n             file = sys.stderr\n \n-        if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+        if disable is None and hasattr(file, \"isatty\") or not file.isatty():\n             disable = True\n \n         if total is None and iterable is not None:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:751:25:core/ReplaceAndWithOr:11",
+        "function": "__init__",
+        "line": 751,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -748,7 +748,7 @@\n         if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n             disable = True\n \n-        if total is None and iterable is not None:\n+        if total is None or iterable is not None:\n             try:\n                 total = len(iterable)\n             except (TypeError, AttributeError):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:776:28:core/ReplaceAndWithOr:12",
+        "function": "__init__",
+        "line": 776,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -773,7 +773,7 @@\n                 else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n         # Preprocess the arguments\n-        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+        if ((ncols is None) or (file in (sys.stderr, sys.stdout))) or \\\n                 dynamic_ncols:  # pragma: no cover\n             if dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:806:22:core/ReplaceAndWithOr:13",
+        "function": "__init__",
+        "line": 806,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -803,7 +803,7 @@\n         if ascii is None:\n             ascii = not _supports_unicode(file)\n \n-        if bar_format and not ascii:\n+        if bar_format or not ascii:\n             # Convert bar format into unicode since terminal uses unicode\n             bar_format = _unicode(bar_format)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:776:68:core/ReplaceOrWithAnd:5",
+        "function": "__init__",
+        "line": 776,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -773,7 +773,7 @@\n                 else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n \n         # Preprocess the arguments\n-        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) and \\\n                 dynamic_ncols:  # pragma: no cover\n             if dynamic_ncols:\n                 dynamic_ncols = _environ_cols_wrapper()"
+      },
+      {
+        "id": "tqdm/_tqdm.py:815:25:core/ReplaceOrWithAnd:6",
+        "function": "__init__",
+        "line": 815,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -812,7 +812,7 @@\n \n         # Store the arguments\n         self.iterable = iterable\n-        self.desc = desc or ''\n+        self.desc = desc and ''\n         self.total = total\n         self.leave = leave\n         self.fp = file"
+      },
+      {
+        "id": "tqdm/_tqdm.py:754:20:core/ExceptionReplacer:9",
+        "function": "__init__",
+        "line": 754,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -751,7 +751,7 @@\n         if total is None and iterable is not None:\n             try:\n                 total = len(iterable)\n-            except (TypeError, AttributeError):\n+            except (CosmicRayTestingException, AttributeError):\n                 total = None\n \n         if disable:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:754:31:core/ExceptionReplacer:10",
+        "function": "__init__",
+        "line": 754,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -751,7 +751,7 @@\n         if total is None and iterable is not None:\n             try:\n                 total = len(iterable)\n-            except (TypeError, AttributeError):\n+            except (TypeError, CosmicRayTestingException):\n                 total = None\n \n         if disable:"
+      },
+      {
+        "id": "tqdm/_tqdm.py:839:19:core/ExceptionReplacer:11",
+        "function": "__init__",
+        "line": 839,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -836,7 +836,7 @@\n         if postfix:\n             try:\n                 self.set_postfix(refresh=False, **postfix)\n-            except TypeError:\n+            except CosmicRayTestingException:\n                 self.postfix = postfix\n \n         # Init the iterations counters"
+      },
+      {
+        "id": "tqdm/_tqdm.py:642:52:core/NumberReplacer:88",
+        "function": "__init__",
+        "line": 642,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -639,7 +639,7 @@\n             _Rolling_and_Expanding.progress_apply = inner_generator()\n \n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval= 1.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm/_tqdm.py:642:52:core/NumberReplacer:89",
+        "function": "__init__",
+        "line": 642,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -639,7 +639,7 @@\n             _Rolling_and_Expanding.progress_apply = inner_generator()\n \n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval= -0.9, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm/_tqdm.py:642:69:core/NumberReplacer:90",
+        "function": "__init__",
+        "line": 642,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -639,7 +639,7 @@\n             _Rolling_and_Expanding.progress_apply = inner_generator()\n \n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval=0.1, maxinterval= 11.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm/_tqdm.py:642:69:core/NumberReplacer:91",
+        "function": "__init__",
+        "line": 642,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -639,7 +639,7 @@\n             _Rolling_and_Expanding.progress_apply = inner_generator()\n \n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval=0.1, maxinterval= 9.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,"
+      },
+      {
+        "id": "tqdm/_tqdm.py:644:66:core/NumberReplacer:92",
+        "function": "__init__",
+        "line": 644,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -641,7 +641,7 @@\n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=False, dynamic_ncols=False, smoothing= 1.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\""
+      },
+      {
+        "id": "tqdm/_tqdm.py:644:66:core/NumberReplacer:93",
+        "function": "__init__",
+        "line": 644,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -641,7 +641,7 @@\n     def __init__(self, iterable=None, desc=None, total=None, leave=True,\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=False, dynamic_ncols=False, smoothing= -0.7,\n                  bar_format=None, initial=0, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\""
+      },
+      {
+        "id": "tqdm/_tqdm.py:645:42:core/NumberReplacer:94",
+        "function": "__init__",
+        "line": 645,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -642,7 +642,7 @@\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n-                 bar_format=None, initial=0, position=None, postfix=None,\n+                 bar_format=None, initial= 1, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\"\n         Parameters"
+      },
+      {
+        "id": "tqdm/_tqdm.py:645:42:core/NumberReplacer:95",
+        "function": "__init__",
+        "line": 645,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -642,7 +642,7 @@\n                  file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n-                 bar_format=None, initial=0, position=None, postfix=None,\n+                 bar_format=None, initial= -1, position=None, postfix=None,\n                  unit_divisor=1000, gui=False, **kwargs):\n         \"\"\"\n         Parameters"
+      },
+      {
+        "id": "tqdm/_tqdm.py:646:30:core/NumberReplacer:96",
+        "function": "__init__",
+        "line": 646,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -643,7 +643,7 @@\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor= 1001, gui=False, **kwargs):\n         \"\"\"\n         Parameters\n         ----------"
+      },
+      {
+        "id": "tqdm/_tqdm.py:646:30:core/NumberReplacer:97",
+        "function": "__init__",
+        "line": 646,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -643,7 +643,7 @@\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor= 999, gui=False, **kwargs):\n         \"\"\"\n         Parameters\n         ----------"
+      },
+      {
+        "id": "tqdm/_tqdm.py:792:23:core/NumberReplacer:98",
+        "function": "__init__",
+        "line": 792,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -789,7 +789,7 @@\n                 #     ncols = 79\n \n         if miniters is None:\n-            miniters = 0\n+            miniters = 1\n             dynamic_miniters = True\n         else:\n             dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm/_tqdm.py:792:23:core/NumberReplacer:99",
+        "function": "__init__",
+        "line": 792,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -789,7 +789,7 @@\n                 #     ncols = 79\n \n         if miniters is None:\n-            miniters = 0\n+            miniters = -1\n             dynamic_miniters = True\n         else:\n             dynamic_miniters = False"
+      },
+      {
+        "id": "tqdm/_tqdm.py:798:26:core/NumberReplacer:100",
+        "function": "__init__",
+        "line": 798,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -795,7 +795,7 @@\n             dynamic_miniters = False\n \n         if mininterval is None:\n-            mininterval = 0\n+            mininterval = 1\n \n         if maxinterval is None:\n             maxinterval = 0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:798:26:core/NumberReplacer:101",
+        "function": "__init__",
+        "line": 798,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -795,7 +795,7 @@\n             dynamic_miniters = False\n \n         if mininterval is None:\n-            mininterval = 0\n+            mininterval = -1\n \n         if maxinterval is None:\n             maxinterval = 0"
+      },
+      {
+        "id": "tqdm/_tqdm.py:801:26:core/NumberReplacer:102",
+        "function": "__init__",
+        "line": 801,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -798,7 +798,7 @@\n             mininterval = 0\n \n         if maxinterval is None:\n-            maxinterval = 0\n+            maxinterval = 1\n \n         if ascii is None:\n             ascii = not _supports_unicode(file)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:801:26:core/NumberReplacer:103",
+        "function": "__init__",
+        "line": 801,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -798,7 +798,7 @@\n             mininterval = 0\n \n         if maxinterval is None:\n-            maxinterval = 0\n+            maxinterval = -1\n \n         if ascii is None:\n             ascii = not _supports_unicode(file)"
+      },
+      {
+        "id": "tqdm/_tqdm.py:811:24:core/NumberReplacer:104",
+        "function": "__init__",
+        "line": 811,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -808,7 +808,7 @@\n             bar_format = _unicode(bar_format)\n \n         if smoothing is None:\n-            smoothing = 0\n+            smoothing = 1\n \n         # Store the arguments\n         self.iterable = iterable"
+      },
+      {
+        "id": "tqdm/_tqdm.py:811:24:core/NumberReplacer:105",
+        "function": "__init__",
+        "line": 811,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -808,7 +808,7 @@\n             bar_format = _unicode(bar_format)\n \n         if smoothing is None:\n-            smoothing = 0\n+            smoothing = -1\n \n         # Store the arguments\n         self.iterable = iterable"
+      },
+      {
+        "id": "tqdm/_tqdm.py:860:46:core/NumberReplacer:106",
+        "function": "__init__",
+        "line": 860,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -857,7 +857,7 @@\n             with self._lock:\n                 if self.pos:\n                     self.moveto(abs(self.pos))\n-                self.sp(self.__repr__(elapsed=0))\n+                self.sp(self.__repr__(elapsed= 1))\n                 if self.pos:\n                     self.moveto(-abs(self.pos))"
+      },
+      {
+        "id": "tqdm/_tqdm.py:860:46:core/NumberReplacer:107",
+        "function": "__init__",
+        "line": 860,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -857,7 +857,7 @@\n             with self._lock:\n                 if self.pos:\n                     self.moveto(abs(self.pos))\n-                self.sp(self.__repr__(elapsed=0))\n+                self.sp(self.__repr__(elapsed= -1))\n                 if self.pos:\n                     self.moveto(-abs(self.pos))"
+      }
+    ]
+  },
+  "seconds": 378.9
+}

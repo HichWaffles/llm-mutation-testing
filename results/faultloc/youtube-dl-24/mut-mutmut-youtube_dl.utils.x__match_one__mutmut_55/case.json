@@ -1,0 +1,215 @@
+{
+  "tests": 67,
+  "failing": [
+    "test_round2_b1.test_match_one_comparison_value_strval_or_intval",
+    "test_round2_b1.test_mutant_M3",
+    "test_round2_b1.test_mutant_M4",
+    "test_round2_b1.test_mutant_M5",
+    "test_round2_b1.test_mutant_M6",
+    "test_round2_b1.test_mutant_M7",
+    "test_round2_b1.test_mutant_M8",
+    "test_round2_b1.test_mutant_M9",
+    "test_round2_b1.test_mutant_M10"
+  ],
+  "scope_lines": 37,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2359
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2359
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.027,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2359,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2371,
+        0.9508
+      ],
+      [
+        "youtube_dl/utils.py",
+        2373,
+        0.9508
+      ],
+      [
+        "youtube_dl/utils.py",
+        2356,
+        0.9355
+      ],
+      [
+        "youtube_dl/utils.py",
+        2347,
+        0.8923
+      ],
+      [
+        "youtube_dl/utils.py",
+        2348,
+        0.8923
+      ],
+      [
+        "youtube_dl/utils.py",
+        2349,
+        0.8923
+      ],
+      [
+        "youtube_dl/utils.py",
+        2354,
+        0.8923
+      ],
+      [
+        "youtube_dl/utils.py",
+        2355,
+        0.8923
+      ],
+      [
+        "youtube_dl/utils.py",
+        2328,
+        0.5043
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.027,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2359,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2371,
+        0.866
+      ],
+      [
+        "youtube_dl/utils.py",
+        2373,
+        0.866
+      ],
+      [
+        "youtube_dl/utils.py",
+        2356,
+        0.8321
+      ],
+      [
+        "youtube_dl/utils.py",
+        2347,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2348,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2349,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2354,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2355,
+        0.75
+      ],
+      [
+        "youtube_dl/utils.py",
+        2328,
+        0.3693
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 25,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.6757,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2349
+      ],
+      [
+        "youtube_dl/utils.py",
+        2356
+      ],
+      [
+        "youtube_dl/utils.py",
+        2362
+      ],
+      [
+        "youtube_dl/utils.py",
+        2364
+      ],
+      [
+        "youtube_dl/utils.py",
+        2365
+      ],
+      [
+        "youtube_dl/utils.py",
+        2366
+      ],
+      [
+        "youtube_dl/utils.py",
+        2367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2368
+      ],
+      [
+        "youtube_dl/utils.py",
+        2371
+      ],
+      [
+        "youtube_dl/utils.py",
+        2373
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1972,
+    "seconds": 80.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-24",
+  "case": "mut-mutmut-youtube_dl.utils.x__match_one__mutmut_55",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x__match_one__mutmut_55",
+    "function": "_match_one",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,7 +30,7 @@\n             if m.group('op') not in ('=', '!='):\n                 raise ValueError(\n                     'Operator %s does not support string values!' % m.group('op'))\n-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') and m.group('intval')\n         else:\n             try:\n                 comparison_value = int(m.group('intval'))"
+  },
+  "seconds": 86.8
+}

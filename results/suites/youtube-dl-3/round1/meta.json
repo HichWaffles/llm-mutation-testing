@@ -1,0 +1,65 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 1,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1001,
+            "completion_tokens": 429,
+            "total_tokens": 1430,
+            "eval_seconds": 75.8
+          },
+          "seconds": 78.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1001,
+            "completion_tokens": 310,
+            "total_tokens": 1311,
+            "eval_seconds": 55.6
+          },
+          "seconds": 55.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    assert type(s) == compat_str\n+    assert type(s) is compat_str",
+      "function": "unescapeHTML",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:596:19:core/ReplaceComparisonOperator_Eq_Is:9"
+        ]
+      },
+      "sid": "M1"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 4,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 2741,
+  "seconds": 141.0,
+  "status": "ok",
+  "bug": "youtube-dl-3",
+  "python": "3.12"
+}

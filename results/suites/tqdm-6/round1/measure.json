@@ -1,0 +1,325 @@
+{
+  "key": "tqdm-6",
+  "tests": {
+    "passed": 19,
+    "failed": 0
+  },
+  "targets": [
+    "tqdm/_tqdm.py:tqdm.__len__"
+  ],
+  "real_bug": {
+    "fixed_passed": 19,
+    "fixed_failed": 0,
+    "buggy_passed": 19,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "...................                                                      [100%]\n19 passed in 0.05s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 1,
+      "total": 1,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 0,
+      "total": 0,
+      "pct": null
+    },
+    "per_target": [
+      {
+        "target": "tqdm.__len__",
+        "covered": 1,
+        "total": 1
+      }
+    ],
+    "per_file": {
+      "tqdm/_tqdm.py": {
+        "covered": [
+          853
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            853,
+            856
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 27,
+    "killed": 20,
+    "survived": 7,
+    "score": 74.1,
+    "by_status": {
+      "survived": 7,
+      "killed": 20
+    },
+    "seconds": 35.5,
+    "mutants": [
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_1",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n-    return self.total if self.iterable is None else \\\n+    return self.total if (self.iterable is None) and False else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_2",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n-    return self.total if self.iterable is None else \\\n+    return self.total if (self.iterable is None) or True else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_3",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n-    return self.total if self.iterable is None else \\\n+    return self.total if self.iterable is not None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_4",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if (hasattr(self.iterable, \"shape\")) and False\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_5",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if (hasattr(self.iterable, \"shape\")) or True\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_6",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[1] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_7",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(None, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_8",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, None)\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_9",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(\"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_10",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, )\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_11",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, \"XXshapeXX\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_12",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, \"SHAPE\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_13",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if (hasattr(self.iterable, \"__len__\")) and False\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_14",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if (hasattr(self.iterable, \"__len__\")) or True\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_15",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(None, \"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_16",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(self.iterable, None)\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_17",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(\"__len__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_18",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(self.iterable, )\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_19",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(self.iterable, \"XX__len__XX\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_20",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(self.iterable, \"__LEN__\")\n          else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_21",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(None, \"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_22",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(self, None, None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_23",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(\"total\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_24",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(self, None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_25",
+        "status": "survived",
+        "function": "tqdm.__len__",
+        "killed": false,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(self, \"total\", ))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_26",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(self, \"XXtotalXX\", None))"
+      },
+      {
+        "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_27",
+        "status": "killed",
+        "function": "tqdm.__len__",
+        "killed": true,
+        "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -2,4 +2,4 @@\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n          else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n-         else getattr(self, \"total\", None))\n+         else getattr(self, \"TOTAL\", None))"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 6,
+    "killed": 4,
+    "survived": 2,
+    "score": 66.7,
+    "by_status": {
+      "killed": 4,
+      "survived": 2
+    },
+    "seconds": 13.4,
+    "mutants": [
+      {
+        "id": "tqdm/_tqdm.py:853:43:core/ReplaceComparisonOperator_Is_IsNot:13",
+        "function": "__len__",
+        "line": 853,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -850,7 +850,7 @@\n         self.start_t = self.last_print_t\n \n     def __len__(self):\n-        return self.total if self.iterable is None else \\\n+        return self.total if self.iterable is not None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n              else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm/_tqdm.py:853:29:core/AddNot:70",
+        "function": "__len__",
+        "line": 853,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -850,7 +850,7 @@\n         self.start_t = self.last_print_t\n \n     def __len__(self):\n-        return self.total if self.iterable is None else \\\n+        return self.total if not self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n              else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm/_tqdm.py:854:39:core/AddNot:71",
+        "function": "__len__",
+        "line": 854,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -851,7 +851,7 @@\n \n     def __len__(self):\n         return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if not hasattr(self.iterable, \"shape\")\n              else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm/_tqdm.py:855:40:core/AddNot:72",
+        "function": "__len__",
+        "line": 855,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -852,7 +852,7 @@\n     def __len__(self):\n         return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-             else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+             else len(self.iterable) if not hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))\n \n     def __enter__(self):"
+      },
+      {
+        "id": "tqdm/_tqdm.py:854:33:core/NumberReplacer:108",
+        "function": "__len__",
+        "line": 854,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -851,7 +851,7 @@\n \n     def __len__(self):\n         return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[ 1] if hasattr(self.iterable, \"shape\")\n              else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))"
+      },
+      {
+        "id": "tqdm/_tqdm.py:854:33:core/NumberReplacer:109",
+        "function": "__len__",
+        "line": 854,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -851,7 +851,7 @@\n \n     def __len__(self):\n         return self.total if self.iterable is None else \\\n-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[ -1] if hasattr(self.iterable, \"shape\")\n              else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n              else getattr(self, \"total\", None))"
+      }
+    ]
+  },
+  "seconds": 56.7
+}

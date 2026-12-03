@@ -1,0 +1,325 @@
+{
+  "tests": 189,
+  "failing": [
+    "test_round1_b1.test_js_to_json_fix_kv_simple_case",
+    "test_round1_b1.test_js_to_json_fix_kv_single_quoted_key",
+    "test_round1_b10.test_js_to_json_with_valid_code",
+    "test_round1_b10.test_js_to_json_with_quoted_key",
+    "test_round1_b10.test_js_to_json_with_unquoted_key",
+    "test_round1_b10.test_js_to_json_with_quoted_value",
+    "test_round1_b10.test_js_to_json_with_unquoted_value",
+    "test_round1_b10.test_js_to_json_with_nested_object",
+    "test_round1_b10.test_js_to_json_with_nested_array",
+    "test_round1_b10.test_js_to_json_with_boolean_true",
+    "test_round1_b10.test_js_to_json_with_boolean_false",
+    "test_round1_b11.test_js_to_json_simple",
+    "test_round1_b11.test_js_to_json_with_quotes",
+    "test_round1_b11.test_js_to_json_with_complex_structure",
+    "test_round1_b11.test_js_to_json_with_boolean_values",
+    "test_round1_b11.test_js_to_json_with_numbers",
+    "test_round1_b12.test_js_to_json_with_valid_json",
+    "test_round1_b12.test_js_to_json_with_quoted_key",
+    "test_round1_b12.test_js_to_json_with_unquoted_key",
+    "test_round1_b12.test_js_to_json_with_quoted_value",
+    "test_round1_b12.test_js_to_json_with_unquoted_value",
+    "test_round1_b12.test_js_to_json_with_nested_object",
+    "test_round1_b12.test_js_to_json_with_array",
+    "test_round1_b12.test_js_to_json_with_special_characters",
+    "test_round1_b12.test_js_to_json_with_unicode",
+    "test_round1_b12.test_js_to_json_with_large_numbers",
+    "test_round1_b12.test_js_to_json_with_floats",
+    "test_round1_b12.test_js_to_json_with_true_false",
+    "test_round1_b13.test_js_to_json_with_simple_object",
+    "test_round1_b13.test_js_to_json_with_quoted_key",
+    "test_round1_b13.test_js_to_json_with_quoted_value",
+    "test_round1_b13.test_js_to_json_with_nested_object",
+    "test_round1_b13.test_js_to_json_with_array",
+    "test_round1_b13.test_js_to_json_with_boolean",
+    "test_round1_b13.test_js_to_json_with_number",
+    "test_round1_b14.test_js_to_json_with_valid_json",
+    "test_round1_b14.test_js_to_json_with_single_quoted_key",
+    "test_round1_b14.test_js_to_json_with_single_quoted_value",
+    "test_round1_b14.test_js_to_json_with_double_quoted_key",
+    "test_round1_b14.test_js_to_json_with_double_quoted_value",
+    "test_round1_b14.test_js_to_json_with_nested_objects",
+    "test_round1_b14.test_js_to_json_with_booleans",
+    "test_round1_b14.test_js_to_json_with_numbers",
+    "test_round1_b15.test_js_to_json_with_valid_json",
+    "test_round1_b15.test_js_to_json_with_single_quoted_key",
+    "test_round1_b15.test_js_to_json_with_single_quoted_value",
+    "test_round1_b15.test_js_to_json_with_double_quoted_key",
+    "test_round1_b15.test_js_to_json_with_double_quoted_value",
+    "test_round1_b15.test_js_to_json_with_nested_object",
+    "test_round1_b15.test_js_to_json_with_nested_array",
+    "test_round1_b15.test_js_to_json_with_boolean_true",
+    "test_round1_b15.test_js_to_json_with_boolean_false",
+    "test_round1_b16.test_js_to_json_fix_kv_key_quoting",
+    "test_round1_b16.test_js_to_json_fix_kv_value_quoting",
+    "test_round1_b16.test_js_to_json_fix_kv_extra_quotes",
+    "test_round1_b2.test_js_to_json_fix_kv",
+    "test_round1_b2.test_js_to_json_fix_kv_with_single_quoted_key",
+    "test_round1_b2.test_js_to_json_fix_kv_with_double_quoted_key",
+    "test_round1_b3.test_js_to_json_fix_kv",
+    "test_round1_b3.test_js_to_json_fix_kv_with_single_quoted_key",
+    "test_round1_b3.test_js_to_json_fix_kv_with_extra_quotes",
+    "test_round1_b3.test_js_to_json_fix_kv_with_non_string_value",
+    "test_round1_b3.test_js_to_json_fix_kv_with_nested_object",
+    "test_round1_b3.test_js_to_json_fix_kv_with_nested_array",
+    "test_round1_b4.test_js_to_json_normal",
+    "test_round1_b4.test_js_to_json_with_quotes",
+    "test_round1_b4.test_js_to_json_with_numbers",
+    "test_round1_b4.test_js_to_json_with_true_false",
+    "test_round1_b4.test_js_to_json_with_nested",
+    "test_round1_b4.test_js_to_json_with_arrays",
+    "test_round1_b5.test_js_to_json",
+    "test_round1_b5.test_js_to_json_with_single_quoted_key",
+    "test_round1_b5.test_js_to_json_with_single_quoted_value",
+    "test_round1_b5.test_js_to_json_with_mixed_quotes",
+    "test_round1_b5.test_js_to_json_with_extra_quotes",
+    "test_round1_b5.test_js_to_json_with_invalid_value",
+    "test_round1_b5.test_js_to_json_with_true_value",
+    "test_round1_b5.test_js_to_json_with_false_value",
+    "test_round1_b5.test_js_to_json_with_nested_object",
+    "test_round1_b5.test_js_to_json_with_array",
+    "test_round1_b5.test_js_to_json_with_empty_string",
+    "test_round1_b6.test_js_to_json",
+    "test_round1_b7.test_js_to_json",
+    "test_round1_b7.test_js_to_json_fix_kv",
+    "test_round1_b7.test_js_to_json_no_change",
+    "test_round1_b8.test_js_to_json_with_valid_json",
+    "test_round1_b8.test_js_to_json_with_missing_quotes",
+    "test_round1_b8.test_js_to_json_with_nested_objects",
+    "test_round1_b8.test_js_to_json_with_arrays",
+    "test_round1_b8.test_js_to_json_with_invalid_value",
+    "test_round1_b9.test_js_to_json_fix_kv",
+    "test_round1_b9.test_js_to_json_fix_kv_with_quoted_key",
+    "test_round1_b9.test_js_to_json_fix_kv_with_unquoted_key",
+    "test_round1_b9.test_js_to_json_fix_kv_with_quoted_value",
+    "test_round1_b9.test_js_to_json_fix_kv_with_unquoted_value",
+    "test_round1_b9.test_js_to_json_fix_kv_with_nested_structure",
+    "test_round1_b9.test_js_to_json_fix_kv_with_array",
+    "test_round1_b9.test_js_to_json_fix_kv_with_boolean",
+    "test_round1_b9.test_js_to_json_fix_kv_with_number",
+    "test_round2_b1.test_js_to_json_fix_kv_with_single_quoted_key",
+    "test_round2_b1.test_js_to_json_fix_kv_with_double_quoted_key",
+    "test_round2_b1.test_js_to_json_fix_kv_with_number",
+    "test_round2_b1.test_js_to_json_fix_kv_with_boolean",
+    "test_round2_b1.test_js_to_json_fix_kv_with_empty_string",
+    "test_round2_b1.test_js_to_json_with_valid_json",
+    "test_round2_b1.test_js_to_json_with_missing_quotes",
+    "test_round2_b1.test_js_to_json_with_nested_objects",
+    "test_round2_b1.test_js_to_json_with_arrays",
+    "test_round2_b1.test_js_to_json_with_true_value",
+    "test_round2_b1.test_js_to_json_with_false_value",
+    "test_round2_b1.test_js_to_json_with_nested_object",
+    "test_round2_b1.test_js_to_json_with_array",
+    "test_round2_b1.test_js_to_json_with_special_characters",
+    "test_round2_b1.test_js_to_json_with_unicode",
+    "test_round2_b1.test_js_to_json_with_large_numbers",
+    "test_round2_b1.test_js_to_json_with_floats",
+    "test_round2_b1.test_js_to_json_with_true_false",
+    "test_round2_b1.test_js_to_json_with_nested",
+    "test_round2_b2.test_js_to_json_remove_trailing_comma_with_empty_string"
+  ],
+  "scope_lines": 30,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1597
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1597
+    ]
+  ],
+  "tarantula": {
+    "rank": 7.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.2333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1583,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1584,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1585,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1586,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1587,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1588,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1589,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1591,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1592,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1593,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1583,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1584,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1591,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1592,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1597,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1588,
+        0.9258
+      ],
+      [
+        "youtube_dl/utils.py",
+        1582,
+        0.9187
+      ],
+      [
+        "youtube_dl/utils.py",
+        1599,
+        0.9187
+      ],
+      [
+        "youtube_dl/utils.py",
+        1606,
+        0.9187
+      ],
+      [
+        "youtube_dl/utils.py",
+        1585,
+        0.378
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1597
+      ],
+      [
+        "youtube_dl/utils.py",
+        1596
+      ],
+      [
+        "youtube_dl/utils.py",
+        1595
+      ],
+      [
+        "youtube_dl/utils.py",
+        1594
+      ],
+      [
+        "youtube_dl/utils.py",
+        1593
+      ],
+      [
+        "youtube_dl/utils.py",
+        1592
+      ],
+      [
+        "youtube_dl/utils.py",
+        1591
+      ],
+      [
+        "youtube_dl/utils.py",
+        1590
+      ],
+      [
+        "youtube_dl/utils.py",
+        1589
+      ],
+      [
+        "youtube_dl/utils.py",
+        1588
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 2020,
+    "seconds": 55.4
+  },
+  "status": "ok",
+  "bug": "youtube-dl-34",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_41",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_41",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key - m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+  },
+  "seconds": 65.7
+}

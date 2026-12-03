@@ -1,0 +1,2288 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 144,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2008,
+            "completion_tokens": 625,
+            "total_tokens": 2633,
+            "eval_seconds": 115.1
+          },
+          "seconds": 118.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1972,
+            "completion_tokens": 625,
+            "total_tokens": 2597,
+            "eval_seconds": 117.8
+          },
+          "seconds": 120.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_trailing_comma"
+      ],
+      "tests_added": 15,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1753,
+            "completion_tokens": 1240,
+            "total_tokens": 2993,
+            "eval_seconds": 0.0
+          },
+          "seconds": 235.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2891,
+            "completion_tokens": 372,
+            "total_tokens": 3263,
+            "eval_seconds": 71.6
+          },
+          "seconds": 76.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_comments_and_commas",
+        "test_js_to_json_integer_conversion",
+        "test_js_to_json_invalid_json",
+        "test_js_to_json_normal",
+        "test_js_to_json_string_backslash",
+        "test_js_to_json_string_escape_sequence",
+        "test_js_to_json_string_escaping",
+        "test_js_to_json_string_non_ascii",
+        "test_js_to_json_string_unicode_escape_sequence"
+      ],
+      "tests_added": 10,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1619,
+            "completion_tokens": 737,
+            "total_tokens": 2356,
+            "eval_seconds": 135.2
+          },
+          "seconds": 137.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2441,
+            "completion_tokens": 494,
+            "total_tokens": 2935,
+            "eval_seconds": 95.1
+          },
+          "seconds": 98.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_negative_number_with_colon",
+        "test_js_to_json_negative_octal_number",
+        "test_js_to_json_number_with_colon",
+        "test_js_to_json_octal_number",
+        "test_js_to_json_preserves_valid_json_strings",
+        "test_js_to_json_string_with_single_quotes",
+        "test_js_to_json_trailing_comma"
+      ],
+      "tests_added": 13,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1706,
+            "completion_tokens": 1600,
+            "total_tokens": 3306,
+            "eval_seconds": 0.0
+          },
+          "seconds": 304.6,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2939,
+            "completion_tokens": 457,
+            "total_tokens": 3396,
+            "eval_seconds": 88.5
+          },
+          "seconds": 93.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b5.py",
+      "survivors": [
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1642,
+            "completion_tokens": 1240,
+            "total_tokens": 2882,
+            "eval_seconds": 0.0
+          },
+          "seconds": 235.9,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2861,
+            "completion_tokens": 774,
+            "total_tokens": 3635,
+            "eval_seconds": 160.7
+          },
+          "seconds": 165.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_string_with_comment",
+        "test_js_to_json_string_with_hex",
+        "test_js_to_json_string_with_leading_and_trailing_backspace",
+        "test_js_to_json_string_with_leading_and_trailing_carriage_return",
+        "test_js_to_json_string_with_leading_and_trailing_comment",
+        "test_js_to_json_string_with_leading_and_trailing_formfeed",
+        "test_js_to_json_string_with_leading_and_trailing_leading_and_trailing_newline",
+        "test_js_to_json_string_with_leading_and_trailing_leading_and_trailing_space",
+        "test_js_to_json_string_with_leading_and_trailing_leading_and_trailing_tab",
+        "test_js_to_json_string_with_leading_and_trailing_leading_comma",
+        "test_js_to_json_string_with_leading_and_trailing_leading_space",
+        "test_js_to_json_string_with_leading_and_trailing_multiline_comment",
+        "test_js_to_json_string_with_leading_and_trailing_newline",
+        "test_js_to_json_string_with_leading_and_trailing_octal",
+        "test_js_to_json_string_with_leading_and_trailing_space",
+        "test_js_to_json_string_with_leading_and_trailing_tab",
+        "test_js_to_json_string_with_leading_and_trailing_trailing_comma",
+        "test_js_to_json_string_with_leading_and_trailing_trailing_space",
+        "test_js_to_json_string_with_leading_comma",
+        "test_js_to_json_string_with_leading_space",
+        "test_js_to_json_string_with_multiline_comment",
+        "test_js_to_json_string_with_octal",
+        "test_js_to_json_string_with_single_quote",
+        "test_js_to_json_string_with_trailing_comma",
+        "test_js_to_json_string_with_trailing_space"
+      ],
+      "tests_added": 15,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b6.py",
+      "survivors": [
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1615,
+            "completion_tokens": 697,
+            "total_tokens": 2312,
+            "eval_seconds": 128.2
+          },
+          "seconds": 130.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2122,
+            "completion_tokens": 697,
+            "total_tokens": 2819,
+            "eval_seconds": 130.9
+          },
+          "seconds": 133.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_comments",
+        "test_js_to_json_integers",
+        "test_js_to_json_invalid"
+      ],
+      "tests_added": 13,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b7.py",
+      "survivors": [
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65",
+        "M66",
+        "M67",
+        "M68",
+        "M69",
+        "M70"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1361,
+            "completion_tokens": 608,
+            "total_tokens": 1969,
+            "eval_seconds": 111.7
+          },
+          "seconds": 113.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2049,
+            "completion_tokens": 330,
+            "total_tokens": 2379,
+            "eval_seconds": 61.6
+          },
+          "seconds": 64.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_identifier",
+        "test_js_to_json_number_with_colon",
+        "test_js_to_json_trailing_comma"
+      ],
+      "tests_added": 11,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b8.py",
+      "survivors": [
+        "M71",
+        "M72",
+        "M73",
+        "M74",
+        "M75",
+        "M76",
+        "M77",
+        "M78",
+        "M79",
+        "M80"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1589,
+            "completion_tokens": 372,
+            "total_tokens": 1961,
+            "eval_seconds": 67.8
+          },
+          "seconds": 74.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2138,
+            "completion_tokens": 379,
+            "total_tokens": 2517,
+            "eval_seconds": 70.8
+          },
+          "seconds": 74.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_mutant_M74",
+        "test_js_to_json_mutant_M79"
+      ],
+      "tests_added": 9,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b9.py",
+      "survivors": [
+        "M81",
+        "M82",
+        "M83",
+        "M84",
+        "M85",
+        "M86",
+        "M87",
+        "M88",
+        "M89",
+        "M90"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1473,
+            "completion_tokens": 409,
+            "total_tokens": 1882,
+            "eval_seconds": 72.8
+          },
+          "seconds": 74.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2216,
+            "completion_tokens": 409,
+            "total_tokens": 2625,
+            "eval_seconds": 75.6
+          },
+          "seconds": 78.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_mutant_M81",
+        "test_js_to_json_mutant_M85",
+        "test_js_to_json_mutant_M86",
+        "test_js_to_json_mutant_M88",
+        "test_js_to_json_mutant_M89"
+      ],
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b10.py",
+      "survivors": [
+        "M91",
+        "M92",
+        "M93",
+        "M94",
+        "M95",
+        "M96",
+        "M97",
+        "M98",
+        "M99",
+        "M100"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1515,
+            "completion_tokens": 1407,
+            "total_tokens": 2922,
+            "eval_seconds": 266.0
+          },
+          "seconds": 268.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3393,
+            "completion_tokens": 1407,
+            "total_tokens": 4800,
+            "eval_seconds": 288.4
+          },
+          "seconds": 293.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_edge_cases",
+        "test_js_to_json_normal"
+      ],
+      "tests_added": 11,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b11.py",
+      "survivors": [
+        "M101",
+        "M102",
+        "M103",
+        "M104",
+        "M105",
+        "M106",
+        "M107",
+        "M108",
+        "M109",
+        "M110"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1717,
+            "completion_tokens": 840,
+            "total_tokens": 2557,
+            "eval_seconds": 0.0
+          },
+          "seconds": 159.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2473,
+            "completion_tokens": 536,
+            "total_tokens": 3009,
+            "eval_seconds": 103.6
+          },
+          "seconds": 107.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b12.py",
+      "survivors": [
+        "M111",
+        "M112",
+        "M113",
+        "M114",
+        "M115",
+        "M116",
+        "M117",
+        "M118",
+        "M119",
+        "M120"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1501,
+            "completion_tokens": 658,
+            "total_tokens": 2159,
+            "eval_seconds": 121.4
+          },
+          "seconds": 123.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2351,
+            "completion_tokens": 659,
+            "total_tokens": 3010,
+            "eval_seconds": 125.3
+          },
+          "seconds": 128.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_float",
+        "test_js_to_json_hex_integer",
+        "test_js_to_json_octal_integer",
+        "test_js_to_json_trailing_comma"
+      ],
+      "tests_added": 19,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b13.py",
+      "survivors": [
+        "M121",
+        "M122",
+        "M123",
+        "M124",
+        "M125",
+        "M126",
+        "M127",
+        "M128",
+        "M129",
+        "M130"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1451,
+            "completion_tokens": 1243,
+            "total_tokens": 2694,
+            "eval_seconds": 231.3
+          },
+          "seconds": 233.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3145,
+            "completion_tokens": 1243,
+            "total_tokens": 4388,
+            "eval_seconds": 253.2
+          },
+          "seconds": 258.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json",
+        "test_js_to_json_hypothesis",
+        "test_js_to_json_mutant_M121",
+        "test_js_to_json_mutant_M122",
+        "test_js_to_json_mutant_M123",
+        "test_js_to_json_mutant_M125",
+        "test_js_to_json_mutant_M128",
+        "test_js_to_json_mutant_M129",
+        "test_js_to_json_mutant_M130"
+      ],
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b14.py",
+      "survivors": [
+        "M131",
+        "M132",
+        "M133",
+        "M134",
+        "M135",
+        "M136",
+        "M137",
+        "M138",
+        "M139",
+        "M140"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1563,
+            "completion_tokens": 1136,
+            "total_tokens": 2699,
+            "eval_seconds": 210.1
+          },
+          "seconds": 212.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2907,
+            "completion_tokens": 1136,
+            "total_tokens": 4043,
+            "eval_seconds": 227.9
+          },
+          "seconds": 232.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json",
+        "test_js_to_json_mutant_M131",
+        "test_js_to_json_mutant_M132",
+        "test_js_to_json_mutant_M133",
+        "test_js_to_json_mutant_M134",
+        "test_js_to_json_mutant_M135",
+        "test_js_to_json_mutant_M136",
+        "test_js_to_json_mutant_M137",
+        "test_js_to_json_mutant_M138",
+        "test_js_to_json_mutant_M139",
+        "test_js_to_json_mutant_M140"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b15.py",
+      "survivors": [
+        "M141",
+        "M142",
+        "M143",
+        "M144"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1387,
+            "completion_tokens": 1480,
+            "total_tokens": 2867,
+            "eval_seconds": 0.0
+          },
+          "seconds": 275.1,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1162,
+            "completion_tokens": 275,
+            "total_tokens": 1437,
+            "eval_seconds": 49.1
+          },
+          "seconds": 49.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M21",
+      "reason": "The condition checks if the first character is not a quote, which is incorrect"
+    },
+    {
+      "sid": "M22",
+      "reason": "The condition checks if the first character is not a specific string, which is incorrect"
+    },
+    {
+      "sid": "M23",
+      "reason": "The condition checks if the first character is not a specific string, which is incorrect"
+    },
+    {
+      "sid": "M24",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M25",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M26",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M27",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M28",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M29",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M30",
+      "reason": "The substitution function is replaced with None, which removes all characters"
+    },
+    {
+      "sid": "M61",
+      "reason": "re.match(None, v) is equivalent to re.match(regex, v)"
+    },
+    {
+      "sid": "M62",
+      "reason": "re.match(regex, None) is equivalent to re.match(regex, v)"
+    },
+    {
+      "sid": "M63",
+      "reason": "re.match(v) is equivalent to re.match(regex, v)"
+    },
+    {
+      "sid": "M64",
+      "reason": "re.match(regex, ) is equivalent to re.match(regex, v)"
+    },
+    {
+      "sid": "M65",
+      "reason": "i = None is equivalent to i = int(im.group(1), base)"
+    },
+    {
+      "sid": "M66",
+      "reason": "i = int(None, base) is equivalent to i = int(im.group(1), base)"
+    },
+    {
+      "sid": "M67",
+      "reason": "i = int(im.group(1), None) is equivalent to i = int(im.group(1), base)"
+    },
+    {
+      "sid": "M68",
+      "reason": "i = int(base) is equivalent to i = int(im.group(1), base)"
+    },
+    {
+      "sid": "M69",
+      "reason": "i = int(im.group(1), ) is equivalent to i = int(im.group(1), base)"
+    },
+    {
+      "sid": "M70",
+      "reason": "i = int(im.group(None), base) is equivalent to i = int(im.group(1), base)"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        v = m.group(0)\n+        v = None",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        v = m.group(0)\n+        v = m.group(None)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_2"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        v = m.group(0)\n+        v = m.group(1)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v not in ('true', 'false', 'null'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_4"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('XXtrueXX', 'false', 'null'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_5"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('TRUE', 'false', 'null'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_6"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'XXfalseXX', 'null'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_7"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'FALSE', 'null'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_8"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'false', 'XXnullXX'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_9"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if v in ('true', 'false', 'NULL'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_10"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') and v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_11"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:54:core/ReplaceOrWithAnd:29"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') and v.startswith('//') or v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_12"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:32:core/ReplaceOrWithAnd:28"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith(None) or v.startswith('//') or v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_13"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('XX/*XX') or v.startswith('//') or v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_14"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith(None) or v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_15"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('XX//XX') or v == ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_16"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v != ',':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_17"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_NotEq:42"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v == 'XX,XX':",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_18"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-            return \"\"\n+            return \"XXXX\"",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_19"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[1] in (\"'\", '\"'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_20"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[0] not in (\"'\", '\"'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_21"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[0] in (\"XX'XX\", '\"'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_22"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[0] in (\"'\", 'XX\"XX'):",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_23"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n-                '\"': '\\\\\"',\n-                \"\\\\'\": \"'\",\n-                '\\\\\\n': '',\n-                '\\\\x': '\\\\u00',\n-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            v = None",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_24"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n+            v = re.sub(None, lambda m: {",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_25"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n-                '\"': '\\\\\"',\n-                \"\\\\'\": \"'\",\n-                '\\\\\\n': '',\n-                '\\\\x': '\\\\u00',\n-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            v = re.sub(r'(?s)\\\\.|\"', None, v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_26"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), None)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_27"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n+            v = re.sub(lambda m: {",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_28"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n-                '\"': '\\\\\"',\n-                \"\\\\'\": \"'\",\n-                '\\\\\\n': '',\n-                '\\\\x': '\\\\u00',\n-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            v = re.sub(r'(?s)\\\\.|\"', v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_29"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), )",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_30"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n+            v = re.sub(r'XX(?s)\\\\.|\"XX', lambda m: {",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_31"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n+            v = re.sub(r'(?S)\\\\.|\"', lambda m: {",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_32"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-            v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n-                '\"': '\\\\\"',\n-                \"\\\\'\": \"'\",\n-                '\\\\\\n': '',\n-                '\\\\x': '\\\\u00',\n-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            v = re.sub(r'(?s)\\\\.|\"', lambda m: None, v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_33"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(None, m.group(0)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_34"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), None), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_35"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_36"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), ), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_37"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-                '\"': '\\\\\"',\n+                'XX\"XX': '\\\\\"',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_38"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-                '\"': '\\\\\"',\n+                '\"': 'XX\\\\\"XX',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_39"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-                \"\\\\'\": \"'\",\n+                \"XX\\\\'XX\": \"'\",",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_40"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-                \"\\\\'\": \"'\",\n+                \"\\\\'\": \"XX'XX\",",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_41"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-                '\\\\\\n': '',\n+                'XX\\\\\\nXX': '',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_42"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                '\\\\\\n': '',\n+                '\\\\\\n': 'XXXX',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_43"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                '\\\\x': '\\\\u00',\n+                'XX\\\\xXX': '\\\\u00',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_44"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-                '\\\\x': '\\\\u00',\n+                '\\\\x': 'XX\\\\u00XX',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_45"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(None), m.group(0)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_46"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(1), m.group(0)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_47"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(None)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_48"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(1)), v[1:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_49"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[2:-1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_50"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:+1])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_51"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:47:core/ReplaceUnaryOperator_USub_UAdd:14"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:-2])",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_52"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-        INTEGER_TABLE = (\n-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n-            (r'^(0+[0-7]+)\\s*:?$', 8),\n-        )\n+        INTEGER_TABLE = None",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_53"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n+            (r'XX^(0[xX][0-9a-fA-F]+)\\s*:?$XX', 16),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_54"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n+            (r'^(0[xx][0-9a-fa-f]+)\\s*:?$', 16),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_55"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n+            (r'^(0[XX][0-9A-FA-F]+)\\s*:?$', 16),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_56"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n+            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 17),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_57"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2122:44:core/NumberReplacer:566"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-            (r'^(0+[0-7]+)\\s*:?$', 8),\n+            (r'XX^(0+[0-7]+)\\s*:?$XX', 8),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_58"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-            (r'^(0+[0-7]+)\\s*:?$', 8),\n+            (r'^(0+[0-7]+)\\s*:?$', 9),",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_59"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2123:35:core/NumberReplacer:568"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-            im = re.match(regex, v)\n+            im = None",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_60"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-            im = re.match(regex, v)\n+            im = re.match(None, v)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_61"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-            im = re.match(regex, v)\n+            im = re.match(regex, None)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_62"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-            im = re.match(regex, v)\n+            im = re.match(v)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_63"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-            im = re.match(regex, v)\n+            im = re.match(regex, )",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_64"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = None",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_65"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(None, base)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_66"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group(1), None)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_67"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(base)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_68"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group(1), )",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_69"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group(None), base)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_70"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group(2), base)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_71"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if (v.endswith(':')) and False else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_72"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if (v.endswith(':')) or True else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_73"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' / i if v.endswith(':') else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_74"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_Div:30"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return 'XX\"%d\":XX' % i if v.endswith(':') else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_75"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%D\":' % i if v.endswith(':') else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_76"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(None) else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_77"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith('XX:XX') else '%d' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_78"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' / i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_79"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_Div:31"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else 'XX%dXX' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_80"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%D' % i",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_81"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' / v",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_82"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_Div:32"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return 'XX\"%s\"XX' % v",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_83"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%S\"' % v",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_84"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' + i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_Add:30"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' + i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_Add:31"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' + v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_Add:32"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' - i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_Sub:30"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' - i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_Sub:31"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' - v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_Sub:32"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' * i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_Mul:30"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' * i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_Mul:31"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' * v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_Mul:32"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' // i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_FloorDiv:30"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' // i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_FloorDiv:31"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' // v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_FloorDiv:32"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' ** i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_Pow:30"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' ** i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_Pow:31"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' ** v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_Pow:32"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' >> i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_RShift:30"
+        ]
+      },
+      "sid": "M100"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' >> i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_RShift:31"
+        ]
+      },
+      "sid": "M101"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' >> v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_RShift:32"
+        ]
+      },
+      "sid": "M102"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' << i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_LShift:30"
+        ]
+      },
+      "sid": "M103"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' << i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_LShift:31"
+        ]
+      },
+      "sid": "M104"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' << v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_LShift:32"
+        ]
+      },
+      "sid": "M105"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' | i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_BitOr:30"
+        ]
+      },
+      "sid": "M106"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' | i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_BitOr:31"
+        ]
+      },
+      "sid": "M107"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' | v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_BitOr:32"
+        ]
+      },
+      "sid": "M108"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' & i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_BitAnd:30"
+        ]
+      },
+      "sid": "M109"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' & i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_BitAnd:31"
+        ]
+      },
+      "sid": "M110"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' & v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_BitAnd:32"
+        ]
+      },
+      "sid": "M111"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' ^ i if v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:31:core/ReplaceBinaryOperator_Mod_BitXor:30"
+        ]
+      },
+      "sid": "M112"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(':') else '%d' ^ i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:64:core/ReplaceBinaryOperator_Mod_BitXor:31"
+        ]
+      },
+      "sid": "M113"
+    },
+    {
+      "diff": "-        return '\"%s\"' % v\n+        return '\"%s\"' ^ v",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2132:22:core/ReplaceBinaryOperator_Mod_BitXor:32"
+        ]
+      },
+      "sid": "M114"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v < ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_Lt:42"
+        ]
+      },
+      "sid": "M115"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v <= ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_LtE:42"
+        ]
+      },
+      "sid": "M116"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v > ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_Gt:42"
+        ]
+      },
+      "sid": "M117"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v >= ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_GtE:42"
+        ]
+      },
+      "sid": "M118"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v is ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_Is:36"
+        ]
+      },
+      "sid": "M119"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v is not ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2110:59:core/ReplaceComparisonOperator_Eq_IsNot:36"
+        ]
+      },
+      "sid": "M120"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:~1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:47:core/ReplaceUnaryOperator_USub_Invert:14"
+        ]
+      },
+      "sid": "M121"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:not 1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:47:core/ReplaceUnaryOperator_USub_Not:14"
+        ]
+      },
+      "sid": "M122"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:47:core/ReplaceUnaryOperator_Delete_USub:14"
+        ]
+      },
+      "sid": "M123"
+    },
+    {
+      "diff": "-        if v in ('true', 'false', 'null'):\n+        if not v in ('true', 'false', 'null'):",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2108:11:core/AddNot:230"
+        ]
+      },
+      "sid": "M124"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if not v[0] in (\"'\", '\"'):",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2113:11:core/AddNot:231"
+        ]
+      },
+      "sid": "M125"
+    },
+    {
+      "diff": "-            if im:\n+            if not im:",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2128:15:core/AddNot:232"
+        ]
+      },
+      "sid": "M126"
+    },
+    {
+      "diff": "-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if not v.endswith(':') else '%d' % i",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2130:38:core/AddNot:233"
+        ]
+      },
+      "sid": "M127"
+    },
+    {
+      "diff": "-        v = m.group(0)\n+        v = m.group( 1)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2107:20:core/NumberReplacer:554"
+        ]
+      },
+      "sid": "M128"
+    },
+    {
+      "diff": "-        v = m.group(0)\n+        v = m.group( -1)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2107:20:core/NumberReplacer:555"
+        ]
+      },
+      "sid": "M129"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[ 1] in (\"'\", '\"'):",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2113:13:core/NumberReplacer:556"
+        ]
+      },
+      "sid": "M130"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[ -1] in (\"'\", '\"'):",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2113:13:core/NumberReplacer:557"
+        ]
+      },
+      "sid": "M131"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group( 1), m.group(0)), v[1:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:26:core/NumberReplacer:558"
+        ]
+      },
+      "sid": "M132"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group( -1), m.group(0)), v[1:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:26:core/NumberReplacer:559"
+        ]
+      },
+      "sid": "M133"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group( 1)), v[1:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:38:core/NumberReplacer:560"
+        ]
+      },
+      "sid": "M134"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group( -1)), v[1:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:38:core/NumberReplacer:561"
+        ]
+      },
+      "sid": "M135"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[ 2:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:45:core/NumberReplacer:562"
+        ]
+      },
+      "sid": "M136"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[ 0:-1])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:45:core/NumberReplacer:563"
+        ]
+      },
+      "sid": "M137"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:- 2])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:48:core/NumberReplacer:564"
+        ]
+      },
+      "sid": "M138"
+    },
+    {
+      "diff": "-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[1:- 0])",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2119:48:core/NumberReplacer:565"
+        ]
+      },
+      "sid": "M139"
+    },
+    {
+      "diff": "-            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),\n+            (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 15),",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2122:44:core/NumberReplacer:567"
+        ]
+      },
+      "sid": "M140"
+    },
+    {
+      "diff": "-            (r'^(0+[0-7]+)\\s*:?$', 8),\n+            (r'^(0+[0-7]+)\\s*:?$', 7),",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2123:35:core/NumberReplacer:569"
+        ]
+      },
+      "sid": "M141"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group( 2), base)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2129:33:core/NumberReplacer:570"
+        ]
+      },
+      "sid": "M142"
+    },
+    {
+      "diff": "-                i = int(im.group(1), base)\n+                i = int(im.group( 0), base)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2129:33:core/NumberReplacer:571"
+        ]
+      },
+      "sid": "M143"
+    },
+    {
+      "diff": "-        for regex, base in INTEGER_TABLE:\n+        for regex, base in []:",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2126:27:core/ZeroIterationForLoop:14"
+        ]
+      },
+      "sid": "M144"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  2107: v = m.group(0)\n  2108: if v in ('true', 'false', 'null'):\n  2109: return v\n  2110: elif v.startswith('/*') or v.startswith('//') or v == ',':\n  2111: return \"\"\n  2113: if v[0] in (\"'\", '\"'):\n  2114: v = re.sub(r'(?s)\\\\.|\"', lambda m: {\n  2121: INTEGER_TABLE = (\n  2126: for regex, base in INTEGER_TABLE:\n  2127: im = re.match(regex, v)\n  2128: if im:\n  2129: i = int(im.group(1), base)\n  2130: return '\"%d\":' % i if v.endswith(':') else '%d' % i\n  2132: return '\"%s\"' % v\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  2108->2109    line 2108: if v in ('true', 'false', 'null'):\n  2108->2110    line 2108: if v in ('true', 'false', 'null'):\n  2110->2111    line 2110: elif v.startswith('/*') or v.startswith('//') or v == ',':\n  2110->2113    line 2110: elif v.startswith('/*') or v.startswith('//') or v == ',':\n  2113->2114    line 2113: if v[0] in (\"'\", '\"'):\n  2113->2121    line 2113: if v[0] in (\"'\", '\"'):\n  2126->2127    line 2126: for regex, base in INTEGER_TABLE:\n  2126->2132    line 2126: for regex, base in INTEGER_TABLE:\n  2128->2126    line 2128: if im:\n  2128->2129    line 2128: if im:",
+  "final_passed": 117,
+  "final_failed": 0,
+  "tests_added": 126,
+  "tokens": 85045,
+  "seconds": 4811.0,
+  "status": "ok",
+  "bug": "youtube-dl-23",
+  "python": "3.12"
+}

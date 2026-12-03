@@ -1,0 +1,52 @@
+{
+  "bug": "youtube-dl-37",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:uppercase_escape"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 391,
+        "completion_tokens": 277,
+        "total_tokens": 668,
+        "eval_seconds": 39.5
+      },
+      "seconds": 43.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 7,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1672,
+        "completion_tokens": 279,
+        "total_tokens": 1951,
+        "eval_seconds": 44.6
+      },
+      "seconds": 45.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 6,
+  "final_passed": 8,
+  "final_failed": 0,
+  "seconds": 94.3,
+  "tokens": 2619,
+  "status": "ok"
+}

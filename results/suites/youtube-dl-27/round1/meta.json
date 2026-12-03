@@ -1,0 +1,137 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 5,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1376,
+            "completion_tokens": 988,
+            "total_tokens": 2364,
+            "eval_seconds": 183.2
+          },
+          "seconds": 186.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2510,
+            "completion_tokens": 716,
+            "total_tokens": 3226,
+            "eval_seconds": 139.7
+          },
+          "seconds": 144.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_parse_dfxp_time_expr_invalid_format",
+        "test_parse_dfxp_time_expr_minutes_seconds"
+      ],
+      "tests_added": 9,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "Division instead of multiplication"
+    },
+    {
+      "sid": "M2",
+      "reason": "Replace 'XX:XX' instead of ':'"
+    },
+    {
+      "sid": "M3",
+      "reason": "Replace ':XX.XX' instead of ':'"
+    },
+    {
+      "sid": "M4",
+      "reason": "Integer division instead of multiplication"
+    },
+    {
+      "sid": "M5",
+      "reason": "Exponentiation instead of multiplication"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 / int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_22"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Div:18"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace('XX:XX', '.'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_39"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', 'XX.XX'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_40"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 // int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_FloorDiv:18"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 ** int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Pow:18"
+        ]
+      },
+      "sid": "M5"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  1979: return\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1978->1979    line 1978: if not time_expr:\n  1986->exit    line 1986: if mobj:",
+  "final_passed": 10,
+  "final_failed": 0,
+  "tests_added": 9,
+  "tokens": 5590,
+  "seconds": 341.1,
+  "status": "ok",
+  "bug": "youtube-dl-27",
+  "python": "3.12"
+}

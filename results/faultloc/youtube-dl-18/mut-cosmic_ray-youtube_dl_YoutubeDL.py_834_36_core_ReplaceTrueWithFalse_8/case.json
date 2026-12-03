@@ -1,0 +1,212 @@
+{
+  "tests": 29,
+  "failing": [
+    "test_generated_p2.test_process_ie_result_url_transparent_with_none_info",
+    "test_round1_b44.test_process_ie_result_single_entry_download_true",
+    "test_round1_b9.test_process_ie_result_url_transparent_with_extract_flat_true",
+    "test_round2_b1.test_process_ie_result_extract_flat_true",
+    "test_round2_b10.test_process_ie_result_url_transparent_with_none_result",
+    "test_round2_b4.test_process_ie_result_url_transparent_with_extract_flat_true"
+  ],
+  "scope_lines": 1170,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      834
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      834
+    ]
+  ],
+  "tarantula": {
+    "rank": 526.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.45,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        440,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        441,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        449,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        450,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        451,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        452,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        453,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        472,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        473,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        486,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0009,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        834,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        831,
+        0.9258
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        832,
+        0.9258
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        833,
+        0.9258
+      ],
+      [
+        "youtube_dl/utils.py",
+        541,
+        0.9258
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        440,
+        0.8165
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        441,
+        0.8165
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        449,
+        0.8165
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        450,
+        0.8165
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        451,
+        0.8165
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 96,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.0821,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        858
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        860
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        861
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        862
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        863
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        864
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        865
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        866
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        867
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        868
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 5,
+    "functions_cut": 184,
+    "tokens": 4635,
+    "seconds": 57.4
+  },
+  "status": "ok",
+  "bug": "youtube-dl-18",
+  "case": "mut-cosmic_ray-youtube_dl_YoutubeDL.py_834_36_core_ReplaceTrueWithFalse_8",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/YoutubeDL.py:834:36:core/ReplaceTrueWithFalse:8",
+    "function": "process_ie_result",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -831,7 +831,7 @@\n             ie_result['url'] = sanitize_url(ie_result['url'])\n             extract_flat = self.params.get('extract_flat', False)\n             if ((extract_flat == 'in_playlist' and 'playlist' in extra_info) or\n-                    extract_flat is True):\n+                    extract_flat is False):\n                 if self.params.get('forcejson', False):\n                     self.to_stdout(json.dumps(ie_result))\n                 return ie_result"
+  },
+  "seconds": 68.9
+}

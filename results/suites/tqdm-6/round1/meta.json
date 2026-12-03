@@ -1,0 +1,193 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 9,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1292,
+            "completion_tokens": 895,
+            "total_tokens": 2187,
+            "eval_seconds": 145.7
+          },
+          "seconds": 146.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2576,
+            "completion_tokens": 723,
+            "total_tokens": 3299,
+            "eval_seconds": 129.7
+          },
+          "seconds": 134.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_len_with_iterable_with_total"
+      ],
+      "tests_added": 9,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The condition is always False, so the return value is always None"
+    },
+    {
+      "sid": "M2",
+      "reason": "The condition is always False, so the return value is always None"
+    },
+    {
+      "sid": "M3",
+      "reason": "The attribute name is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M4",
+      "reason": "The attribute name is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M5",
+      "reason": "The attribute name is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M6",
+      "reason": "The attribute name is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M7",
+      "reason": "The attribute name is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M8",
+      "reason": "The index is incorrect, so the return value is always None"
+    },
+    {
+      "sid": "M9",
+      "reason": "The index is incorrect, so the return value is always None"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    return self.total if self.iterable is None else \\\n+    return self.total if (self.iterable is None) and False else \\",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if (hasattr(self.iterable, \"shape\")) and False",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_4"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[1] if hasattr(self.iterable, \"shape\")",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_6"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(None, \"shape\")",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_7"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, \"XXshapeXX\")",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_11"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[0] if hasattr(self.iterable, \"SHAPE\")",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_12"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-         else getattr(self, \"total\", None))\n+         else getattr(self, \"total\", ))",
+      "function": "tqdm.__len__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_25"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[ 1] if hasattr(self.iterable, \"shape\")",
+      "function": "__len__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:854:33:core/NumberReplacer:108"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n+            (self.iterable.shape[ -1] if hasattr(self.iterable, \"shape\")",
+      "function": "__len__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:854:33:core/NumberReplacer:109"
+        ]
+      },
+      "sid": "M9"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 19,
+  "final_failed": 0,
+  "tests_added": 9,
+  "tokens": 5486,
+  "seconds": 284.9,
+  "status": "ok",
+  "bug": "tqdm-6",
+  "python": "3.12"
+}

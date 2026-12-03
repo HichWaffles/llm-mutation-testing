@@ -1,0 +1,288 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 18,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1346,
+            "completion_tokens": 789,
+            "total_tokens": 2135,
+            "eval_seconds": 162.1
+          },
+          "seconds": 164.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1346,
+            "completion_tokens": 796,
+            "total_tokens": 2142,
+            "eval_seconds": 167.5
+          },
+          "seconds": 167.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "no_code"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1465,
+            "completion_tokens": 1320,
+            "total_tokens": 2785,
+            "eval_seconds": 0.0
+          },
+          "seconds": 283.2,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2886,
+            "completion_tokens": 292,
+            "total_tokens": 3178,
+            "eval_seconds": 63.5
+          },
+          "seconds": 68.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_dictionaries",
+        "test_js_to_json_float_lists",
+        "test_js_to_json_integers"
+      ],
+      "tests_added": 2,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n+            v = re.sub(r\"XX\\\\\\\\|\\\\'|\\\"XX\", lambda m: {",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_26"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: {\n-                '\\\\\\\\': '\\\\\\\\',\n-                \"\\\\'\": \"'\",\n-                '\"': '\\\\\"',\n-            }[m.group(0)], v)\n+            v = re.sub(r\"\\\\\\\\|\\\\'|\\\"\", lambda m: None, v)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_27"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-                '\\\\\\\\': '\\\\\\\\',\n+                'XX\\\\\\\\XX': '\\\\\\\\',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_28"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-                '\\\\\\\\': '\\\\\\\\',\n+                '\\\\\\\\': 'XX\\\\\\\\XX',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_29"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                \"\\\\'\": \"'\",\n+                \"XX\\\\'XX\": \"'\",",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_30"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-                \"\\\\'\": \"'\",\n+                \"\\\\'\": \"XX'XX\",",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_31"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-                '\"': '\\\\\"',\n+                'XX\"XX': '\\\\\"',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_32"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-                '\"': '\\\\\"',\n+                '\"': 'XX\\\\\"XX',",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_33"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            }[m.group(0)], v)\n+            }[m.group(None)], v)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_34"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            }[m.group(0)], v)\n+            }[m.group(1)], v)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_35"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r'XX,(\\s*\\])XX', lambda m: m.group(1), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_53"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: None, res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_54"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(None), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_55"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(2), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_56"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-            }[m.group(0)], v)\n+            }[m.group( 1)], v)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1559:22:core/NumberReplacer:394"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-            }[m.group(0)], v)\n+            }[m.group( -1)], v)",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1559:22:core/NumberReplacer:395"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 2), res)",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1567:48:core/NumberReplacer:396"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 0), res)",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1567:48:core/NumberReplacer:397"
+        ]
+      },
+      "sid": "M18"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1553->1560    line 1553: if v.startswith(\"'\"):",
+  "final_passed": 4,
+  "final_failed": 0,
+  "tests_added": 2,
+  "tokens": 10240,
+  "seconds": 697.5,
+  "status": "ok",
+  "bug": "youtube-dl-10",
+  "python": "3.12"
+}

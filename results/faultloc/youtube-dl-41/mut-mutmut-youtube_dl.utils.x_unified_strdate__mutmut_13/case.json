@@ -1,0 +1,171 @@
+{
+  "tests": 35,
+  "failing": [
+    "test_generated.test_unified_strdate_utc_offset",
+    "test_round1_b1.test_unified_strdate_boundary_values",
+    "test_round1_b1.test_unified_strdate_mutant_M1",
+    "test_round1_b1.test_unified_strdate_mutant_M2",
+    "test_round1_b1.test_unified_strdate_mutant_M3",
+    "test_round1_b1.test_unified_strdate_mutant_M4",
+    "test_round1_b1.test_unified_strdate_mutant_M5",
+    "test_round1_b1.test_unified_strdate_mutant_M6",
+    "test_round1_b1.test_unified_strdate_mutant_M7",
+    "test_round1_b1.test_unified_strdate_mutant_M8",
+    "test_round1_b1.test_unified_strdate_mutant_M9",
+    "test_round1_b1.test_unified_strdate_mutant_M10",
+    "test_round1_b2.test_unified_strdate_normal",
+    "test_round1_b2.test_unified_strdate_timezone_formats",
+    "test_round1_b5.test_unified_strdate_normal",
+    "test_round1_b5.test_unified_strdate_boundary_values",
+    "test_round1_b5.test_unified_strdate_mutant_M41",
+    "test_round1_b5.test_unified_strdate_mutant_M43",
+    "test_round1_b5.test_unified_strdate_mutant_M46",
+    "test_round1_b5.test_unified_strdate_mutant_M47",
+    "test_round1_b5.test_unified_strdate_mutant_M48",
+    "test_round1_b5.test_unified_strdate_mutant_M49",
+    "test_round1_b5.test_unified_strdate_mutant_M50",
+    "test_round2_b2.test_unified_strdate_normal",
+    "test_round2_b2.test_unified_strdate_different_format",
+    "test_round2_b2.test_unified_strdate_different_format2",
+    "test_round2_b2.test_unified_strdate_different_format4",
+    "test_round2_b2.test_unified_strdate_different_format5",
+    "test_round2_b2.test_unified_strdate_different_format6",
+    "test_round2_b2.test_unified_strdate_different_format7",
+    "test_round2_b2.test_unified_strdate_different_format8",
+    "test_round2_b2.test_unified_strdate_different_format9",
+    "test_round2_b2.test_unified_strdate_different_format12",
+    "test_round2_b2.test_unified_strdate_different_format13",
+    "test_round2_b2.test_unified_strdate_different_format15"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      761
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      761
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        757,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        759,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        761,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        757,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        759,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        761,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        761
+      ],
+      [
+        "youtube_dl/utils.py",
+        755
+      ],
+      [
+        "youtube_dl/utils.py",
+        756
+      ],
+      [
+        "youtube_dl/utils.py",
+        757
+      ],
+      [
+        "youtube_dl/utils.py",
+        758
+      ],
+      [
+        "youtube_dl/utils.py",
+        759
+      ],
+      [
+        "youtube_dl/utils.py",
+        760
+      ],
+      [
+        "youtube_dl/utils.py",
+        762
+      ],
+      [
+        "youtube_dl/utils.py",
+        763
+      ],
+      [
+        "youtube_dl/utils.py",
+        764
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1881,
+    "seconds": 54.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-41",
+  "case": "mut-mutmut-youtube_dl.utils.x_unified_strdate__mutmut_13",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_unified_strdate__mutmut_13",
+    "function": "unified_strdate",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub('', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+  },
+  "seconds": 71.3
+}

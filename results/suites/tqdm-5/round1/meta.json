@@ -1,0 +1,2463 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 145,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M127"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2583,
+            "completion_tokens": 492,
+            "total_tokens": 3075,
+            "eval_seconds": 163.8
+          },
+          "seconds": 178.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 1,
+      "tests_added": 9,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M132",
+        "M133",
+        "M134",
+        "M135",
+        "M136",
+        "M137",
+        "M138",
+        "M139"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2489,
+            "completion_tokens": 357,
+            "total_tokens": 2846,
+            "eval_seconds": 83.2
+          },
+          "seconds": 85.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3712,
+            "completion_tokens": 357,
+            "total_tokens": 4069,
+            "eval_seconds": 97.4
+          },
+          "seconds": 105.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_maxinterval_too_high",
+        "test_init_with_maxinterval_too_low",
+        "test_init_with_mininterval_negative",
+        "test_init_with_mininterval_too_high",
+        "test_init_with_smoothing_negative",
+        "test_init_with_smoothing_too_high",
+        "test_init_with_unit_divisor_too_high",
+        "test_init_with_unit_divisor_too_low"
+      ],
+      "part": 1,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b3.py",
+      "survivors": [
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2720,
+            "completion_tokens": 1160,
+            "total_tokens": 3880,
+            "eval_seconds": 0.0
+          },
+          "seconds": 266.7,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4293,
+            "completion_tokens": 556,
+            "total_tokens": 4849,
+            "eval_seconds": 214.8
+          },
+          "seconds": 244.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_disable_true",
+        "test_init_with_dynamic_ncols_true",
+        "test_init_with_file_isatty_false",
+        "test_init_with_file_none",
+        "test_init_with_gui_true",
+        "test_init_with_nested_deprecated",
+        "test_init_with_total_from_iterable_error"
+      ],
+      "part": 2,
+      "tests_added": 17,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b4.py",
+      "survivors": [
+        "M20",
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1776,
+            "completion_tokens": 710,
+            "total_tokens": 2486,
+            "eval_seconds": 304.7
+          },
+          "seconds": 323.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4335,
+            "completion_tokens": 710,
+            "total_tokens": 5045,
+            "eval_seconds": 295.3
+          },
+          "seconds": 356.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_empty_iterable",
+        "test_init_with_empty_total",
+        "test_init_with_gui_true",
+        "test_init_with_leave_false",
+        "test_init_with_none_instances",
+        "test_init_with_none_n",
+        "test_init_with_none_pos",
+        "test_init_with_none_total",
+        "test_init_with_total_as_string"
+      ],
+      "part": 2,
+      "tests_added": 9,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b5.py",
+      "survivors": [
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2617,
+            "completion_tokens": 720,
+            "total_tokens": 3337,
+            "eval_seconds": 0.0
+          },
+          "seconds": 305.9,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "tests_added": 23,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b6.py",
+      "survivors": [
+        "M40",
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2003,
+            "completion_tokens": 361,
+            "total_tokens": 2364,
+            "eval_seconds": 137.2
+          },
+          "seconds": 163.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b7.py",
+      "survivors": [
+        "M50",
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2419,
+            "completion_tokens": 760,
+            "total_tokens": 3179,
+            "eval_seconds": 0.0
+          },
+          "seconds": 328.8,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4144,
+            "completion_tokens": 337,
+            "total_tokens": 4481,
+            "eval_seconds": 139.4
+          },
+          "seconds": 182.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_ascii",
+        "test_init_with_dynamic_ncols",
+        "test_init_with_unknown_argument"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b8.py",
+      "survivors": [
+        "M60",
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65",
+        "M66",
+        "M67",
+        "M68",
+        "M69"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1754,
+            "completion_tokens": 257,
+            "total_tokens": 2011,
+            "eval_seconds": 82.9
+          },
+          "seconds": 99.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3677,
+            "completion_tokens": 257,
+            "total_tokens": 3934,
+            "eval_seconds": 104.9
+          },
+          "seconds": 125.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_dynamic_miniters_false",
+        "test_init_with_dynamic_miniters_true",
+        "test_init_with_maxinterval_none",
+        "test_init_with_maxinterval_one",
+        "test_init_with_mininterval_none",
+        "test_init_with_mininterval_one",
+        "test_init_with_miniters_none",
+        "test_init_with_miniters_one"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b9.py",
+      "survivors": [
+        "M70",
+        "M71",
+        "M72",
+        "M82",
+        "M104",
+        "M105",
+        "M106",
+        "M107",
+        "M108",
+        "M109"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1858,
+            "completion_tokens": 721,
+            "total_tokens": 2579,
+            "eval_seconds": 293.3
+          },
+          "seconds": 315.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4086,
+            "completion_tokens": 757,
+            "total_tokens": 4843,
+            "eval_seconds": 281.2
+          },
+          "seconds": 304.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_ascii_false",
+        "test_init_with_ascii_false_in_kwargs_with_nested",
+        "test_init_with_ascii_none",
+        "test_init_with_ascii_none_in_kwargs_with_nested",
+        "test_init_with_ascii_not_supports_unicode",
+        "test_init_with_ascii_not_supports_unicode_in_kwargs",
+        "test_init_with_ascii_not_supports_unicode_in_kwargs_with_nested",
+        "test_init_with_ascii_supports_unicode",
+        "test_init_with_ascii_supports_unicode_in_kwargs",
+        "test_init_with_ascii_supports_unicode_in_kwargs_with_nested",
+        "test_init_with_ascii_true",
+        "test_init_with_ascii_true_in_kwargs_with_nested"
+      ],
+      "part": 2,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b10.py",
+      "survivors": [
+        "M110",
+        "M111",
+        "M112",
+        "M113",
+        "M120",
+        "M121",
+        "M122",
+        "M128",
+        "M129",
+        "M130"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2442,
+            "completion_tokens": 1640,
+            "total_tokens": 4082,
+            "eval_seconds": 0.0
+          },
+          "seconds": 520.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3694,
+            "completion_tokens": 292,
+            "total_tokens": 3986,
+            "eval_seconds": 51.7
+          },
+          "seconds": 58.0,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_unknown_argument",
+        "test_invalid_arguments"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b11.py",
+      "survivors": [
+        "M140",
+        "M141",
+        "M142"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1489,
+            "completion_tokens": 99,
+            "total_tokens": 1588,
+            "eval_seconds": 14.0
+          },
+          "seconds": 15.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3091,
+            "completion_tokens": 99,
+            "total_tokens": 3190,
+            "eval_seconds": 15.7
+          },
+          "seconds": 17.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_negative_maxinterval",
+        "test_init_with_negative_mininterval",
+        "test_init_with_negative_miniters"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b12.py",
+      "survivors": [
+        "M73",
+        "M74",
+        "M75",
+        "M76",
+        "M77",
+        "M78",
+        "M79",
+        "M80",
+        "M81",
+        "M83"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2058,
+            "completion_tokens": 457,
+            "total_tokens": 2515,
+            "eval_seconds": 72.9
+          },
+          "seconds": 76.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5225,
+            "completion_tokens": 720,
+            "total_tokens": 5945,
+            "eval_seconds": 0.0
+          },
+          "seconds": 139.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_moveto_invalid",
+        "test_moveto_invalid_negative",
+        "test_moveto_invalid_negative_positive_negative_positive_negative_positive_negative_zero",
+        "test_moveto_invalid_negative_positive_negative_positive_negative_zero",
+        "test_moveto_invalid_negative_positive_negative_positive_zero",
+        "test_moveto_invalid_negative_positive_negative_zero",
+        "test_moveto_invalid_negative_positive_zero",
+        "test_moveto_invalid_negative_zero",
+        "test_moveto_invalid_positive_negative_positive_negative_positive_negative_positive_negative_zero",
+        "test_moveto_invalid_positive_negative_positive_negative_positive_negative_zero",
+        "test_moveto_invalid_positive_negative_positive_negative_zero",
+        "test_moveto_invalid_positive_negative_positive_zero",
+        "test_moveto_invalid_positive_negative_zero",
+        "test_moveto_invalid_positive_zero",
+        "test_moveto_invalid_zero",
+        "test_moveto_negative",
+        "test_moveto_positive",
+        "test_position_none",
+        "test_postfix_not_none"
+      ],
+      "part": 3,
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b13.py",
+      "survivors": [
+        "M84",
+        "M85",
+        "M86",
+        "M87",
+        "M88",
+        "M89",
+        "M90",
+        "M91",
+        "M92",
+        "M93"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1805,
+            "completion_tokens": 330,
+            "total_tokens": 2135,
+            "eval_seconds": 49.1
+          },
+          "seconds": 51.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3998,
+            "completion_tokens": 266,
+            "total_tokens": 4264,
+            "eval_seconds": 45.1
+          },
+          "seconds": 49.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_avg_time_none",
+        "test_last_print_n_none",
+        "test_set_postfix_with_refresh_false",
+        "test_set_postfix_with_refresh_none",
+        "test_set_postfix_with_refresh_true"
+      ],
+      "part": 3,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b14.py",
+      "survivors": [
+        "M94",
+        "M95",
+        "M96",
+        "M97",
+        "M98",
+        "M99",
+        "M100",
+        "M101",
+        "M102",
+        "M103"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2321,
+            "completion_tokens": 640,
+            "total_tokens": 2961,
+            "eval_seconds": 0.0
+          },
+          "seconds": 100.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3990,
+            "completion_tokens": 225,
+            "total_tokens": 4215,
+            "eval_seconds": 38.3
+          },
+          "seconds": 41.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 3,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b15.py",
+      "survivors": [
+        "M114",
+        "M115",
+        "M116",
+        "M117",
+        "M118",
+        "M119",
+        "M123",
+        "M124",
+        "M125",
+        "M126"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1744,
+            "completion_tokens": 489,
+            "total_tokens": 2233,
+            "eval_seconds": 76.2
+          },
+          "seconds": 77.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3606,
+            "completion_tokens": 322,
+            "total_tokens": 3928,
+            "eval_seconds": 55.8
+          },
+          "seconds": 58.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_negative_position"
+      ],
+      "part": 3,
+      "tests_added": 18,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b16.py",
+      "survivors": [
+        "M131",
+        "M143",
+        "M144",
+        "M145"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1549,
+            "completion_tokens": 183,
+            "total_tokens": 1732,
+            "eval_seconds": 27.4
+          },
+          "seconds": 28.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3630,
+            "completion_tokens": 183,
+            "total_tokens": 3813,
+            "eval_seconds": 30.0
+          },
+          "seconds": 150.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_init_with_cosmic_ray_exception",
+        "test_init_with_negative_elapsed_time",
+        "test_init_with_negative_smoothing",
+        "test_init_with_positive_elapsed_time"
+      ],
+      "part": 3,
+      "tests_added": 0,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M127",
+      "reason": "The original code does not have a default value for leave, so this mutant cannot be detected by the existing tests."
+    },
+    {
+      "sid": "M20",
+      "reason": "total is not changed by the mutation"
+    },
+    {
+      "sid": "M21",
+      "reason": "iterable is not changed by the mutation"
+    },
+    {
+      "sid": "M22",
+      "reason": "pos is not changed by the mutation"
+    },
+    {
+      "sid": "M23",
+      "reason": "n is not changed by the mutation"
+    },
+    {
+      "sid": "M24",
+      "reason": "total is not changed by the mutation"
+    },
+    {
+      "sid": "M25",
+      "reason": "disable is not changed by the mutation"
+    },
+    {
+      "sid": "M26",
+      "reason": "disable is not changed by the mutation"
+    },
+    {
+      "sid": "M27",
+      "reason": "pos is not changed by the mutation"
+    },
+    {
+      "sid": "M28",
+      "reason": "_instances.remove is not changed by the mutation"
+    },
+    {
+      "sid": "M29",
+      "reason": "nested check is not changed by the mutation"
+    },
+    {
+      "sid": "M46",
+      "reason": "The original code does not raise an exception if \"nested\" is not in kwargs."
+    },
+    {
+      "sid": "M47",
+      "reason": "The original code does not raise an exception if \"nested\" is not in kwargs."
+    },
+    {
+      "sid": "M48",
+      "reason": "The original code does not raise an exception if \"nested\" is not in kwargs."
+    },
+    {
+      "sid": "M49",
+      "reason": "The original code does not raise an exception if \"nested\" is not in kwargs."
+    },
+    {
+      "sid": "M70",
+      "reason": "ascii is set to None, which is not a valid value"
+    },
+    {
+      "sid": "M71",
+      "reason": "ascii is set to True, which is not a valid value"
+    },
+    {
+      "sid": "M72",
+      "reason": "ascii is set to None, which is not a valid value"
+    },
+    {
+      "sid": "M82",
+      "reason": "disable is set to None, which is not a valid value"
+    },
+    {
+      "sid": "M104",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M105",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M106",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M107",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M108",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M109",
+      "reason": "TqdmKeyError message is incorrect"
+    },
+    {
+      "sid": "M73",
+      "reason": "The condition is always true, so the test is redundant."
+    },
+    {
+      "sid": "M74",
+      "reason": "The condition is always false, so the test is redundant."
+    },
+    {
+      "sid": "M75",
+      "reason": "The condition is always false, so the test is redundant."
+    },
+    {
+      "sid": "M76",
+      "reason": "The value is always 0, so the test is redundant."
+    },
+    {
+      "sid": "M77",
+      "reason": "The value is always 1, so the test is redundant."
+    },
+    {
+      "sid": "M78",
+      "reason": "The value is always '', so the test is redundant."
+    },
+    {
+      "sid": "M79",
+      "reason": "The value is always '', so the test is redundant."
+    },
+    {
+      "sid": "M80",
+      "reason": "The value is always 'XXXX', so the test is redundant."
+    },
+    {
+      "sid": "M81",
+      "reason": "The value is always None, so the test is redundant."
+    },
+    {
+      "sid": "M83",
+      "reason": "The value is always None, so the test is redundant."
+    },
+    {
+      "sid": "M92",
+      "reason": "Setting postfix to None does not change the behavior"
+    },
+    {
+      "sid": "M93",
+      "reason": "Setting last_print_n to None does not change the behavior"
+    },
+    {
+      "sid": "M114",
+      "reason": "Bitwise NOT on position"
+    },
+    {
+      "sid": "M115",
+      "reason": "Bitwise NOT on moveto"
+    },
+    {
+      "sid": "M116",
+      "reason": "Logical NOT on position"
+    },
+    {
+      "sid": "M117",
+      "reason": "Logical NOT on moveto"
+    },
+    {
+      "sid": "M118",
+      "reason": "Positive position"
+    },
+    {
+      "sid": "M119",
+      "reason": "Positive moveto"
+    },
+    {
+      "sid": "M123",
+      "reason": "Inverted condition on bar_format"
+    },
+    {
+      "sid": "M124",
+      "reason": "Inverted condition on smoothing"
+    },
+    {
+      "sid": "M125",
+      "reason": "Inverted condition on postfix"
+    },
+    {
+      "sid": "M126",
+      "reason": "Inverted condition on self.pos"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-def __init__(self, iterable=None, desc=None, total=None, leave=True,\n+def __init__(self, iterable=None, desc=None, total=None, leave=False,",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-             file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+             file=None, ncols=None, mininterval=1.1, maxinterval=10.0,",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_2"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-             file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+             file=None, ncols=None, mininterval=0.1, maxinterval=11.0,",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-             miniters=None, ascii=None, disable=False, unit='it',\n+             miniters=None, ascii=None, disable=False, unit='XXitXX',",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_5"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-             miniters=None, ascii=None, disable=False, unit='it',\n+             miniters=None, ascii=None, disable=False, unit='IT',",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_6"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-             unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+             unit_scale=True, dynamic_ncols=False, smoothing=0.3,",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_7"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:644:28:core/ReplaceFalseWithTrue:6"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-             unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+             unit_scale=False, dynamic_ncols=False, smoothing=1.3,",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_9"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-             unit_divisor=1000, gui=False, **kwargs):\n+             unit_divisor=1001, gui=False, **kwargs):",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_11"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-             unit_divisor=1000, gui=False, **kwargs):\n+             unit_divisor=1000, gui=True, **kwargs):",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_12"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:646:40:core/ReplaceFalseWithTrue:8"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(None, \"isatty\") and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_18"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, None) and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_19"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(\"isatty\") and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_20"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, ) and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_21"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"XXisattyXX\") and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_22"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"ISATTY\") and not file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_23"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-    if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n+    if disable is None and hasattr(file, \"isatty\") and file.isatty():",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_24"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:748:59:core/ReplaceUnaryOperator_Delete_Not:8"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        disable = True\n+        disable = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_25"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-        disable = True\n+        disable = False",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_26"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:749:22:core/ReplaceTrueWithFalse:4"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-    if total is None and iterable is not None:\n+    if total is None or iterable is not None:",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_27"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:751:25:core/ReplaceAndWithOr:11"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-            total = None\n+            total = \"\"",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_31"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        self.iterable = iterable\n+        self.iterable = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_32",
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_101"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-        self.pos = self._get_free_pos(self)\n+        self.pos = self._get_free_pos(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_35",
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_42",
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_134"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-        self.n = initial\n+        self.n = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_37"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-        self.total = total\n+        self.total = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_38"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-        self.disable = True\n+        self.disable = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_39"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-        self.disable = True\n+        self.disable = False",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_40"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:767:27:core/ReplaceTrueWithFalse:5"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-        self.pos = self._get_free_pos(self)\n+        self.pos = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_41",
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_133"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-        self._instances.remove(self)\n+        self._instances.remove(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_43"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if (\"nested\" in kwargs) and False",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_44"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if (\"nested\" in kwargs) or True",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_45"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-        raise (TqdmDeprecationWarning(\"\"\"\\\n-`nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+        raise (TqdmDeprecationWarning(None, fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_46"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=None) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_47"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-        raise (TqdmDeprecationWarning(\"\"\"\\\n-`nested` is deprecated and automated. Use position instead for manual control.\n-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+        raise (TqdmDeprecationWarning(fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_48"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", ) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_49"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(None, 'write', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_50"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, None, sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_51"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', None)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_52"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr('write', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_53"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_54"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', )) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_55"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'XXwriteXX', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_56"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'WRITE', sys.stderr.write)) if \"nested\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_57"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"XXnestedXX\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_58"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"NESTED\" in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_59"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" not in kwargs",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_60"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(None))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_61"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"Unknown argument(s): \" - str(kwargs)))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_62"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Sub:33"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"XXUnknown argument(s): XX\" + str(kwargs)))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_63"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"unknown argument(s): \" + str(kwargs)))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_64"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"UNKNOWN ARGUMENT(S): \" + str(kwargs)))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_65"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-            else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+            else TqdmKeyError(\"Unknown argument(s): \" + str(None)))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_66"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n-                dynamic_ncols:  # pragma: no cover\n+    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) and dynamic_ncols:  # pragma: no cover",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_67"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-    if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+    if ((ncols is None) and (file not in (sys.stderr, sys.stdout))) or \\",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_70"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-            dynamic_ncols = _environ_cols_wrapper()\n+            dynamic_ncols = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_71"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-                ncols = dynamic_ncols(file)\n+                ncols = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_72"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-                ncols = dynamic_ncols(file)\n+                ncols = dynamic_ncols(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_73"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-            _dynamic_ncols = _environ_cols_wrapper()\n+            _dynamic_ncols = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_74"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-                ncols = _dynamic_ncols(file)\n+                ncols = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_75"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-                ncols = _dynamic_ncols(file)\n+                ncols = _dynamic_ncols(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_76"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-        miniters = 0\n+        miniters = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_78"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-        miniters = 0\n+        miniters = 1",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_79"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:792:23:core/NumberReplacer:98"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-        dynamic_miniters = True\n+        dynamic_miniters = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_80"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-        dynamic_miniters = True\n+        dynamic_miniters = False",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_81"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:793:31:core/ReplaceTrueWithFalse:6"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-        dynamic_miniters = False\n+        dynamic_miniters = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_82"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-        dynamic_miniters = False\n+        dynamic_miniters = True",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_83"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:795:31:core/ReplaceFalseWithTrue:9"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-        mininterval = 0\n+        mininterval = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_85"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-        mininterval = 0\n+        mininterval = 1",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_86"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:798:26:core/NumberReplacer:100"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-        maxinterval = 0\n+        maxinterval = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_88"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-        maxinterval = 0\n+        maxinterval = 1",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_89"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:801:26:core/NumberReplacer:102"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-        ascii = not _supports_unicode(file)\n+        ascii = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_91"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-        ascii = not _supports_unicode(file)\n+        ascii = _supports_unicode(file)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_92"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:804:20:core/ReplaceUnaryOperator_Delete_Not:9"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-        ascii = not _supports_unicode(file)\n+        ascii = not _supports_unicode(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_93"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-    if bar_format and not ascii:\n+    if bar_format or not ascii:",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_94"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:806:22:core/ReplaceAndWithOr:13"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-    if bar_format and not ascii:\n+    if bar_format and ascii:",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_95"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:806:26:core/ReplaceUnaryOperator_Delete_Not:10"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-    if smoothing is None:\n+    if smoothing is not None:",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_98"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:810:21:core/ReplaceComparisonOperator_Is_IsNot:12"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-        smoothing = 0\n+        smoothing = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_99"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-        smoothing = 0\n+        smoothing = 1",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_100"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:811:24:core/NumberReplacer:104"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-    self.desc = desc or ''\n+    self.desc = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_102"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-    self.desc = desc or ''\n+    self.desc = desc and ''",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_103"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:815:25:core/ReplaceOrWithAnd:6"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-    self.desc = desc or ''\n+    self.desc = desc or 'XXXX'",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_104"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-    self.dynamic_miniters = dynamic_miniters\n+    self.dynamic_miniters = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_112"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-    self.disable = disable\n+    self.disable = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_114"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-    self.gui = gui\n+    self.gui = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_118"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-    self.dynamic_ncols = dynamic_ncols\n+    self.dynamic_ncols = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_119"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-    self.smoothing = smoothing\n+    self.smoothing = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_120"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-    self.avg_time = None\n+    self.avg_time = \"\"",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_121"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-    self.postfix = None\n+    self.postfix = \"\"",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_124"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=None, **postfix)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_125"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(**postfix)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_126"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=False, )",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_127"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-            self.set_postfix(refresh=False, **postfix)\n+            self.set_postfix(refresh=True, **postfix)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_128"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:838:41:core/ReplaceFalseWithTrue:10"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-            self.postfix = postfix\n+            self.postfix = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_129"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-    self.last_print_n = initial\n+    self.last_print_n = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_130"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-            self.pos = -position\n+            self.pos = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_135"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-            self.pos = -position\n+            self.pos = +position",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_136"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_UAdd:3"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-                self.moveto(abs(self.pos))\n+                self.moveto(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_140"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-                self.moveto(abs(self.pos))\n+                self.moveto(abs(None))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_141"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-            self.sp(self.__repr__(elapsed=0))\n+            self.sp(self.__repr__(elapsed=1))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_144"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-                self.moveto(-abs(self.pos))\n+                self.moveto(None)",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_145"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-                self.moveto(-abs(self.pos))\n+                self.moveto(+abs(self.pos))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_146"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_UAdd:4"
+        ]
+      },
+      "sid": "M100"
+    },
+    {
+      "diff": "-                self.moveto(-abs(self.pos))\n+                self.moveto(-abs(None))",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_147"
+        ]
+      },
+      "sid": "M101"
+    },
+    {
+      "diff": "-    self.last_print_t = self._time()\n+    self.last_print_t = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_148"
+        ]
+      },
+      "sid": "M102"
+    },
+    {
+      "diff": "-    self.start_t = self.last_print_t\n+    self.start_t = None",
+      "function": "tqdm.__init__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_149"
+        ]
+      },
+      "sid": "M103"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" * str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Mul:33"
+        ]
+      },
+      "sid": "M104"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" / str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Div:33"
+        ]
+      },
+      "sid": "M105"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" // str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_FloorDiv:33"
+        ]
+      },
+      "sid": "M106"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" % str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Mod:33"
+        ]
+      },
+      "sid": "M107"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" ** str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_Pow:33"
+        ]
+      },
+      "sid": "M108"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" >> str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_RShift:33"
+        ]
+      },
+      "sid": "M109"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" << str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_LShift:33"
+        ]
+      },
+      "sid": "M110"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" | str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitOr:33"
+        ]
+      },
+      "sid": "M111"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" & str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitAnd:33"
+        ]
+      },
+      "sid": "M112"
+    },
+    {
+      "diff": "-                else TqdmKeyError(\"Unknown argument(s): \" + str(kwargs)))\n+                else TqdmKeyError(\"Unknown argument(s): \" ^ str(kwargs)))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:773:58:core/ReplaceBinaryOperator_Add_BitXor:33"
+        ]
+      },
+      "sid": "M113"
+    },
+    {
+      "diff": "-                self.pos = -position\n+                self.pos = ~position",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_Invert:3"
+        ]
+      },
+      "sid": "M114"
+    },
+    {
+      "diff": "-                    self.moveto(-abs(self.pos))\n+                    self.moveto(~abs(self.pos))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_Invert:4"
+        ]
+      },
+      "sid": "M115"
+    },
+    {
+      "diff": "-                self.pos = -position\n+                self.pos = not position",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_USub_Not:3"
+        ]
+      },
+      "sid": "M116"
+    },
+    {
+      "diff": "-                    self.moveto(-abs(self.pos))\n+                    self.moveto(not abs(self.pos))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_USub_Not:4"
+        ]
+      },
+      "sid": "M117"
+    },
+    {
+      "diff": "-                self.pos = -position\n+                self.pos = position",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:852:27:core/ReplaceUnaryOperator_Delete_USub:3"
+        ]
+      },
+      "sid": "M118"
+    },
+    {
+      "diff": "-                    self.moveto(-abs(self.pos))\n+                    self.moveto(abs(self.pos))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:862:32:core/ReplaceUnaryOperator_Delete_USub:4"
+        ]
+      },
+      "sid": "M119"
+    },
+    {
+      "diff": "-\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if \"nested\" in kwargs\n+\"\"\", fp_write=getattr(file, 'write', sys.stderr.write)) if not \"nested\" in kwargs",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:772:59:core/AddNot:54"
+        ]
+      },
+      "sid": "M120"
+    },
+    {
+      "diff": "-            if dynamic_ncols:\n+            if not dynamic_ncols:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:778:15:core/AddNot:56",
+          "tqdm/_tqdm.py:780:19:core/AddNot:57"
+        ]
+      },
+      "sid": "M121"
+    },
+    {
+      "diff": "-                if _dynamic_ncols:\n+                if not _dynamic_ncols:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:786:19:core/AddNot:58"
+        ]
+      },
+      "sid": "M122"
+    },
+    {
+      "diff": "-        if bar_format and not ascii:\n+        if not bar_format and not ascii:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:806:11:core/AddNot:63"
+        ]
+      },
+      "sid": "M123"
+    },
+    {
+      "diff": "-        if smoothing is None:\n+        if not smoothing is None:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:810:11:core/AddNot:64"
+        ]
+      },
+      "sid": "M124"
+    },
+    {
+      "diff": "-        if postfix:\n+        if not postfix:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:836:11:core/AddNot:65"
+        ]
+      },
+      "sid": "M125"
+    },
+    {
+      "diff": "-                if self.pos:\n+                if not self.pos:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:858:19:core/AddNot:68",
+          "tqdm/_tqdm.py:861:19:core/AddNot:69"
+        ]
+      },
+      "sid": "M126"
+    },
+    {
+      "diff": "-    def __init__(self, iterable=None, desc=None, total=None, leave=True,\n+    def __init__(self, iterable=None, desc=None, total=None, leave=False,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:641:67:core/ReplaceTrueWithFalse:3"
+        ]
+      },
+      "sid": "M127"
+    },
+    {
+      "diff": "-        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) or \\\n+        if ((ncols is None) and (file in (sys.stderr, sys.stdout))) and \\",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:776:68:core/ReplaceOrWithAnd:5"
+        ]
+      },
+      "sid": "M128"
+    },
+    {
+      "diff": "-            except (TypeError, AttributeError):\n+            except (CosmicRayTestingException, AttributeError):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:754:20:core/ExceptionReplacer:9"
+        ]
+      },
+      "sid": "M129"
+    },
+    {
+      "diff": "-            except (TypeError, AttributeError):\n+            except (TypeError, CosmicRayTestingException):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:754:31:core/ExceptionReplacer:10"
+        ]
+      },
+      "sid": "M130"
+    },
+    {
+      "diff": "-            except TypeError:\n+            except CosmicRayTestingException:",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:839:19:core/ExceptionReplacer:11"
+        ]
+      },
+      "sid": "M131"
+    },
+    {
+      "diff": "-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval= 1.1, maxinterval=10.0,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:642:52:core/NumberReplacer:88"
+        ]
+      },
+      "sid": "M132"
+    },
+    {
+      "diff": "-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval= -0.9, maxinterval=10.0,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:642:52:core/NumberReplacer:89"
+        ]
+      },
+      "sid": "M133"
+    },
+    {
+      "diff": "-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval=0.1, maxinterval= 11.0,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:642:69:core/NumberReplacer:90"
+        ]
+      },
+      "sid": "M134"
+    },
+    {
+      "diff": "-                 file=None, ncols=None, mininterval=0.1, maxinterval=10.0,\n+                 file=None, ncols=None, mininterval=0.1, maxinterval= 9.0,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:642:69:core/NumberReplacer:91"
+        ]
+      },
+      "sid": "M135"
+    },
+    {
+      "diff": "-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=False, dynamic_ncols=False, smoothing= 1.3,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:644:66:core/NumberReplacer:92"
+        ]
+      },
+      "sid": "M136"
+    },
+    {
+      "diff": "-                 unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n+                 unit_scale=False, dynamic_ncols=False, smoothing= -0.7,",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:644:66:core/NumberReplacer:93"
+        ]
+      },
+      "sid": "M137"
+    },
+    {
+      "diff": "-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor= 1001, gui=False, **kwargs):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:646:30:core/NumberReplacer:96"
+        ]
+      },
+      "sid": "M138"
+    },
+    {
+      "diff": "-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor= 999, gui=False, **kwargs):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:646:30:core/NumberReplacer:97"
+        ]
+      },
+      "sid": "M139"
+    },
+    {
+      "diff": "-            miniters = 0\n+            miniters = -1",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:792:23:core/NumberReplacer:99"
+        ]
+      },
+      "sid": "M140"
+    },
+    {
+      "diff": "-            mininterval = 0\n+            mininterval = -1",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:798:26:core/NumberReplacer:101"
+        ]
+      },
+      "sid": "M141"
+    },
+    {
+      "diff": "-            maxinterval = 0\n+            maxinterval = -1",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:801:26:core/NumberReplacer:103"
+        ]
+      },
+      "sid": "M142"
+    },
+    {
+      "diff": "-            smoothing = 0\n+            smoothing = -1",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:811:24:core/NumberReplacer:105"
+        ]
+      },
+      "sid": "M143"
+    },
+    {
+      "diff": "-                self.sp(self.__repr__(elapsed=0))\n+                self.sp(self.__repr__(elapsed= 1))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:860:46:core/NumberReplacer:106"
+        ]
+      },
+      "sid": "M144"
+    },
+    {
+      "diff": "-                self.sp(self.__repr__(elapsed=0))\n+                self.sp(self.__repr__(elapsed= -1))",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:860:46:core/NumberReplacer:107"
+        ]
+      },
+      "sid": "M145"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  749: disable = True\n  754: except (TypeError, AttributeError):\n  755: total = None\n  767: self.disable = True\n  768: self.pos = self._get_free_pos(self)\n  769: self._instances.remove(self)\n  770: raise (TqdmDeprecationWarning(\"\"\"\\\n  798: mininterval = 0\n  801: maxinterval = 0\n  811: smoothing = 0\n  837: try:\n  838: self.set_postfix(refresh=False, **postfix)\n  839: except TypeError:\n  840: self.postfix = postfix\n  852: self.pos = -position\n  859: self.moveto(abs(self.pos))\n  862: self.moveto(-abs(self.pos))\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  748->749    line 748: if disable is None and hasattr(file, \"isatty\") and not file.isatty():\n  797->798    line 797: if mininterval is None:\n  800->801    line 800: if maxinterval is None:\n  810->811    line 810: if smoothing is None:\n  836->837    line 836: if postfix:\n  849->852    line 849: if position is None:\n  858->859    line 858: if self.pos:\n  861->862    line 861: if self.pos:",
+  "final_passed": 106,
+  "final_failed": 0,
+  "tests_added": 91,
+  "tokens": 99565,
+  "seconds": 4838.3,
+  "status": "ok",
+  "bug": "tqdm-5",
+  "python": "3.12"
+}

@@ -1,0 +1,212 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_parse_duration_hours_minutes_seconds",
+    "test_generated.test_parse_duration_minutes_seconds",
+    "test_generated.test_parse_duration_seconds",
+    "test_round1_b1.test_parse_duration_seconds",
+    "test_round1_b1.test_parse_duration_hours_minutes_seconds",
+    "test_round1_b1.test_parse_duration_minutes_seconds"
+  ],
+  "scope_lines": 21,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1232
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1232
+    ]
+  ],
+  "tarantula": {
+    "rank": 4.0,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1905,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1226,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1228,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1229,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1230,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1231,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1232,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.875
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.7
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222,
+        0.7
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1429,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1226,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1228,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1230,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1232,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.9258
+      ],
+      [
+        "youtube_dl/utils.py",
+        1229,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1205,
+        0.7071
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0476,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1232
+      ],
+      [
+        "youtube_dl/utils.py",
+        1233
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222
+      ],
+      [
+        "youtube_dl/utils.py",
+        1223
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224
+      ],
+      [
+        "youtube_dl/utils.py",
+        1225
+      ],
+      [
+        "youtube_dl/utils.py",
+        1226
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227
+      ],
+      [
+        "youtube_dl/utils.py",
+        1228
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1866,
+    "seconds": 54.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-31",
+  "case": "mut-mutmut-youtube_dl.utils.x_parse_duration__mutmut_69",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_parse_duration__mutmut_69",
+    "function": "parse_duration",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,6 +29,6 @@\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n-    if m.group('ms'):\n+    if m.group('XXmsXX'):\n         res += float(m.group('ms'))\n     return res"
+  },
+  "seconds": 77.8
+}

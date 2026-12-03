@@ -1,0 +1,91 @@
+{
+  "tests": 6,
+  "failing": [
+    "test_generated.test_strip_jsonp_normal",
+    "test_generated.test_strip_jsonp_trailing_whitespace",
+    "test_generated.test_strip_jsonp_invalid_json",
+    "test_generated.test_strip_jsonp_no_semicolon"
+  ],
+  "scope_lines": 1,
+  "faulty": [
+    [
+      "youtube_dl/extractor/npo.py",
+      9
+    ],
+    [
+      "youtube_dl/extractor/npo.py",
+      10
+    ],
+    [
+      "youtube_dl/extractor/npo.py",
+      66
+    ],
+    [
+      "youtube_dl/utils.py",
+      1334
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1334
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1334,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1334,
+        0.8165
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1334
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 984,
+    "seconds": 7.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-32",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 11.9
+}

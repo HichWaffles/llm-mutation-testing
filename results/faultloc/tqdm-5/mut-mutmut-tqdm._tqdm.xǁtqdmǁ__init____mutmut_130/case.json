@@ -1,0 +1,237 @@
+{
+  "tests": 233,
+  "failing": [
+    "test_round2_b13.test_moveto_abs_pos",
+    "test_round2_b13.test_moveto_abs_neg_pos",
+    "test_round2_b13.test_postfix_none",
+    "test_round2_b13.test_position_none",
+    "test_round2_b13.test_ascii_true",
+    "test_round2_b13.test_ascii_false",
+    "test_round2_b13.test_smoothing_zero",
+    "test_round2_b13.test_smoothing_non_zero",
+    "test_round2_b13.test_bar_format_unicode",
+    "test_round2_b13.test_bar_format_ascii",
+    "test_round2_b13.test_unit_default",
+    "test_round2_b13.test_unit_custom",
+    "test_round2_b13.test_unit_scale_true",
+    "test_round2_b13.test_unit_scale_false",
+    "test_round2_b13.test_unit_divisor_default",
+    "test_round2_b13.test_unit_divisor_custom",
+    "test_round2_b13.test_gui_false",
+    "test_round2_b13.test_total_from_iterable",
+    "test_round2_b13.test_mininterval_zero",
+    "test_round2_b13.test_maxinterval_zero",
+    "test_round2_b13.test_bar_format",
+    "test_round2_b13.test_unit_divisor",
+    "test_round2_b13.test_dynamic_ncols_false",
+    "test_round2_b13.test_smoothing",
+    "test_round2_b13.test_initial",
+    "test_round2_b13.test_miniters_zero",
+    "test_round2_b13.test_miniters_nonzero",
+    "test_round2_b13.test_ascii_nonascii",
+    "test_round2_b13.test_ncols_none",
+    "test_round2_b13.test_ascii_true_in_kwargs",
+    "test_round2_b13.test_ascii_false_in_kwargs"
+  ],
+  "scope_lines": 274,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      843
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      843
+    ]
+  ],
+  "tarantula": {
+    "rank": 129.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4708,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        876,
+        0.9951
+      ],
+      [
+        "tqdm/_tqdm.py",
+        879,
+        0.9951
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1109,
+        0.8178
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1110,
+        0.8178
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1095,
+        0.8145
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1096,
+        0.8145
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1098,
+        0.8145
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1099,
+        0.8145
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1105,
+        0.8145
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1106,
+        0.8145
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 120.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.438,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        876,
+        0.9843
+      ],
+      [
+        "tqdm/_tqdm.py",
+        879,
+        0.9843
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1109,
+        0.6387
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1110,
+        0.6387
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1095,
+        0.6345
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1096,
+        0.6345
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1098,
+        0.6345
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1099,
+        0.6345
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1105,
+        0.6345
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1106,
+        0.6345
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 197,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.719,
+    "named_rank": null,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        1110
+      ],
+      [
+        "tqdm/_tqdm.py",
+        896
+      ],
+      [
+        "tqdm/_tqdm.py",
+        898
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1095
+      ],
+      [
+        "tqdm/_tqdm.py",
+        401
+      ],
+      [
+        "tqdm/_tqdm.py",
+        431
+      ],
+      [
+        "tqdm/_tqdm.py",
+        875
+      ],
+      [
+        "tqdm/_tqdm.py",
+        878
+      ],
+      [
+        "tqdm/_tqdm.py",
+        885
+      ],
+      [
+        "tqdm/_tqdm.py",
+        894
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 21,
+    "functions_cut": 11,
+    "tokens": 4283,
+    "seconds": 117.6
+  },
+  "status": "ok",
+  "bug": "tqdm-5",
+  "case": "mut-mutmut-tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_130",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__init____mutmut_130",
+    "function": "tqdm.__init__",
+    "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -200,7 +200,7 @@\n             self.postfix = postfix\n \n     # Init the iterations counters\n-    self.last_print_n = initial\n+    self.last_print_n = None\n     self.n = initial\n \n     # if nested, at initial sp() call we replace '\\r' by '\\n' to"
+  },
+  "seconds": 123.1
+}

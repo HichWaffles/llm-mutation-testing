@@ -1,0 +1,211 @@
+{
+  "tests": 29,
+  "failing": [
+    "test_round1_b57.test_process_ie_result_invalid_result_type_uppercase",
+    "test_round2_b12.test_process_ie_result_unsupported_types",
+    "test_round2_b28.test_process_ie_result_invalid_result_type",
+    "test_round2_b3.test_process_ie_result_url_transparent_with_none_info_m21",
+    "test_round2_b3.test_process_ie_result_url_transparent_with_none_info_m22"
+  ],
+  "scope_lines": 1146,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1005
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1005
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0017,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        880,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        983,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1005,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        842,
+        0.9231
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        849,
+        0.9231
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        839,
+        0.8
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        830,
+        0.6857
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        828,
+        0.6667
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        329,
+        0.6154
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        328,
+        0.4898
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0017,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        880,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        983,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1005,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        842,
+        0.8452
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        849,
+        0.8452
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        839,
+        0.6742
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        830,
+        0.559
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        828,
+        0.5423
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        329,
+        0.4472
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        328,
+        0.3651
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0009,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1005
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        820
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        829
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        830
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        831
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        832
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        833
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        834
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        835
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        836
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 5,
+    "functions_cut": 11,
+    "tokens": 4566,
+    "seconds": 58.9
+  },
+  "status": "ok",
+  "bug": "youtube-dl-18",
+  "case": "mut-cosmic_ray-outubeDL.py_1005_54_core_ReplaceBinaryOperator_Mod_BitXor_25",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/YoutubeDL.py:1005:54:core/ReplaceBinaryOperator_Mod_BitXor:25",
+    "function": "process_ie_result",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1002,7 +1002,7 @@\n             ]\n             return ie_result\n         else:\n-            raise Exception('Invalid result type: %s' % result_type)\n+            raise Exception('Invalid result type: %s' ^ result_type)\n \n     def _build_format_filter(self, filter_spec):\n         \" Returns a function to filter the formats according to the filter_spec \""
+  },
+  "seconds": 69.8
+}

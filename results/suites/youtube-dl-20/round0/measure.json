@@ -1,0 +1,502 @@
+{
+  "key": "youtube-dl-20",
+  "tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:get_elements_by_attribute"
+  ],
+  "real_bug": {
+    "fixed_passed": 13,
+    "fixed_failed": 0,
+    "buggy_passed": 13,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": ".............                                                            [100%]\n=============================== warnings summary ===============================\n../../../bugs/youtube-dl/20/buggy/youtube_dl/extractor/pandatv.py:39\n  /home/hicc/work/ltm/bugs/youtube-dl/20/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: \"is not\" with 'int' literal. Did you mean \"!=\"?\n    if error_code is not 0:\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n13 passed, 1 warning in 0.85s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 7,
+      "total": 8,
+      "pct": 87.5
+    },
+    "branch": {
+      "covered": 3,
+      "total": 4,
+      "pct": 75.0
+    },
+    "per_target": [
+      {
+        "target": "get_elements_by_attribute",
+        "covered": 7,
+        "total": 8
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          363,
+          365,
+          366,
+          375,
+          377,
+          380,
+          382
+        ],
+        "missing": [
+          378
+        ],
+        "partial": [
+          377
+        ],
+        "ranges": [
+          [
+            363,
+            382
+          ]
+        ],
+        "missing_branches": [
+          [
+            377,
+            378
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 27,
+    "killed": 17,
+    "survived": 10,
+    "score": 63.0,
+    "by_status": {
+      "survived": 10,
+      "killed": 17
+    },
+    "seconds": 47.1,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_1",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def get_elements_by_attribute(attribute, value, html, escape_value=True):\n+def get_elements_by_attribute(attribute, value, html, escape_value=False):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n     value = re.escape(value) if escape_value else value"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_2",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def get_elements_by_attribute(attribute, value, html, escape_value=True):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n-    value = re.escape(value) if escape_value else value\n+    value = None\n \n     retlist = []\n     for m in re.finditer(r'''(?xs)"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_3",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def get_elements_by_attribute(attribute, value, html, escape_value=True):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if (escape_value) and False else value\n \n     retlist = []\n     for m in re.finditer(r'''(?xs)"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_4",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def get_elements_by_attribute(attribute, value, html, escape_value=True):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if (escape_value) or True else value\n \n     retlist = []\n     for m in re.finditer(r'''(?xs)"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_5",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def get_elements_by_attribute(attribute, value, html, escape_value=True):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n-    value = re.escape(value) if escape_value else value\n+    value = re.escape(None) if escape_value else value\n \n     retlist = []\n     for m in re.finditer(r'''(?xs)"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_6",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n \n     value = re.escape(value) if escape_value else value\n \n-    retlist = []\n+    retlist = None\n     for m in re.finditer(r'''(?xs)\n         <([a-zA-Z0-9:._-]+)\n          (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_7",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,15 +4,7 @@\n     value = re.escape(value) if escape_value else value\n \n     retlist = []\n-    for m in re.finditer(r'''(?xs)\n-        <([a-zA-Z0-9:._-]+)\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-         \\s+%s=['\"]?%s['\"]?\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-        \\s*>\n-        (?P<content>.*?)\n-        </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    for m in re.finditer(None, html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_8",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' % (re.escape(attribute), value), None):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_9",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,15 +4,7 @@\n     value = re.escape(value) if escape_value else value\n \n     retlist = []\n-    for m in re.finditer(r'''(?xs)\n-        <([a-zA-Z0-9:._-]+)\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-         \\s+%s=['\"]?%s['\"]?\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-        \\s*>\n-        (?P<content>.*?)\n-        </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    for m in re.finditer(html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_10",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' % (re.escape(attribute), value), ):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_11",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' / (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_12",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' % (re.escape(None), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_13",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         (?P<content>.*?)\n         </\\1>\n     ''' % (re.escape(attribute), value), html):\n-        res = m.group('content')\n+        res = None\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_14",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         (?P<content>.*?)\n         </\\1>\n     ''' % (re.escape(attribute), value), html):\n-        res = m.group('content')\n+        res = m.group(None)\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_15",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         (?P<content>.*?)\n         </\\1>\n     ''' % (re.escape(attribute), value), html):\n-        res = m.group('content')\n+        res = m.group('XXcontentXX')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_16",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         (?P<content>.*?)\n         </\\1>\n     ''' % (re.escape(attribute), value), html):\n-        res = m.group('content')\n+        res = m.group('CONTENT')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_17",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') and res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_18",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith(None) or res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_19",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('XX\"XX') or res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_20",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') or res.startswith(None):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_21",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') or res.startswith(\"XX'XX\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_22",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = None\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_23",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[2:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_24",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:+1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_25",
+        "status": "survived",
+        "function": "get_elements_by_attribute",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:-2]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_26",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]\n \n-        retlist.append(unescapeHTML(res))\n+        retlist.append(None)\n \n     return retlist"
+      },
+      {
+        "id": "youtube_dl.utils.x_get_elements_by_attribute__mutmut_27",
+        "status": "killed",
+        "function": "get_elements_by_attribute",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,6 +18,6 @@\n         if res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]\n \n-        retlist.append(unescapeHTML(res))\n+        retlist.append(unescapeHTML(None))\n \n     return retlist"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 24,
+    "killed": 13,
+    "survived": 11,
+    "score": 54.2,
+    "by_status": {
+      "killed": 13,
+      "survived": 11
+    },
+    "seconds": 63.7,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_Add:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' + (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_Sub:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' - (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_Mul:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' * (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_Div:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' / (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_FloorDiv:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' // (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_Pow:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' ** (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_RShift:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' >> (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_LShift:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' << (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_BitOr:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' | (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_BitAnd:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' & (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:374:8:core/ReplaceBinaryOperator_Mod_BitXor:8",
+        "function": "get_elements_by_attribute",
+        "line": 374,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -371,7 +371,7 @@\n         \\s*>\n         (?P<content>.*?)\n         </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    ''' ^ (re.escape(attribute), value), html):\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_UAdd:0",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:+1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_Invert:0",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:~1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_Not:0",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:not 1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_Delete_USub:0",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:363:32:core/AddNot:24",
+        "function": "get_elements_by_attribute",
+        "line": 363,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -360,7 +360,7 @@\n def get_elements_by_attribute(attribute, value, html, escape_value=True):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if not escape_value else value\n \n     retlist = []\n     for m in re.finditer(r'''(?xs)"
+      },
+      {
+        "id": "youtube_dl/utils.py:377:11:core/AddNot:25",
+        "function": "get_elements_by_attribute",
+        "line": 377,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -374,7 +374,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if not res.startswith('\"') or res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:360:67:core/ReplaceTrueWithFalse:1",
+        "function": "get_elements_by_attribute",
+        "line": 360,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -357,7 +357,7 @@\n         html, escape_value=False)\n \n \n-def get_elements_by_attribute(attribute, value, html, escape_value=True):\n+def get_elements_by_attribute(attribute, value, html, escape_value=False):\n     \"\"\"Return the content of the tag with the specified attribute in the passed HTML document\"\"\"\n \n     value = re.escape(value) if escape_value else value"
+      },
+      {
+        "id": "youtube_dl/utils.py:377:31:core/ReplaceOrWithAnd:2",
+        "function": "get_elements_by_attribute",
+        "line": 377,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -374,7 +374,7 @@\n     ''' % (re.escape(attribute), value), html):\n         res = m.group('content')\n \n-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') and res.startswith(\"'\"):\n             res = res[1:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:22:core/NumberReplacer:20",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[ 2:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:22:core/NumberReplacer:21",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[ 0:-1]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:25:core/NumberReplacer:22",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:- 2]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:378:25:core/NumberReplacer:23",
+        "function": "get_elements_by_attribute",
+        "line": 378,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -375,7 +375,7 @@\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):\n-            res = res[1:-1]\n+            res = res[1:- 0]\n \n         retlist.append(unescapeHTML(res))"
+      },
+      {
+        "id": "youtube_dl/utils.py:366:13:core/ZeroIterationForLoop:4",
+        "function": "get_elements_by_attribute",
+        "line": 366,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -363,15 +363,7 @@\n     value = re.escape(value) if escape_value else value\n \n     retlist = []\n-    for m in re.finditer(r'''(?xs)\n-        <([a-zA-Z0-9:._-]+)\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-         \\s+%s=['\"]?%s['\"]?\n-         (?:\\s+[a-zA-Z0-9:._-]+(?:=[a-zA-Z0-9:._-]*|=\"[^\"]*\"|='[^']*'|))*?\n-        \\s*>\n-        (?P<content>.*?)\n-        </\\1>\n-    ''' % (re.escape(attribute), value), html):\n+    for m in []:\n         res = m.group('content')\n \n         if res.startswith('\"') or res.startswith(\"'\"):"
+      }
+    ]
+  },
+  "seconds": 118.8
+}

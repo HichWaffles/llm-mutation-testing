@@ -1,0 +1,256 @@
+{
+  "tests": 68,
+  "failing": [
+    "test_generated_p1.test_dfxp2srt",
+    "test_round1_b1.test_dfxp2srt_normal",
+    "test_round1_b19.test_dfxp2srt_normal",
+    "test_round1_b19.test_dfxp2srt_missing_dur",
+    "test_round1_b23.test_dfxp2srt_with_style_inheritance",
+    "test_round1_b23.test_dfxp2srt_with_invalid_style",
+    "test_round1_b23.test_dfxp2srt_with_no_style",
+    "test_round1_b24.test_dfxp2srt_m275",
+    "test_round1_b24.test_dfxp2srt_m276",
+    "test_round1_b24.test_dfxp2srt_m277",
+    "test_round1_b24.test_dfxp2srt_m278",
+    "test_round1_b26.test_dfxp2srt_simple",
+    "test_round1_b29.test_dfxp2srt_with_style_id",
+    "test_round1_b3.test_dfxp2srt_normal",
+    "test_round1_b30.test_dfxp2srt_no_style",
+    "test_round1_b31.test_dfxp2srt_default_style_none",
+    "test_round1_b31.test_dfxp2srt_element_style_none",
+    "test_round1_b32.test_dfxp2srt_simple",
+    "test_round1_b32.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b37.test_dfxp2srt_normal",
+    "test_round1_b37.test_dfxp2srt_unsupported_styling",
+    "test_round1_b37.test_dfxp2srt_nested_styles",
+    "test_round1_b37.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b37.test_dfxp2srt_unsupported_attributes",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_body",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style_attribute",
+    "test_round1_b39.test_dfxp2srt_single_paragraph",
+    "test_round1_b39.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b39.test_dfxp2srt_with_undefined_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_unsupported_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_undefined_style",
+    "test_round1_b4.test_dfxp2srt_with_case_insensitive_namespace",
+    "test_round1_b4.test_dfxp2srt_with_empty_styles",
+    "test_round1_b4.test_dfxp2srt_with_missing_style",
+    "test_round1_b4.test_dfxp2srt_with_invalid_style",
+    "test_round1_b7.test_dfxp2srt_with_empty_style",
+    "test_round1_b8.test_dfxp2srt",
+    "test_round1_b9.test_dfxp2srt_normal",
+    "test_round1_b9.test_dfxp2srt_invalid_style",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_1",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_2",
+    "test_round2_b4.test_dfxp2srt_mutant_M21",
+    "test_round2_b4.test_dfxp2srt_mutant_M22",
+    "test_round2_b7.test_dfxp2srt_mutant_M51",
+    "test_round2_b7.test_dfxp2srt_mutant_M52",
+    "test_round2_b7.test_dfxp2srt_mutant_M53",
+    "test_round2_b8.test_dfxp2srt_start_tag",
+    "test_round2_b8.test_dfxp2srt_end_tag"
+  ],
+  "scope_lines": 139,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2625
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2625
+    ]
+  ],
+  "tarantula": {
+    "rank": 52.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.3741,
+    "top_lines": [
+      [
+        "youtube_dl/compat.py",
+        2571,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        287,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        288,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        290,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        293,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        294,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        295,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        296,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        298,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        299,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 40.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.2914,
+    "top_lines": [
+      [
+        "youtube_dl/compat.py",
+        2571,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        287,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        288,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        290,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        293,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        294,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        295,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        298,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        299,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        301,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 66,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4748,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2657
+      ],
+      [
+        "youtube_dl/utils.py",
+        2660
+      ],
+      [
+        "youtube_dl/utils.py",
+        2661
+      ],
+      [
+        "youtube_dl/utils.py",
+        2662
+      ],
+      [
+        "youtube_dl/utils.py",
+        2663
+      ],
+      [
+        "youtube_dl/utils.py",
+        2665
+      ],
+      [
+        "youtube_dl/utils.py",
+        2666
+      ],
+      [
+        "youtube_dl/utils.py",
+        2668
+      ],
+      [
+        "youtube_dl/utils.py",
+        2669
+      ],
+      [
+        "youtube_dl/utils.py",
+        2732
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 11,
+    "functions_cut": 1,
+    "tokens": 5661,
+    "seconds": 57.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-16",
+  "case": "mut-cosmic_ray-youtube_dl_utils.py_2700_19_core_AddNot_293",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:2700:19:core/AddNot:293",
+    "function": "dfxp2srt",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2697,7 +2697,7 @@\n                 styles[style_id] = styles[parent_style_id].copy()\n             for prop in SUPPORTED_STYLING:\n                 prop_val = style.get(_x('tts:' + prop))\n-                if prop_val:\n+                if not prop_val:\n                     styles.setdefault(style_id, {})[prop] = prop_val\n         if repeat:\n             repeat = False"
+  },
+  "seconds": 85.2
+}

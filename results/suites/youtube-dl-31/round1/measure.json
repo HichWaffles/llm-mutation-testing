@@ -1,0 +1,1255 @@
+{
+  "key": "youtube-dl-31",
+  "tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:parse_duration"
+  ],
+  "real_bug": {
+    "fixed_passed": 13,
+    "fixed_failed": 0,
+    "buggy_passed": 10,
+    "buggy_failed": 3,
+    "buggy_failing_tests": [
+      "test_generated.py::test_parse_duration_minutes",
+      "test_generated.py::test_parse_duration_only_hours",
+      "test_generated.py::test_parse_duration_only_minutes"
+    ],
+    "caught": true,
+    "buggy_output_tail": " /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/vube.py:45: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102e7e63057-5ebc-4f5c-4065-6ce4ebde131f\\.jpg$',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/vube.py:65\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/vube.py:65: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102265d5a9f-0f17-4f6b-5753-adf08484ee1e\\.jpg$',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/vube.py:84\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/vube.py:84: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/10283ab622a-86c9-4681-51f2-30d1f65774af\\.jpg$',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/vulture.py:25\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/vulture.py:25: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg$',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/walla.py:23\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/walla.py:23: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:150\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:150: SyntaxWarning: invalid escape sequence '\\.'\n    _VALID_URL = 'http://(?:www\\.)?wdrmaus\\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\\.php5|(?<!index)\\.php5|/(?:$|[?#]))'\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:157\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:157: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:167\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/wdr.py:167: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/xbef.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/xbef.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/ynet.py:20\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/ynet.py:20: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/ynet.py:28\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/ynet.py:28: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/youku.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/youku.py:45: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/yourupload.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/yourupload.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n../../../bugs/youtube-dl/31/buggy/youtube_dl/extractor/zingmp3.py:61\n  /home/hicc/work/ltm/bugs/youtube-dl/31/buggy/youtube_dl/extractor/zingmp3.py:61: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg$',\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_parse_duration_only_minutes - AssertionError: ...\nFAILED test_generated.py::test_parse_duration_only_hours - AssertionError: as...\nFAILED test_generated.py::test_parse_duration_minutes - AssertionError: asser...\n3 failed, 10 passed, 185 warnings in 0.67s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 20,
+      "total": 20,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 15,
+      "total": 16,
+      "pct": 93.8
+    },
+    "per_target": [
+      {
+        "target": "parse_duration",
+        "covered": 20,
+        "total": 20
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          1202,
+          1203,
+          1205,
+          1207,
+          1219,
+          1220,
+          1221,
+          1222,
+          1223,
+          1224,
+          1225,
+          1226,
+          1227,
+          1228,
+          1229,
+          1230,
+          1231,
+          1232,
+          1233,
+          1234
+        ],
+        "missing": [],
+        "partial": [
+          1226
+        ],
+        "ranges": [
+          [
+            1202,
+            1234
+          ]
+        ],
+        "missing_branches": [
+          [
+            1226,
+            1228
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 76,
+    "killed": 75,
+    "survived": 1,
+    "score": 98.7,
+    "by_status": {
+      "killed": 75,
+      "survived": 1
+    },
+    "seconds": 76.8,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_1",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def parse_duration(s):\n-    if s is None:\n+    if s is not None:\n         return None\n \n     s = s.strip()"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_2",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if s is None:\n         return None\n \n-    s = s.strip()\n+    s = None\n \n     m = re.match(\n         r'''(?ix)T?"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_3",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,18 +4,7 @@\n \n     s = s.strip()\n \n-    m = re.match(\n-        r'''(?ix)T?\n-        (?:\n-            (?P<only_mins>[0-9.]+)\\s*(?:mins?|minutes?)\\s*|\n-            (?P<only_hours>[0-9.]+)\\s*(?:hours?)|\n-\n-            (?:\n-                (?:(?P<hours>[0-9]+)\\s*(?:[:h]|hours?)\\s*)?\n-                (?P<mins>[0-9]+)\\s*(?:[:m]|mins?|minutes?)\\s*\n-            )?\n-            (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n-        )$''', s)\n+    m = None\n     if not m:\n         return None\n     res = 0"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_4",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,17 +5,7 @@\n     s = s.strip()\n \n     m = re.match(\n-        r'''(?ix)T?\n-        (?:\n-            (?P<only_mins>[0-9.]+)\\s*(?:mins?|minutes?)\\s*|\n-            (?P<only_hours>[0-9.]+)\\s*(?:hours?)|\n-\n-            (?:\n-                (?:(?P<hours>[0-9]+)\\s*(?:[:h]|hours?)\\s*)?\n-                (?P<mins>[0-9]+)\\s*(?:[:m]|mins?|minutes?)\\s*\n-            )?\n-            (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n-        )$''', s)\n+        None, s)\n     if not m:\n         return None\n     res = 0"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_5",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n                 (?P<mins>[0-9]+)\\s*(?:[:m]|mins?|minutes?)\\s*\n             )?\n             (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n-        )$''', s)\n+        )$''', None)\n     if not m:\n         return None\n     res = 0"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_6",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,17 +5,7 @@\n     s = s.strip()\n \n     m = re.match(\n-        r'''(?ix)T?\n-        (?:\n-            (?P<only_mins>[0-9.]+)\\s*(?:mins?|minutes?)\\s*|\n-            (?P<only_hours>[0-9.]+)\\s*(?:hours?)|\n-\n-            (?:\n-                (?:(?P<hours>[0-9]+)\\s*(?:[:h]|hours?)\\s*)?\n-                (?P<mins>[0-9]+)\\s*(?:[:m]|mins?|minutes?)\\s*\n-            )?\n-            (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n-        )$''', s)\n+        s)\n     if not m:\n         return None\n     res = 0"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_7",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n                 (?P<mins>[0-9]+)\\s*(?:[:m]|mins?|minutes?)\\s*\n             )?\n             (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n-        )$''', s)\n+        )$''', )\n     if not m:\n         return None\n     res = 0"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_8",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n             )?\n             (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n         )$''', s)\n-    if not m:\n+    if m:\n         return None\n     res = 0\n     if m.group('only_mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_9",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         )$''', s)\n     if not m:\n         return None\n-    res = 0\n+    res = None\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_10",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         )$''', s)\n     if not m:\n         return None\n-    res = 0\n+    res = 1\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_11",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     if not m:\n         return None\n     res = 0\n-    if m.group('only_mins'):\n+    if m.group(None):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_12",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     if not m:\n         return None\n     res = 0\n-    if m.group('only_mins'):\n+    if m.group('XXonly_minsXX'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_13",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -19,7 +19,7 @@\n     if not m:\n         return None\n     res = 0\n-    if m.group('only_mins'):\n+    if m.group('ONLY_MINS'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_14",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(None, invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_15",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('only_mins'), invscale=None)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_16",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_17",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('only_mins'), )\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_18",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group(None), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_19",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('XXonly_minsXX'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_20",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('ONLY_MINS'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_21",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('only_mins'), invscale=61)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_22",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n     res = 0\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n-    if m.group('only_hours'):\n+    if m.group(None):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_23",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n     res = 0\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n-    if m.group('only_hours'):\n+    if m.group('XXonly_hoursXX'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_24",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -21,7 +21,7 @@\n     res = 0\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n-    if m.group('only_hours'):\n+    if m.group('ONLY_HOURS'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_25",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(None, invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_26",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=None)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_27",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_28",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), )\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_29",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group(None), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_30",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('XXonly_hoursXX'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_31",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('ONLY_HOURS'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_32",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 / 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_33",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=61 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_34",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 * 61)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_35",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,7 +23,7 @@\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n-    if m.group('secs'):\n+    if m.group(None):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_36",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,7 +23,7 @@\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n-    if m.group('secs'):\n+    if m.group('XXsecsXX'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_37",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,7 +23,7 @@\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n-    if m.group('secs'):\n+    if m.group('SECS'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_38",
+        "status": "survived",
+        "function": "parse_duration",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res = int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_39",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res -= int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_40",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res += int(None)\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_41",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res += int(m.group(None))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_42",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res += int(m.group('XXsecsXX'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_43",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res += int(m.group('SECS'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_44",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n-    if m.group('mins'):\n+    if m.group(None):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_45",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n-    if m.group('mins'):\n+    if m.group('XXminsXX'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_46",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n-    if m.group('mins'):\n+    if m.group('MINS'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_47",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res = int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_48",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res -= int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_49",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) / 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_50",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(None) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_51",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group(None)) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_52",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('XXminsXX')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_53",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('MINS')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_54",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) * 61\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_55",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n-    if m.group('hours'):\n+    if m.group(None):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_56",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n-    if m.group('hours'):\n+    if m.group('XXhoursXX'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_57",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -27,7 +27,7 @@\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n-    if m.group('hours'):\n+    if m.group('HOURS'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_58",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res = int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_59",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res -= int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_60",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 / 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_61",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) / 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_62",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(None) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_63",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group(None)) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_64",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('XXhoursXX')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_65",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('HOURS')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_66",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 61 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_67",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 * 61\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_68",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,6 +29,6 @@\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n-    if m.group('ms'):\n+    if m.group(None):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_69",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,6 +29,6 @@\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n-    if m.group('ms'):\n+    if m.group('XXmsXX'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_70",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -29,6 +29,6 @@\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n-    if m.group('ms'):\n+    if m.group('MS'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_71",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res = float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_72",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res -= float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_73",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res += float(None)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_74",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res += float(m.group(None))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_75",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res += float(m.group('XXmsXX'))\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_parse_duration__mutmut_76",
+        "status": "killed",
+        "function": "parse_duration",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -30,5 +30,5 @@\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n-        res += float(m.group('ms'))\n+        res += float(m.group('MS'))\n     return res"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 68,
+    "killed": 68,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 68
+    },
+    "seconds": 102.1,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_Add:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 + 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_Add:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) + 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_Add:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) + 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_Add:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 + 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_Sub:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 - 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_Sub:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) - 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_Sub:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) - 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_Sub:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 - 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_Div:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 / 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_Div:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) / 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_Div:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) / 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_Div:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 / 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_FloorDiv:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 // 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_FloorDiv:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) // 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_FloorDiv:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) // 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_FloorDiv:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 // 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_Mod:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 % 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_Mod:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) % 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_Mod:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) % 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_Mod:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 % 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_Pow:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 ** 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_Pow:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) ** 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_Pow:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) ** 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_Pow:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 ** 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_RShift:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 >> 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_RShift:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) >> 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_RShift:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) >> 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_RShift:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 >> 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_LShift:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 << 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_LShift:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) << 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_LShift:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) << 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_LShift:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 << 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_BitOr:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 | 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_BitOr:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) | 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_BitOr:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) | 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_BitOr:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 | 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_BitAnd:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 & 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_BitAnd:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) & 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_BitAnd:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) & 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_BitAnd:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 & 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:64:core/ReplaceBinaryOperator_Mul_BitXor:5",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 ^ 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:36:core/ReplaceBinaryOperator_Mul_BitXor:6",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) ^ 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:37:core/ReplaceBinaryOperator_Mul_BitXor:7",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) ^ 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:42:core/ReplaceBinaryOperator_Mul_BitXor:8",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 ^ 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1202:9:core/ReplaceComparisonOperator_Is_IsNot:20",
+        "function": "parse_duration",
+        "line": 1202,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1199,7 +1199,7 @@\n \n \n def parse_duration(s):\n-    if s is None:\n+    if s is not None:\n         return None\n \n     s = s.strip()"
+      },
+      {
+        "id": "youtube_dl/utils.py:1219:7:core/ReplaceUnaryOperator_Delete_Not:17",
+        "function": "parse_duration",
+        "line": 1219,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1216,7 +1216,7 @@\n             )?\n             (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n         )$''', s)\n-    if not m:\n+    if  m:\n         return None\n     res = 0\n     if m.group('only_mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1202:7:core/AddNot:129",
+        "function": "parse_duration",
+        "line": 1202,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1199,7 +1199,7 @@\n \n \n def parse_duration(s):\n-    if s is None:\n+    if not s is None:\n         return None\n \n     s = s.strip()"
+      },
+      {
+        "id": "youtube_dl/utils.py:1219:7:core/AddNot:130",
+        "function": "parse_duration",
+        "line": 1219,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1216,7 +1216,7 @@\n             )?\n             (?P<secs>[0-9]+)(?P<ms>\\.[0-9]+)?\\s*(?:s|secs?|seconds?)?\n         )$''', s)\n-    if not m:\n+    if not not m:\n         return None\n     res = 0\n     if m.group('only_mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1222:7:core/AddNot:131",
+        "function": "parse_duration",
+        "line": 1222,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1219,7 +1219,7 @@\n     if not m:\n         return None\n     res = 0\n-    if m.group('only_mins'):\n+    if not m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1224:7:core/AddNot:132",
+        "function": "parse_duration",
+        "line": 1224,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1221,7 +1221,7 @@\n     res = 0\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n-    if m.group('only_hours'):\n+    if not m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:1226:7:core/AddNot:133",
+        "function": "parse_duration",
+        "line": 1226,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1223,7 +1223,7 @@\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n-    if m.group('secs'):\n+    if not m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60"
+      },
+      {
+        "id": "youtube_dl/utils.py:1228:7:core/AddNot:134",
+        "function": "parse_duration",
+        "line": 1228,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1225,7 +1225,7 @@\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n-    if m.group('mins'):\n+    if not m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60"
+      },
+      {
+        "id": "youtube_dl/utils.py:1230:7:core/AddNot:135",
+        "function": "parse_duration",
+        "line": 1230,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1227,7 +1227,7 @@\n         res += int(m.group('secs'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n-    if m.group('hours'):\n+    if not m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))"
+      },
+      {
+        "id": "youtube_dl/utils.py:1232:7:core/AddNot:136",
+        "function": "parse_duration",
+        "line": 1232,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1229,7 +1229,7 @@\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n-    if m.group('ms'):\n+    if not m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1221:10:core/NumberReplacer:314",
+        "function": "parse_duration",
+        "line": 1221,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1218,7 +1218,7 @@\n         )$''', s)\n     if not m:\n         return None\n-    res = 0\n+    res = 1\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1221:10:core/NumberReplacer:315",
+        "function": "parse_duration",
+        "line": 1221,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1218,7 +1218,7 @@\n         )$''', s)\n     if not m:\n         return None\n-    res = 0\n+    res = -1\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1223:60:core/NumberReplacer:316",
+        "function": "parse_duration",
+        "line": 1223,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1220,7 +1220,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('only_mins'), invscale= 61)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1223:60:core/NumberReplacer:317",
+        "function": "parse_duration",
+        "line": 1223,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1220,7 +1220,7 @@\n         return None\n     res = 0\n     if m.group('only_mins'):\n-        return float_or_none(m.group('only_mins'), invscale=60)\n+        return float_or_none(m.group('only_mins'), invscale= 59)\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:61:core/NumberReplacer:318",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale= 61 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:61:core/NumberReplacer:319",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale= 59 * 60)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:66:core/NumberReplacer:320",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 * 61)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1225:66:core/NumberReplacer:321",
+        "function": "parse_duration",
+        "line": 1225,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1222,7 +1222,7 @@\n     if m.group('only_mins'):\n         return float_or_none(m.group('only_mins'), invscale=60)\n     if m.group('only_hours'):\n-        return float_or_none(m.group('only_hours'), invscale=60 * 60)\n+        return float_or_none(m.group('only_hours'), invscale=60 * 59)\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:38:core/NumberReplacer:322",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) * 61\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1229:38:core/NumberReplacer:323",
+        "function": "parse_duration",
+        "line": 1229,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1226,7 +1226,7 @@\n     if m.group('secs'):\n         res += int(m.group('secs'))\n     if m.group('mins'):\n-        res += int(m.group('mins')) * 60\n+        res += int(m.group('mins')) * 59\n     if m.group('hours'):\n         res += int(m.group('hours')) * 60 * 60\n     if m.group('ms'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:39:core/NumberReplacer:324",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 61 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:39:core/NumberReplacer:325",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 59 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:44:core/NumberReplacer:326",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 * 61\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1231:44:core/NumberReplacer:327",
+        "function": "parse_duration",
+        "line": 1231,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1228,7 +1228,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) * 60 * 59\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+      }
+    ]
+  },
+  "seconds": 186.0
+}

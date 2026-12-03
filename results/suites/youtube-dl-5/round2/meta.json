@@ -1,0 +1,1074 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 67,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2205,
+            "completion_tokens": 1120,
+            "total_tokens": 3325,
+            "eval_seconds": 0.0
+          },
+          "seconds": 215.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2930,
+            "completion_tokens": 500,
+            "total_tokens": 3430,
+            "eval_seconds": 98.2
+          },
+          "seconds": 104.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1616,
+            "completion_tokens": 408,
+            "total_tokens": 2024,
+            "eval_seconds": 73.5
+          },
+          "seconds": 75.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2168,
+            "completion_tokens": 417,
+            "total_tokens": 2585,
+            "eval_seconds": 76.5
+          },
+          "seconds": 79.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_timestamp_am_pm_adjustment",
+        "test_unified_timestamp_date_format",
+        "test_unified_timestamp_hypothesis",
+        "test_unified_timestamp_invalid_format",
+        "test_unified_timestamp_timezone_adjustment"
+      ],
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2190,
+            "completion_tokens": 2160,
+            "total_tokens": 4350,
+            "eval_seconds": 0.0
+          },
+          "seconds": 423.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1665,
+            "completion_tokens": 458,
+            "total_tokens": 2123,
+            "eval_seconds": 87.3
+          },
+          "seconds": 88.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_timestamp_mutant_M22",
+        "test_unified_timestamp_mutant_M24"
+      ],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1669,
+            "completion_tokens": 1051,
+            "total_tokens": 2720,
+            "eval_seconds": 193.5
+          },
+          "seconds": 195.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3015,
+            "completion_tokens": 1051,
+            "total_tokens": 4066,
+            "eval_seconds": 209.9
+          },
+          "seconds": 215.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_timestamp_mutant_M31",
+        "test_unified_timestamp_mutant_M32",
+        "test_unified_timestamp_mutant_M33",
+        "test_unified_timestamp_mutant_M34",
+        "test_unified_timestamp_mutant_M35",
+        "test_unified_timestamp_mutant_M36",
+        "test_unified_timestamp_mutant_M37",
+        "test_unified_timestamp_mutant_M38",
+        "test_unified_timestamp_mutant_M39",
+        "test_unified_timestamp_mutant_M40"
+      ],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b5.py",
+      "survivors": [
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2359,
+            "completion_tokens": 2320,
+            "total_tokens": 4679,
+            "eval_seconds": 0.0
+          },
+          "seconds": 447.1,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1685,
+            "completion_tokens": 512,
+            "total_tokens": 2197,
+            "eval_seconds": 97.2
+          },
+          "seconds": 98.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b6.py",
+      "survivors": [
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1657,
+            "completion_tokens": 1581,
+            "total_tokens": 3238,
+            "eval_seconds": 300.4
+          },
+          "seconds": 303.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3333,
+            "completion_tokens": 959,
+            "total_tokens": 4292,
+            "eval_seconds": 189.1
+          },
+          "seconds": 194.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b7.py",
+      "survivors": [
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65",
+        "M66",
+        "M67"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1485,
+            "completion_tokens": 984,
+            "total_tokens": 2469,
+            "eval_seconds": 185.1
+          },
+          "seconds": 187.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2744,
+            "completion_tokens": 993,
+            "total_tokens": 3737,
+            "eval_seconds": 192.9
+          },
+          "seconds": 196.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_date_formats",
+        "test_date_formats_hypothesis"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M41",
+      "reason": "The bitwise XOR operator '^' instead of addition does not change the observable behavior."
+    },
+    {
+      "sid": "M42",
+      "reason": "The bitwise XOR operator '^' instead of addition in time zone adjustment does not change the observable behavior."
+    },
+    {
+      "sid": "M51",
+      "reason": "The bitwise AND operation with timezone does not affect the datetime object."
+    },
+    {
+      "sid": "M52",
+      "reason": "The bitwise XOR operation with timezone does not affect the datetime object."
+    },
+    {
+      "sid": "M53",
+      "reason": "Adding 3600 seconds to pm_delta does not change the final result."
+    },
+    {
+      "sid": "M54",
+      "reason": "Subtracting 3600 seconds from pm_delta does not change the final result."
+    },
+    {
+      "sid": "M55",
+      "reason": "Integer division of pm_delta by 3600 does not change the final result."
+    },
+    {
+      "sid": "M56",
+      "reason": "Modulo operation of pm_delta by 3600 does not change the final result."
+    },
+    {
+      "sid": "M57",
+      "reason": "Exponentiation of pm_delta by 3600 does not change the final result."
+    },
+    {
+      "sid": "M58",
+      "reason": "Right shift operation of pm_delta by 3600 does not change the final result."
+    },
+    {
+      "sid": "M59",
+      "reason": "Left shift operation of pm_delta by 3600 does not change the final result."
+    },
+    {
+      "sid": "M60",
+      "reason": "Bitwise OR operation of pm_delta with 3600 does not change the final result."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-def unified_timestamp(date_str, day_first=True):\n+def unified_timestamp(date_str, day_first=False):",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_1"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1098:42:core/ReplaceTrueWithFalse:10"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace('XX,XX', ' ')",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_8"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(',', 'XX XX')",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_9"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = None",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_10"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if (re.search(r'(?i)PM', date_str)) and False else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_11"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if (re.search(r'(?i)PM', date_str)) or True else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_12"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 13 if re.search(r'(?i)PM', date_str) else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_13"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1104:15:core/NumberReplacer:124"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if re.search(r'(?i)pm', date_str) else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_19"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 1",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_21"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1104:57:core/NumberReplacer:126"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-    date_str = re.sub(r'(?i)\\s*(?:AM|PM)(?:\\s+[A-Z]+)?', '', date_str)\n+    date_str = re.sub(r'(?i)\\s*(?:am|pm)(?:\\s+[a-z]+)?', '', date_str)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_32"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-    date_str = re.sub(r'(?i)\\s*(?:AM|PM)(?:\\s+[A-Z]+)?', '', date_str)\n+    date_str = re.sub(r'(?i)\\s*(?:AM|PM)(?:\\s+[A-Z]+)?', 'XXXX', date_str)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_34"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    for expression in date_formats(day_first):\n+    for expression in date_formats(None):",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_35"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone - datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_37"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_Sub:6"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) + timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_38"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_Add:1"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=None)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_43"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-            return calendar.timegm(dt.timetuple())\n+            return calendar.timegm(None)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_44"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-    timetuple = email.utils.parsedate_tz(date_str)\n+    timetuple = None",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_45"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-    timetuple = email.utils.parsedate_tz(date_str)\n+    timetuple = email.utils.parsedate_tz(None)",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_46"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) - pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_47"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_Sub:7"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(None) + pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_48"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta / 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_49"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_Div:2"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta * 3601",
+      "function": "unified_timestamp",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_timestamp__mutmut_50"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:55:core/NumberReplacer:128"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone * datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_Mul:6"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) * pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_Mul:7"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone / datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_Div:6"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) / pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_Div:7"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone // datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_FloorDiv:6"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) // pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_FloorDiv:7"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone % datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_Mod:6"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) % pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_Mod:7"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone ** datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_Pow:6"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) ** pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_Pow:7"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone >> datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_RShift:6"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) >> pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_RShift:7"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone << datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_LShift:6"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) << pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_LShift:7"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone | datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_BitOr:6"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) | pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_BitOr:7"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone & datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_BitAnd:6"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) & pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_BitAnd:7"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) - timezone ^ datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:77:core/ReplaceBinaryOperator_Add_BitXor:6"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) ^ pm_delta * 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:42:core/ReplaceBinaryOperator_Add_BitXor:7"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) * timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_Mul:1"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) / timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_Div:1"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) // timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_FloorDiv:1"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) % timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_Mod:1"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) ** timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_Pow:1"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) >> timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_RShift:1"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) << timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_LShift:1"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) | timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_BitOr:1"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) & timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_BitAnd:1"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-            dt = datetime.datetime.strptime(date_str, expression) - timezone + datetime.timedelta(hours=pm_delta)\n+            dt = datetime.datetime.strptime(date_str, expression) ^ timezone + datetime.timedelta(hours=pm_delta)",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1112:66:core/ReplaceBinaryOperator_Sub_BitXor:1"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta + 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_Add:2"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta - 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_Sub:2"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta // 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_FloorDiv:2"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta % 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_Mod:2"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta ** 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_Pow:2"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta >> 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_RShift:2"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta << 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_LShift:2"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta | 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_BitOr:2"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta & 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_BitAnd:2"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta ^ 3600",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:53:core/ReplaceBinaryOperator_Mul_BitXor:2"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if not re.search(r'(?i)PM', date_str) else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1104:21:core/AddNot:116"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 11 if re.search(r'(?i)PM', date_str) else 0",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1104:15:core/NumberReplacer:125"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-    pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n+    pm_delta = 12 if re.search(r'(?i)PM', date_str) else -1",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1104:57:core/NumberReplacer:127"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-        return calendar.timegm(timetuple) + pm_delta * 3600\n+        return calendar.timegm(timetuple) + pm_delta * 3599",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1118:55:core/NumberReplacer:129"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-    for expression in date_formats(day_first):\n+    for expression in []:",
+      "function": "unified_timestamp",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1110:22:core/ZeroIterationForLoop:8"
+        ]
+      },
+      "sid": "M67"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  1113: return calendar.timegm(dt.timetuple())\n  1118: return calendar.timegm(timetuple) + pm_delta * 3600\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1117->1118    line 1117: if timetuple:",
+  "final_passed": 13,
+  "final_failed": 0,
+  "tests_added": 2,
+  "tokens": 45235,
+  "seconds": 2868.0,
+  "status": "ok",
+  "bug": "youtube-dl-5",
+  "python": "3.12"
+}

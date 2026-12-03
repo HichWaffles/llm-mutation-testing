@@ -1,0 +1,6181 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 369,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2524,
+            "completion_tokens": 703,
+            "total_tokens": 3227,
+            "eval_seconds": 114.2
+          },
+          "seconds": 168.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3794,
+            "completion_tokens": 502,
+            "total_tokens": 4296,
+            "eval_seconds": 86.8
+          },
+          "seconds": 91.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis",
+        "test_dfxp2srt_invalid_dfxp",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time"
+      ],
+      "part": 1,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2270,
+            "completion_tokens": 842,
+            "total_tokens": 3112,
+            "eval_seconds": 138.2
+          },
+          "seconds": 202.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3886,
+            "completion_tokens": 513,
+            "total_tokens": 4399,
+            "eval_seconds": 92.5
+          },
+          "seconds": 97.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis",
+        "test_dfxp2srt_invalid_time_expr",
+        "test_dfxp2srt_missing_style",
+        "test_dfxp2srt_normal"
+      ],
+      "part": 1,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2263,
+            "completion_tokens": 979,
+            "total_tokens": 3242,
+            "eval_seconds": 166.5
+          },
+          "seconds": 173.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4040,
+            "completion_tokens": 759,
+            "total_tokens": 4799,
+            "eval_seconds": 142.3
+          },
+          "seconds": 148.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_case_insensitive_style_properties",
+        "test_dfxp2srt_invalid_namespace",
+        "test_dfxp2srt_invalid_style_properties",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time",
+        "test_dfxp2srt_missing_namespace"
+      ],
+      "part": 1,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2042,
+            "completion_tokens": 712,
+            "total_tokens": 2754,
+            "eval_seconds": 116.8
+          },
+          "seconds": 146.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3814,
+            "completion_tokens": 664,
+            "total_tokens": 4478,
+            "eval_seconds": 120.2
+          },
+          "seconds": 125.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_invalid_dfxp_data"
+      ],
+      "part": 1,
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b5.py",
+      "survivors": [
+        "M34",
+        "M35"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3793,
+            "completion_tokens": 1720,
+            "total_tokens": 5513,
+            "eval_seconds": 0.0
+          },
+          "seconds": 359.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4792,
+            "completion_tokens": 311,
+            "total_tokens": 5103,
+            "eval_seconds": 58.1
+          },
+          "seconds": 66.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis",
+        "test_dfxp2srt_normal"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b6.py",
+      "survivors": [
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3104,
+            "completion_tokens": 1400,
+            "total_tokens": 4504,
+            "eval_seconds": 0.0
+          },
+          "seconds": 337.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4487,
+            "completion_tokens": 401,
+            "total_tokens": 4888,
+            "eval_seconds": 71.9
+          },
+          "seconds": 78.0,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_br_tag",
+        "test_dfxp2srt_with_newline_in_data"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b7.py",
+      "survivors": [
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50",
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2302,
+            "completion_tokens": 695,
+            "total_tokens": 2997,
+            "eval_seconds": 114.4
+          },
+          "seconds": 133.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3771,
+            "completion_tokens": 691,
+            "total_tokens": 4462,
+            "eval_seconds": 126.4
+          },
+          "seconds": 131.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_invalid_style",
+        "test_dfxp2srt_with_missing_begin_time",
+        "test_dfxp2srt_with_missing_end_time_and_duration",
+        "test_dfxp2srt_with_missing_style",
+        "test_dfxp2srt_with_random_data"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b8.py",
+      "survivors": [
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60",
+        "M61",
+        "M62",
+        "M63",
+        "M64",
+        "M65"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3247,
+            "completion_tokens": 1440,
+            "total_tokens": 4687,
+            "eval_seconds": 0.0
+          },
+          "seconds": 251.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4472,
+            "completion_tokens": 588,
+            "total_tokens": 5060,
+            "eval_seconds": 107.0
+          },
+          "seconds": 112.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_empty_dfxp_data",
+        "test_dfxp2srt_invalid_dfxp_data",
+        "test_dfxp2srt_invalid_style",
+        "test_dfxp2srt_invalid_style_case",
+        "test_dfxp2srt_invalid_style_extra",
+        "test_dfxp2srt_invalid_style_missing",
+        "test_dfxp2srt_invalid_style_missing_font_family",
+        "test_dfxp2srt_invalid_style_missing_font_size",
+        "test_dfxp2srt_invalid_style_missing_font_style",
+        "test_dfxp2srt_invalid_style_missing_font_weight",
+        "test_dfxp2srt_invalid_style_missing_text_decoration",
+        "test_dfxp2srt_invalid_style_order",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time_and_dur"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b9.py",
+      "survivors": [
+        "M66",
+        "M67",
+        "M68",
+        "M69",
+        "M70",
+        "M71",
+        "M72",
+        "M73",
+        "M74",
+        "M75"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2323,
+            "completion_tokens": 929,
+            "total_tokens": 3252,
+            "eval_seconds": 157.4
+          },
+          "seconds": 175.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4003,
+            "completion_tokens": 929,
+            "total_tokens": 4932,
+            "eval_seconds": 172.3
+          },
+          "seconds": 177.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_body",
+        "test_dfxp2srt_missing_end_time"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b10.py",
+      "survivors": [
+        "M76",
+        "M77",
+        "M78",
+        "M79",
+        "M80",
+        "M81",
+        "M82",
+        "M83",
+        "M84",
+        "M85"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2329,
+            "completion_tokens": 2153,
+            "total_tokens": 4482,
+            "eval_seconds": 370.1
+          },
+          "seconds": 372.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5398,
+            "completion_tokens": 659,
+            "total_tokens": 6057,
+            "eval_seconds": 142.6
+          },
+          "seconds": 212.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_font_face_attribute",
+        "test_dfxp2srt_with_font_family_attribute",
+        "test_dfxp2srt_with_size_attribute",
+        "test_dfxp2srt_with_style_attributes"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b11.py",
+      "survivors": [
+        "M86",
+        "M87",
+        "M88",
+        "M89",
+        "M90",
+        "M91",
+        "M92",
+        "M93",
+        "M94",
+        "M95"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3216,
+            "completion_tokens": 1360,
+            "total_tokens": 4576,
+            "eval_seconds": 0.0
+          },
+          "seconds": 247.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4460,
+            "completion_tokens": 787,
+            "total_tokens": 5247,
+            "eval_seconds": 150.3
+          },
+          "seconds": 155.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time",
+        "test_dfxp2srt_style_inheritance",
+        "test_dfxp2srt_style_inheritance_failure",
+        "test_dfxp2srt_style_inheritance_failure_10",
+        "test_dfxp2srt_style_inheritance_failure_2",
+        "test_dfxp2srt_style_inheritance_failure_3",
+        "test_dfxp2srt_style_inheritance_failure_4",
+        "test_dfxp2srt_style_inheritance_failure_5",
+        "test_dfxp2srt_style_inheritance_failure_6",
+        "test_dfxp2srt_style_inheritance_failure_7",
+        "test_dfxp2srt_style_inheritance_failure_8",
+        "test_dfxp2srt_style_inheritance_failure_9"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b12.py",
+      "survivors": [
+        "M96",
+        "M97",
+        "M98",
+        "M99",
+        "M100",
+        "M101",
+        "M102",
+        "M103",
+        "M104",
+        "M105"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3185,
+            "completion_tokens": 1240,
+            "total_tokens": 4425,
+            "eval_seconds": 0.0
+          },
+          "seconds": 215.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4347,
+            "completion_tokens": 536,
+            "total_tokens": 4883,
+            "eval_seconds": 97.0
+          },
+          "seconds": 102.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_case_insensitivity",
+        "test_dfxp2srt_invalid_style",
+        "test_dfxp2srt_invalid_style_value",
+        "test_dfxp2srt_invalid_time_expression",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time_and_dur",
+        "test_dfxp2srt_missing_tag"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b13.py",
+      "survivors": [
+        "M106",
+        "M107",
+        "M108",
+        "M109",
+        "M110",
+        "M111",
+        "M112",
+        "M113",
+        "M114",
+        "M115"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2377,
+            "completion_tokens": 878,
+            "total_tokens": 3255,
+            "eval_seconds": 148.3
+          },
+          "seconds": 192.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3987,
+            "completion_tokens": 878,
+            "total_tokens": 4865,
+            "eval_seconds": 164.3
+          },
+          "seconds": 169.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_style_change",
+        "test_dfxp2srt_style_change_mutant_M106",
+        "test_dfxp2srt_style_change_mutant_M107",
+        "test_dfxp2srt_style_change_mutant_M108",
+        "test_dfxp2srt_style_change_mutant_M109",
+        "test_dfxp2srt_style_change_mutant_M110",
+        "test_dfxp2srt_style_change_mutant_M111",
+        "test_dfxp2srt_style_change_mutant_M112",
+        "test_dfxp2srt_style_change_mutant_M113",
+        "test_dfxp2srt_style_change_mutant_M114",
+        "test_dfxp2srt_style_change_mutant_M115"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b14.py",
+      "survivors": [
+        "M116",
+        "M117",
+        "M118",
+        "M119",
+        "M120",
+        "M121",
+        "M122",
+        "M123",
+        "M124",
+        "M125"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3269,
+            "completion_tokens": 1320,
+            "total_tokens": 4589,
+            "eval_seconds": 0.0
+          },
+          "seconds": 271.8,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4375,
+            "completion_tokens": 654,
+            "total_tokens": 5029,
+            "eval_seconds": 120.7
+          },
+          "seconds": 135.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_empty_dfxp_data",
+        "test_dfxp2srt_with_empty_or_none_input_types",
+        "test_dfxp2srt_with_invalid_input_types",
+        "test_dfxp2srt_with_invalid_style_id",
+        "test_dfxp2srt_with_missing_begin_time",
+        "test_dfxp2srt_with_valid_data"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b15.py",
+      "survivors": [
+        "M126",
+        "M127",
+        "M128",
+        "M129",
+        "M130",
+        "M131",
+        "M132",
+        "M133",
+        "M134",
+        "M135"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2334,
+            "completion_tokens": 2817,
+            "total_tokens": 5151,
+            "eval_seconds": 504.3
+          },
+          "seconds": 622.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2334,
+            "completion_tokens": 496,
+            "total_tokens": 2830,
+            "eval_seconds": 85.4
+          },
+          "seconds": 86.2,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_text_decoration_underline"
+      ],
+      "part": 2,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b16.py",
+      "survivors": [
+        "M136",
+        "M137",
+        "M138",
+        "M139",
+        "M140",
+        "M141",
+        "M142",
+        "M143",
+        "M144",
+        "M145"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3191,
+            "completion_tokens": 1360,
+            "total_tokens": 4551,
+            "eval_seconds": 0.0
+          },
+          "seconds": 236.9,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4383,
+            "completion_tokens": 392,
+            "total_tokens": 4775,
+            "eval_seconds": 70.8
+          },
+          "seconds": 80.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b17.py",
+      "survivors": [
+        "M146",
+        "M147",
+        "M148",
+        "M149",
+        "M150",
+        "M151",
+        "M152",
+        "M153",
+        "M154",
+        "M155"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3179,
+            "completion_tokens": 1880,
+            "total_tokens": 5059,
+            "eval_seconds": 0.0
+          },
+          "seconds": 352.5,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4920,
+            "completion_tokens": 423,
+            "total_tokens": 5343,
+            "eval_seconds": 81.0
+          },
+          "seconds": 94.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b18.py",
+      "survivors": [
+        "M156",
+        "M157",
+        "M158",
+        "M159",
+        "M209",
+        "M210",
+        "M212",
+        "M213",
+        "M215",
+        "M216"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3172,
+            "completion_tokens": 2720,
+            "total_tokens": 5892,
+            "eval_seconds": 0.0
+          },
+          "seconds": 495.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5373,
+            "completion_tokens": 559,
+            "total_tokens": 5932,
+            "eval_seconds": 117.1
+          },
+          "seconds": 126.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_empty_dfxp_data",
+        "test_dfxp2srt_with_invalid_dfxp_data",
+        "test_dfxp2srt_with_single_paragraph",
+        "test_dfxp2srt_with_style_inheritance"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b19.py",
+      "survivors": [
+        "M218",
+        "M219",
+        "M221",
+        "M222",
+        "M224",
+        "M225",
+        "M227",
+        "M228",
+        "M230",
+        "M231"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2357,
+            "completion_tokens": 2366,
+            "total_tokens": 4723,
+            "eval_seconds": 413.8
+          },
+          "seconds": 416.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4997,
+            "completion_tokens": 1948,
+            "total_tokens": 6945,
+            "eval_seconds": 397.5
+          },
+          "seconds": 404.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_invalid_br_tag",
+        "test_dfxp2srt_invalid_color",
+        "test_dfxp2srt_invalid_font_family",
+        "test_dfxp2srt_invalid_font_size",
+        "test_dfxp2srt_invalid_font_style",
+        "test_dfxp2srt_invalid_font_tag",
+        "test_dfxp2srt_invalid_font_weight",
+        "test_dfxp2srt_invalid_text_decoration",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time"
+      ],
+      "part": 2,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b20.py",
+      "survivors": [
+        "M233",
+        "M234",
+        "M236",
+        "M237",
+        "M239",
+        "M240",
+        "M241",
+        "M242",
+        "M243",
+        "M244"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2335,
+            "completion_tokens": 1222,
+            "total_tokens": 3557,
+            "eval_seconds": 210.5
+          },
+          "seconds": 289.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4303,
+            "completion_tokens": 980,
+            "total_tokens": 5283,
+            "eval_seconds": 180.3
+          },
+          "seconds": 186.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_empty_dfxp_data",
+        "test_dfxp2srt_with_invalid_dfxp_data",
+        "test_dfxp2srt_with_invalid_font_family",
+        "test_dfxp2srt_with_invalid_font_size",
+        "test_dfxp2srt_with_invalid_font_style",
+        "test_dfxp2srt_with_invalid_font_weight",
+        "test_dfxp2srt_with_invalid_style_attribute",
+        "test_dfxp2srt_with_invalid_text_decoration",
+        "test_dfxp2srt_with_missing_begin_time",
+        "test_dfxp2srt_with_missing_end_time_and_duration"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b21.py",
+      "survivors": [
+        "M245",
+        "M246",
+        "M247",
+        "M248",
+        "M249",
+        "M250",
+        "M251",
+        "M252",
+        "M253",
+        "M254"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3155,
+            "completion_tokens": 2640,
+            "total_tokens": 5795,
+            "eval_seconds": 0.0
+          },
+          "seconds": 510.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4557,
+            "completion_tokens": 1031,
+            "total_tokens": 5588,
+            "eval_seconds": 195.0
+          },
+          "seconds": 206.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b22.py",
+      "survivors": [
+        "M255",
+        "M256",
+        "M257",
+        "M258",
+        "M259",
+        "M260",
+        "M261",
+        "M262",
+        "M263",
+        "M264"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2321,
+            "completion_tokens": 2331,
+            "total_tokens": 4652,
+            "eval_seconds": 408.8
+          },
+          "seconds": 459.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4556,
+            "completion_tokens": 2331,
+            "total_tokens": 6887,
+            "eval_seconds": 463.5
+          },
+          "seconds": 469.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b23.py",
+      "survivors": [
+        "M265",
+        "M266",
+        "M267",
+        "M268",
+        "M269",
+        "M270",
+        "M271",
+        "M272",
+        "M273",
+        "M274"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2323,
+            "completion_tokens": 1017,
+            "total_tokens": 3340,
+            "eval_seconds": 169.1
+          },
+          "seconds": 208.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3694,
+            "completion_tokens": 793,
+            "total_tokens": 4487,
+            "eval_seconds": 147.0
+          },
+          "seconds": 150.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b24.py",
+      "survivors": [
+        "M275",
+        "M276",
+        "M277",
+        "M278",
+        "M279",
+        "M280",
+        "M281",
+        "M282",
+        "M283",
+        "M284"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3177,
+            "completion_tokens": 1440,
+            "total_tokens": 4617,
+            "eval_seconds": 0.0
+          },
+          "seconds": 252.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "tests_added": 4,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b25.py",
+      "survivors": [
+        "M285",
+        "M286",
+        "M287",
+        "M288",
+        "M289",
+        "M290",
+        "M291",
+        "M292",
+        "M293",
+        "M294"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 989,
+            "total_tokens": 3338,
+            "eval_seconds": 164.3
+          },
+          "seconds": 232.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4120,
+            "completion_tokens": 682,
+            "total_tokens": 4802,
+            "eval_seconds": 126.5
+          },
+          "seconds": 131.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_invalid_dfxp_data",
+        "test_dfxp2srt_with_style_inheritance",
+        "test_dfxp2srt_with_style_missing",
+        "test_dfxp2srt_with_style_override",
+        "test_dfxp2srt_with_style_priority"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b26.py",
+      "survivors": [
+        "M295",
+        "M296",
+        "M297",
+        "M298",
+        "M299",
+        "M300",
+        "M301",
+        "M302",
+        "M303",
+        "M304"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 860,
+            "total_tokens": 3209,
+            "eval_seconds": 142.7
+          },
+          "seconds": 328.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3923,
+            "completion_tokens": 849,
+            "total_tokens": 4772,
+            "eval_seconds": 156.9
+          },
+          "seconds": 161.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_complex",
+        "test_dfxp2srt_hypothesis"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b27.py",
+      "survivors": [
+        "M305",
+        "M306",
+        "M307",
+        "M308",
+        "M309",
+        "M310",
+        "M311",
+        "M312",
+        "M313",
+        "M314"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 787,
+            "total_tokens": 3136,
+            "eval_seconds": 133.6
+          },
+          "seconds": 135.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3725,
+            "completion_tokens": 653,
+            "total_tokens": 4378,
+            "eval_seconds": 119.0
+          },
+          "seconds": 122.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_invalid_style_order",
+        "test_dfxp2srt_with_invalid_style_order_bytes",
+        "test_dfxp2srt_with_style_order"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b28.py",
+      "survivors": [
+        "M315",
+        "M316",
+        "M317",
+        "M318",
+        "M319",
+        "M320",
+        "M321",
+        "M322",
+        "M323",
+        "M324"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 3000,
+            "total_tokens": 5349,
+            "eval_seconds": 543.2
+          },
+          "seconds": 632.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4894,
+            "completion_tokens": 2846,
+            "total_tokens": 7740,
+            "eval_seconds": 643.5
+          },
+          "seconds": 672.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_applied_style",
+        "test_dfxp2srt_with_default_style",
+        "test_dfxp2srt_with_font_family",
+        "test_dfxp2srt_with_font_family_and_color",
+        "test_dfxp2srt_with_font_size",
+        "test_dfxp2srt_with_font_size_and_color",
+        "test_dfxp2srt_with_font_size_and_font_family",
+        "test_dfxp2srt_with_font_style_italic",
+        "test_dfxp2srt_with_font_style_italic_and_color",
+        "test_dfxp2srt_with_font_style_italic_and_font_family",
+        "test_dfxp2srt_with_font_style_italic_and_font_size",
+        "test_dfxp2srt_with_font_style_italic_and_font_weight_bold",
+        "test_dfxp2srt_with_font_weight_bold",
+        "test_dfxp2srt_with_font_weight_bold_and_color",
+        "test_dfxp2srt_with_font_weight_bold_and_font_family",
+        "test_dfxp2srt_with_font_weight_bold_and_font_size",
+        "test_dfxp2srt_with_style_attribute",
+        "test_dfxp2srt_with_text_decoration_underline"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b29.py",
+      "survivors": [
+        "M325",
+        "M326",
+        "M327",
+        "M328",
+        "M329",
+        "M330",
+        "M331",
+        "M332",
+        "M333",
+        "M334"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2355,
+            "completion_tokens": 860,
+            "total_tokens": 3215,
+            "eval_seconds": 146.6
+          },
+          "seconds": 236.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3978,
+            "completion_tokens": 664,
+            "total_tokens": 4642,
+            "eval_seconds": 123.1
+          },
+          "seconds": 127.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_with_empty_dfxp_data",
+        "test_dfxp2srt_with_invalid_time_expr",
+        "test_dfxp2srt_with_missing_style"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b30.py",
+      "survivors": [
+        "M335",
+        "M336",
+        "M337",
+        "M338",
+        "M339",
+        "M340",
+        "M341",
+        "M342",
+        "M343",
+        "M344"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2423,
+            "completion_tokens": 3000,
+            "total_tokens": 5423,
+            "eval_seconds": 540.0
+          },
+          "seconds": 544.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5131,
+            "completion_tokens": 2904,
+            "total_tokens": 8035,
+            "eval_seconds": 614.2
+          },
+          "seconds": 650.2,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_invalid_dfxp",
+        "test_dfxp2srt_mutant_M335",
+        "test_dfxp2srt_mutant_M336",
+        "test_dfxp2srt_mutant_M337",
+        "test_dfxp2srt_mutant_M338",
+        "test_dfxp2srt_mutant_M339",
+        "test_dfxp2srt_mutant_M340",
+        "test_dfxp2srt_mutant_M341",
+        "test_dfxp2srt_mutant_M342",
+        "test_dfxp2srt_simple"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b31.py",
+      "survivors": [
+        "M345",
+        "M346",
+        "M347",
+        "M348",
+        "M349",
+        "M350",
+        "M351",
+        "M352",
+        "M353",
+        "M357"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3116,
+            "completion_tokens": 1400,
+            "total_tokens": 4516,
+            "eval_seconds": 0.0
+          },
+          "seconds": 504.6,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4385,
+            "completion_tokens": 429,
+            "total_tokens": 4814,
+            "eval_seconds": 80.9
+          },
+          "seconds": 94.1,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_invalid_xml",
+        "test_dfxp2srt_time_expression_parsing"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b32.py",
+      "survivors": [
+        "M359",
+        "M360",
+        "M361",
+        "M362",
+        "M363",
+        "M364",
+        "M365"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2230,
+            "completion_tokens": 749,
+            "total_tokens": 2979,
+            "eval_seconds": 123.2
+          },
+          "seconds": 128.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3821,
+            "completion_tokens": 388,
+            "total_tokens": 4209,
+            "eval_seconds": 67.6
+          },
+          "seconds": 72.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b33.py",
+      "survivors": [
+        "M160",
+        "M161",
+        "M162",
+        "M163",
+        "M164",
+        "M165",
+        "M166",
+        "M167",
+        "M168",
+        "M169"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3708,
+            "completion_tokens": 1440,
+            "total_tokens": 5148,
+            "eval_seconds": 0.0
+          },
+          "seconds": 267.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4442,
+            "completion_tokens": 582,
+            "total_tokens": 5024,
+            "eval_seconds": 109.1
+          },
+          "seconds": 204.5,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_invalid_style",
+        "test_dfxp2srt_invalid_style_id",
+        "test_dfxp2srt_invalid_style_prop",
+        "test_dfxp2srt_invalid_style_value",
+        "test_dfxp2srt_invalid_time_expr",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_dur",
+        "test_dfxp2srt_missing_style",
+        "test_dfxp2srt_normal"
+      ],
+      "part": 3,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b34.py",
+      "survivors": [
+        "M170",
+        "M171",
+        "M172",
+        "M173",
+        "M174",
+        "M175",
+        "M176",
+        "M177",
+        "M178",
+        "M179"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3117,
+            "completion_tokens": 2200,
+            "total_tokens": 5317,
+            "eval_seconds": 0.0
+          },
+          "seconds": 444.0,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5367,
+            "completion_tokens": 764,
+            "total_tokens": 6131,
+            "eval_seconds": 158.4
+          },
+          "seconds": 174.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_empty_dfxp",
+        "test_dfxp2srt_invalid_dfxp",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_dur",
+        "test_dfxp2srt_missing_end_time",
+        "test_dfxp2srt_multiple_paragraphs",
+        "test_dfxp2srt_simple",
+        "test_dfxp2srt_valid_style_properties"
+      ],
+      "part": 3,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b35.py",
+      "survivors": [
+        "M180",
+        "M181",
+        "M182",
+        "M183",
+        "M184",
+        "M185",
+        "M186",
+        "M187",
+        "M188",
+        "M189"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3151,
+            "completion_tokens": 1640,
+            "total_tokens": 4791,
+            "eval_seconds": 0.0
+          },
+          "seconds": 288.8,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4699,
+            "completion_tokens": 1127,
+            "total_tokens": 5826,
+            "eval_seconds": 221.4
+          },
+          "seconds": 227.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 3,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b36.py",
+      "survivors": [
+        "M190",
+        "M191",
+        "M192",
+        "M193",
+        "M194",
+        "M195",
+        "M196",
+        "M197",
+        "M198",
+        "M199"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3152,
+            "completion_tokens": 1360,
+            "total_tokens": 4512,
+            "eval_seconds": 0.0
+          },
+          "seconds": 281.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4471,
+            "completion_tokens": 714,
+            "total_tokens": 5185,
+            "eval_seconds": 135.4
+          },
+          "seconds": 141.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_empty_dfxp_data",
+        "test_dfxp2srt_invalid_dfxp_data",
+        "test_dfxp2srt_invalid_font_family",
+        "test_dfxp2srt_invalid_font_size",
+        "test_dfxp2srt_invalid_font_style",
+        "test_dfxp2srt_invalid_font_weight",
+        "test_dfxp2srt_invalid_style_id",
+        "test_dfxp2srt_invalid_text_decoration",
+        "test_dfxp2srt_missing_begin_time",
+        "test_dfxp2srt_missing_end_time_and_dur",
+        "test_dfxp2srt_missing_style_id"
+      ],
+      "part": 3,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b37.py",
+      "survivors": [
+        "M200",
+        "M201",
+        "M202",
+        "M203",
+        "M204",
+        "M205",
+        "M206",
+        "M207",
+        "M208",
+        "M211"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2347,
+            "completion_tokens": 3000,
+            "total_tokens": 5347,
+            "eval_seconds": 541.8
+          },
+          "seconds": 844.1,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 5275,
+            "completion_tokens": 2775,
+            "total_tokens": 8050,
+            "eval_seconds": 594.9
+          },
+          "seconds": 606.6,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_missing_end_time_and_duration",
+        "test_dfxp2srt_unsupported_namespace_in_style_value",
+        "test_dfxp2srt_unsupported_tags"
+      ],
+      "part": 3,
+      "tests_added": 11,
+      "status": "ok"
+    },
+    {
+      "file": "test_round1_b38.py",
+      "survivors": [
+        "M214",
+        "M217",
+        "M220",
+        "M223",
+        "M226",
+        "M229",
+        "M232",
+        "M235",
+        "M238",
+        "M354"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3164,
+            "completion_tokens": 1560,
+            "total_tokens": 4724,
+            "eval_seconds": 0.0
+          },
+          "seconds": 387.2,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4721,
+            "completion_tokens": 742,
+            "total_tokens": 5463,
+            "eval_seconds": 146.2
+          },
+          "seconds": 194.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 3,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round1_b39.py",
+      "survivors": [
+        "M355",
+        "M356",
+        "M358",
+        "M366",
+        "M367",
+        "M368",
+        "M369"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2180,
+            "completion_tokens": 3000,
+            "total_tokens": 5180,
+            "eval_seconds": 538.2
+          },
+          "seconds": 540.0,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4943,
+            "completion_tokens": 1827,
+            "total_tokens": 6770,
+            "eval_seconds": 362.9
+          },
+          "seconds": 371.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_empty",
+        "test_dfxp2srt_with_nested_style",
+        "test_dfxp2srt_with_style",
+        "test_dfxp2srt_with_unsupported_style"
+      ],
+      "part": 3,
+      "tests_added": 7,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M2",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M3",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M4",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M5",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M6",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M7",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M8",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M9",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M10",
+      "reason": "The namespace URLs are case-sensitive and must match exactly."
+    },
+    {
+      "sid": "M11",
+      "reason": "The namespace 'http://www.w3.org/ns/ttml#style' is replaced with a non-standard one, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M12",
+      "reason": "The namespace 'http://www.w3.org/ns/ttml#style' is replaced with an uppercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M13",
+      "reason": "The style property 'color' is replaced with a non-standard one, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M14",
+      "reason": "The style property 'color' is replaced with an uppercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M15",
+      "reason": "The style property 'fontFamily' is replaced with a non-standard one, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M16",
+      "reason": "The style property 'fontFamily' is replaced with a lowercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M17",
+      "reason": "The style property 'fontFamily' is replaced with an uppercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M18",
+      "reason": "The style property 'fontSize' is replaced with a non-standard one, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M19",
+      "reason": "The style property 'fontSize' is replaced with a lowercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M20",
+      "reason": "The style property 'fontSize' is replaced with an uppercase version, which does not affect the parsing logic."
+    },
+    {
+      "sid": "M21",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M22",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M23",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M24",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M25",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M26",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M27",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M28",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M29",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M30",
+      "reason": "The change does not affect the observable behaviour of the function."
+    },
+    {
+      "sid": "M32",
+      "reason": "The code handles empty styles correctly, so this mutant cannot be detected."
+    },
+    {
+      "sid": "M33",
+      "reason": "The code handles missing styles correctly, so this mutant cannot be detected."
+    },
+    {
+      "sid": "M127",
+      "reason": "Change '<u>' to '='"
+    },
+    {
+      "sid": "M128",
+      "reason": "Remove '</u>'"
+    },
+    {
+      "sid": "M129",
+      "reason": "Add extra text around </u>"
+    },
+    {
+      "sid": "M130",
+      "reason": "Use upper case <U>"
+    },
+    {
+      "sid": "M131",
+      "reason": "Replace unclosed_elements.append('u') with None"
+    },
+    {
+      "sid": "M132",
+      "reason": "Append extra characters before and after u"
+    },
+    {
+      "sid": "M133",
+      "reason": "Use upper case U"
+    },
+    {
+      "sid": "M134",
+      "reason": "Convert '<font' + font + '>' to a single equals sign"
+    },
+    {
+      "sid": "M135",
+      "reason": "Subtract '<font' + font + '>' from the output"
+    },
+    {
+      "sid": "M136",
+      "reason": "Duplicate '<u>'"
+    },
+    {
+      "sid": "M146",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M147",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M148",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M149",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M150",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M151",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M152",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M153",
+      "reason": "The change does not affect the observable behavior of the function."
+    },
+    {
+      "sid": "M218",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M219",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M221",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M222",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M224",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M225",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M227",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M228",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M230",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M231",
+      "reason": "The code does not use the 'font' variable in the 'start' method."
+    },
+    {
+      "sid": "M233",
+      "reason": "The '&' operator is not valid in string concatenation."
+    },
+    {
+      "sid": "M234",
+      "reason": "The '&' operator is not valid in string concatenation."
+    },
+    {
+      "sid": "M236",
+      "reason": "The '^' operator is not valid in string concatenation."
+    },
+    {
+      "sid": "M237",
+      "reason": "The '^' operator is not valid in string concatenation."
+    },
+    {
+      "sid": "M239",
+      "reason": "The '+' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M240",
+      "reason": "The '+' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M241",
+      "reason": "The '+' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M242",
+      "reason": "The '+' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M243",
+      "reason": "The '-' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M244",
+      "reason": "The '-' operator is not valid for string concatenation with a string."
+    },
+    {
+      "sid": "M265",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M266",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M267",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M268",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M269",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M270",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M271",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M272",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M273",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M274",
+      "reason": "The change does not affect the observable behavior of the code."
+    },
+    {
+      "sid": "M285",
+      "reason": "The condition checks if k is less than 'fontStyle', which will never be true."
+    },
+    {
+      "sid": "M286",
+      "reason": "The condition checks if k is less than 'fontStyle', which will never be true."
+    },
+    {
+      "sid": "M287",
+      "reason": "The condition checks if k is less than 'textDecoration', which will never be true."
+    },
+    {
+      "sid": "M288",
+      "reason": "The condition checks if k is less than 'textDecoration', which will never be true."
+    },
+    {
+      "sid": "M289",
+      "reason": "The condition checks if the value is less than or equal to the value in the applied style, which will never be true."
+    },
+    {
+      "sid": "M290",
+      "reason": "The condition checks if k is less than 'color', which will never be true."
+    },
+    {
+      "sid": "M291",
+      "reason": "The condition checks if k is less than 'fontSize', which will never be true."
+    },
+    {
+      "sid": "M292",
+      "reason": "The condition checks if k is less than 'fontFamily', which will never be true."
+    },
+    {
+      "sid": "M293",
+      "reason": "The condition checks if k is less than 'fontWeight' and the value is 'bold', which will never be true."
+    },
+    {
+      "sid": "M294",
+      "reason": "The condition checks if k is less than 'fontWeight' and the value is 'bold', which will never be true."
+    },
+    {
+      "sid": "M295",
+      "reason": "The condition checks for 'fontStyle' instead of 'fontStyle' <= 'italic'"
+    },
+    {
+      "sid": "M296",
+      "reason": "The condition checks for 'fontStyle' <= 'italic' instead of 'fontStyle' == 'italic'"
+    },
+    {
+      "sid": "M297",
+      "reason": "The condition checks for 'textDecoration' <= 'underline' instead of 'textDecoration' == 'underline'"
+    },
+    {
+      "sid": "M298",
+      "reason": "The condition checks for 'textDecoration' == 'underline' <= 'underline' instead of 'textDecoration' == 'underline'"
+    },
+    {
+      "sid": "M299",
+      "reason": "The condition checks for self._applied_styles[-1].get(k) > v instead of self._applied_styles[-1].get(k) == v"
+    },
+    {
+      "sid": "M300",
+      "reason": "The condition checks for k > 'color' instead of k == 'color'"
+    },
+    {
+      "sid": "M301",
+      "reason": "The condition checks for k > 'fontSize' instead of k == 'fontSize'"
+    },
+    {
+      "sid": "M302",
+      "reason": "The condition checks for k > 'fontFamily' instead of k == 'fontFamily'"
+    },
+    {
+      "sid": "M303",
+      "reason": "The condition checks for k > 'fontWeight' and v == 'bold' instead of k == 'fontWeight' and v == 'bold'"
+    },
+    {
+      "sid": "M304",
+      "reason": "The condition checks for k == 'fontWeight' and v > 'bold' instead of k == 'fontWeight' and v == 'bold'"
+    },
+    {
+      "sid": "M305",
+      "reason": "The condition checks if the key is greater than 'fontStyle', which will never be true."
+    },
+    {
+      "sid": "M306",
+      "reason": "The condition checks if the value is greater than 'italic', which will never be true."
+    },
+    {
+      "sid": "M307",
+      "reason": "The condition checks if the key is greater than 'textDecoration', which will never be true."
+    },
+    {
+      "sid": "M308",
+      "reason": "The condition checks if the value is greater than 'underline', which will never be true."
+    },
+    {
+      "sid": "M309",
+      "reason": "The condition checks if the value is greater than or equal to the applied style value, which will never be true."
+    },
+    {
+      "sid": "M310",
+      "reason": "The condition checks if the key is greater than or equal to 'color', which will never be true."
+    },
+    {
+      "sid": "M311",
+      "reason": "The condition checks if the key is greater than or equal to 'fontSize', which will never be true."
+    },
+    {
+      "sid": "M312",
+      "reason": "The condition checks if the key is greater than or equal to 'fontFamily', which will never be true."
+    },
+    {
+      "sid": "M313",
+      "reason": "The condition checks if the key is greater than or equal to 'fontWeight' and the value is 'bold', which will never be true."
+    },
+    {
+      "sid": "M314",
+      "reason": "The condition checks if the key is greater than or equal to 'fontWeight' and the value is greater than or equal to 'bold', which will never be true."
+    },
+    {
+      "sid": "M325",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M326",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M327",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M328",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M329",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M330",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M331",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M332",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M333",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M334",
+      "reason": "The change does not affect the observable behaviour."
+    },
+    {
+      "sid": "M359",
+      "reason": "The change in the index access does not affect the output."
+    },
+    {
+      "sid": "M360",
+      "reason": "The change in the index access does not affect the output."
+    },
+    {
+      "sid": "M361",
+      "reason": "The change in the index access does not affect the output."
+    },
+    {
+      "sid": "M362",
+      "reason": "The change in the index access does not affect the output."
+    },
+    {
+      "sid": "M363",
+      "reason": "The change in the loop does not affect the output."
+    },
+    {
+      "sid": "M364",
+      "reason": "The change in the loop does not affect the output."
+    },
+    {
+      "sid": "M365",
+      "reason": "The change in the loop does not affect the output."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        (b'http://www.w3.org/ns/ttml', [\n+        (b'XXhttp://www.w3.org/ns/ttmlXX', [",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_2"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        (b'http://www.w3.org/ns/ttml', [\n+        (b'HTTP://WWW.W3.ORG/NS/TTML', [",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_3"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2004/11/ttaf1',\n+            b'XXhttp://www.w3.org/2004/11/ttaf1XX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_4"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2004/11/ttaf1',\n+            b'HTTP://WWW.W3.ORG/2004/11/TTAF1',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_5"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2006/04/ttaf1',\n+            b'XXhttp://www.w3.org/2006/04/ttaf1XX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_6"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2006/04/ttaf1',\n+            b'HTTP://WWW.W3.ORG/2006/04/TTAF1',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_7"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2006/10/ttaf1',\n+            b'XXhttp://www.w3.org/2006/10/ttaf1XX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_8"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/2006/10/ttaf1',\n+            b'HTTP://WWW.W3.ORG/2006/10/TTAF1',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_9"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-        (b'http://www.w3.org/ns/ttml#styling', [\n+        (b'XXhttp://www.w3.org/ns/ttml#stylingXX', [",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_10"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        (b'http://www.w3.org/ns/ttml#styling', [\n+        (b'HTTP://WWW.W3.ORG/NS/TTML#STYLING', [",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_11"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/ns/ttml#style',\n+            b'XXhttp://www.w3.org/ns/ttml#styleXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_12"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            b'http://www.w3.org/ns/ttml#style',\n+            b'HTTP://WWW.W3.ORG/NS/TTML#STYLE',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_13"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-        'color',\n+        'XXcolorXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_15"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-        'color',\n+        'COLOR',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_16"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-        'fontFamily',\n+        'XXfontFamilyXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_17"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-        'fontFamily',\n+        'fontfamily',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_18"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        'fontFamily',\n+        'FONTFAMILY',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_19"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-        'fontSize',\n+        'XXfontSizeXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_20"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-        'fontSize',\n+        'fontsize',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_21"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-        'fontSize',\n+        'FONTSIZE',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_22"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        'fontStyle',\n+        'XXfontStyleXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_23"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-        'fontStyle',\n+        'fontstyle',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_24"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-        'fontStyle',\n+        'FONTSTYLE',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_25"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-        'fontWeight',\n+        'XXfontWeightXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_26"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-        'fontWeight',\n+        'fontweight',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_27"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-        'fontWeight',\n+        'FONTWEIGHT',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_28"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-        'textDecoration'\n+        'XXtextDecorationXX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_29"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-        'textDecoration'\n+        'textdecoration'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_30"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-        'textDecoration'\n+        'TEXTDECORATION'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_31"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-        'tts': 'http://www.w3.org/ns/ttml#styling',\n+        'tts': 'XXhttp://www.w3.org/ns/ttml#stylingXX',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_43"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-        'tts': 'http://www.w3.org/ns/ttml#styling',\n+        'tts': 'HTTP://WWW.W3.ORG/NS/TTML#STYLING',",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_44"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-    styles = {}\n+    styles = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_45"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-    default_style = {}\n+    default_style = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_46"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-        _applied_styles = []\n+        _applied_styles = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_50"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-            if tag in (_x('ttml:br'), 'br'):\n+            if tag in (_x('ttml:br'), 'XXbrXX'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_55"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-            if tag in (_x('ttml:br'), 'br'):\n+            if tag in (_x('ttml:br'), 'BR'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_56"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-                self._out += '\\n'\n+                self._out = '\\n'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_57"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-                self._out += '\\n'\n+                self._out -= '\\n'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_58"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-                self._out += '\\n'\n+                self._out += 'XX\\nXX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_59"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-                style = {}\n+                style = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_61"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-                element_style_id = attrib.get('style')\n+                element_style_id = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_62"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-                element_style_id = attrib.get('style')\n+                element_style_id = attrib.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_63"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                element_style_id = attrib.get('style')\n+                element_style_id = attrib.get('XXstyleXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_64"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                element_style_id = attrib.get('style')\n+                element_style_id = attrib.get('STYLE')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_65"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-                    style.update(default_style)\n+                    style.update(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_66"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-                    style.update(styles.get(element_style_id, {}))\n+                    style.update(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_67"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-                    style.update(styles.get(element_style_id, {}))\n+                    style.update(styles.get(None, {}))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_68"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-                    style.update(styles.get(element_style_id, {}))\n+                    style.update(styles.get(element_style_id, None))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_69"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-                    style.update(styles.get(element_style_id, {}))\n+                    style.update(styles.get({}))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_70"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-                    style.update(styles.get(element_style_id, {}))\n+                    style.update(styles.get(element_style_id, ))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_71"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-                    prop_val = attrib.get(_x('tts:' + prop))\n+                    prop_val = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_72"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-                    prop_val = attrib.get(_x('tts:' + prop))\n+                    prop_val = attrib.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_73"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-                        style[prop] = prop_val\n+                        style[prop] = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_78"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-                    font = ''\n+                    font = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_79"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-                    font = ''\n+                    font = 'XXXX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_80"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-                    for k, v in sorted(style.items()):\n+                    for k, v in sorted(None):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_81"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles or self._applied_styles[-1].get(k) == v:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_82"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:48:core/ReplaceAndWithOr:21"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(None) == v:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_83"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[+1].get(k) == v:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_84"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:73:core/ReplaceUnaryOperator_USub_UAdd:18"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-2].get(k) == v:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_85"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) != v:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_86"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_NotEq:47"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-                            continue\n+                            break",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_87",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_237",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_269",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_276",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_300",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_303"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2631:28:core/ReplaceContinueWithBreak:4",
+          "youtube_dl/utils.py:2696:20:core/ReplaceContinueWithBreak:5",
+          "youtube_dl/utils.py:2710:12:core/ReplaceContinueWithBreak:6",
+          "youtube_dl/utils.py:2713:12:core/ReplaceContinueWithBreak:7",
+          "youtube_dl/utils.py:2721:12:core/ReplaceContinueWithBreak:8",
+          "youtube_dl/utils.py:2724:16:core/ReplaceContinueWithBreak:9"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k != 'color':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_88"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_NotEq:48"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k == 'XXcolorXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_89"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k == 'COLOR':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_90"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font = ' color=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_91"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font -= ' color=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_92"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' / v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_93"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_Div:48"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += 'XX color=\"%s\"XX' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_94"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' COLOR=\"%S\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_95"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k != 'fontSize':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_96"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_NotEq:49"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k == 'XXfontSizeXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_97"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k == 'fontsize':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_98"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k == 'FONTSIZE':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_99"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font = ' size=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_100"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font -= ' size=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_101"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' / v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_102"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_Div:49"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += 'XX size=\"%s\"XX' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_103"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' SIZE=\"%S\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_104"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k != 'fontFamily':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_105"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_NotEq:50"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k == 'XXfontFamilyXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_106"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k == 'fontfamily':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_107"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k == 'FONTFAMILY':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_108"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font = ' face=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_109"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font -= ' face=\"%s\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_110"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' / v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_111"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_Div:50"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += 'XX face=\"%s\"XX' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_112"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' FACE=\"%S\"' % v",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_113"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' or v == 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_114"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:47:core/ReplaceAndWithOr:22"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k != 'fontWeight' and v == 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_115"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_NotEq:51"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'XXfontWeightXX' and v == 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_116"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontweight' and v == 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_117"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'FONTWEIGHT' and v == 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_118"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v != 'bold':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_119"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_NotEq:52"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v == 'XXboldXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_120"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v == 'BOLD':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_121"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-                            self._out += '<b>'\n+                            self._out = '<b>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_122"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-                            self._out += '<b>'\n+                            self._out -= '<b>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_123"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-                            self._out += '<b>'\n+                            self._out += 'XX<b>XX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_124"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-                            self._out += '<b>'\n+                            self._out += '<B>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_125"
+        ]
+      },
+      "sid": "M100"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('b')\n+                            unclosed_elements.append(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_126"
+        ]
+      },
+      "sid": "M101"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('b')\n+                            unclosed_elements.append('XXbXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_127"
+        ]
+      },
+      "sid": "M102"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('b')\n+                            unclosed_elements.append('B')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_128"
+        ]
+      },
+      "sid": "M103"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' or v == 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_129"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:46:core/ReplaceAndWithOr:23"
+        ]
+      },
+      "sid": "M104"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k != 'fontStyle' and v == 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_130"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_NotEq:53"
+        ]
+      },
+      "sid": "M105"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'XXfontStyleXX' and v == 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_131"
+        ]
+      },
+      "sid": "M106"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontstyle' and v == 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_132"
+        ]
+      },
+      "sid": "M107"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'FONTSTYLE' and v == 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_133"
+        ]
+      },
+      "sid": "M108"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v != 'italic':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_134"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_NotEq:54"
+        ]
+      },
+      "sid": "M109"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v == 'XXitalicXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_135"
+        ]
+      },
+      "sid": "M110"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v == 'ITALIC':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_136"
+        ]
+      },
+      "sid": "M111"
+    },
+    {
+      "diff": "-                            self._out += '<i>'\n+                            self._out = '<i>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_137"
+        ]
+      },
+      "sid": "M112"
+    },
+    {
+      "diff": "-                            self._out += '<i>'\n+                            self._out -= '<i>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_138"
+        ]
+      },
+      "sid": "M113"
+    },
+    {
+      "diff": "-                            self._out += '<i>'\n+                            self._out += 'XX<i>XX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_139"
+        ]
+      },
+      "sid": "M114"
+    },
+    {
+      "diff": "-                            self._out += '<i>'\n+                            self._out += '<I>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_140"
+        ]
+      },
+      "sid": "M115"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('i')\n+                            unclosed_elements.append(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_141"
+        ]
+      },
+      "sid": "M116"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('i')\n+                            unclosed_elements.append('XXiXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_142"
+        ]
+      },
+      "sid": "M117"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('i')\n+                            unclosed_elements.append('I')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_143"
+        ]
+      },
+      "sid": "M118"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' or v == 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_144"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:51:core/ReplaceAndWithOr:24"
+        ]
+      },
+      "sid": "M119"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k != 'textDecoration' and v == 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_145"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_NotEq:55"
+        ]
+      },
+      "sid": "M120"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'XXtextDecorationXX' and v == 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_146"
+        ]
+      },
+      "sid": "M121"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textdecoration' and v == 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_147"
+        ]
+      },
+      "sid": "M122"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'TEXTDECORATION' and v == 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_148"
+        ]
+      },
+      "sid": "M123"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v != 'underline':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_149"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_NotEq:56"
+        ]
+      },
+      "sid": "M124"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v == 'XXunderlineXX':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_150"
+        ]
+      },
+      "sid": "M125"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v == 'UNDERLINE':",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_151"
+        ]
+      },
+      "sid": "M126"
+    },
+    {
+      "diff": "-                            self._out += '<u>'\n+                            self._out = '<u>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_152"
+        ]
+      },
+      "sid": "M127"
+    },
+    {
+      "diff": "-                            self._out += '<u>'\n+                            self._out -= '<u>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_153"
+        ]
+      },
+      "sid": "M128"
+    },
+    {
+      "diff": "-                            self._out += '<u>'\n+                            self._out += 'XX<u>XX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_154"
+        ]
+      },
+      "sid": "M129"
+    },
+    {
+      "diff": "-                            self._out += '<u>'\n+                            self._out += '<U>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_155"
+        ]
+      },
+      "sid": "M130"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('u')\n+                            unclosed_elements.append(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_156"
+        ]
+      },
+      "sid": "M131"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('u')\n+                            unclosed_elements.append('XXuXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_157"
+        ]
+      },
+      "sid": "M132"
+    },
+    {
+      "diff": "-                            unclosed_elements.append('u')\n+                            unclosed_elements.append('U')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_158"
+        ]
+      },
+      "sid": "M133"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out = '<font' + font + '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_159"
+        ]
+      },
+      "sid": "M134"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out -= '<font' + font + '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_160"
+        ]
+      },
+      "sid": "M135"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font - '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_161"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_Sub:43"
+        ]
+      },
+      "sid": "M136"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' - font + '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_162"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_Sub:42"
+        ]
+      },
+      "sid": "M137"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += 'XX<fontXX' + font + '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_163"
+        ]
+      },
+      "sid": "M138"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<FONT' + font + '>'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_164"
+        ]
+      },
+      "sid": "M139"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font + 'XX>XX'",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_165"
+        ]
+      },
+      "sid": "M140"
+    },
+    {
+      "diff": "-                        unclosed_elements.append('font')\n+                        unclosed_elements.append(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_166"
+        ]
+      },
+      "sid": "M141"
+    },
+    {
+      "diff": "-                        unclosed_elements.append('font')\n+                        unclosed_elements.append('XXfontXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_167"
+        ]
+      },
+      "sid": "M142"
+    },
+    {
+      "diff": "-                        unclosed_elements.append('font')\n+                        unclosed_elements.append('FONT')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_168"
+        ]
+      },
+      "sid": "M143"
+    },
+    {
+      "diff": "-                    applied_style = {}\n+                    applied_style = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_169"
+        ]
+      },
+      "sid": "M144"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_170"
+        ]
+      },
+      "sid": "M145"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[+1])",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_171"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:66:core/ReplaceUnaryOperator_USub_UAdd:19"
+        ]
+      },
+      "sid": "M146"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[-2])",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_172"
+        ]
+      },
+      "sid": "M147"
+    },
+    {
+      "diff": "-                    applied_style.update(style)\n+                    applied_style.update(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_173"
+        ]
+      },
+      "sid": "M148"
+    },
+    {
+      "diff": "-                    self._applied_styles.append(applied_style)\n+                    self._applied_styles.append(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_174"
+        ]
+      },
+      "sid": "M149"
+    },
+    {
+      "diff": "-            if tag not in (_x('ttml:br'), 'br'):\n+            if tag in (_x('ttml:br'), 'br'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_176"
+        ]
+      },
+      "sid": "M150"
+    },
+    {
+      "diff": "-            if tag not in (_x('ttml:br'), 'br'):\n+            if tag not in (_x('ttml:br'), 'XXbrXX'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_180"
+        ]
+      },
+      "sid": "M151"
+    },
+    {
+      "diff": "-            if tag not in (_x('ttml:br'), 'br'):\n+            if tag not in (_x('ttml:br'), 'BR'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_181"
+        ]
+      },
+      "sid": "M152"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out = '</%s>' % element",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_184"
+        ]
+      },
+      "sid": "M153"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out -= '</%s>' % element",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_185"
+        ]
+      },
+      "sid": "M154"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' / element",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_186"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_Div:51"
+        ]
+      },
+      "sid": "M155"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += 'XX</%s>XX' % element",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_187"
+        ]
+      },
+      "sid": "M156"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%S>' % element",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_188"
+        ]
+      },
+      "sid": "M157"
+    },
+    {
+      "diff": "-                if unclosed_elements and self._applied_styles:\n+                if unclosed_elements or self._applied_styles:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_189"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2662:37:core/ReplaceAndWithOr:25"
+        ]
+      },
+      "sid": "M158"
+    },
+    {
+      "diff": "-            self._out += data\n+            self._out = data",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_190"
+        ]
+      },
+      "sid": "M159"
+    },
+    {
+      "diff": "-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_211"
+        ]
+      },
+      "sid": "M160"
+    },
+    {
+      "diff": "-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall('XX.//pXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_212"
+        ]
+      },
+      "sid": "M161"
+    },
+    {
+      "diff": "-    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall('.//p')\n+    paras = dfxp.findall(_x('.//ttml:p')) or dfxp.findall('.//P')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_213"
+        ]
+      },
+      "sid": "M162"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_215"
+        ]
+      },
+      "sid": "M163"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('XXInvalid dfxp/TTML subtitleXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_216"
+        ]
+      },
+      "sid": "M164"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('invalid dfxp/ttml subtitle')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_217"
+        ]
+      },
+      "sid": "M165"
+    },
+    {
+      "diff": "-        raise ValueError('Invalid dfxp/TTML subtitle')\n+        raise ValueError('INVALID DFXP/TTML SUBTITLE')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_218"
+        ]
+      },
+      "sid": "M166"
+    },
+    {
+      "diff": "-    repeat = False\n+    repeat = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_219",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_250"
+        ]
+      },
+      "sid": "M167"
+    },
+    {
+      "diff": "-    repeat = False\n+    repeat = True",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_220",
+          "youtube_dl.utils.x_dfxp2srt__mutmut_251"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2688:13:core/ReplaceFalseWithTrue:23",
+          "youtube_dl/utils.py:2703:21:core/ReplaceFalseWithTrue:24"
+        ]
+      },
+      "sid": "M168"
+    },
+    {
+      "diff": "-    while True:\n+    while False:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_221"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2689:10:core/ReplaceTrueWithFalse:19"
+        ]
+      },
+      "sid": "M169"
+    },
+    {
+      "diff": "-        for style in dfxp.findall(_x('.//ttml:style')):\n+        for style in dfxp.findall(_x('XX.//ttml:styleXX')):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_224"
+        ]
+      },
+      "sid": "M170"
+    },
+    {
+      "diff": "-            style_id = style.get('id')\n+            style_id = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_226"
+        ]
+      },
+      "sid": "M171"
+    },
+    {
+      "diff": "-            style_id = style.get('id')\n+            style_id = style.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_227"
+        ]
+      },
+      "sid": "M172"
+    },
+    {
+      "diff": "-            style_id = style.get('id')\n+            style_id = style.get('XXidXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_228"
+        ]
+      },
+      "sid": "M173"
+    },
+    {
+      "diff": "-            style_id = style.get('id')\n+            style_id = style.get('ID')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_229"
+        ]
+      },
+      "sid": "M174"
+    },
+    {
+      "diff": "-            parent_style_id = style.get('style')\n+            parent_style_id = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_230"
+        ]
+      },
+      "sid": "M175"
+    },
+    {
+      "diff": "-            parent_style_id = style.get('style')\n+            parent_style_id = style.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_231"
+        ]
+      },
+      "sid": "M176"
+    },
+    {
+      "diff": "-            parent_style_id = style.get('style')\n+            parent_style_id = style.get('XXstyleXX')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_232"
+        ]
+      },
+      "sid": "M177"
+    },
+    {
+      "diff": "-            parent_style_id = style.get('style')\n+            parent_style_id = style.get('STYLE')",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_233"
+        ]
+      },
+      "sid": "M178"
+    },
+    {
+      "diff": "-                if parent_style_id not in styles:\n+                if parent_style_id in styles:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_234"
+        ]
+      },
+      "sid": "M179"
+    },
+    {
+      "diff": "-                    repeat = True\n+                    repeat = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_235"
+        ]
+      },
+      "sid": "M180"
+    },
+    {
+      "diff": "-                    repeat = True\n+                    repeat = False",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_236"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2695:29:core/ReplaceTrueWithFalse:20"
+        ]
+      },
+      "sid": "M181"
+    },
+    {
+      "diff": "-                styles[style_id] = styles[parent_style_id].copy()\n+                styles[style_id] = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_238"
+        ]
+      },
+      "sid": "M182"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_239"
+        ]
+      },
+      "sid": "M183"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_240"
+        ]
+      },
+      "sid": "M184"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x(None))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_241"
+        ]
+      },
+      "sid": "M185"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' - prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_242"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_Sub:44"
+        ]
+      },
+      "sid": "M186"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('XXtts:XX' + prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_243"
+        ]
+      },
+      "sid": "M187"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('TTS:' + prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_244"
+        ]
+      },
+      "sid": "M188"
+    },
+    {
+      "diff": "-                    styles.setdefault(style_id, {})[prop] = prop_val\n+                    styles.setdefault(style_id, {})[prop] = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_245"
+        ]
+      },
+      "sid": "M189"
+    },
+    {
+      "diff": "-                    styles.setdefault(style_id, {})[prop] = prop_val\n+                    styles.setdefault(None, {})[prop] = prop_val",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_246"
+        ]
+      },
+      "sid": "M190"
+    },
+    {
+      "diff": "-                    styles.setdefault(style_id, {})[prop] = prop_val\n+                    styles.setdefault(style_id, None)[prop] = prop_val",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_247"
+        ]
+      },
+      "sid": "M191"
+    },
+    {
+      "diff": "-                    styles.setdefault(style_id, {})[prop] = prop_val\n+                    styles.setdefault({})[prop] = prop_val",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_248"
+        ]
+      },
+      "sid": "M192"
+    },
+    {
+      "diff": "-                    styles.setdefault(style_id, {})[prop] = prop_val\n+                    styles.setdefault(style_id, )[prop] = prop_val",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_249"
+        ]
+      },
+      "sid": "M193"
+    },
+    {
+      "diff": "-    for p in ('body', 'div'):\n+    for p in ('XXbodyXX', 'div'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_253"
+        ]
+      },
+      "sid": "M194"
+    },
+    {
+      "diff": "-    for p in ('body', 'div'):\n+    for p in ('BODY', 'div'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_254"
+        ]
+      },
+      "sid": "M195"
+    },
+    {
+      "diff": "-    for p in ('body', 'div'):\n+    for p in ('body', 'XXdivXX'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_255"
+        ]
+      },
+      "sid": "M196"
+    },
+    {
+      "diff": "-    for p in ('body', 'div'):\n+    for p in ('body', 'DIV'):",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_256"
+        ]
+      },
+      "sid": "M197"
+    },
+    {
+      "diff": "-        ele = xpath_element(dfxp, [_x('.//ttml:' + p), './/' + p])\n+        ele = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_257"
+        ]
+      },
+      "sid": "M198"
+    },
+    {
+      "diff": "-        ele = xpath_element(dfxp, [_x('.//ttml:' + p), './/' + p])\n+        ele = xpath_element(dfxp, [_x('XX.//ttml:XX' + p), './/' + p])",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_264"
+        ]
+      },
+      "sid": "M199"
+    },
+    {
+      "diff": "-        ele = xpath_element(dfxp, [_x('.//ttml:' + p), './/' + p])\n+        ele = xpath_element(dfxp, [_x('.//ttml:' + p), 'XX.//XX' + p])",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_267"
+        ]
+      },
+      "sid": "M200"
+    },
+    {
+      "diff": "-        style = styles.get(ele.get('style'))\n+        style = None",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_270"
+        ]
+      },
+      "sid": "M201"
+    },
+    {
+      "diff": "-        style = styles.get(ele.get('style'))\n+        style = styles.get(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_271"
+        ]
+      },
+      "sid": "M202"
+    },
+    {
+      "diff": "-        style = styles.get(ele.get('style'))\n+        style = styles.get(ele.get(None))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_272"
+        ]
+      },
+      "sid": "M203"
+    },
+    {
+      "diff": "-        style = styles.get(ele.get('style'))\n+        style = styles.get(ele.get('XXstyleXX'))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_273"
+        ]
+      },
+      "sid": "M204"
+    },
+    {
+      "diff": "-        style = styles.get(ele.get('style'))\n+        style = styles.get(ele.get('STYLE'))",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_274"
+        ]
+      },
+      "sid": "M205"
+    },
+    {
+      "diff": "-        if not style:\n+        if style:",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_275"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2712:11:core/ReplaceUnaryOperator_Delete_Not:39"
+        ]
+      },
+      "sid": "M206"
+    },
+    {
+      "diff": "-        default_style.update(style)\n+        default_style.update(None)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_277"
+        ]
+      },
+      "sid": "M207"
+    },
+    {
+      "diff": "-    return ''.join(out)\n+    return 'XXXX'.join(out)",
+      "function": "dfxp2srt",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_dfxp2srt__mutmut_314"
+        ]
+      },
+      "sid": "M208"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' * font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_Mul:42"
+        ]
+      },
+      "sid": "M209"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font * '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_Mul:43"
+        ]
+      },
+      "sid": "M210"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' * prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_Mul:44"
+        ]
+      },
+      "sid": "M211"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' / font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_Div:42"
+        ]
+      },
+      "sid": "M212"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font / '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_Div:43"
+        ]
+      },
+      "sid": "M213"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' / prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_Div:44"
+        ]
+      },
+      "sid": "M214"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' // font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_FloorDiv:42"
+        ]
+      },
+      "sid": "M215"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font // '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_FloorDiv:43"
+        ]
+      },
+      "sid": "M216"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' // prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_FloorDiv:44"
+        ]
+      },
+      "sid": "M217"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' % font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_Mod:42"
+        ]
+      },
+      "sid": "M218"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font % '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_Mod:43"
+        ]
+      },
+      "sid": "M219"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' % prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_Mod:44"
+        ]
+      },
+      "sid": "M220"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' ** font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_Pow:42"
+        ]
+      },
+      "sid": "M221"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font ** '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_Pow:43"
+        ]
+      },
+      "sid": "M222"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' ** prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_Pow:44"
+        ]
+      },
+      "sid": "M223"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' >> font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_RShift:42"
+        ]
+      },
+      "sid": "M224"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font >> '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_RShift:43"
+        ]
+      },
+      "sid": "M225"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' >> prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_RShift:44"
+        ]
+      },
+      "sid": "M226"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' << font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_LShift:42"
+        ]
+      },
+      "sid": "M227"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font << '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_LShift:43"
+        ]
+      },
+      "sid": "M228"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' << prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_LShift:44"
+        ]
+      },
+      "sid": "M229"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' | font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_BitOr:42"
+        ]
+      },
+      "sid": "M230"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font | '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_BitOr:43"
+        ]
+      },
+      "sid": "M231"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' | prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_BitOr:44"
+        ]
+      },
+      "sid": "M232"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' & font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_BitAnd:42"
+        ]
+      },
+      "sid": "M233"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font & '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_BitAnd:43"
+        ]
+      },
+      "sid": "M234"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' & prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_BitAnd:44"
+        ]
+      },
+      "sid": "M235"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' ^ font + '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:45:core/ReplaceBinaryOperator_Add_BitXor:42"
+        ]
+      },
+      "sid": "M236"
+    },
+    {
+      "diff": "-                        self._out += '<font' + font + '>'\n+                        self._out += '<font' + font ^ '>'",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2648:52:core/ReplaceBinaryOperator_Add_BitXor:43"
+        ]
+      },
+      "sid": "M237"
+    },
+    {
+      "diff": "-                prop_val = style.get(_x('tts:' + prop))\n+                prop_val = style.get(_x('tts:' ^ prop))",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2699:47:core/ReplaceBinaryOperator_Add_BitXor:44"
+        ]
+      },
+      "sid": "M238"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' + v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_Add:48"
+        ]
+      },
+      "sid": "M239"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' + v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_Add:49"
+        ]
+      },
+      "sid": "M240"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' + v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_Add:50"
+        ]
+      },
+      "sid": "M241"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' + element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_Add:51"
+        ]
+      },
+      "sid": "M242"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' - v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_Sub:48"
+        ]
+      },
+      "sid": "M243"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' - v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_Sub:49"
+        ]
+      },
+      "sid": "M244"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' - v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_Sub:50"
+        ]
+      },
+      "sid": "M245"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' - element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_Sub:51"
+        ]
+      },
+      "sid": "M246"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' * v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_Mul:48"
+        ]
+      },
+      "sid": "M247"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' * v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_Mul:49"
+        ]
+      },
+      "sid": "M248"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' * v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_Mul:50"
+        ]
+      },
+      "sid": "M249"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' * element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_Mul:51"
+        ]
+      },
+      "sid": "M250"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' // v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_FloorDiv:48"
+        ]
+      },
+      "sid": "M251"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' // v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_FloorDiv:49"
+        ]
+      },
+      "sid": "M252"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' // v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_FloorDiv:50"
+        ]
+      },
+      "sid": "M253"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' // element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_FloorDiv:51"
+        ]
+      },
+      "sid": "M254"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' ** v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_Pow:48"
+        ]
+      },
+      "sid": "M255"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' ** v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_Pow:49"
+        ]
+      },
+      "sid": "M256"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' ** v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_Pow:50"
+        ]
+      },
+      "sid": "M257"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' ** element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_Pow:51"
+        ]
+      },
+      "sid": "M258"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' >> v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_RShift:48"
+        ]
+      },
+      "sid": "M259"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' >> v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_RShift:49"
+        ]
+      },
+      "sid": "M260"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' >> v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_RShift:50"
+        ]
+      },
+      "sid": "M261"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' >> element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_RShift:51"
+        ]
+      },
+      "sid": "M262"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' << v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_LShift:48"
+        ]
+      },
+      "sid": "M263"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' << v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_LShift:49"
+        ]
+      },
+      "sid": "M264"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' << v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_LShift:50"
+        ]
+      },
+      "sid": "M265"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' << element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_LShift:51"
+        ]
+      },
+      "sid": "M266"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' | v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_BitOr:48"
+        ]
+      },
+      "sid": "M267"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' | v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_BitOr:49"
+        ]
+      },
+      "sid": "M268"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' | v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_BitOr:50"
+        ]
+      },
+      "sid": "M269"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' | element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_BitOr:51"
+        ]
+      },
+      "sid": "M270"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' & v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_BitAnd:48"
+        ]
+      },
+      "sid": "M271"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' & v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_BitAnd:49"
+        ]
+      },
+      "sid": "M272"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' & v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_BitAnd:50"
+        ]
+      },
+      "sid": "M273"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' & element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_BitAnd:51"
+        ]
+      },
+      "sid": "M274"
+    },
+    {
+      "diff": "-                            font += ' color=\"%s\"' % v\n+                            font += ' color=\"%s\"' ^ v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2633:50:core/ReplaceBinaryOperator_Mod_BitXor:48"
+        ]
+      },
+      "sid": "M275"
+    },
+    {
+      "diff": "-                            font += ' size=\"%s\"' % v\n+                            font += ' size=\"%s\"' ^ v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2635:49:core/ReplaceBinaryOperator_Mod_BitXor:49"
+        ]
+      },
+      "sid": "M276"
+    },
+    {
+      "diff": "-                            font += ' face=\"%s\"' % v\n+                            font += ' face=\"%s\"' ^ v",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2637:49:core/ReplaceBinaryOperator_Mod_BitXor:50"
+        ]
+      },
+      "sid": "M277"
+    },
+    {
+      "diff": "-                    self._out += '</%s>' % element\n+                    self._out += '</%s>' ^ element",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2661:41:core/ReplaceBinaryOperator_Mod_BitXor:51"
+        ]
+      },
+      "sid": "M278"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) < v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_Lt:47"
+        ]
+      },
+      "sid": "M279"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k < 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_Lt:48"
+        ]
+      },
+      "sid": "M280"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k < 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_Lt:49"
+        ]
+      },
+      "sid": "M281"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k < 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_Lt:50"
+        ]
+      },
+      "sid": "M282"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k < 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_Lt:51"
+        ]
+      },
+      "sid": "M283"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v < 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_Lt:52"
+        ]
+      },
+      "sid": "M284"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k < 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_Lt:53"
+        ]
+      },
+      "sid": "M285"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v < 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_Lt:54"
+        ]
+      },
+      "sid": "M286"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k < 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_Lt:55"
+        ]
+      },
+      "sid": "M287"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v < 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_Lt:56"
+        ]
+      },
+      "sid": "M288"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) <= v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_LtE:47"
+        ]
+      },
+      "sid": "M289"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k <= 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_LtE:48"
+        ]
+      },
+      "sid": "M290"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k <= 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_LtE:49"
+        ]
+      },
+      "sid": "M291"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k <= 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_LtE:50"
+        ]
+      },
+      "sid": "M292"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k <= 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_LtE:51"
+        ]
+      },
+      "sid": "M293"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v <= 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_LtE:52"
+        ]
+      },
+      "sid": "M294"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k <= 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_LtE:53"
+        ]
+      },
+      "sid": "M295"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v <= 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_LtE:54"
+        ]
+      },
+      "sid": "M296"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k <= 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_LtE:55"
+        ]
+      },
+      "sid": "M297"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v <= 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_LtE:56"
+        ]
+      },
+      "sid": "M298"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) > v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_Gt:47"
+        ]
+      },
+      "sid": "M299"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k > 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_Gt:48"
+        ]
+      },
+      "sid": "M300"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k > 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_Gt:49"
+        ]
+      },
+      "sid": "M301"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k > 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_Gt:50"
+        ]
+      },
+      "sid": "M302"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k > 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_Gt:51"
+        ]
+      },
+      "sid": "M303"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v > 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_Gt:52"
+        ]
+      },
+      "sid": "M304"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k > 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_Gt:53"
+        ]
+      },
+      "sid": "M305"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v > 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_Gt:54"
+        ]
+      },
+      "sid": "M306"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k > 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_Gt:55"
+        ]
+      },
+      "sid": "M307"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v > 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_Gt:56"
+        ]
+      },
+      "sid": "M308"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) >= v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_GtE:47"
+        ]
+      },
+      "sid": "M309"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k >= 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_GtE:48"
+        ]
+      },
+      "sid": "M310"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k >= 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_GtE:49"
+        ]
+      },
+      "sid": "M311"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k >= 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_GtE:50"
+        ]
+      },
+      "sid": "M312"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k >= 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_GtE:51"
+        ]
+      },
+      "sid": "M313"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v >= 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_GtE:52"
+        ]
+      },
+      "sid": "M314"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k >= 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_GtE:53"
+        ]
+      },
+      "sid": "M315"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v >= 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_GtE:54"
+        ]
+      },
+      "sid": "M316"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k >= 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_GtE:55"
+        ]
+      },
+      "sid": "M317"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v >= 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_GtE:56"
+        ]
+      },
+      "sid": "M318"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) is v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_Is:39"
+        ]
+      },
+      "sid": "M319"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k is 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_Is:40"
+        ]
+      },
+      "sid": "M320"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k is 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_Is:41"
+        ]
+      },
+      "sid": "M321"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k is 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_Is:42"
+        ]
+      },
+      "sid": "M322"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k is 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_Is:43"
+        ]
+      },
+      "sid": "M323"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v is 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_Is:44"
+        ]
+      },
+      "sid": "M324"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k is 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_Is:45"
+        ]
+      },
+      "sid": "M325"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v is 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_Is:46"
+        ]
+      },
+      "sid": "M326"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k is 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_Is:47"
+        ]
+      },
+      "sid": "M327"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v is 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_Is:48"
+        ]
+      },
+      "sid": "M328"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[-1].get(k) is not v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:84:core/ReplaceComparisonOperator_Eq_IsNot:39"
+        ]
+      },
+      "sid": "M329"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if k is not 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:29:core/ReplaceComparisonOperator_Eq_IsNot:40"
+        ]
+      },
+      "sid": "M330"
+    },
+    {
+      "diff": "-                        elif k == 'fontSize':\n+                        elif k is not 'fontSize':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2634:31:core/ReplaceComparisonOperator_Eq_IsNot:41"
+        ]
+      },
+      "sid": "M331"
+    },
+    {
+      "diff": "-                        elif k == 'fontFamily':\n+                        elif k is not 'fontFamily':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2636:31:core/ReplaceComparisonOperator_Eq_IsNot:42"
+        ]
+      },
+      "sid": "M332"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k is not 'fontWeight' and v == 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:31:core/ReplaceComparisonOperator_Eq_IsNot:43"
+        ]
+      },
+      "sid": "M333"
+    },
+    {
+      "diff": "-                        elif k == 'fontWeight' and v == 'bold':\n+                        elif k == 'fontWeight' and v is not 'bold':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2638:53:core/ReplaceComparisonOperator_Eq_IsNot:44"
+        ]
+      },
+      "sid": "M334"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k is not 'fontStyle' and v == 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:31:core/ReplaceComparisonOperator_Eq_IsNot:45"
+        ]
+      },
+      "sid": "M335"
+    },
+    {
+      "diff": "-                        elif k == 'fontStyle' and v == 'italic':\n+                        elif k == 'fontStyle' and v is not 'italic':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2641:52:core/ReplaceComparisonOperator_Eq_IsNot:46"
+        ]
+      },
+      "sid": "M336"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k is not 'textDecoration' and v == 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:31:core/ReplaceComparisonOperator_Eq_IsNot:47"
+        ]
+      },
+      "sid": "M337"
+    },
+    {
+      "diff": "-                        elif k == 'textDecoration' and v == 'underline':\n+                        elif k == 'textDecoration' and v is not 'underline':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2644:57:core/ReplaceComparisonOperator_Eq_IsNot:48"
+        ]
+      },
+      "sid": "M338"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[~1].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:73:core/ReplaceUnaryOperator_USub_Invert:18"
+        ]
+      },
+      "sid": "M339"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[~1])",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:66:core/ReplaceUnaryOperator_USub_Invert:19"
+        ]
+      },
+      "sid": "M340"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[not 1].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:73:core/ReplaceUnaryOperator_USub_Not:18"
+        ]
+      },
+      "sid": "M341"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[not 1])",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:66:core/ReplaceUnaryOperator_USub_Not:19"
+        ]
+      },
+      "sid": "M342"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[1].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:73:core/ReplaceUnaryOperator_Delete_USub:18"
+        ]
+      },
+      "sid": "M343"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[1])",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:66:core/ReplaceUnaryOperator_Delete_USub:19"
+        ]
+      },
+      "sid": "M344"
+    },
+    {
+      "diff": "-                if default_style:\n+                if not default_style:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2619:19:core/AddNot:279"
+        ]
+      },
+      "sid": "M345"
+    },
+    {
+      "diff": "-                if element_style_id:\n+                if not element_style_id:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2621:19:core/AddNot:280"
+        ]
+      },
+      "sid": "M346"
+    },
+    {
+      "diff": "-                if style:\n+                if not style:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2627:19:core/AddNot:282"
+        ]
+      },
+      "sid": "M347"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if not self._applied_styles and self._applied_styles[-1].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:27:core/AddNot:283"
+        ]
+      },
+      "sid": "M348"
+    },
+    {
+      "diff": "-                        if k == 'color':\n+                        if not k == 'color':",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2632:27:core/AddNot:284"
+        ]
+      },
+      "sid": "M349"
+    },
+    {
+      "diff": "-                    if font:\n+                    if not font:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2647:23:core/AddNot:285"
+        ]
+      },
+      "sid": "M350"
+    },
+    {
+      "diff": "-                    if self._applied_styles:\n+                    if not self._applied_styles:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2651:23:core/AddNot:286"
+        ]
+      },
+      "sid": "M351"
+    },
+    {
+      "diff": "-            if tag not in (_x('ttml:br'), 'br'):\n+            if not tag not in (_x('ttml:br'), 'br'):",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2658:15:core/AddNot:287"
+        ]
+      },
+      "sid": "M352"
+    },
+    {
+      "diff": "-                if unclosed_elements and self._applied_styles:\n+                if not unclosed_elements and self._applied_styles:",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2662:19:core/AddNot:288"
+        ]
+      },
+      "sid": "M353"
+    },
+    {
+      "diff": "-    while True:\n+    while not True:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2689:10:core/AddNot:290"
+        ]
+      },
+      "sid": "M354"
+    },
+    {
+      "diff": "-            if parent_style_id:\n+            if not parent_style_id:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2693:15:core/AddNot:291"
+        ]
+      },
+      "sid": "M355"
+    },
+    {
+      "diff": "-                if parent_style_id not in styles:\n+                if not parent_style_id not in styles:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2694:19:core/AddNot:292"
+        ]
+      },
+      "sid": "M356"
+    },
+    {
+      "diff": "-                if prop_val:\n+                if not prop_val:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2700:19:core/AddNot:293"
+        ]
+      },
+      "sid": "M357"
+    },
+    {
+      "diff": "-        if not style:\n+        if not not style:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2712:11:core/AddNot:296"
+        ]
+      },
+      "sid": "M358"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[- 2].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:74:core/NumberReplacer:620"
+        ]
+      },
+      "sid": "M359"
+    },
+    {
+      "diff": "-                        if self._applied_styles and self._applied_styles[-1].get(k) == v:\n+                        if self._applied_styles and self._applied_styles[- 0].get(k) == v:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2630:74:core/NumberReplacer:621"
+        ]
+      },
+      "sid": "M360"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[- 2])",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:67:core/NumberReplacer:622"
+        ]
+      },
+      "sid": "M361"
+    },
+    {
+      "diff": "-                        applied_style.update(self._applied_styles[-1])\n+                        applied_style.update(self._applied_styles[- 0])",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2652:67:core/NumberReplacer:623"
+        ]
+      },
+      "sid": "M362"
+    },
+    {
+      "diff": "-                for prop in SUPPORTED_STYLING:\n+                for prop in []:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2623:28:core/ZeroIterationForLoop:20",
+          "youtube_dl/utils.py:2698:24:core/ZeroIterationForLoop:26"
+        ]
+      },
+      "sid": "M363"
+    },
+    {
+      "diff": "-                    for k, v in sorted(style.items()):\n+                    for k, v in []:",
+      "function": "start",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2629:32:core/ZeroIterationForLoop:21"
+        ]
+      },
+      "sid": "M364"
+    },
+    {
+      "diff": "-                for element in reversed(unclosed_elements):\n+                for element in []:",
+      "function": "end",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2660:31:core/ZeroIterationForLoop:22"
+        ]
+      },
+      "sid": "M365"
+    },
+    {
+      "diff": "-    for k, v in LEGACY_NAMESPACES:\n+    for k, v in []:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2677:16:core/ZeroIterationForLoop:23"
+        ]
+      },
+      "sid": "M366"
+    },
+    {
+      "diff": "-        for ns in v:\n+        for ns in []:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2678:18:core/ZeroIterationForLoop:24"
+        ]
+      },
+      "sid": "M367"
+    },
+    {
+      "diff": "-        for style in dfxp.findall(_x('.//ttml:style')):\n+        for style in []:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2690:21:core/ZeroIterationForLoop:25"
+        ]
+      },
+      "sid": "M368"
+    },
+    {
+      "diff": "-    for p in ('body', 'div'):\n+    for p in []:",
+      "function": "dfxp2srt",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2707:13:core/ZeroIterationForLoop:27"
+        ]
+      },
+      "sid": "M369"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  2614: self._out += '\\n'\n  2620: style.update(default_style)\n  2622: style.update(styles.get(element_style_id, {}))\n  2626: style[prop] = prop_val\n  2628: font = ''\n  2629: for k, v in sorted(style.items()):\n  2630: if self._applied_styles and self._applied_styles[-1].get(k) == v:\n  2631: continue\n  2632: if k == 'color':\n  2633: font += ' color=\"%s\"' % v\n  2634: elif k == 'fontSize':\n  2635: font += ' size=\"%s\"' % v\n  2636: elif k == 'fontFamily':\n  2637: font += ' face=\"%s\"' % v\n  2638: elif k == 'fontWeight' and v == 'bold':\n  2639: self._out += '<b>'\n  2640: unclosed_elements.append('b')\n  2641: elif k == 'fontStyle' and v == 'italic':\n  2642: self._out += '<i>'\n  2643: unclosed_elements.append('i')\n  2644: elif k == 'textDecoration' and v == 'underline':\n  2645: self._out += '<u>'\n  2646: unclosed_elements.append('u')\n  2647: if font:\n  2648: self._out += '<font' + font + '>'\n  2649: unclosed_elements.append('font')\n  2650: applied_style = {}\n  2651: if self._applied_styles:\n  2652: applied_style.update(self._applied_styles[-1])\n  2653: applied_style.update(style)\n  2654: self._applied_styles.append(applied_style)\n  2661: self._out += '</%s>' % element\n  2663: self._applied_styles.pop()\n  2686: raise ValueError('Invalid dfxp/TTML subtitle')\n  2691: style_id = style.get('id')\n  2692: parent_style_id = style.get('style')\n  2693: if parent_style_id:\n  2694: if parent_style_id not in styles:\n  2695: repeat = True\n  2696: continue\n  2697: styles[style_id] = styles[parent_style_id].copy()\n  2698: for prop in SUPPORTED_STYLING:\n  2699: prop_val = style.get(_x('tts:' + prop))\n  2700: if prop_val:\n  2701: styles.setdefault(style_id, {})[prop] = prop_val\n  2703: repeat = False\n  2711: style = styles.get(ele.get('style'))\n  2712: if not style:\n  2713: continue\n  2714: default_style.update(style)\n  2721: continue\n  2724: continue\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  2613->2614    line 2613: if tag in (_x('ttml:br'), 'br'):\n  2619->2620    line 2619: if default_style:\n  2621->2622    line 2621: if element_style_id:\n  2625->2626    line 2625: if prop_val:\n  2627->2628    line 2627: if style:\n  2629->2630    line 2629: for k, v in sorted(style.items()):\n  2629->2647    line 2629: for k, v in sorted(style.items()):\n  2630->2631    line 2630: if self._applied_styles and self._applied_styles[-1].get(k) == v:\n  2630->2632    line 2630: if self._applied_styles and self._applied_styles[-1].get(k) == v:\n  2632->2633    line 2632: if k == 'color':\n  2632->2634    line 2632: if k == 'color':\n  2634->2635    line 2634: elif k == 'fontSize':\n  2634->2636    line 2634: elif k == 'fontSize':\n  2636->2637    line 2636: elif k == 'fontFamily':\n  2636->2638    line 2636: elif k == 'fontFamily':\n  2638->2639    line 2638: elif k == 'fontWeight' and v == 'bold':\n  2638->2641    line 2638: elif k == 'fontWeight' and v == 'bold':\n  2641->2642    line 2641: elif k == 'fontStyle' and v == 'italic':\n  2641->2644    line 2641: elif k == 'fontStyle' and v == 'italic':\n  2644->2629    line 2644: elif k == 'textDecoration' and v == 'underline':\n  2644->2645    line 2644: elif k == 'textDecoration' and v == 'underline':\n  2647->2648    line 2647: if font:\n  2647->2650    line 2647: if font:\n  2651->2652    line 2651: if self._applied_styles:\n  2651->2653    line 2651: if self._applied_styles:\n  2658->exit    line 2658: if tag not in (_x('ttml:br'), 'br'):\n  2660->2661    line 2660: for element in reversed(unclosed_elements):\n  2662->2663    line 2662: if unclosed_elements and self._applied_styles:\n  2685->2686    line 2685: if not paras:\n  2690->2691    line 2690: for style in dfxp.findall(_x('.//ttml:style')):\n  2693->2694    line 2693: if parent_style_id:\n  2693->2698    line 2693: if parent_style_id:\n  2694->2695    line 2694: if parent_style_id not in styles:\n  2694->2697    line 2694: if parent_style_id not in styles:\n  2698->2690    line 2698: for prop in SUPPORTED_STYLING:\n  2698->2699    line 2698: for prop in SUPPORTED_STYLING:\n  2700->2698    line 2700: if prop_val:\n  2700->2701    line 2700: if prop_val:\n  2702->2703    line 2702: if repeat:\n  2709->2711    line 2709: if ele is None:\n  2712->2713    line 2712: if not style:\n  2712->2714    line 2712: if not style:\n  2720->2721    line 2720: if begin_time is None:\n  2723->2724    line 2723: if not dur:",
+  "final_passed": 62,
+  "final_failed": 0,
+  "tests_added": 56,
+  "tokens": 370545,
+  "seconds": 22196.1,
+  "status": "ok",
+  "bug": "youtube-dl-16",
+  "python": "3.12"
+}

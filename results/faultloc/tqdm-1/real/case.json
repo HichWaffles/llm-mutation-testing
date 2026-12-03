@@ -1,0 +1,204 @@
+{
+  "tests": 28,
+  "failing": [
+    "test_generated.test_tenumerate_start_1",
+    "test_round1_b1.test_tenumerate_no_numpy_with_start",
+    "test_round2_b1.test_tenumerate_no_numpy_with_start"
+  ],
+  "scope_lines": 326,
+  "faulty": [
+    [
+      "tqdm/contrib/__init__.py",
+      41
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/contrib/__init__.py",
+      41
+    ]
+  ],
+  "tarantula": {
+    "rank": 153.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4709,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        423,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        522,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        1399,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        1400,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        1434,
+        0.8929
+      ],
+      [
+        "tqdm/utils.py",
+        334,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        88,
+        0.8621
+      ],
+      [
+        "tqdm/std.py",
+        89,
+        0.8621
+      ],
+      [
+        "tqdm/std.py",
+        92,
+        0.8621
+      ],
+      [
+        "tqdm/std.py",
+        93,
+        0.8621
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 148.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4555,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        423,
+        1.0
+      ],
+      [
+        "tqdm/std.py",
+        88,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        89,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        92,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        93,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        96,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        99,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        242,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        243,
+        0.6547
+      ],
+      [
+        "tqdm/std.py",
+        244,
+        0.6547
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 29,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.089,
+    "named_rank": null,
+    "picks": [
+      [
+        "tqdm/std.py",
+        423
+      ],
+      [
+        "tqdm/std.py",
+        1415
+      ],
+      [
+        "tqdm/std.py",
+        1417
+      ],
+      [
+        "tqdm/std.py",
+        1418
+      ],
+      [
+        "tqdm/std.py",
+        1420
+      ],
+      [
+        "tqdm/std.py",
+        1421
+      ],
+      [
+        "tqdm/std.py",
+        1422
+      ],
+      [
+        "tqdm/std.py",
+        1423
+      ],
+      [
+        "tqdm/std.py",
+        1424
+      ],
+      [
+        "tqdm/std.py",
+        1425
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 23,
+    "functions_cut": 5,
+    "tokens": 4393,
+    "seconds": 59.6
+  },
+  "status": "ok",
+  "bug": "tqdm-1",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 66.6
+}

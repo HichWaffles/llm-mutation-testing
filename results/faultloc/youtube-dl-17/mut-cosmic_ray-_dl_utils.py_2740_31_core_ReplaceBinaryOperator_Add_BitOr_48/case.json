@@ -1,0 +1,142 @@
+{
+  "tests": 6,
+  "failing": [
+    "test_generated.test_cli_bool_option_true_with_separator",
+    "test_generated.test_cli_bool_option_false_with_separator"
+  ],
+  "scope_lines": 7,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2740
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2740
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1429,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2740,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2739,
+        0.6667
+      ],
+      [
+        "youtube_dl/utils.py",
+        2738,
+        0.5714
+      ],
+      [
+        "youtube_dl/utils.py",
+        2735,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        2736,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        2737,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2741,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1429,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2740,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2739,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        2738,
+        0.6325
+      ],
+      [
+        "youtube_dl/utils.py",
+        2735,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        2736,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        2737,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2741,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1429,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2740
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 673,
+    "seconds": 5.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-17",
+  "case": "mut-cosmic_ray-_dl_utils.py_2740_31_core_ReplaceBinaryOperator_Add_BitOr_48",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_BitOr:48",
+    "function": "cli_bool_option",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option | separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+  },
+  "seconds": 11.9
+}

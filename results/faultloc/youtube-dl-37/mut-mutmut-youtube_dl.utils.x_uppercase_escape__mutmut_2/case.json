@@ -1,0 +1,93 @@
+{
+  "tests": 14,
+  "failing": [
+    "test_generated.test_uppercase_escape_normal",
+    "test_generated.test_uppercase_escape_multiple",
+    "test_generated.test_uppercase_escape_no_escape",
+    "test_generated.test_uppercase_escape_invalid",
+    "test_generated.test_uppercase_escape_mixed",
+    "test_generated.test_uppercase_escape_edge_case",
+    "test_generated.test_uppercase_escape_boundary_values",
+    "test_round1_b1.test_uppercase_escape_normal",
+    "test_round1_b1.test_uppercase_escape_empty_string",
+    "test_round1_b1.test_uppercase_escape_no_escape",
+    "test_round1_b1.test_uppercase_escape_multiple",
+    "test_round1_b1.test_uppercase_escape_boundary_value",
+    "test_round1_b1.test_uppercase_escape_boundary_value_max"
+  ],
+  "scope_lines": 1,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1267
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1267
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.9636
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1267
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1420,
+    "seconds": 35.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-37",
+  "case": "mut-mutmut-youtube_dl.utils.x_uppercase_escape__mutmut_2",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_uppercase_escape__mutmut_2",
+    "function": "uppercase_escape",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def uppercase_escape(s):\n-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder(None)\n     return re.sub(\n         r'\\\\U[0-9a-fA-F]{8}',\n         lambda m: unicode_escape(m.group(0))[0],"
+  },
+  "seconds": 38.2
+}

@@ -1,0 +1,285 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 17,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1833,
+            "completion_tokens": 1240,
+            "total_tokens": 3073,
+            "eval_seconds": 231.7
+          },
+          "seconds": 234.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3024,
+            "completion_tokens": 1240,
+            "total_tokens": 4264,
+            "eval_seconds": 249.4
+          },
+          "seconds": 254.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_coverage_gap",
+        "test_unified_strdate_mutant_M1",
+        "test_unified_strdate_normal"
+      ],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1510,
+            "completion_tokens": 514,
+            "total_tokens": 2024,
+            "eval_seconds": 93.6
+          },
+          "seconds": 96.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2379,
+            "completion_tokens": 960,
+            "total_tokens": 3339,
+            "eval_seconds": 0.0
+          },
+          "seconds": 183.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_different_format10",
+        "test_unified_strdate_different_format11",
+        "test_unified_strdate_different_format14",
+        "test_unified_strdate_different_format3"
+      ],
+      "tests_added": 12,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    upload_date = None\n+    upload_date = \"\"",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        'XX%Y-%m-%dT%H:%M:%S.%f0ZXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_49"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%y-%m-%dt%h:%m:%s.%f0z',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_50"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%Y-%M-%DT%H:%M:%S.%F0Z',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_51"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-    if upload_date is None:\n+    if upload_date is not None:",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_67"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:782:19:core/ReplaceComparisonOperator_Is_IsNot:7"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        timetuple = email.utils.parsedate_tz(date_str)\n+        timetuple = None",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_68"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-        timetuple = email.utils.parsedate_tz(date_str)\n+        timetuple = email.utils.parsedate_tz(None)",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_69"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = None",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_70"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime(None)",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_71"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_72"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('XX%Y%m%dXX')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_73"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('%y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_74"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%M%D')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_75"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    if upload_date is None:\n+    if not upload_date is None:",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:782:7:core/AddNot:81"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-        if timetuple:\n+        if not timetuple:",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:784:11:core/AddNot:82"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:785:56:core/NumberReplacer:154"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 5]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:785:56:core/NumberReplacer:155"
+        ]
+      },
+      "sid": "M17"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  783: timetuple = email.utils.parsedate_tz(date_str)\n  784: if timetuple:\n  785: upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  782->783    line 782: if upload_date is None:\n  784->785    line 784: if timetuple:\n  784->786    line 784: if timetuple:",
+  "final_passed": 45,
+  "final_failed": 0,
+  "tests_added": 12,
+  "tokens": 12700,
+  "seconds": 777.5,
+  "status": "ok",
+  "bug": "youtube-dl-41",
+  "python": "3.12"
+}

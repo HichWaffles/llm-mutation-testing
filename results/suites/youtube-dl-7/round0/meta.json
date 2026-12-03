@@ -1,0 +1,36 @@
+{
+  "bug": "youtube-dl-7",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 731,
+        "completion_tokens": 1280,
+        "total_tokens": 2011,
+        "eval_seconds": 0.0
+      },
+      "seconds": 198.8,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 23,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 203.5,
+  "tokens": 2011,
+  "status": "ok"
+}

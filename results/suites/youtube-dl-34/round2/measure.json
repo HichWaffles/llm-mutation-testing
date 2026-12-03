@@ -1,0 +1,2174 @@
+{
+  "key": "youtube-dl-34",
+  "tests": {
+    "passed": 189,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:ExtractorError.__init__",
+    "youtube_dl/utils.py:js_to_json"
+  ],
+  "real_bug": {
+    "fixed_passed": 189,
+    "fixed_failed": 0,
+    "buggy_passed": 181,
+    "buggy_failed": 8,
+    "buggy_failing_tests": [
+      "test_generated.py::test_extractor_error_init",
+      "test_round1_b10.py::test_extractor_error_init_with_cause",
+      "test_round1_b11.py::test_extractor_error_init_with_cause",
+      "test_round1_b12.py::test_extractor_error_init_with_cause",
+      "test_round1_b13.py::test_extractor_error_init_with_cause",
+      "test_round1_b14.py::test_js_to_json_with_nested_objects",
+      "test_round1_b3.py::test_extractor_error_init_with_cause",
+      "test_round1_b7.py::test_extractor_error_init_with_all"
+    ],
+    "caught": true,
+    "buggy_output_tail": "../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:45: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102e7e63057-5ebc-4f5c-4065-6ce4ebde131f\\.jpg$',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:65\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:65: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/102265d5a9f-0f17-4f6b-5753-adf08484ee1e\\.jpg$',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:84\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/vube.py:84: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://frame\\.thestaticvube\\.com/snap/[0-9x]+/10283ab622a-86c9-4681-51f2-30d1f65774af\\.jpg$',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/vulture.py:25\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/vulture.py:25: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg$',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:150\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:150: SyntaxWarning: invalid escape sequence '\\.'\n    _VALID_URL = 'http://(?:www\\.)?wdrmaus\\.de/(?:[^/]+/){,2}(?P<id>[^/?#]+)(?:/index\\.php5|(?<!index)\\.php5|/(?:$|[?#]))'\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:157\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:157: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:167\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/wdr.py:167: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.+\\.jpg',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/xbef.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/xbef.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^http://.*\\.jpg',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/ynet.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/ynet.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/ynet.py:30\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/ynet.py:30: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpg',\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/youku.py:45\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/youku.py:45: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n../../../bugs/youtube-dl/34/buggy/youtube_dl/extractor/yourupload.py:24\n  /home/hicc/work/ltm/bugs/youtube-dl/34/buggy/youtube_dl/extractor/yourupload.py:24: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https?://.*\\.jpe?g',\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_extractor_error_init - AssertionError: assert ...\nFAILED test_round1_b10.py::test_extractor_error_init_with_cause - AssertionEr...\nFAILED test_round1_b11.py::test_extractor_error_init_with_cause - AssertionEr...\nFAILED test_round1_b12.py::test_extractor_error_init_with_cause - AssertionEr...\nFAILED test_round1_b13.py::test_extractor_error_init_with_cause - AssertionEr...\nFAILED test_round1_b14.py::test_js_to_json_with_nested_objects - assert '{\"ke...\nFAILED test_round1_b3.py::test_extractor_error_init_with_cause - AssertionErr...\nFAILED test_round1_b7.py::test_extractor_error_init_with_all - assert 'abc123...\n8 failed, 181 passed, 154 warnings in 0.51s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 29,
+      "total": 30,
+      "pct": 96.7
+    },
+    "branch": {
+      "covered": 13,
+      "total": 14,
+      "pct": 92.9
+    },
+    "per_target": [
+      {
+        "target": "ExtractorError.__init__",
+        "covered": 12,
+        "total": 13
+      },
+      {
+        "target": "js_to_json",
+        "covered": 17,
+        "total": 17
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          672,
+          674,
+          675,
+          676,
+          677,
+          678,
+          679,
+          680,
+          682,
+          683,
+          684,
+          685,
+          1582,
+          1583,
+          1584,
+          1585,
+          1586,
+          1587,
+          1588,
+          1589,
+          1591,
+          1592,
+          1593,
+          1594,
+          1595,
+          1597,
+          1599,
+          1607,
+          1608
+        ],
+        "missing": [
+          673
+        ],
+        "partial": [
+          672
+        ],
+        "ranges": [
+          [
+            672,
+            685
+          ],
+          [
+            1582,
+            1608
+          ]
+        ],
+        "missing_branches": [
+          [
+            672,
+            673
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 94,
+    "killed": 89,
+    "survived": 5,
+    "score": 94.7,
+    "by_status": {
+      "killed": 89,
+      "survived": 5
+    },
+    "seconds": 69.7,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_1",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def __init__(self, msg, tb=None, expected=False, cause=None, video_id=None):\n+def __init__(self, msg, tb=None, expected=True, cause=None, video_id=None):\n     \"\"\" tb, if given, is the original traceback (so that it can be printed out).\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\""
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_2",
+        "status": "survived",
+        "function": "ExtractorError.__init__",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\"\n \n-    if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+    if sys.exc_info()[1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n         msg = video_id + ': ' + msg"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_3",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\"\n \n-    if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+    if sys.exc_info()[0] not in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n         msg = video_id + ': ' + msg"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_4",
+        "status": "survived",
+        "function": "ExtractorError.__init__",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         \"\"\"\n \n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n-        expected = True\n+        expected = None\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_5",
+        "status": "survived",
+        "function": "ExtractorError.__init__",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         \"\"\"\n \n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n-        expected = True\n+        expected = False\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_6",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n \n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n-    if video_id is not None:\n+    if video_id is None:\n         msg = video_id + ': ' + msg\n     if cause:\n         msg += u' (caused by %r)' % cause"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_7",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n-        msg = video_id + ': ' + msg\n+        msg = None\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_8",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n-        msg = video_id + ': ' + msg\n+        msg = video_id + ': ' - msg\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_9",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n-        msg = video_id + ': ' + msg\n+        msg = video_id - ': ' + msg\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_10",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n         expected = True\n     if video_id is not None:\n-        msg = video_id + ': ' + msg\n+        msg = video_id + 'XX: XX' + msg\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_11",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:\n-        msg += u' (caused by %r)' % cause\n+        msg = u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_12",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:\n-        msg += u' (caused by %r)' % cause\n+        msg -= u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_13",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:\n-        msg += u' (caused by %r)' % cause\n+        msg += u' (caused by %r)' / cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_14",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:\n-        msg += u' (caused by %r)' % cause\n+        msg += u'XX (caused by %r)XX' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_15",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     if video_id is not None:\n         msg = video_id + ': ' + msg\n     if cause:\n-        msg += u' (caused by %r)' % cause\n+        msg += u' (CAUSED BY %R)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_16",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n         msg = video_id + ': ' + msg\n     if cause:\n         msg += u' (caused by %r)' % cause\n-    if not expected:\n+    if expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_17",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = None\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_18",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = msg - u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_19",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = msg + u'XX; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.XX'\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_20",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = msg + u'; please report this issue on https://yt-dl.org/bug . be sure to call youtube-dl with the --verbose flag and include its complete output. make sure you are using the latest version; type  youtube-dl -u  to update.'\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_21",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = msg + u'; PLEASE REPORT THIS ISSUE ON HTTPS://YT-DL.ORG/BUG . BE SURE TO CALL YOUTUBE-DL WITH THE --VERBOSE FLAG AND INCLUDE ITS COMPLETE OUTPUT. MAKE SURE YOU ARE USING THE LATEST VERSION; TYPE  YOUTUBE-DL -U  TO UPDATE.'\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_22",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         msg += u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n-    super(ExtractorError, self).__init__(msg)\n+    super(ExtractorError, self).__init__(None)\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_23",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         msg += u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n-    super(ExtractorError, self).__init__(msg)\n+    super(None, self).__init__(msg)\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_24",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         msg += u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n-    super(ExtractorError, self).__init__(msg)\n+    super(ExtractorError, None).__init__(msg)\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_25",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         msg += u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n-    super(ExtractorError, self).__init__(msg)\n+    super(self).__init__(msg)\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_26",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         msg += u' (caused by %r)' % cause\n     if not expected:\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n-    super(ExtractorError, self).__init__(msg)\n+    super(ExtractorError, ).__init__(msg)\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_27",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n     super(ExtractorError, self).__init__(msg)\n \n-    self.traceback = tb\n+    self.traceback = None\n     self.exc_info = sys.exc_info()  # preserve original exception\n     self.cause = cause\n     self.video_id = video_id"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_28",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,6 +14,6 @@\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb\n-    self.exc_info = sys.exc_info()  # preserve original exception\n+    self.exc_info = None  # preserve original exception\n     self.cause = cause\n     self.video_id = video_id"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_29",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,5 +15,5 @@\n \n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception\n-    self.cause = cause\n+    self.cause = None\n     self.video_id = video_id"
+      },
+      {
+        "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_30",
+        "status": "killed",
+        "function": "ExtractorError.__init__",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,4 +16,4 @@\n     self.traceback = tb\n     self.exc_info = sys.exc_info()  # preserve original exception\n     self.cause = cause\n-    self.video_id = video_id\n+    self.video_id = None"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_1",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        key = m.group(2)\n+        key = None\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_2",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        key = m.group(2)\n+        key = m.group(None)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_3",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        key = m.group(2)\n+        key = m.group(3)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_4",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         key = m.group(2)\n-        if key.startswith(\"'\"):\n+        if key.startswith(None):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_5",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         key = m.group(2)\n-        if key.startswith(\"'\"):\n+        if key.startswith(\"XX'XX\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_6",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     def fix_kv(m):\n         key = m.group(2)\n         if key.startswith(\"'\"):\n-            assert key.endswith(\"'\")\n+            assert key.endswith(None)\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_7",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     def fix_kv(m):\n         key = m.group(2)\n         if key.startswith(\"'\"):\n-            assert key.endswith(\"'\")\n+            assert key.endswith(\"XX'XX\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_8",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         key = m.group(2)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n-            assert '\"' not in key\n+            assert 'XX\"XX' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_9",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         key = m.group(2)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n-            assert '\"' not in key\n+            assert '\"' in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_10",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = None\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_11",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' / key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_12",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = 'XX\"%s\"XX' % key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_13",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%S\"' % key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_14",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[2:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_15",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:+1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_16",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:-2]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_17",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n-        elif not key.startswith('\"'):\n+        elif key.startswith('\"'):\n             key = '\"%s\"' % key\n \n         value = m.group(4)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_18",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n-        elif not key.startswith('\"'):\n+        elif not key.startswith(None):\n             key = '\"%s\"' % key\n \n         value = m.group(4)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_19",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,7 +5,7 @@\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n-        elif not key.startswith('\"'):\n+        elif not key.startswith('XX\"XX'):\n             key = '\"%s\"' % key\n \n         value = m.group(4)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_20",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = None\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_21",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' / key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_22",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = 'XX\"%s\"XX' % key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_23",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%S\"' % key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_24",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key\n \n-        value = m.group(4)\n+        value = None\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_25",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key\n \n-        value = m.group(4)\n+        value = m.group(None)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_26",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key\n \n-        value = m.group(4)\n+        value = m.group(5)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_27",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n             key = '\"%s\"' % key\n \n         value = m.group(4)\n-        if value.startswith(\"'\"):\n+        if value.startswith(None):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_28",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n             key = '\"%s\"' % key\n \n         value = m.group(4)\n-        if value.startswith(\"'\"):\n+        if value.startswith(\"XX'XX\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_29",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n \n         value = m.group(4)\n         if value.startswith(\"'\"):\n-            assert value.endswith(\"'\")\n+            assert value.endswith(None)\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_30",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n \n         value = m.group(4)\n         if value.startswith(\"'\"):\n-            assert value.endswith(\"'\")\n+            assert value.endswith(\"XX'XX\")\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_31",
+        "status": "survived",
+        "function": "js_to_json",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         value = m.group(4)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n-            assert '\"' not in value\n+            assert 'XX\"XX' not in value\n             value = '\"%s\"' % value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_32",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         value = m.group(4)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n-            assert '\"' not in value\n+            assert '\"' in value\n             value = '\"%s\"' % value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_33",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = None\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_34",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' / value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_35",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = 'XX\"%s\"XX' % value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_36",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%S\"' % value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_37",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[2:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_38",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:+1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_39",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:-2]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_40",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) - value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_41",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key - m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_42",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) - key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_43",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(None) + key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_44",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(2) + key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_45",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(None) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_46",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(4) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_47",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,13 +16,6 @@\n \n         return m.group(1) + key + m.group(3) + value\n \n-    res = re.sub(r'''(?x)\n-            ([{,]\\s*)\n-            (\"[^\"]*\"|\\'[^\\']*\\'|[a-z0-9A-Z]+)\n-            (:\\s*)\n-            ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n-                (?=\\[|\\{)\n-            )\n-        ''', fix_kv, code)\n+    res = None\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_48",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,13 +16,6 @@\n \n         return m.group(1) + key + m.group(3) + value\n \n-    res = re.sub(r'''(?x)\n-            ([{,]\\s*)\n-            (\"[^\"]*\"|\\'[^\\']*\\'|[a-z0-9A-Z]+)\n-            (:\\s*)\n-            ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n-                (?=\\[|\\{)\n-            )\n-        ''', fix_kv, code)\n+    res = re.sub(None, fix_kv, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_49",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,6 +23,6 @@\n             ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n                 (?=\\[|\\{)\n             )\n-        ''', fix_kv, code)\n+        ''', None, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_50",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,6 +23,6 @@\n             ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n                 (?=\\[|\\{)\n             )\n-        ''', fix_kv, code)\n+        ''', fix_kv, None)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_51",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,13 +16,6 @@\n \n         return m.group(1) + key + m.group(3) + value\n \n-    res = re.sub(r'''(?x)\n-            ([{,]\\s*)\n-            (\"[^\"]*\"|\\'[^\\']*\\'|[a-z0-9A-Z]+)\n-            (:\\s*)\n-            ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n-                (?=\\[|\\{)\n-            )\n-        ''', fix_kv, code)\n+    res = re.sub(fix_kv, code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_52",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,6 +23,6 @@\n             ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n                 (?=\\[|\\{)\n             )\n-        ''', fix_kv, code)\n+        ''', code)\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_53",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -23,6 +23,6 @@\n             ([0-9.]+|true|false|\"[^\"]*\"|\\'[^\\']*\\'|\n                 (?=\\[|\\{)\n             )\n-        ''', fix_kv, code)\n+        ''', fix_kv, )\n     res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_54",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = None\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_55",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(None, lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_56",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', None, res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_57",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), None)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_58",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_59",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_60",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), )\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_61",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r'XX,(\\s*\\])XX', lambda m: m.group(1), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_62",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: None, res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_63",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(None), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl.utils.x_js_to_json__mutmut_64",
+        "status": "killed",
+        "function": "js_to_json",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,5 +24,5 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(2), res)\n     return res"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 153,
+    "killed": 150,
+    "survived": 3,
+    "score": 98.0,
+    "by_status": {
+      "killed": 150,
+      "survived": 3
+    },
+    "seconds": 198.3,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_Sub:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id - ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_Sub:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' - msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_Sub:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg - u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_Sub:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) - key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_Sub:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key - m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_Sub:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) - value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_Mul:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id * ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_Mul:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' * msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_Mul:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg * u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_Mul:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) * key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_Mul:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key * m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_Mul:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) * value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_Div:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id / ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_Div:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' / msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_Div:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg / u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_Div:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) / key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_Div:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key / m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_Div:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) / value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_FloorDiv:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id // ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_FloorDiv:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' // msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_FloorDiv:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg // u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_FloorDiv:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) // key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_FloorDiv:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key // m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_FloorDiv:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) // value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_Mod:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id % ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_Mod:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' % msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_Mod:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg % u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_Mod:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) % key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_Mod:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key % m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_Mod:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) % value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_Pow:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id ** ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_Pow:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' ** msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_Pow:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg ** u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_Pow:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) ** key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_Pow:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key ** m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_Pow:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) ** value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_RShift:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id >> ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_RShift:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' >> msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_RShift:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg >> u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_RShift:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) >> key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_RShift:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key >> m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_RShift:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) >> value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_LShift:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id << ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_LShift:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' << msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_LShift:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg << u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_LShift:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) << key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_LShift:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key << m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_LShift:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) << value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_BitOr:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id | ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_BitOr:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' | msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_BitOr:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg | u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_BitOr:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) | key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_BitOr:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key | m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_BitOr:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) | value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_BitAnd:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id & ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_BitAnd:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' & msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_BitAnd:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg & u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_BitAnd:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) & key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_BitAnd:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key & m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_BitAnd:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) & value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:27:core/ReplaceBinaryOperator_Add_BitXor:7",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id ^ ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:675:34:core/ReplaceBinaryOperator_Add_BitXor:8",
+        "function": "__init__",
+        "line": 675,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -672,7 +672,7 @@\n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n-            msg = video_id + ': ' + msg\n+            msg = video_id + ': ' ^ msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:"
+      },
+      {
+        "id": "youtube_dl/utils.py:679:22:core/ReplaceBinaryOperator_Add_BitXor:9",
+        "function": "__init__",
+        "line": 679,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -676,7 +676,7 @@\n         if cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n-            msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+            msg = msg ^ u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)\n \n         self.traceback = tb"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:26:core/ReplaceBinaryOperator_Add_BitXor:23",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) ^ key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:32:core/ReplaceBinaryOperator_Add_BitXor:24",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key ^ m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:45:core/ReplaceBinaryOperator_Add_BitXor:25",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group(3) ^ value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_Add:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' + cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_Add:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' + key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_Add:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' + key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_Add:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' + value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_Sub:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' - cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_Sub:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' - key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_Sub:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' - key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_Sub:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' - value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_Mul:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' * cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_Mul:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' * key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_Mul:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' * key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_Mul:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' * value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_Div:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' / cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_Div:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' / key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_Div:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' / key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_Div:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' / value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_FloorDiv:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' // cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_FloorDiv:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' // key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_FloorDiv:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' // key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_FloorDiv:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' // value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_Pow:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' ** cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_Pow:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' ** key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_Pow:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' ** key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_Pow:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' ** value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_RShift:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' >> cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_RShift:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' >> key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_RShift:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' >> key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_RShift:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' >> value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_LShift:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' << cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_LShift:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' << key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_LShift:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' << key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_LShift:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' << value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_BitOr:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' | cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_BitOr:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' | key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_BitOr:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' | key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_BitOr:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' | value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_BitAnd:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' & cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_BitAnd:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' & key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_BitAnd:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' & key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_BitAnd:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' & value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:677:38:core/ReplaceBinaryOperator_Mod_BitXor:12",
+        "function": "__init__",
+        "line": 677,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -674,7 +674,7 @@\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n-            msg += u' (caused by %r)' % cause\n+            msg += u' (caused by %r)' ^ cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:25:core/ReplaceBinaryOperator_Mod_BitXor:20",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' ^ key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1589:25:core/ReplaceBinaryOperator_Mod_BitXor:21",
+        "function": "fix_kv",
+        "line": 1589,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1586,7 +1586,7 @@\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n-            key = '\"%s\"' % key\n+            key = '\"%s\"' ^ key\n \n         value = m.group(4)\n         if value.startswith(\"'\"):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:27:core/ReplaceBinaryOperator_Mod_BitXor:22",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' ^ value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:674:20:core/ReplaceComparisonOperator_IsNot_Is:2",
+        "function": "__init__",
+        "line": 674,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -671,7 +671,7 @@\n \n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n-        if video_id is not None:\n+        if video_id is None:\n             msg = video_id + ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:33:core/ReplaceUnaryOperator_USub_UAdd:14",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:+1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:37:core/ReplaceUnaryOperator_USub_UAdd:15",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:+1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:33:core/ReplaceUnaryOperator_USub_Invert:14",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:~1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:37:core/ReplaceUnaryOperator_USub_Invert:15",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:~1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:33:core/ReplaceUnaryOperator_USub_Not:14",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:not 1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:37:core/ReplaceUnaryOperator_USub_Not:15",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:not 1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:33:core/ReplaceUnaryOperator_Delete_USub:14",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:37:core/ReplaceUnaryOperator_Delete_USub:15",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:678:11:core/ReplaceUnaryOperator_Delete_Not:9",
+        "function": "__init__",
+        "line": 678,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -675,7 +675,7 @@\n             msg = video_id + ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n-        if not expected:\n+        if  expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1588:13:core/ReplaceUnaryOperator_Delete_Not:23",
+        "function": "fix_kv",
+        "line": 1588,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1585,7 +1585,7 @@\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n-        elif not key.startswith('\"'):\n+        elif  key.startswith('\"'):\n             key = '\"%s\"' % key\n \n         value = m.group(4)"
+      },
+      {
+        "id": "youtube_dl/utils.py:672:11:core/AddNot:78",
+        "function": "__init__",
+        "line": 672,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -669,7 +669,7 @@\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\"\n \n-        if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+        if not sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n             msg = video_id + ': ' + msg"
+      },
+      {
+        "id": "youtube_dl/utils.py:674:11:core/AddNot:79",
+        "function": "__init__",
+        "line": 674,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -671,7 +671,7 @@\n \n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n-        if video_id is not None:\n+        if not video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause"
+      },
+      {
+        "id": "youtube_dl/utils.py:676:11:core/AddNot:80",
+        "function": "__init__",
+        "line": 676,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -673,7 +673,7 @@\n             expected = True\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n-        if cause:\n+        if not cause:\n             msg += u' (caused by %r)' % cause\n         if not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'"
+      },
+      {
+        "id": "youtube_dl/utils.py:678:11:core/AddNot:81",
+        "function": "__init__",
+        "line": 678,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -675,7 +675,7 @@\n             msg = video_id + ': ' + msg\n         if cause:\n             msg += u' (caused by %r)' % cause\n-        if not expected:\n+        if not not expected:\n             msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n         super(ExtractorError, self).__init__(msg)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1584:11:core/AddNot:183",
+        "function": "fix_kv",
+        "line": 1584,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1581,7 +1581,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         key = m.group(2)\n-        if key.startswith(\"'\"):\n+        if not key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]"
+      },
+      {
+        "id": "youtube_dl/utils.py:1585:19:core/AddNot:184",
+        "function": "fix_kv",
+        "line": 1585,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1582,7 +1582,7 @@\n     def fix_kv(m):\n         key = m.group(2)\n         if key.startswith(\"'\"):\n-            assert key.endswith(\"'\")\n+            assert not key.endswith(\"'\")\n             assert '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:1586:19:core/AddNot:185",
+        "function": "fix_kv",
+        "line": 1586,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1583,7 +1583,7 @@\n         key = m.group(2)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n-            assert '\"' not in key\n+            assert not '\"' not in key\n             key = '\"%s\"' % key[1:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1592:11:core/AddNot:186",
+        "function": "fix_kv",
+        "line": 1592,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1589,7 +1589,7 @@\n             key = '\"%s\"' % key\n \n         value = m.group(4)\n-        if value.startswith(\"'\"):\n+        if not value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl/utils.py:1593:19:core/AddNot:187",
+        "function": "fix_kv",
+        "line": 1593,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1590,7 +1590,7 @@\n \n         value = m.group(4)\n         if value.startswith(\"'\"):\n-            assert value.endswith(\"'\")\n+            assert not value.endswith(\"'\")\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]"
+      },
+      {
+        "id": "youtube_dl/utils.py:1594:19:core/AddNot:188",
+        "function": "fix_kv",
+        "line": 1594,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1591,7 +1591,7 @@\n         value = m.group(4)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n-            assert '\"' not in value\n+            assert not '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:673:23:core/ReplaceTrueWithFalse:3",
+        "function": "__init__",
+        "line": 673,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -670,7 +670,7 @@\n         \"\"\"\n \n         if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n-            expected = True\n+            expected = False\n         if video_id is not None:\n             msg = video_id + ': ' + msg\n         if cause:"
+      },
+      {
+        "id": "youtube_dl/utils.py:667:46:core/ReplaceFalseWithTrue:14",
+        "function": "__init__",
+        "line": 667,
+        "operator": "core/ReplaceFalseWithTrue",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -664,7 +664,7 @@\n \n class ExtractorError(Exception):\n     \"\"\"Error during info extraction.\"\"\"\n-    def __init__(self, msg, tb=None, expected=False, cause=None, video_id=None):\n+    def __init__(self, msg, tb=None, expected=True, cause=None, video_id=None):\n         \"\"\" tb, if given, is the original traceback (so that it can be printed out).\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\""
+      },
+      {
+        "id": "youtube_dl/utils.py:672:26:core/NumberReplacer:152",
+        "function": "__init__",
+        "line": 672,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -669,7 +669,7 @@\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\"\n \n-        if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+        if sys.exc_info()[ 1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n             msg = video_id + ': ' + msg"
+      },
+      {
+        "id": "youtube_dl/utils.py:672:26:core/NumberReplacer:153",
+        "function": "__init__",
+        "line": 672,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -669,7 +669,7 @@\n         If expected is set, this is a normal error message and most likely not a bug in youtube-dl.\n         \"\"\"\n \n-        if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+        if sys.exc_info()[ -1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n             expected = True\n         if video_id is not None:\n             msg = video_id + ': ' + msg"
+      },
+      {
+        "id": "youtube_dl/utils.py:1583:22:core/NumberReplacer:328",
+        "function": "fix_kv",
+        "line": 1583,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1580,7 +1580,7 @@\n \n def js_to_json(code):\n     def fix_kv(m):\n-        key = m.group(2)\n+        key = m.group( 3)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1583:22:core/NumberReplacer:329",
+        "function": "fix_kv",
+        "line": 1583,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1580,7 +1580,7 @@\n \n def js_to_json(code):\n     def fix_kv(m):\n-        key = m.group(2)\n+        key = m.group( 1)\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:31:core/NumberReplacer:330",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[ 2:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:31:core/NumberReplacer:331",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[ 0:-1]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:34:core/NumberReplacer:332",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:- 2]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1587:34:core/NumberReplacer:333",
+        "function": "fix_kv",
+        "line": 1587,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1584,7 +1584,7 @@\n         if key.startswith(\"'\"):\n             assert key.endswith(\"'\")\n             assert '\"' not in key\n-            key = '\"%s\"' % key[1:-1]\n+            key = '\"%s\"' % key[1:- 0]\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key"
+      },
+      {
+        "id": "youtube_dl/utils.py:1591:24:core/NumberReplacer:334",
+        "function": "fix_kv",
+        "line": 1591,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1588,7 +1588,7 @@\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key\n \n-        value = m.group(4)\n+        value = m.group( 5)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1591:24:core/NumberReplacer:335",
+        "function": "fix_kv",
+        "line": 1591,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1588,7 +1588,7 @@\n         elif not key.startswith('\"'):\n             key = '\"%s\"' % key\n \n-        value = m.group(4)\n+        value = m.group( 3)\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:35:core/NumberReplacer:336",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[ 2:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:35:core/NumberReplacer:337",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[ 0:-1]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:38:core/NumberReplacer:338",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:- 2]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1595:38:core/NumberReplacer:339",
+        "function": "fix_kv",
+        "line": 1595,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1592,7 +1592,7 @@\n         if value.startswith(\"'\"):\n             assert value.endswith(\"'\")\n             assert '\"' not in value\n-            value = '\"%s\"' % value[1:-1]\n+            value = '\"%s\"' % value[1:- 0]\n \n         return m.group(1) + key + m.group(3) + value"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:23:core/NumberReplacer:340",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group( 2) + key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:23:core/NumberReplacer:341",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group( 0) + key + m.group(3) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:42:core/NumberReplacer:342",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group( 4) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1597:42:core/NumberReplacer:343",
+        "function": "fix_kv",
+        "line": 1597,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1594,7 +1594,7 @@\n             assert '\"' not in value\n             value = '\"%s\"' % value[1:-1]\n \n-        return m.group(1) + key + m.group(3) + value\n+        return m.group(1) + key + m.group( 2) + value\n \n     res = re.sub(r'''(?x)\n             ([{,]\\s*)"
+      },
+      {
+        "id": "youtube_dl/utils.py:1607:48:core/NumberReplacer:344",
+        "function": "js_to_json",
+        "line": 1607,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1604,7 +1604,7 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 2), res)\n     return res"
+      },
+      {
+        "id": "youtube_dl/utils.py:1607:48:core/NumberReplacer:345",
+        "function": "js_to_json",
+        "line": 1607,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1604,7 +1604,7 @@\n                 (?=\\[|\\{)\n             )\n         ''', fix_kv, code)\n-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 0), res)\n     return res"
+      }
+    ]
+  },
+  "seconds": 273.6
+}

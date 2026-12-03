@@ -1,0 +1,203 @@
+{
+  "tests": 18,
+  "failing": [
+    "test_round1_b1.test_tqdm_bool_no_iterable_or_total",
+    "test_round1_b1.test_tqdm_nonzero_no_iterable_or_total"
+  ],
+  "scope_lines": 262,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      955
+    ]
+  ],
+  "faulty_executed": [],
+  "tarantula": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        953,
+        0.8
+      ],
+      [
+        "tqdm/_tqdm.py",
+        954,
+        0.8
+      ],
+      [
+        "tqdm/_tqdm.py",
+        450,
+        0.6667
+      ],
+      [
+        "tqdm/_tqdm.py",
+        455,
+        0.6667
+      ],
+      [
+        "tqdm/_tqdm.py",
+        456,
+        0.6667
+      ],
+      [
+        "tqdm/_tqdm.py",
+        457,
+        0.6667
+      ],
+      [
+        "tqdm/_monitor.py",
+        33,
+        0.5
+      ],
+      [
+        "tqdm/_monitor.py",
+        34,
+        0.5
+      ],
+      [
+        "tqdm/_monitor.py",
+        35,
+        0.5
+      ],
+      [
+        "tqdm/_monitor.py",
+        36,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        953,
+        0.5774
+      ],
+      [
+        "tqdm/_tqdm.py",
+        954,
+        0.5774
+      ],
+      [
+        "tqdm/_tqdm.py",
+        450,
+        0.4472
+      ],
+      [
+        "tqdm/_tqdm.py",
+        455,
+        0.4472
+      ],
+      [
+        "tqdm/_tqdm.py",
+        456,
+        0.4472
+      ],
+      [
+        "tqdm/_tqdm.py",
+        457,
+        0.4472
+      ],
+      [
+        "tqdm/_tqdm.py",
+        90,
+        0.3333
+      ],
+      [
+        "tqdm/_tqdm.py",
+        91,
+        0.3333
+      ],
+      [
+        "tqdm/_tqdm.py",
+        94,
+        0.3333
+      ],
+      [
+        "tqdm/_tqdm.py",
+        95,
+        0.3333
+      ]
+    ]
+  },
+  "llm": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "named_rank": null,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        16
+      ],
+      [
+        "tqdm/_tqdm.py",
+        30
+      ],
+      [
+        "tqdm/_tqdm.py",
+        172
+      ],
+      [
+        "tqdm/_tqdm.py",
+        232
+      ],
+      [
+        "tqdm/_tqdm.py",
+        242
+      ],
+      [
+        "tqdm/_tqdm.py",
+        248
+      ],
+      [
+        "tqdm/_tqdm.py",
+        255
+      ],
+      [
+        "tqdm/_tqdm.py",
+        315
+      ],
+      [
+        "tqdm/_tqdm.py",
+        320
+      ],
+      [
+        "tqdm/_tqdm.py",
+        321
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 10,
+    "functions_cut": 18,
+    "tokens": 4975,
+    "seconds": 120.2
+  },
+  "status": "ok",
+  "bug": "tqdm-3",
+  "case": "mut-mutmut-tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10",
+    "function": "tqdm.__bool__",
+    "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -3,5 +3,5 @@\n         return self.total > 0\n     if self.iterable is None:\n         raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')\n     return bool(self.iterable)"
+  },
+  "seconds": 121.8
+}

@@ -1,0 +1,65 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 1,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1547,
+            "completion_tokens": 1240,
+            "total_tokens": 2787,
+            "eval_seconds": 0.0
+          },
+          "seconds": 228.7,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2804,
+            "completion_tokens": 591,
+            "total_tokens": 3395,
+            "eval_seconds": 117.0
+          },
+          "seconds": 121.7,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        res += int(m.group('secs'))\n+        res = int(m.group('secs'))",
+      "function": "parse_duration",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_duration__mutmut_38"
+        ]
+      },
+      "sid": "M1"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1226->1228    line 1226: if m.group('secs'):",
+  "final_passed": 13,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 6182,
+  "seconds": 356.9,
+  "status": "ok",
+  "bug": "youtube-dl-31",
+  "python": "3.12"
+}

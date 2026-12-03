@@ -1,0 +1,186 @@
+{
+  "tests": 38,
+  "failing": [
+    "test_generated.test_urljoin_normal",
+    "test_generated.test_urljoin_empty_base",
+    "test_generated.test_urljoin_none_base",
+    "test_generated.test_urljoin_invalid_path",
+    "test_generated.test_urljoin_invalid_base",
+    "test_generated.test_urljoin_boundary_path",
+    "test_generated.test_urljoin_boundary_base",
+    "test_generated.test_urljoin_idempotence",
+    "test_generated.test_urljoin_round_trip",
+    "test_round1_b1.test_urljoin_hypothesis",
+    "test_round1_b1.test_urljoin_mutant_M4",
+    "test_round1_b1.test_urljoin_mutant_M6",
+    "test_round1_b1.test_urljoin_mutant_M7",
+    "test_round1_b1.test_urljoin_mutant_M8",
+    "test_round1_b1.test_urljoin_mutant_M9",
+    "test_round1_b2.test_urljoin_normal",
+    "test_round1_b2.test_urljoin_empty_base",
+    "test_round1_b2.test_urljoin_none_base",
+    "test_round1_b2.test_urljoin_invalid_path",
+    "test_round1_b2.test_urljoin_boundary_path",
+    "test_round1_b2.test_urljoin_boundary_base",
+    "test_round1_b2.test_urljoin_idempotence",
+    "test_round1_b2.test_urljoin_round_trip",
+    "test_round1_b2.test_urljoin_mutant_M11",
+    "test_round1_b2.test_urljoin_mutant_M12",
+    "test_round1_b2.test_urljoin_mutant_M13",
+    "test_round1_b2.test_urljoin_mutant_M14",
+    "test_round1_b2.test_urljoin_mutant_M15",
+    "test_round1_b2.test_urljoin_mutant_M16",
+    "test_round2_b1.test_urljoin_normal_case"
+  ],
+  "scope_lines": 5,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1871
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1871
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1871,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1869,
+        0.6667
+      ],
+      [
+        "youtube_dl/utils.py",
+        1867,
+        0.5714
+      ],
+      [
+        "youtube_dl/utils.py",
+        1868,
+        0.1176
+      ],
+      [
+        "youtube_dl/utils.py",
+        1870,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1871,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1869,
+        0.9393
+      ],
+      [
+        "youtube_dl/utils.py",
+        1867,
+        0.9129
+      ],
+      [
+        "youtube_dl/utils.py",
+        1868,
+        0.1054
+      ],
+      [
+        "youtube_dl/utils.py",
+        1870,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1871
+      ],
+      [
+        "youtube_dl/utils.py",
+        1872
+      ],
+      [
+        "youtube_dl/utils.py",
+        1875
+      ],
+      [
+        "youtube_dl/utils.py",
+        1876
+      ],
+      [
+        "youtube_dl/utils.py",
+        1866
+      ],
+      [
+        "youtube_dl/utils.py",
+        1867
+      ],
+      [
+        "youtube_dl/utils.py",
+        1868
+      ],
+      [
+        "youtube_dl/utils.py",
+        1869
+      ],
+      [
+        "youtube_dl/utils.py",
+        1870
+      ],
+      [
+        "youtube_dl/utils.py",
+        1873
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1597,
+    "seconds": 41.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-13",
+  "case": "mut-mutmut-youtube_dl.utils.x_urljoin__mutmut_8",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_urljoin__mutmut_8",
+    "function": "urljoin",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -3,7 +3,7 @@\n         path = path.decode('utf-8')\n     if not isinstance(path, compat_str) or not path:\n         return None\n-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(None, path):\n         return path\n     if isinstance(base, bytes):\n         base = base.decode('utf-8')"
+  },
+  "seconds": 65.7
+}

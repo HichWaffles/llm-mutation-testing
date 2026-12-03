@@ -1,0 +1,144 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_unified_timestamp_empty_string",
+    "test_generated.test_unified_timestamp_invalid_format",
+    "test_round1_b1.test_unified_timestamp_empty_string",
+    "test_round1_b1.test_unified_timestamp_invalid_format",
+    "test_round1_b3.test_unified_timestamp_empty_string",
+    "test_round1_b4.test_unified_timestamp_empty_string",
+    "test_round1_b6.test_unified_timestamp_timezone_adjustment",
+    "test_round2_b2.test_unified_timestamp_empty_string"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1102
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1102
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1102,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1099,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1100,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1102,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1099,
+        0.7845
+      ],
+      [
+        "youtube_dl/utils.py",
+        1100,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1102
+      ],
+      [
+        "youtube_dl/utils.py",
+        1104
+      ],
+      [
+        "youtube_dl/utils.py",
+        1106
+      ],
+      [
+        "youtube_dl/utils.py",
+        1108
+      ],
+      [
+        "youtube_dl/utils.py",
+        1110
+      ],
+      [
+        "youtube_dl/utils.py",
+        1112
+      ],
+      [
+        "youtube_dl/utils.py",
+        1114
+      ],
+      [
+        "youtube_dl/utils.py",
+        1116
+      ],
+      [
+        "youtube_dl/utils.py",
+        1118
+      ],
+      [
+        "youtube_dl/utils.py",
+        1101
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1698,
+    "seconds": 52.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-5",
+  "case": "mut-mutmut-youtube_dl.utils.x_unified_timestamp__mutmut_5",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_unified_timestamp__mutmut_5",
+    "function": "unified_timestamp",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     if date_str is None:\n         return None\n \n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(',', None)\n \n     pm_delta = 12 if re.search(r'(?i)PM', date_str) else 0\n     timezone, date_str = extract_timezone(date_str)"
+  },
+  "seconds": 60.1
+}

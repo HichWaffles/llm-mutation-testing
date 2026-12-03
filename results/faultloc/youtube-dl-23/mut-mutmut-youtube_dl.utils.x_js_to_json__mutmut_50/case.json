@@ -1,0 +1,262 @@
+{
+  "tests": 127,
+  "failing": [
+    "test_round1_b1.test_js_to_json_mutant_M1",
+    "test_round1_b1.test_js_to_json_mutant_M2",
+    "test_round1_b1.test_js_to_json_mutant_M3",
+    "test_round1_b1.test_js_to_json_mutant_M4",
+    "test_round1_b1.test_js_to_json_mutant_M5",
+    "test_round1_b1.test_js_to_json_mutant_M6",
+    "test_round1_b1.test_js_to_json_mutant_M7",
+    "test_round1_b1.test_js_to_json_mutant_M8",
+    "test_round1_b1.test_js_to_json_mutant_M9",
+    "test_round1_b1.test_js_to_json_mutant_M10",
+    "test_round1_b1.test_js_to_json_string",
+    "test_round1_b12.test_js_to_json_string",
+    "test_round1_b12.test_js_to_json_fix_kv_and",
+    "test_round1_b12.test_js_to_json_fix_kv_xor3",
+    "test_round1_b2.test_js_to_json_string_special_characters",
+    "test_round1_b2.test_js_to_json_string_single_quote",
+    "test_round1_b2.test_js_to_json_string_double_quote",
+    "test_round1_b2.test_js_to_json_string_newline",
+    "test_round1_b2.test_js_to_json_string_carriage_return",
+    "test_round1_b2.test_js_to_json_string_tab",
+    "test_round1_b2.test_js_to_json_string_form_feed",
+    "test_round1_b2.test_js_to_json_string_backspace",
+    "test_round1_b3.test_js_to_json_string",
+    "test_round1_b3.test_js_to_json_string_with_escaped_chars",
+    "test_round1_b3.test_js_to_json_string_with_quotes",
+    "test_round1_b5.test_js_to_json_string",
+    "test_round1_b5.test_js_to_json_string_with_quotes",
+    "test_round1_b5.test_js_to_json_string_with_backslash",
+    "test_round1_b5.test_js_to_json_string_with_newline",
+    "test_round1_b5.test_js_to_json_string_with_carriage_return",
+    "test_round1_b5.test_js_to_json_string_with_tab",
+    "test_round1_b5.test_js_to_json_string_with_formfeed",
+    "test_round1_b5.test_js_to_json_string_with_backspace",
+    "test_round1_b5.test_js_to_json_string_with_unicode",
+    "test_round1_b5.test_js_to_json_string_with_leading_and_trailing_unicode",
+    "test_round1_b5.test_js_to_json_string_with_leading_and_trailing_hex",
+    "test_round1_b6.test_js_to_json_normal",
+    "test_round1_b6.test_js_to_json_string_escaping",
+    "test_round1_b6.test_js_to_json_mutant_M51",
+    "test_round1_b6.test_js_to_json_mutant_M52",
+    "test_round1_b6.test_js_to_json_mutant_M53",
+    "test_round1_b6.test_js_to_json_mutant_M54",
+    "test_round1_b6.test_js_to_json_mutant_M55",
+    "test_round1_b6.test_js_to_json_mutant_M56",
+    "test_round1_b6.test_js_to_json_mutant_M57",
+    "test_round1_b6.test_js_to_json_mutant_M58",
+    "test_round1_b6.test_js_to_json_mutant_M59",
+    "test_round1_b6.test_js_to_json_mutant_M60",
+    "test_round1_b7.test_js_to_json_string",
+    "test_round1_b9.test_js_to_json_mutant_M82",
+    "test_round1_b9.test_js_to_json_mutant_M83",
+    "test_round1_b9.test_js_to_json_mutant_M84",
+    "test_round1_b9.test_js_to_json_mutant_M87",
+    "test_round1_b9.test_js_to_json_mutant_M90",
+    "test_round2_b2.test_js_to_json_normal",
+    "test_round2_b2.test_js_to_json_string_with_leading_and_trailing_hex"
+  ],
+  "scope_lines": 22,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2119
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2119
+    ]
+  ],
+  "tarantula": {
+    "rank": 5.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.25,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2115,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2116,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2117,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2118,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2114,
+        0.9861
+      ],
+      [
+        "youtube_dl/utils.py",
+        2119,
+        0.9861
+      ],
+      [
+        "youtube_dl/utils.py",
+        2132,
+        0.7978
+      ],
+      [
+        "youtube_dl/utils.py",
+        2113,
+        0.7474
+      ],
+      [
+        "youtube_dl/utils.py",
+        2121,
+        0.7474
+      ],
+      [
+        "youtube_dl/utils.py",
+        2126,
+        0.7474
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0682,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2114,
+        0.9912
+      ],
+      [
+        "youtube_dl/utils.py",
+        2119,
+        0.9912
+      ],
+      [
+        "youtube_dl/utils.py",
+        2132,
+        0.8699
+      ],
+      [
+        "youtube_dl/utils.py",
+        2113,
+        0.8367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2121,
+        0.8367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2126,
+        0.8367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2127,
+        0.8367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2128,
+        0.8367
+      ],
+      [
+        "youtube_dl/utils.py",
+        2110,
+        0.8023
+      ],
+      [
+        "youtube_dl/utils.py",
+        2107,
+        0.7483
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 13,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5909,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2105
+      ],
+      [
+        "youtube_dl/utils.py",
+        2106
+      ],
+      [
+        "youtube_dl/utils.py",
+        2107
+      ],
+      [
+        "youtube_dl/utils.py",
+        2108
+      ],
+      [
+        "youtube_dl/utils.py",
+        2109
+      ],
+      [
+        "youtube_dl/utils.py",
+        2110
+      ],
+      [
+        "youtube_dl/utils.py",
+        2111
+      ],
+      [
+        "youtube_dl/utils.py",
+        2112
+      ],
+      [
+        "youtube_dl/utils.py",
+        2113
+      ],
+      [
+        "youtube_dl/utils.py",
+        2114
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 1955,
+    "seconds": 75.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-23",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_50",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_50",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n                 \"\\\\'\": \"'\",\n                 '\\\\\\n': '',\n                 '\\\\x': '\\\\u00',\n-            }.get(m.group(0), m.group(0)), v[1:-1])\n+            }.get(m.group(0), m.group(0)), v[2:-1])\n \n         INTEGER_TABLE = (\n             (r'^(0[xX][0-9a-fA-F]+)\\s*:?$', 16),"
+  },
+  "seconds": 94.4
+}

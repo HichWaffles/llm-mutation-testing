@@ -1,0 +1,202 @@
+{
+  "tests": 19,
+  "failing": [
+    "test_generated.test_js_to_json",
+    "test_round1_b1.test_js_to_json_true",
+    "test_round1_b1.test_js_to_json_false",
+    "test_round1_b1.test_js_to_json_null",
+    "test_round1_b1.test_js_to_json_string",
+    "test_round1_b2.test_js_to_json_single_quoted_string",
+    "test_round1_b2.test_js_to_json_missing_quotes",
+    "test_round1_b2.test_js_to_json_extra_comma",
+    "test_round1_b2.test_js_to_json_mutant_M13",
+    "test_round1_b2.test_js_to_json_mutant_M14",
+    "test_round1_b3.test_js_to_json_simple",
+    "test_round1_b3.test_js_to_json_complex",
+    "test_round2_b2.test_js_to_json_mutant_M11",
+    "test_round2_b2.test_js_to_json_mutant_M12",
+    "test_round2_b2.test_js_to_json_mutant_M13",
+    "test_round2_b2.test_js_to_json_mutant_M14"
+  ],
+  "scope_lines": 8,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1700
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1700
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.25,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1700,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1701,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1703,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1699,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1714,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1718,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1719,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1720,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.25,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1700,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1701,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1703,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1699,
+        0.9177
+      ],
+      [
+        "youtube_dl/utils.py",
+        1714,
+        0.9177
+      ],
+      [
+        "youtube_dl/utils.py",
+        1718,
+        0.9177
+      ],
+      [
+        "youtube_dl/utils.py",
+        1719,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1720,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.25,
+    "named_rank": 2,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1703
+      ],
+      [
+        "youtube_dl/utils.py",
+        1700
+      ],
+      [
+        "youtube_dl/utils.py",
+        1701
+      ],
+      [
+        "youtube_dl/utils.py",
+        1702
+      ],
+      [
+        "youtube_dl/utils.py",
+        1704
+      ],
+      [
+        "youtube_dl/utils.py",
+        1705
+      ],
+      [
+        "youtube_dl/utils.py",
+        1706
+      ],
+      [
+        "youtube_dl/utils.py",
+        1707
+      ],
+      [
+        "youtube_dl/utils.py",
+        1708
+      ],
+      [
+        "youtube_dl/utils.py",
+        1709
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 2024,
+    "seconds": 63.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-7",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_1",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_1",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def js_to_json(code):\n     def fix_kv(m):\n-        v = m.group(0)\n+        v = None\n         if v in ('true', 'false', 'null'):\n             return v\n         if v.startswith('\"'):"
+  },
+  "seconds": 69.2
+}

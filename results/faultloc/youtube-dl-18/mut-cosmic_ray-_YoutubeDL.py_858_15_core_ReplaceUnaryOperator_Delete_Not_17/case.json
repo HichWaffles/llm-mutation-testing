@@ -1,0 +1,208 @@
+{
+  "tests": 29,
+  "failing": [
+    "test_generated_p2.test_process_ie_result_url_transparent_with_none_info",
+    "test_round2_b10.test_process_ie_result_url_transparent_with_none_result"
+  ],
+  "scope_lines": 1151,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      858
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      858
+    ]
+  ],
+  "tarantula": {
+    "rank": 516.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.4487,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        440,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        441,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        449,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        450,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        451,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        452,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        453,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        472,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        473,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        486,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 5.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.0048,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        851,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        852,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        853,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        858,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        861,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        862,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        863,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        864,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        865,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        866,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0009,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        858
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        866
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        851
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        857
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        861
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        862
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        863
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        864
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        865
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        867
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 9,
+    "functions_cut": 165,
+    "tokens": 4552,
+    "seconds": 63.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-18",
+  "case": "mut-cosmic_ray-_YoutubeDL.py_858_15_core_ReplaceUnaryOperator_Delete_Not_17",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/YoutubeDL.py:858:15:core/ReplaceUnaryOperator_Delete_Not:17",
+    "function": "process_ie_result",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -855,7 +855,7 @@\n             # extract_info may return None when ignoreerrors is enabled and\n             # extraction failed with an error, don't crash and return early\n             # in this case\n-            if not info:\n+            if  info:\n                 return info\n \n             force_properties = dict("
+  },
+  "seconds": 73.8
+}

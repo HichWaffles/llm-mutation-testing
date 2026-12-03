@@ -1,0 +1,515 @@
+{
+  "bug": "youtube-dl-16",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:dfxp2srt"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2259,
+        "completion_tokens": 1378,
+        "total_tokens": 3637,
+        "eval_seconds": 245.9
+      },
+      "seconds": 268.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 2,
+      "failed": 12,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4957,
+        "completion_tokens": 1379,
+        "total_tokens": 6336,
+        "eval_seconds": 299.2
+      },
+      "seconds": 440.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 1
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4957,
+        "completion_tokens": 318,
+        "total_tokens": 5275,
+        "eval_seconds": 62.5
+      },
+      "seconds": 62.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 2,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3412,
+        "completion_tokens": 314,
+        "total_tokens": 3726,
+        "eval_seconds": 58.1
+      },
+      "seconds": 113.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 2,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2279,
+        "completion_tokens": 2530,
+        "total_tokens": 4809,
+        "eval_seconds": 491.7
+      },
+      "seconds": 552.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 5093,
+        "completion_tokens": 2479,
+        "total_tokens": 7572,
+        "eval_seconds": 549.4
+      },
+      "seconds": 599.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 5375,
+        "completion_tokens": 2252,
+        "total_tokens": 7627,
+        "eval_seconds": 495.2
+      },
+      "seconds": 661.1,
+      "finish_reason": "length",
+      "temperature": 0.2,
+      "salvaged": "length",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4790,
+        "completion_tokens": 2480,
+        "total_tokens": 7270,
+        "eval_seconds": 0.0
+      },
+      "seconds": 593.4,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 2
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 3008,
+        "completion_tokens": 1400,
+        "total_tokens": 4408,
+        "eval_seconds": 0.0
+      },
+      "seconds": 314.5,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "no_parseable_code",
+      "part": 3
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2279,
+        "completion_tokens": 574,
+        "total_tokens": 2853,
+        "eval_seconds": 101.9
+      },
+      "seconds": 102.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 3
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3103,
+        "completion_tokens": 566,
+        "total_tokens": 3669,
+        "eval_seconds": 106.1
+      },
+      "seconds": 141.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 3
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3083,
+        "completion_tokens": 877,
+        "total_tokens": 3960,
+        "eval_seconds": 169.7
+      },
+      "seconds": 171.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 3
+    }
+  ],
+  "pruned": [
+    "test_dfxp2srt_hypothesis"
+  ],
+  "target_lines": 159,
+  "chunks": [
+    {
+      "file": "youtube_dl/utils.py",
+      "module": "youtube_dl.utils",
+      "qualname": "dfxp2srt",
+      "start": 2574,
+      "end": 2605,
+      "index": 1,
+      "of": 3,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/utils.py",
+      "module": "youtube_dl.utils",
+      "qualname": "dfxp2srt",
+      "start": 2606,
+      "end": 2669,
+      "index": 2,
+      "of": 3,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/utils.py",
+      "module": "youtube_dl.utils",
+      "qualname": "dfxp2srt",
+      "start": 2670,
+      "end": 2732,
+      "index": 3,
+      "of": 3,
+      "whole": false
+    }
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "of": 3,
+      "qualname": "dfxp2srt",
+      "lines": [
+        2574,
+        2605
+      ],
+      "file": "test_generated_p1.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2259,
+            "completion_tokens": 1378,
+            "total_tokens": 3637,
+            "eval_seconds": 245.9
+          },
+          "seconds": 268.4,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 2,
+          "failed": 12,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4957,
+            "completion_tokens": 1379,
+            "total_tokens": 6336,
+            "eval_seconds": 299.2
+          },
+          "seconds": 440.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4957,
+            "completion_tokens": 318,
+            "total_tokens": 5275,
+            "eval_seconds": 62.5
+          },
+          "seconds": 62.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 2,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3412,
+            "completion_tokens": 314,
+            "total_tokens": 3726,
+            "eval_seconds": 58.1
+          },
+          "seconds": 113.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 2,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_dfxp2srt_hypothesis"
+      ],
+      "final_passed": 2,
+      "final_failed": 0,
+      "seconds": 915.7,
+      "tokens": 18974,
+      "status": "ok"
+    },
+    {
+      "part": 2,
+      "of": 3,
+      "qualname": "dfxp2srt",
+      "lines": [
+        2606,
+        2669
+      ],
+      "file": "test_generated_p2.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2279,
+            "completion_tokens": 2530,
+            "total_tokens": 4809,
+            "eval_seconds": 491.7
+          },
+          "seconds": 552.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 5093,
+            "completion_tokens": 2479,
+            "total_tokens": 7572,
+            "eval_seconds": 549.4
+          },
+          "seconds": 599.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 5375,
+            "completion_tokens": 2252,
+            "total_tokens": 7627,
+            "eval_seconds": 495.2
+          },
+          "seconds": 661.1,
+          "finish_reason": "length",
+          "temperature": 0.2,
+          "salvaged": "length",
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4790,
+            "completion_tokens": 2480,
+            "total_tokens": 7270,
+            "eval_seconds": 0.0
+          },
+          "seconds": 593.4,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 2417.3,
+      "tokens": 27278,
+      "status": "collection_error"
+    },
+    {
+      "part": 3,
+      "of": 3,
+      "qualname": "dfxp2srt",
+      "lines": [
+        2670,
+        2732
+      ],
+      "file": "test_generated_p3.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 3008,
+            "completion_tokens": 1400,
+            "total_tokens": 4408,
+            "eval_seconds": 0.0
+          },
+          "seconds": 314.5,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "result": "no_parseable_code"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2279,
+            "completion_tokens": 574,
+            "total_tokens": 2853,
+            "eval_seconds": 101.9
+          },
+          "seconds": 102.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3103,
+            "completion_tokens": 566,
+            "total_tokens": 3669,
+            "eval_seconds": 106.1
+          },
+          "seconds": 141.7,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3083,
+            "completion_tokens": 877,
+            "total_tokens": 3960,
+            "eval_seconds": 169.7
+          },
+          "seconds": 171.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 752.7,
+      "tokens": 14890,
+      "status": "collection_error"
+    }
+  ],
+  "final_passed": 2,
+  "final_failed": 0,
+  "seconds": 4088.0,
+  "parts_ok": 1,
+  "tokens": 61142,
+  "status": "ok"
+}

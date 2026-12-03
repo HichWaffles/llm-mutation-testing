@@ -1,0 +1,1076 @@
+{
+  "bug": "youtube-dl-2",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.extractor.common:InfoExtractor._parse_mpd_formats"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1079,
+        "completion_tokens": 920,
+        "total_tokens": 1999,
+        "eval_seconds": 0.0
+      },
+      "seconds": 206.5,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 1,
+      "failed": 11,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2424,
+        "completion_tokens": 429,
+        "total_tokens": 2853,
+        "eval_seconds": 77.1
+      },
+      "seconds": 82.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 1
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1443,
+        "completion_tokens": 435,
+        "total_tokens": 1878,
+        "eval_seconds": 74.0
+      },
+      "seconds": 91.9,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 1,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1851,
+        "completion_tokens": 498,
+        "total_tokens": 2349,
+        "eval_seconds": 86.4
+      },
+      "seconds": 117.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 1
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1528,
+        "completion_tokens": 839,
+        "total_tokens": 2367,
+        "eval_seconds": 141.9
+      },
+      "seconds": 149.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2695,
+        "completion_tokens": 833,
+        "total_tokens": 3528,
+        "eval_seconds": 150.3
+      },
+      "seconds": 164.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3018,
+        "completion_tokens": 839,
+        "total_tokens": 3857,
+        "eval_seconds": 157.7
+      },
+      "seconds": 178.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2695,
+        "completion_tokens": 841,
+        "total_tokens": 3536,
+        "eval_seconds": 151.6
+      },
+      "seconds": 230.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1587,
+        "completion_tokens": 1206,
+        "total_tokens": 2793,
+        "eval_seconds": 208.4
+      },
+      "seconds": 213.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 3
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3135,
+        "completion_tokens": 1202,
+        "total_tokens": 4337,
+        "eval_seconds": 228.2
+      },
+      "seconds": 234.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 3
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3130,
+        "completion_tokens": 1196,
+        "total_tokens": 4326,
+        "eval_seconds": 219.8
+      },
+      "seconds": 259.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3451,
+        "completion_tokens": 1196,
+        "total_tokens": 4647,
+        "eval_seconds": 231.6
+      },
+      "seconds": 271.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 3
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1445,
+        "completion_tokens": 1719,
+        "total_tokens": 3164,
+        "eval_seconds": 293.4
+      },
+      "seconds": 328.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 4
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3478,
+        "completion_tokens": 1715,
+        "total_tokens": 5193,
+        "eval_seconds": 355.5
+      },
+      "seconds": 369.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3872,
+        "completion_tokens": 1715,
+        "total_tokens": 5587,
+        "eval_seconds": 337.5
+      },
+      "seconds": 397.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 4
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3872,
+        "completion_tokens": 480,
+        "total_tokens": 4352,
+        "eval_seconds": 94.1
+      },
+      "seconds": 94.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1281,
+        "completion_tokens": 617,
+        "total_tokens": 1898,
+        "eval_seconds": 102.9
+      },
+      "seconds": 134.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 5
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2221,
+        "completion_tokens": 614,
+        "total_tokens": 2835,
+        "eval_seconds": 104.2
+      },
+      "seconds": 121.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 5,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2591,
+        "completion_tokens": 614,
+        "total_tokens": 3205,
+        "eval_seconds": 110.7
+      },
+      "seconds": 114.5,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 5
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2591,
+        "completion_tokens": 375,
+        "total_tokens": 2966,
+        "eval_seconds": 68.5
+      },
+      "seconds": 68.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 2,
+      "collection_error": false,
+      "part": 5
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1170,
+        "completion_tokens": 873,
+        "total_tokens": 2043,
+        "eval_seconds": 146.5
+      },
+      "seconds": 181.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2628,
+        "completion_tokens": 873,
+        "total_tokens": 3501,
+        "eval_seconds": 156.4
+      },
+      "seconds": 167.8,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 6
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2628,
+        "completion_tokens": 1200,
+        "total_tokens": 3828,
+        "eval_seconds": 221.1
+      },
+      "seconds": 221.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2956,
+        "completion_tokens": 1033,
+        "total_tokens": 3989,
+        "eval_seconds": 193.8
+      },
+      "seconds": 198.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2956,
+        "completion_tokens": 1033,
+        "total_tokens": 3989,
+        "eval_seconds": 193.8
+      },
+      "seconds": 198.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "no_parseable_code",
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 6
+    }
+  ],
+  "pruned": [
+    "test_extract_multisegment_info_common_attributes",
+    "test_extract_multisegment_info_initialization",
+    "test_extract_multisegment_info_segment_list",
+    "test_extract_multisegment_info_segment_template",
+    "test_parse_mpd_formats_part3",
+    "test_parse_mpd_formats_part3_with_base_url",
+    "test_parse_mpd_formats",
+    "test_parse_mpd_formats",
+    "test_parse_mpd_formats_no_fragments",
+    "test_parse_mpd_formats_with_initialization_url",
+    "test_parse_mpd_formats_with_multiple_representations"
+  ],
+  "target_lines": 268,
+  "chunks": [
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1753,
+      "end": 1770,
+      "index": 1,
+      "of": 6,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1771,
+      "end": 1852,
+      "index": 2,
+      "of": 6,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1853,
+      "end": 1910,
+      "index": 3,
+      "of": 6,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1911,
+      "end": 1962,
+      "index": 4,
+      "of": 6,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1963,
+      "end": 1995,
+      "index": 5,
+      "of": 6,
+      "whole": false
+    },
+    {
+      "file": "youtube_dl/extractor/common.py",
+      "module": "youtube_dl.extractor.common",
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "start": 1996,
+      "end": 2020,
+      "index": 6,
+      "of": 6,
+      "whole": false
+    }
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1753,
+        1770
+      ],
+      "file": "test_generated_p1.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1079,
+            "completion_tokens": 920,
+            "total_tokens": 1999,
+            "eval_seconds": 0.0
+          },
+          "seconds": 206.5,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "salvaged": "loop",
+          "passed": 1,
+          "failed": 11,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2424,
+            "completion_tokens": 429,
+            "total_tokens": 2853,
+            "eval_seconds": 77.1
+          },
+          "seconds": 82.3,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1443,
+            "completion_tokens": 435,
+            "total_tokens": 1878,
+            "eval_seconds": 74.0
+          },
+          "seconds": 91.9,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 1,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1851,
+            "completion_tokens": 498,
+            "total_tokens": 2349,
+            "eval_seconds": 86.4
+          },
+          "seconds": 117.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 512.4,
+      "tokens": 9079,
+      "status": "collection_error"
+    },
+    {
+      "part": 2,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1771,
+        1852
+      ],
+      "file": "test_generated_p2.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1528,
+            "completion_tokens": 839,
+            "total_tokens": 2367,
+            "eval_seconds": 141.9
+          },
+          "seconds": 149.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2695,
+            "completion_tokens": 833,
+            "total_tokens": 3528,
+            "eval_seconds": 150.3
+          },
+          "seconds": 164.3,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3018,
+            "completion_tokens": 839,
+            "total_tokens": 3857,
+            "eval_seconds": 157.7
+          },
+          "seconds": 178.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2695,
+            "completion_tokens": 841,
+            "total_tokens": 3536,
+            "eval_seconds": 151.6
+          },
+          "seconds": 230.4,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 4,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_extract_multisegment_info_common_attributes",
+        "test_extract_multisegment_info_initialization",
+        "test_extract_multisegment_info_segment_list",
+        "test_extract_multisegment_info_segment_template"
+      ],
+      "final_passed": 0,
+      "final_failed": 0,
+      "seconds": 750.0,
+      "tokens": 13288,
+      "status": "empty"
+    },
+    {
+      "part": 3,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1853,
+        1910
+      ],
+      "file": "test_generated_p3.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1587,
+            "completion_tokens": 1206,
+            "total_tokens": 2793,
+            "eval_seconds": 208.4
+          },
+          "seconds": 213.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3135,
+            "completion_tokens": 1202,
+            "total_tokens": 4337,
+            "eval_seconds": 228.2
+          },
+          "seconds": 234.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3130,
+            "completion_tokens": 1196,
+            "total_tokens": 4326,
+            "eval_seconds": 219.8
+          },
+          "seconds": 259.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 6,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3451,
+            "completion_tokens": 1196,
+            "total_tokens": 4647,
+            "eval_seconds": 231.6
+          },
+          "seconds": 271.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        }
+      ],
+      "pruned": [
+        "test_parse_mpd_formats_part3",
+        "test_parse_mpd_formats_part3_with_base_url"
+      ],
+      "final_passed": 0,
+      "final_failed": 0,
+      "seconds": 992.0,
+      "tokens": 16103,
+      "status": "empty"
+    },
+    {
+      "part": 4,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1911,
+        1962
+      ],
+      "file": "test_generated_p4.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1445,
+            "completion_tokens": 1719,
+            "total_tokens": 3164,
+            "eval_seconds": 293.4
+          },
+          "seconds": 328.1,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3478,
+            "completion_tokens": 1715,
+            "total_tokens": 5193,
+            "eval_seconds": 355.5
+          },
+          "seconds": 369.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 6,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3872,
+            "completion_tokens": 1715,
+            "total_tokens": 5587,
+            "eval_seconds": 337.5
+          },
+          "seconds": 397.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3872,
+            "completion_tokens": 480,
+            "total_tokens": 4352,
+            "eval_seconds": 94.1
+          },
+          "seconds": 94.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 1,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_parse_mpd_formats"
+      ],
+      "final_passed": 0,
+      "final_failed": 0,
+      "seconds": 1202.2,
+      "tokens": 18296,
+      "status": "empty"
+    },
+    {
+      "part": 5,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1963,
+        1995
+      ],
+      "file": "test_generated_p5.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1281,
+            "completion_tokens": 617,
+            "total_tokens": 1898,
+            "eval_seconds": 102.9
+          },
+          "seconds": 134.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2221,
+            "completion_tokens": 614,
+            "total_tokens": 2835,
+            "eval_seconds": 104.2
+          },
+          "seconds": 121.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 5,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2591,
+            "completion_tokens": 614,
+            "total_tokens": 3205,
+            "eval_seconds": 110.7
+          },
+          "seconds": 114.5,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2591,
+            "completion_tokens": 375,
+            "total_tokens": 2966,
+            "eval_seconds": 68.5
+          },
+          "seconds": 68.7,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 2,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_parse_mpd_formats"
+      ],
+      "final_passed": 0,
+      "final_failed": 0,
+      "seconds": 450.6,
+      "tokens": 10904,
+      "status": "empty"
+    },
+    {
+      "part": 6,
+      "of": 6,
+      "qualname": "InfoExtractor._parse_mpd_formats",
+      "lines": [
+        1996,
+        2020
+      ],
+      "file": "test_generated_p6.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 1170,
+            "completion_tokens": 873,
+            "total_tokens": 2043,
+            "eval_seconds": 146.5
+          },
+          "seconds": 181.7,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2628,
+            "completion_tokens": 873,
+            "total_tokens": 3501,
+            "eval_seconds": 156.4
+          },
+          "seconds": 167.8,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2628,
+            "completion_tokens": 1200,
+            "total_tokens": 3828,
+            "eval_seconds": 221.1
+          },
+          "seconds": 221.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2956,
+            "completion_tokens": 1033,
+            "total_tokens": 3989,
+            "eval_seconds": 193.8
+          },
+          "seconds": 198.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code",
+          "passed": 0,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2956,
+            "completion_tokens": 1033,
+            "total_tokens": 3989,
+            "eval_seconds": 193.8
+          },
+          "seconds": 198.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "result": "no_parseable_code",
+          "passed": 0,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_parse_mpd_formats_no_fragments",
+        "test_parse_mpd_formats_with_initialization_url",
+        "test_parse_mpd_formats_with_multiple_representations"
+      ],
+      "final_passed": 0,
+      "final_failed": 0,
+      "seconds": 783.6,
+      "tokens": 17350,
+      "status": "empty"
+    }
+  ],
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 4690.9,
+  "parts_ok": 0,
+  "tokens": 85020,
+  "status": "empty"
+}

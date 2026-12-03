@@ -1,0 +1,2768 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 153,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2169,
+            "completion_tokens": 1172,
+            "total_tokens": 3341,
+            "eval_seconds": 211.2
+          },
+          "seconds": 231.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4212,
+            "completion_tokens": 981,
+            "total_tokens": 5193,
+            "eval_seconds": 193.3
+          },
+          "seconds": 200.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_format_invalid_variables",
+        "test_format_meter_bar_format_invalid_variables_ascii_true",
+        "test_format_meter_bar_format_invalid_variables_unit_scale_true",
+        "test_format_meter_bar_format_specified",
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_inv_rate_int_div",
+        "test_format_meter_inv_rate_not_equal_one",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_n_equal_to_total",
+        "test_format_meter_n_greater_than_total",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_rate_none_or_elapsed",
+        "test_format_meter_remaining_uppercase",
+        "test_format_meter_total_empty_string",
+        "test_format_meter_with_total_and_ascii_custom_format_missing_l_bar_and_r_bar_and_bar_and_all_and_bar_and_r_bar_and_bar"
+      ],
+      "part": 1,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M41",
+        "M125",
+        "M133",
+        "M137",
+        "M153"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2070,
+            "completion_tokens": 1120,
+            "total_tokens": 3190,
+            "eval_seconds": 195.6
+          },
+          "seconds": 197.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4180,
+            "completion_tokens": 1468,
+            "total_tokens": 5648,
+            "eval_seconds": 296.1
+          },
+          "seconds": 301.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_format_specified",
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_inv_rate_int_div",
+        "test_format_meter_inv_rate_not_equal_one",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_n_equal_to_total",
+        "test_format_meter_n_greater_than_total",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_remaining_uppercase",
+        "test_format_meter_total_fmt_none_with_ascii",
+        "test_format_meter_total_fmt_none_with_ascii_custom_format"
+      ],
+      "part": 1,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b3.py",
+      "survivors": [
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M22",
+        "M23"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2138,
+            "completion_tokens": 932,
+            "total_tokens": 3070,
+            "eval_seconds": 164.2
+          },
+          "seconds": 167.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4021,
+            "completion_tokens": 696,
+            "total_tokens": 4717,
+            "eval_seconds": 130.6
+          },
+          "seconds": 136.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_ncols_large",
+        "test_format_meter_ncols_negative",
+        "test_format_meter_ncols_one",
+        "test_format_meter_ncols_zero",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_false",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_rate_inv_int_div",
+        "test_format_meter_rate_inv_not_equal_one",
+        "test_format_meter_rate_none",
+        "test_format_meter_rate_true",
+        "test_format_meter_remaining_uppercase"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b4.py",
+      "survivors": [
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30",
+        "M31",
+        "M32",
+        "M33"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1979,
+            "completion_tokens": 973,
+            "total_tokens": 2952,
+            "eval_seconds": 175.1
+          },
+          "seconds": 177.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3933,
+            "completion_tokens": 630,
+            "total_tokens": 4563,
+            "eval_seconds": 122.6
+          },
+          "seconds": 127.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_args_key_change",
+        "test_format_meter_bar_args_key_change_uppercase",
+        "test_format_meter_bar_args_key_change_with_ascii",
+        "test_format_meter_bar_args_key_change_with_custom_format",
+        "test_format_meter_bar_args_key_change_with_unit_scale"
+      ],
+      "part": 2,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b5.py",
+      "survivors": [
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M42",
+        "M43",
+        "M44"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2017,
+            "completion_tokens": 1025,
+            "total_tokens": 3042,
+            "eval_seconds": 179.2
+          },
+          "seconds": 181.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4285,
+            "completion_tokens": 1078,
+            "total_tokens": 5363,
+            "eval_seconds": 211.5
+          },
+          "seconds": 216.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_custom_bar_format",
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_remaining_uppercase",
+        "test_format_meter_with_total_and_ascii",
+        "test_format_meter_with_total_and_ascii_custom_format"
+      ],
+      "part": 2,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b6.py",
+      "survivors": [
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50",
+        "M51",
+        "M52",
+        "M53",
+        "M54"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1945,
+            "completion_tokens": 518,
+            "total_tokens": 2463,
+            "eval_seconds": 92.4
+          },
+          "seconds": 94.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3622,
+            "completion_tokens": 328,
+            "total_tokens": 3950,
+            "eval_seconds": 64.0
+          },
+          "seconds": 68.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_remaining_uppercase"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b7.py",
+      "survivors": [
+        "M55",
+        "M56",
+        "M57",
+        "M58",
+        "M59",
+        "M60",
+        "M61",
+        "M62",
+        "M63",
+        "M76"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2079,
+            "completion_tokens": 971,
+            "total_tokens": 3050,
+            "eval_seconds": 172.1
+          },
+          "seconds": 174.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3988,
+            "completion_tokens": 666,
+            "total_tokens": 4654,
+            "eval_seconds": 125.0
+          },
+          "seconds": 128.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_format_concat_mutant_M76",
+        "test_format_meter_desc_key",
+        "test_format_meter_ncols_condition_mutant_M60",
+        "test_format_meter_ncols_condition_mutant_M61",
+        "test_format_meter_ncols_condition_mutant_M62",
+        "test_format_meter_ncols_condition_mutant_M63"
+      ],
+      "part": 2,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b8.py",
+      "survivors": [
+        "M78",
+        "M80",
+        "M82",
+        "M84",
+        "M86",
+        "M88",
+        "M90",
+        "M92",
+        "M94",
+        "M96"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2015,
+            "completion_tokens": 838,
+            "total_tokens": 2853,
+            "eval_seconds": 151.0
+          },
+          "seconds": 153.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4034,
+            "completion_tokens": 928,
+            "total_tokens": 4962,
+            "eval_seconds": 182.9
+          },
+          "seconds": 187.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bitwise_and",
+        "test_format_meter_bitwise_or",
+        "test_format_meter_bitwise_xor",
+        "test_format_meter_division",
+        "test_format_meter_exponentiation",
+        "test_format_meter_integer_division",
+        "test_format_meter_left_shift",
+        "test_format_meter_modulus",
+        "test_format_meter_ncols_multiplication",
+        "test_format_meter_right_shift"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b9.py",
+      "survivors": [
+        "M97",
+        "M99",
+        "M101",
+        "M102",
+        "M104",
+        "M105",
+        "M108",
+        "M110",
+        "M114",
+        "M115"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2203,
+            "completion_tokens": 1260,
+            "total_tokens": 3463,
+            "eval_seconds": 222.7
+          },
+          "seconds": 225.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4344,
+            "completion_tokens": 1032,
+            "total_tokens": 5376,
+            "eval_seconds": 205.9
+          },
+          "seconds": 211.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_format_custom",
+        "test_format_meter_ncols_negative",
+        "test_format_meter_ncols_positive",
+        "test_format_meter_ncols_zero"
+      ],
+      "part": 2,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b10.py",
+      "survivors": [
+        "M117",
+        "M118",
+        "M120",
+        "M121",
+        "M126",
+        "M130",
+        "M131",
+        "M132",
+        "M134",
+        "M135"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2094,
+            "completion_tokens": 1332,
+            "total_tokens": 3426,
+            "eval_seconds": 242.2
+          },
+          "seconds": 244.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4437,
+            "completion_tokens": 1457,
+            "total_tokens": 5894,
+            "eval_seconds": 292.1
+          },
+          "seconds": 297.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_ncols_bitwise_and_with_bar_format_specified_missing_l_bar_and_r_bar_and_bar_and_all_and_bar_and_r_bar_and_bar",
+        "test_format_meter_ncols_bitwise_and_with_inv_rate_int_div",
+        "test_format_meter_ncols_bitwise_and_with_inv_rate_not_equal_one",
+        "test_format_meter_ncols_bitwise_and_with_n_equal_to_total",
+        "test_format_meter_ncols_bitwise_and_with_n_greater_than_total"
+      ],
+      "part": 2,
+      "tests_added": 14,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b11.py",
+      "survivors": [
+        "M136",
+        "M138",
+        "M140",
+        "M141",
+        "M142",
+        "M143",
+        "M144",
+        "M145",
+        "M146"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1984,
+            "completion_tokens": 1008,
+            "total_tokens": 2992,
+            "eval_seconds": 182.5
+          },
+          "seconds": 184.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4028,
+            "completion_tokens": 909,
+            "total_tokens": 4937,
+            "eval_seconds": 174.2
+          },
+          "seconds": 178.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_bar_args_none",
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_inv_rate_int_div",
+        "test_format_meter_inv_rate_not_equal_one",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_n_equal_to_total",
+        "test_format_meter_n_fmt_none",
+        "test_format_meter_n_greater_than_total",
+        "test_format_meter_ncols",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_rate_none",
+        "test_format_meter_rate_not_none",
+        "test_format_meter_remaining_uppercase",
+        "test_format_meter_total_fmt_none",
+        "test_format_meter_total_fmt_none_with_ascii"
+      ],
+      "part": 2,
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b12.py",
+      "survivors": [
+        "M64",
+        "M65",
+        "M66",
+        "M67",
+        "M68",
+        "M69",
+        "M70",
+        "M71",
+        "M72",
+        "M73"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1897,
+            "completion_tokens": 1495,
+            "total_tokens": 3392,
+            "eval_seconds": 268.4
+          },
+          "seconds": 271.2,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4498,
+            "completion_tokens": 1475,
+            "total_tokens": 5973,
+            "eval_seconds": 297.6
+          },
+          "seconds": 303.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_mutant_M64",
+        "test_format_meter_mutant_M65",
+        "test_format_meter_mutant_M66",
+        "test_format_meter_mutant_M67",
+        "test_format_meter_mutant_M69",
+        "test_format_meter_mutant_M70",
+        "test_format_meter_mutant_M71"
+      ],
+      "part": 3,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b13.py",
+      "survivors": [
+        "M74",
+        "M75",
+        "M77",
+        "M79",
+        "M81",
+        "M83",
+        "M85",
+        "M87",
+        "M89",
+        "M91"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1923,
+            "completion_tokens": 758,
+            "total_tokens": 2681,
+            "eval_seconds": 128.4
+          },
+          "seconds": 130.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3773,
+            "completion_tokens": 556,
+            "total_tokens": 4329,
+            "eval_seconds": 106.5
+          },
+          "seconds": 110.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_elapsed_uppercase",
+        "test_format_meter_l_bar_uppercase",
+        "test_format_meter_r_bar_uppercase",
+        "test_format_meter_rate_fmt_uppercase",
+        "test_format_meter_remaining_uppercase",
+        "test_format_meter_with_total_ascii_custom_format",
+        "test_format_meter_with_total_ascii_custom_format_missing_l_bar_and_r_bar_and_bar_and_all_and_bar_and_r_bar_and_bar"
+      ],
+      "part": 3,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b14.py",
+      "survivors": [
+        "M93",
+        "M95",
+        "M98",
+        "M100",
+        "M103",
+        "M106",
+        "M107",
+        "M109",
+        "M111",
+        "M112"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1908,
+            "completion_tokens": 583,
+            "total_tokens": 2491,
+            "eval_seconds": 103.9
+          },
+          "seconds": 105.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3631,
+            "completion_tokens": 999,
+            "total_tokens": 4630,
+            "eval_seconds": 191.4
+          },
+          "seconds": 196.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 3,
+      "tests_added": 13,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b15.py",
+      "survivors": [
+        "M113",
+        "M116",
+        "M119",
+        "M122",
+        "M123",
+        "M124",
+        "M127",
+        "M128",
+        "M129",
+        "M139"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1867,
+            "completion_tokens": 1607,
+            "total_tokens": 3474,
+            "eval_seconds": 285.9
+          },
+          "seconds": 287.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4581,
+            "completion_tokens": 1607,
+            "total_tokens": 6188,
+            "eval_seconds": 341.8
+          },
+          "seconds": 347.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_mutant_M113",
+        "test_format_meter_mutant_M116",
+        "test_format_meter_mutant_M119",
+        "test_format_meter_mutant_M122",
+        "test_format_meter_mutant_M123",
+        "test_format_meter_mutant_M124",
+        "test_format_meter_mutant_M127",
+        "test_format_meter_mutant_M128",
+        "test_format_meter_mutant_M129",
+        "test_format_meter_mutant_M139",
+        "test_format_meter_with_total_and_ascii",
+        "test_format_meter_with_total_and_ascii_custom_format",
+        "test_format_meter_with_total_and_ascii_custom_format_missing_l_bar_and_r_bar_and_bar_and_all_and_bar_and_r_bar_and_bar",
+        "test_format_meter_with_total_and_ascii_elapsed_uppercase",
+        "test_format_meter_with_total_and_ascii_l_bar_uppercase",
+        "test_format_meter_with_total_and_ascii_r_bar_uppercase",
+        "test_format_meter_with_total_and_ascii_rate_fmt_uppercase",
+        "test_format_meter_with_total_and_ascii_remaining_uppercase"
+      ],
+      "part": 3,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b16.py",
+      "survivors": [
+        "M147",
+        "M148",
+        "M149",
+        "M150",
+        "M151",
+        "M152"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1681,
+            "completion_tokens": 630,
+            "total_tokens": 2311,
+            "eval_seconds": 125.9
+          },
+          "seconds": 127.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3819,
+            "completion_tokens": 522,
+            "total_tokens": 4341,
+            "eval_seconds": 131.4
+          },
+          "seconds": 170.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_format_meter_ascii_char_change",
+        "test_format_meter_ascii_char_change_2",
+        "test_format_meter_unicode_char_change",
+        "test_format_meter_unicode_char_change_2",
+        "test_format_meter_whitespace_padding_change",
+        "test_format_meter_whitespace_padding_change_2"
+      ],
+      "part": 3,
+      "tests_added": 0,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "Empty string total is not handled as a special case"
+    },
+    {
+      "sid": "M2",
+      "reason": "Rate or elapsed is not handled as a special case"
+    },
+    {
+      "sid": "M3",
+      "reason": "Inv_rate comparison is not handled as a special case"
+    },
+    {
+      "sid": "M4",
+      "reason": "Inv_rate comparison is not handled as a special case"
+    },
+    {
+      "sid": "M5",
+      "reason": "Rate comparison is not handled as a special case"
+    },
+    {
+      "sid": "M6",
+      "reason": "Unit_scale comparison is not handled as a special case"
+    },
+    {
+      "sid": "M7",
+      "reason": "Inv_rate comparison is not handled as a special case"
+    },
+    {
+      "sid": "M8",
+      "reason": "Rate formatting is not handled as a special case"
+    },
+    {
+      "sid": "M9",
+      "reason": "Rate formatting is not handled as a special case"
+    },
+    {
+      "sid": "M10",
+      "reason": "N_fmt is not handled as a special case"
+    },
+    {
+      "sid": "M11",
+      "reason": "The mutant sets total_fmt to None, which is already the default behavior."
+    },
+    {
+      "sid": "M12",
+      "reason": "The mutant adds a condition that is always False, so it has no effect."
+    },
+    {
+      "sid": "M13",
+      "reason": "The mutant adds a condition that is always True, so it has no effect."
+    },
+    {
+      "sid": "M41",
+      "reason": "The mutant adds a condition that is always True, so it has no effect."
+    },
+    {
+      "sid": "M125",
+      "reason": "The mutant uses integer division instead of float division, which does not change the result."
+    },
+    {
+      "sid": "M133",
+      "reason": "The mutant negates the condition, which does not change the result."
+    },
+    {
+      "sid": "M137",
+      "reason": "The mutant negates the condition, which does not change the result."
+    },
+    {
+      "sid": "M153",
+      "reason": "The mutant removes the staticmethod decorator, which does not change the behavior."
+    },
+    {
+      "sid": "M14",
+      "reason": "The condition is always True, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M15",
+      "reason": "The condition is always False, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M16",
+      "reason": "The condition is always False, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M17",
+      "reason": "The condition is always True, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M18",
+      "reason": "The format specifier is case-insensitive, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M19",
+      "reason": "The condition is always False, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M20",
+      "reason": "The operation is not valid, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M21",
+      "reason": "The operation is not valid, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M22",
+      "reason": "The operation is not valid, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M23",
+      "reason": "The operation is not valid, so the mutant does not change behavior."
+    },
+    {
+      "sid": "M24",
+      "reason": "The key 'n' is replaced with 'XXnXX', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M25",
+      "reason": "The key 'n' is replaced with 'N', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M26",
+      "reason": "The key 'total' is replaced with 'XXtotalXX', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M27",
+      "reason": "The key 'total' is replaced with 'TOTAL', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M28",
+      "reason": "The key 'percentage' is replaced with 'XXpercentageXX', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M29",
+      "reason": "The key 'percentage' is replaced with 'PERCENTAGE', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M30",
+      "reason": "The key 'rate' is replaced with 'XXrateXX', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M31",
+      "reason": "The key 'rate' is replaced with 'RATE', which does not change the observable behaviour."
+    },
+    {
+      "sid": "M32",
+      "reason": "The condition (inv_rate is None) is replaced with (inv_rate is None) and False, which does not change the observable behaviour."
+    },
+    {
+      "sid": "M33",
+      "reason": "The condition (inv_rate is None) is replaced with (inv_rate is None) or True, which does not change the observable behaviour."
+    },
+    {
+      "sid": "M34",
+      "reason": "The condition is always True, so the mutant does not change the behavior."
+    },
+    {
+      "sid": "M35",
+      "reason": "The variable is renamed, but it does not change the behavior."
+    },
+    {
+      "sid": "M36",
+      "reason": "The variable is renamed in uppercase, but it does not change the behavior."
+    },
+    {
+      "sid": "M37",
+      "reason": "The variable is renamed in uppercase, but it does not change the behavior."
+    },
+    {
+      "sid": "M38",
+      "reason": "The variable is renamed in uppercase, but it does not change the behavior."
+    },
+    {
+      "sid": "M39",
+      "reason": "The condition is always False, so the mutant changes the behavior."
+    },
+    {
+      "sid": "M40",
+      "reason": "The condition is always True, so the mutant changes the behavior."
+    },
+    {
+      "sid": "M42",
+      "reason": "The variable is renamed, but it does not change the behavior."
+    },
+    {
+      "sid": "M43",
+      "reason": "The variable is renamed in uppercase, but it does not change the behavior."
+    },
+    {
+      "sid": "M44",
+      "reason": "The condition is always False, so the mutant changes the behavior."
+    },
+    {
+      "sid": "M45",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M46",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M47",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M48",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M49",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M50",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M51",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M52",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M53",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M54",
+      "reason": "The change does not affect the observable output."
+    },
+    {
+      "sid": "M97",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M99",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M101",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M102",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M104",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M105",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M108",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M110",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M114",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M115",
+      "reason": "The change does not affect the calculation of N_BARS."
+    },
+    {
+      "sid": "M74",
+      "reason": "The condition is always False, so the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M75",
+      "reason": "The condition is always True, so the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M77",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M79",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M81",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M83",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M85",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M87",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M89",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M91",
+      "reason": "The calculation of frac_bar is incorrect, but the original code and mutant produce the same output."
+    },
+    {
+      "sid": "M114",
+      "reason": "The mutant changes the logic of the frac_bar calculation, but the test cases above cover the boundary values and the other side of the condition."
+    },
+    {
+      "sid": "M114",
+      "reason": "The mutant changes the logic of the frac_bar calculation, but the test cases above cover the boundary values and the other side of the condition."
+    },
+    {
+      "sid": "M147",
+      "reason": "The change does not affect the output"
+    },
+    {
+      "sid": "M148",
+      "reason": "The change does not affect the output"
+    },
+    {
+      "sid": "M149",
+      "reason": "The change does not affect the output"
+    },
+    {
+      "sid": "M150",
+      "reason": "The change does not affect the output"
+    },
+    {
+      "sid": "M151",
+      "reason": "The change does not affect the output"
+    },
+    {
+      "sid": "M152",
+      "reason": "The change does not affect the output"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        total = None\n+        total = \"\"",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_8"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    if rate is None and elapsed:\n+    if rate is None or elapsed:",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_12"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:162:24:core/ReplaceAndWithOr:1"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    inv_rate = 1 / rate if (rate and (rate < 1)) else None\n+    inv_rate = 1 / rate if (rate and (rate <= 1)) else None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_22"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:164:47:core/ReplaceComparisonOperator_Lt_LtE:3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-    inv_rate = 1 / rate if (rate and (rate < 1)) else None\n+    inv_rate = 1 / rate if (rate and (rate < 2)) else None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_23"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:164:49:core/NumberReplacer:22"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                if rate else '?') \\\n+                if (rate) or True else '?') \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_30"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-                if unit_scale else\n+                if (unit_scale) and False else",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_31",
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_122"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    rate_fmt = ((format_sizeof(inv_rate if inv_rate else rate)\n+    rate_fmt = ((format_sizeof(inv_rate if (inv_rate) and False else rate)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_34"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-                '{0:5.2f}'.format(inv_rate if inv_rate else rate))\n+                '{0:5.2F}'.format(inv_rate if inv_rate else rate))",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_38"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-                if rate else '?') \\\n+                if rate else 'XX?XX') \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_41"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        n_fmt = format_sizeof(n)\n+        n_fmt = None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_51"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-        total_fmt = format_sizeof(total) if total else None\n+        total_fmt = None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_53"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-        total_fmt = format_sizeof(total) if total else None\n+        total_fmt = format_sizeof(total) if (total) and False else None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_54"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-        total_fmt = format_sizeof(total) if total else None\n+        total_fmt = format_sizeof(total) if (total) or True else None",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_55"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-                if rate else '?'\n+                if (rate) or True else '?'",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_68"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-                if rate else '?'\n+                if rate else 'XX?XX'",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_72"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-        l_bar = (prefix if prefix else '') + \\\n+        l_bar = (prefix if (prefix) and False else '') + \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_75"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-        l_bar = (prefix if prefix else '') + \\\n+        l_bar = (prefix if (prefix) or True else '') + \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_76"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-                '{0:3.0f}%|'.format(percentage)\n+                '{0:3.0F}%|'.format(percentage)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_80"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-        if ncols == 0:\n+        if ncols == 1:",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_94"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:194:24:core/NumberReplacer:26"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-            return l_bar[:-1] + r_bar[1:]\n+            return l_bar[:-1] - r_bar[1:]",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_95"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_Sub:13"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-            return l_bar[:-1] + r_bar[1:]\n+            return l_bar[:+1] + r_bar[1:]",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_96"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:30:core/ReplaceUnaryOperator_USub_UAdd:0"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-            return l_bar[:-1] + r_bar[1:]\n+            return l_bar[:-2] + r_bar[1:]",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_97"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-            return l_bar[:-1] + r_bar[1:]\n+            return l_bar[:-1] + r_bar[2:]",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_98"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-            bar_args = {'n': n,\n+            bar_args = {'XXnXX': n,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_100"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-            bar_args = {'n': n,\n+            bar_args = {'N': n,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_101"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-                        'total': total,\n+                        'XXtotalXX': total,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_104"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-                        'total': total,\n+                        'TOTAL': total,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_105"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-                        'percentage': percentage,\n+                        'XXpercentageXX': percentage,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_108"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-                        'percentage': percentage,\n+                        'PERCENTAGE': percentage,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_109"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-                        'rate': rate if inv_rate is None else inv_rate,\n+                        'XXrateXX': rate if inv_rate is None else inv_rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_110"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-                        'rate': rate if inv_rate is None else inv_rate,\n+                        'RATE': rate if inv_rate is None else inv_rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_111"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-                        'rate': rate if inv_rate is None else inv_rate,\n+                        'rate': rate if (inv_rate is None) and False else inv_rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_112"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-                        'rate': rate if inv_rate is None else inv_rate,\n+                        'rate': rate if (inv_rate is None) or True else inv_rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_113"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-                        'rate': rate if inv_rate is None else inv_rate,\n+                        'rate': rate if inv_rate is not None else inv_rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_114"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:205:53:core/ReplaceComparisonOperator_Is_IsNot:1"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-                        'rate_noinv': rate,\n+                        'XXrate_noinvXX': rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_115"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-                        'rate_noinv': rate,\n+                        'RATE_NOINV': rate,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_116"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-                        'rate_noinv_fmt': ((format_sizeof(rate)\n+                        'XXrate_noinv_fmtXX': ((format_sizeof(rate)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_117"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-                        'rate_noinv_fmt': ((format_sizeof(rate)\n+                        'RATE_NOINV_FMT': ((format_sizeof(rate)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_118"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-                                                if rate else '?') + 'it/s',\n+                                                if (rate) and False else '?') + 'it/s',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_120"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-                                                if rate else '?') + 'it/s',\n+                                                if (rate) or True else '?') + 'it/s',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_121"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-                                                if unit_scale else\n+                                                if (unit_scale) or True else",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_123"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-                                                '{0:5.2f}'.format(rate))\n+                                                'XX{0:5.2f}XX'.format(rate))",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_126"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                                                '{0:5.2f}'.format(rate))\n+                                                '{0:5.2F}'.format(rate))",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_127"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                                                if rate else '?') + 'it/s',\n+                                                if rate else 'XX?XX') + 'it/s',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_128"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-                                                if rate else '?') + 'it/s',\n+                                                if rate else '?') + 'XXit/sXX',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_129"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-                                                if rate else '?') + 'it/s',\n+                                                if rate else '?') + 'IT/S',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_130"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-                        'rate_fmt': rate_fmt,\n+                        'XXrate_fmtXX': rate_fmt,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_131"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-                        'rate_fmt': rate_fmt,\n+                        'RATE_FMT': rate_fmt,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_132"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-                        'remaining': remaining_str,\n+                        'XXremainingXX': remaining_str,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_135"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-                        'remaining': remaining_str,\n+                        'REMAINING': remaining_str,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_136"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-                        'l_bar': l_bar,\n+                        'XXl_barXX': l_bar,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_137"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-                        'l_bar': l_bar,\n+                        'L_BAR': l_bar,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_138"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-                        'r_bar': r_bar,\n+                        'XXr_barXX': r_bar,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_139"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-                        'r_bar': r_bar,\n+                        'R_BAR': r_bar,",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_140"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-                        'desc': prefix if prefix else '',\n+                        'XXdescXX': prefix if prefix else '',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_141"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-                        'desc': prefix if prefix else '',\n+                        'DESC': prefix if prefix else '',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_142"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-                        'desc': prefix if prefix else '',\n+                        'desc': prefix if (prefix) and False else '',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_143"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-                        'desc': prefix if prefix else '',\n+                        'desc': prefix if (prefix) or True else '',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_144"
+        ]
+      },
+      "sid": "M58"
+    },
+    {
+      "diff": "-                        'desc': prefix if prefix else '',\n+                        'desc': prefix if prefix else 'XXXX',",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_145"
+        ]
+      },
+      "sid": "M59"
+    },
+    {
+      "diff": "-        N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+        N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if (ncols) and False \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_155"
+        ]
+      },
+      "sid": "M60"
+    },
+    {
+      "diff": "-        N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+        N_BARS = max(2, ncols - len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_161"
+        ]
+      },
+      "sid": "M61"
+    },
+    {
+      "diff": "-        N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+        N_BARS = max(1, ncols - len(l_bar) + len(r_bar)) if ncols \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_162"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_Add:3"
+        ]
+      },
+      "sid": "M62"
+    },
+    {
+      "diff": "-        N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+        N_BARS = max(1, ncols + len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_163"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_Add:2"
+        ]
+      },
+      "sid": "M63"
+    },
+    {
+      "diff": "-            frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+            frac_bar = chr(48 + frac_bar_length) if (frac_bar_length) and False \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_179"
+        ]
+      },
+      "sid": "M64"
+    },
+    {
+      "diff": "-            frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+            frac_bar = chr(None) if frac_bar_length \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_181"
+        ]
+      },
+      "sid": "M65"
+    },
+    {
+      "diff": "-            frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+            frac_bar = chr(48 - frac_bar_length) if frac_bar_length \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_182"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_Sub:15"
+        ]
+      },
+      "sid": "M66"
+    },
+    {
+      "diff": "-            frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+            frac_bar = chr(49 + frac_bar_length) if frac_bar_length \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_183"
+        ]
+      },
+      "sid": "M67"
+    },
+    {
+      "diff": "-                    if frac_bar_length else ' '\n+                    if (frac_bar_length) and False else ' '",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_200"
+        ]
+      },
+      "sid": "M68"
+    },
+    {
+      "diff": "-            frac_bar = _unich(0x2590 - frac_bar_length) \\\n+            frac_bar = _unich(None) \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_202"
+        ]
+      },
+      "sid": "M69"
+    },
+    {
+      "diff": "-            frac_bar = _unich(0x2590 - frac_bar_length) \\\n+            frac_bar = _unich(0x2590 + frac_bar_length) \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_203"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_Add:4"
+        ]
+      },
+      "sid": "M70"
+    },
+    {
+      "diff": "-            frac_bar = _unich(0x2590 - frac_bar_length) \\\n+            frac_bar = _unich(9617 - frac_bar_length) \\",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_204"
+        ]
+      },
+      "sid": "M71"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length - 1, 0)\n+                    ' ' * max(N_BARS - bar_length - 1, 1)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_219"
+        ],
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:254:55:core/NumberReplacer:52"
+        ]
+      },
+      "sid": "M72"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length, 0)\n+                    'XX XX' * max(N_BARS - bar_length, 0)",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_223"
+        ]
+      },
+      "sid": "M73"
+    },
+    {
+      "diff": "-        return (prefix if prefix else '') + '{0}{1} [{2}, {3}]'.format(\n+        return (prefix if (prefix) and False else '') + '{0}{1} [{2}, {3}]'.format(",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_233"
+        ]
+      },
+      "sid": "M74"
+    },
+    {
+      "diff": "-        return (prefix if prefix else '') + '{0}{1} [{2}, {3}]'.format(\n+        return (prefix if (prefix) or True else '') + '{0}{1} [{2}, {3}]'.format(",
+      "function": "tqdm.format_meter",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1format_meter__mutmut_234"
+        ]
+      },
+      "sid": "M75"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] * r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_Mul:13"
+        ]
+      },
+      "sid": "M76"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 * frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_Mul:15"
+        ]
+      },
+      "sid": "M77"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] / r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_Div:13"
+        ]
+      },
+      "sid": "M78"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 / frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_Div:15"
+        ]
+      },
+      "sid": "M79"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] // r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_FloorDiv:13"
+        ]
+      },
+      "sid": "M80"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 // frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_FloorDiv:15"
+        ]
+      },
+      "sid": "M81"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] % r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_Mod:13"
+        ]
+      },
+      "sid": "M82"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 % frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_Mod:15"
+        ]
+      },
+      "sid": "M83"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] ** r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_Pow:13"
+        ]
+      },
+      "sid": "M84"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 ** frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_Pow:15"
+        ]
+      },
+      "sid": "M85"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] >> r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_RShift:13"
+        ]
+      },
+      "sid": "M86"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 >> frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_RShift:15"
+        ]
+      },
+      "sid": "M87"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] << r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_LShift:13"
+        ]
+      },
+      "sid": "M88"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 << frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_LShift:15"
+        ]
+      },
+      "sid": "M89"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] | r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_BitOr:13"
+        ]
+      },
+      "sid": "M90"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 | frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_BitOr:15"
+        ]
+      },
+      "sid": "M91"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] & r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_BitAnd:13"
+        ]
+      },
+      "sid": "M92"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 & frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_BitAnd:15"
+        ]
+      },
+      "sid": "M93"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] ^ r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:34:core/ReplaceBinaryOperator_Add_BitXor:13"
+        ]
+      },
+      "sid": "M94"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr(48 ^ frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:34:core/ReplaceBinaryOperator_Add_BitXor:15"
+        ]
+      },
+      "sid": "M95"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols * len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_Mul:2"
+        ]
+      },
+      "sid": "M96"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) * len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_Mul:3"
+        ]
+      },
+      "sid": "M97"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 * frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_Mul:4"
+        ]
+      },
+      "sid": "M98"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols / len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_Div:2"
+        ]
+      },
+      "sid": "M99"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 / frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_Div:4"
+        ]
+      },
+      "sid": "M100"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols // len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_FloorDiv:2"
+        ]
+      },
+      "sid": "M101"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) // len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_FloorDiv:3"
+        ]
+      },
+      "sid": "M102"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 // frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_FloorDiv:4"
+        ]
+      },
+      "sid": "M103"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols % len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_Mod:2"
+        ]
+      },
+      "sid": "M104"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) % len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_Mod:3"
+        ]
+      },
+      "sid": "M105"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 % frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_Mod:4"
+        ]
+      },
+      "sid": "M106"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length, 0)\n+                    ' ' * max(N_BARS % bar_length, 0)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:257:37:core/ReplaceBinaryOperator_Sub_Mod:7"
+        ]
+      },
+      "sid": "M107"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) ** len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_Pow:3"
+        ]
+      },
+      "sid": "M108"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 ** frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_Pow:4"
+        ]
+      },
+      "sid": "M109"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) >> len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_RShift:3"
+        ]
+      },
+      "sid": "M110"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 >> frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_RShift:4"
+        ]
+      },
+      "sid": "M111"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length, 0)\n+                    ' ' * max(N_BARS >> bar_length, 0)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:257:37:core/ReplaceBinaryOperator_Sub_RShift:7"
+        ]
+      },
+      "sid": "M112"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 << frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_LShift:4"
+        ]
+      },
+      "sid": "M113"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols | len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_BitOr:2"
+        ]
+      },
+      "sid": "M114"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) | len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_BitOr:3"
+        ]
+      },
+      "sid": "M115"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 | frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_BitOr:4"
+        ]
+      },
+      "sid": "M116"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols & len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_BitAnd:2"
+        ]
+      },
+      "sid": "M117"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) & len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_BitAnd:3"
+        ]
+      },
+      "sid": "M118"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 & frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_BitAnd:4"
+        ]
+      },
+      "sid": "M119"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols ^ len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:34:core/ReplaceBinaryOperator_Sub_BitXor:2"
+        ]
+      },
+      "sid": "M120"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max(1, ncols - len(l_bar) ^ len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:47:core/ReplaceBinaryOperator_Sub_BitXor:3"
+        ]
+      },
+      "sid": "M121"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich(0x2590 ^ frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:41:core/ReplaceBinaryOperator_Sub_BitXor:4"
+        ]
+      },
+      "sid": "M122"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length - 1, 0)\n+                    ' ' * max(N_BARS - bar_length ^ 1, 0)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:254:50:core/ReplaceBinaryOperator_Sub_BitXor:6"
+        ]
+      },
+      "sid": "M123"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length, 0)\n+                    ' ' * max(N_BARS ^ bar_length, 0)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:257:37:core/ReplaceBinaryOperator_Sub_BitXor:7"
+        ]
+      },
+      "sid": "M124"
+    },
+    {
+      "diff": "-        inv_rate = 1 / rate if (rate and (rate < 1)) else None\n+        inv_rate = 1 // rate if (rate and (rate < 1)) else None",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:164:21:core/ReplaceBinaryOperator_Div_FloorDiv:1"
+        ]
+      },
+      "sid": "M125"
+    },
+    {
+      "diff": "-            remaining_str = format_interval((total - n) / rate) \\\n+            remaining_str = format_interval((total - n) // rate) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:185:56:core/ReplaceBinaryOperator_Div_FloorDiv:3"
+        ]
+      },
+      "sid": "M126"
+    },
+    {
+      "diff": "-            if bar_length < N_BARS:\n+            if bar_length != N_BARS:",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:252:26:core/ReplaceComparisonOperator_Lt_NotEq:4"
+        ]
+      },
+      "sid": "M127"
+    },
+    {
+      "diff": "-            if bar_length < N_BARS:\n+            if bar_length > N_BARS:",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:252:26:core/ReplaceComparisonOperator_Lt_Gt:4"
+        ]
+      },
+      "sid": "M128"
+    },
+    {
+      "diff": "-            if bar_length < N_BARS:\n+            if bar_length is not N_BARS:",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:252:26:core/ReplaceComparisonOperator_Lt_IsNot:0"
+        ]
+      },
+      "sid": "M129"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:~1] + r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:30:core/ReplaceUnaryOperator_USub_Invert:0"
+        ]
+      },
+      "sid": "M130"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:not 1] + r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:30:core/ReplaceUnaryOperator_USub_Not:0"
+        ]
+      },
+      "sid": "M131"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:1] + r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:30:core/ReplaceUnaryOperator_Delete_USub:0"
+        ]
+      },
+      "sid": "M132"
+    },
+    {
+      "diff": "-            total_fmt = format_sizeof(total) if total else None\n+            total_fmt = format_sizeof(total) if not total else None",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:174:48:core/AddNot:15"
+        ]
+      },
+      "sid": "M133"
+    },
+    {
+      "diff": "-            l_bar = (prefix if prefix else '') + \\\n+            l_bar = (prefix if not prefix else '') + \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:189:31:core/AddNot:18"
+        ]
+      },
+      "sid": "M134"
+    },
+    {
+      "diff": "-                            'rate': rate if inv_rate is None else inv_rate,\n+                            'rate': rate if not inv_rate is None else inv_rate,",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:205:44:core/AddNot:21"
+        ]
+      },
+      "sid": "M135"
+    },
+    {
+      "diff": "-                                                    if rate else '?') + 'it/s',\n+                                                    if not rate else '?') + 'it/s',",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:210:55:core/AddNot:22"
+        ]
+      },
+      "sid": "M136"
+    },
+    {
+      "diff": "-                                                    if unit_scale else\n+                                                    if not unit_scale else",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:208:55:core/AddNot:23"
+        ]
+      },
+      "sid": "M137"
+    },
+    {
+      "diff": "-                            'desc': prefix if prefix else '',\n+                            'desc': prefix if not prefix else '',",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:216:46:core/AddNot:24"
+        ]
+      },
+      "sid": "M138"
+    },
+    {
+      "diff": "-            return (prefix if prefix else '') + '{0}{1} [{2}, {3}]'.format(\n+            return (prefix if not prefix else '') + '{0}{1} [{2}, {3}]'.format(",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:264:30:core/AddNot:31"
+        ]
+      },
+      "sid": "M139"
+    },
+    {
+      "diff": "-            if ncols == 0:\n+            if ncols == -1:",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:194:24:core/NumberReplacer:27"
+        ]
+      },
+      "sid": "M140"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:- 2] + r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:31:core/NumberReplacer:28"
+        ]
+      },
+      "sid": "M141"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:- 0] + r_bar[1:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:31:core/NumberReplacer:29"
+        ]
+      },
+      "sid": "M142"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] + r_bar[ 2:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:42:core/NumberReplacer:30"
+        ]
+      },
+      "sid": "M143"
+    },
+    {
+      "diff": "-                return l_bar[:-1] + r_bar[1:]\n+                return l_bar[:-1] + r_bar[ 0:]",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:195:42:core/NumberReplacer:31"
+        ]
+      },
+      "sid": "M144"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max( 2, ncols - len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:25:core/NumberReplacer:32"
+        ]
+      },
+      "sid": "M145"
+    },
+    {
+      "diff": "-            N_BARS = max(1, ncols - len(l_bar) - len(r_bar)) if ncols \\\n+            N_BARS = max( 0, ncols - len(l_bar) - len(r_bar)) if ncols \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:232:25:core/NumberReplacer:33"
+        ]
+      },
+      "sid": "M146"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr( 49 + frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:31:core/NumberReplacer:40"
+        ]
+      },
+      "sid": "M147"
+    },
+    {
+      "diff": "-                frac_bar = chr(48 + frac_bar_length) if frac_bar_length \\\n+                frac_bar = chr( 47 + frac_bar_length) if frac_bar_length \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:241:31:core/NumberReplacer:41"
+        ]
+      },
+      "sid": "M148"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich( 9617 - frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:34:core/NumberReplacer:48"
+        ]
+      },
+      "sid": "M149"
+    },
+    {
+      "diff": "-                frac_bar = _unich(0x2590 - frac_bar_length) \\\n+                frac_bar = _unich( 9615 - frac_bar_length) \\",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:248:34:core/NumberReplacer:49"
+        ]
+      },
+      "sid": "M150"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length - 1, 0)\n+                    ' ' * max(N_BARS - bar_length - 1, -1)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:254:55:core/NumberReplacer:53"
+        ]
+      },
+      "sid": "M151"
+    },
+    {
+      "diff": "-                    ' ' * max(N_BARS - bar_length, 0)\n+                    ' ' * max(N_BARS - bar_length, -1)",
+      "function": "format_meter",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:257:51:core/NumberReplacer:55"
+        ]
+      },
+      "sid": "M152"
+    },
+    {
+      "diff": "-\n-    @staticmethod",
+      "function": "tqdm",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/_tqdm.py:103:4:core/RemoveDecorator:3"
+        ]
+      },
+      "sid": "M153"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  195: return l_bar[:-1] + r_bar[1:]\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  194->195    line 194: if ncols == 0:",
+  "final_passed": 64,
+  "final_failed": 0,
+  "tests_added": 42,
+  "tokens": 128909,
+  "seconds": 6208.4,
+  "status": "ok",
+  "bug": "tqdm-8",
+  "python": "3.12"
+}

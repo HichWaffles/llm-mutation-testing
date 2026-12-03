@@ -1,0 +1,152 @@
+{
+  "tests": 8,
+  "failing": [
+    "test_generated.test_urljoin_bytes",
+    "test_round1_b1.test_urljoin_normal",
+    "test_round2_b1.test_urljoin_bytes",
+    "test_round2_b1.test_urljoin_empty_base_with_leading_slash",
+    "test_round2_b1.test_urljoin_empty_base_without_leading_slash",
+    "test_round2_b1.test_urljoin_valid_path"
+  ],
+  "scope_lines": 4,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1753
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1753
+    ]
+  ],
+  "tarantula": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.75,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1752,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1751,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1753,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1754,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1751,
+        0.866
+      ],
+      [
+        "youtube_dl/utils.py",
+        1753,
+        0.866
+      ],
+      [
+        "youtube_dl/utils.py",
+        1754,
+        0.866
+      ],
+      [
+        "youtube_dl/utils.py",
+        1752,
+        0.4082
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "named_rank": 10,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1754
+      ],
+      [
+        "youtube_dl/utils.py",
+        1755
+      ],
+      [
+        "youtube_dl/utils.py",
+        1756
+      ],
+      [
+        "youtube_dl/utils.py",
+        1757
+      ],
+      [
+        "youtube_dl/utils.py",
+        1758
+      ],
+      [
+        "youtube_dl/utils.py",
+        1759
+      ],
+      [
+        "youtube_dl/utils.py",
+        1760
+      ],
+      [
+        "youtube_dl/utils.py",
+        1761
+      ],
+      [
+        "youtube_dl/utils.py",
+        1762
+      ],
+      [
+        "youtube_dl/utils.py",
+        1753
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1458,
+    "seconds": 52.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-21",
+  "case": "mut-cosmic_ray-e_dl_utils.py_1753_7_core_ReplaceUnaryOperator_Delete_Not_17",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:1753:7:core/ReplaceUnaryOperator_Delete_Not:17",
+    "function": "urljoin",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1750,7 +1750,7 @@\n def urljoin(base, path):\n     if isinstance(path, bytes):\n         path = path.decode('utf-8')\n-    if not isinstance(path, compat_str) or not path:\n+    if  isinstance(path, compat_str) or not path:\n         return None\n     if re.match(r'^(?:https?:)?//', path):\n         return path"
+  },
+  "seconds": 68.5
+}

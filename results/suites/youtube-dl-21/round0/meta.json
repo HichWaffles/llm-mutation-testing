@@ -1,0 +1,55 @@
+{
+  "bug": "youtube-dl-21",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:urljoin"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 651,
+        "completion_tokens": 800,
+        "total_tokens": 1451,
+        "eval_seconds": 0.0
+      },
+      "seconds": 120.0,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 1,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1919,
+        "completion_tokens": 789,
+        "total_tokens": 2708,
+        "eval_seconds": 134.6
+      },
+      "seconds": 137.2,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_urljoin",
+    "test_urljoin_edge_cases",
+    "test_urljoin_invalid_base",
+    "test_urljoin_invalid_path"
+  ],
+  "target_lines": 13,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 264.5,
+  "tokens": 4159,
+  "status": "ok"
+}

@@ -1,0 +1,208 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_parse_duration_hours_minutes_seconds",
+    "test_round1_b1.test_parse_duration_hours_minutes_seconds"
+  ],
+  "scope_lines": 23,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1231
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1231
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0435,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1231,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1229,
+        0.8462
+      ],
+      [
+        "youtube_dl/utils.py",
+        1226,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1228,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1230,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1232,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1234,
+        0.7333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.6875
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.6111
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0435,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1231,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1229,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        1226,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1228,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1230,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1232,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1234,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.5345
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.4714
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0435,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1231
+      ],
+      [
+        "youtube_dl/utils.py",
+        1229
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227
+      ],
+      [
+        "youtube_dl/utils.py",
+        1225
+      ],
+      [
+        "youtube_dl/utils.py",
+        1223
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221
+      ],
+      [
+        "youtube_dl/utils.py",
+        1219
+      ],
+      [
+        "youtube_dl/utils.py",
+        1217
+      ],
+      [
+        "youtube_dl/utils.py",
+        1215
+      ],
+      [
+        "youtube_dl/utils.py",
+        1213
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1225,
+    "seconds": 41.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-31",
+  "case": "mut-mutmut-youtube_dl.utils.x_parse_duration__mutmut_61",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_parse_duration__mutmut_61",
+    "function": "parse_duration",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,7 +28,7 @@\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):\n-        res += int(m.group('hours')) * 60 * 60\n+        res += int(m.group('hours')) / 60 * 60\n     if m.group('ms'):\n         res += float(m.group('ms'))\n     return res"
+  },
+  "seconds": 45.4
+}

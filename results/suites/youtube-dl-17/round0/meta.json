@@ -1,0 +1,35 @@
+{
+  "bug": "youtube-dl-17",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:cli_bool_option"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 421,
+        "completion_tokens": 260,
+        "total_tokens": 681,
+        "eval_seconds": 36.8
+      },
+      "seconds": 40.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 8,
+  "final_passed": 6,
+  "final_failed": 0,
+  "seconds": 46.0,
+  "tokens": 681,
+  "status": "ok"
+}

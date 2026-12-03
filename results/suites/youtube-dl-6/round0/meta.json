@@ -1,0 +1,71 @@
+{
+  "bug": "youtube-dl-6",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:parse_dfxp_time_expr",
+    "youtube_dl.utils:dfxp2srt"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 1349,
+        "completion_tokens": 1360,
+        "total_tokens": 2709,
+        "eval_seconds": 0.0
+      },
+      "seconds": 224.9,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3407,
+        "completion_tokens": 1064,
+        "total_tokens": 4471,
+        "eval_seconds": 203.8
+      },
+      "seconds": 208.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3139,
+        "completion_tokens": 1064,
+        "total_tokens": 4203,
+        "eval_seconds": 200.3
+      },
+      "seconds": 202.1,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_dfxp2srt",
+    "test_parse_dfxp_time_expr"
+  ],
+  "target_lines": 56,
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 643.2,
+  "tokens": 11383,
+  "status": "empty"
+}

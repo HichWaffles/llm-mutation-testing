@@ -1,0 +1,101 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 4,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1574,
+            "completion_tokens": 1000,
+            "total_tokens": 2574,
+            "eval_seconds": 0.0
+          },
+          "seconds": 188.6,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2722,
+            "completion_tokens": 493,
+            "total_tokens": 3215,
+            "eval_seconds": 94.4
+          },
+          "seconds": 98.3,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_format_expressions",
+        "test_unified_strdate_missing_time_tuple_elements"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace('XX,XX', ' ')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_8"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_102"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:912:56:core/NumberReplacer:172"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 5]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:912:56:core/NumberReplacer:173"
+        ]
+      },
+      "sid": "M4"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 4,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 5789,
+  "seconds": 292.7,
+  "status": "ok",
+  "bug": "youtube-dl-35",
+  "python": "3.12"
+}

@@ -1,0 +1,96 @@
+{
+  "tests": 6,
+  "failing": [
+    "test_generated.test_strip_jsonp_normal",
+    "test_generated.test_strip_jsonp_trailing_whitespace",
+    "test_generated.test_strip_jsonp_invalid_json",
+    "test_generated.test_strip_jsonp_no_semicolon",
+    "test_generated.test_strip_jsonp_no_callback_and_no_semicolon_and_no_comment",
+    "test_generated.test_strip_jsonp_no_callback_and_no_semicolon_and_no_comment_and_no_whitespace"
+  ],
+  "scope_lines": 2,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1335
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1335
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.75,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1334,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1335,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.75,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1334,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1335,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1335
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1371,
+    "seconds": 11.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-32",
+  "case": "mut-mutmut-youtube_dl.utils.x_strip_jsonp__mutmut_2",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_strip_jsonp__mutmut_2",
+    "function": "strip_jsonp",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,3 +1,3 @@\n def strip_jsonp(code):\n     return re.sub(\n-        r'(?s)^[a-zA-Z0-9_]+\\s*\\(\\s*(.*)\\);?\\s*?(?://[^\\n]*)*$', r'\\1', code)\n+        r'(?s)^[a-zA-Z0-9_]+\\s*\\(\\s*(.*)\\);?\\s*?(?://[^\\n]*)*$', None, code)"
+  },
+  "seconds": 33.1
+}

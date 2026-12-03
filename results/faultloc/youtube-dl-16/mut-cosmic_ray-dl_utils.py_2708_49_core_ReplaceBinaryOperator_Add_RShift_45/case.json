@@ -1,0 +1,256 @@
+{
+  "tests": 68,
+  "failing": [
+    "test_generated_p1.test_dfxp2srt",
+    "test_round1_b1.test_dfxp2srt_normal",
+    "test_round1_b19.test_dfxp2srt_normal",
+    "test_round1_b19.test_dfxp2srt_missing_dur",
+    "test_round1_b23.test_dfxp2srt_with_style_inheritance",
+    "test_round1_b23.test_dfxp2srt_with_invalid_style",
+    "test_round1_b23.test_dfxp2srt_with_no_style",
+    "test_round1_b24.test_dfxp2srt_m275",
+    "test_round1_b24.test_dfxp2srt_m276",
+    "test_round1_b24.test_dfxp2srt_m277",
+    "test_round1_b24.test_dfxp2srt_m278",
+    "test_round1_b26.test_dfxp2srt_simple",
+    "test_round1_b29.test_dfxp2srt_with_style_id",
+    "test_round1_b3.test_dfxp2srt_normal",
+    "test_round1_b30.test_dfxp2srt_no_style",
+    "test_round1_b31.test_dfxp2srt_default_style_none",
+    "test_round1_b31.test_dfxp2srt_element_style_none",
+    "test_round1_b32.test_dfxp2srt_simple",
+    "test_round1_b32.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b37.test_dfxp2srt_normal",
+    "test_round1_b37.test_dfxp2srt_unsupported_styling",
+    "test_round1_b37.test_dfxp2srt_nested_styles",
+    "test_round1_b37.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b37.test_dfxp2srt_unsupported_attributes",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_body",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style_attribute",
+    "test_round1_b39.test_dfxp2srt_single_paragraph",
+    "test_round1_b39.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b39.test_dfxp2srt_with_undefined_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_unsupported_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_undefined_style",
+    "test_round1_b4.test_dfxp2srt_with_case_insensitive_namespace",
+    "test_round1_b4.test_dfxp2srt_with_empty_styles",
+    "test_round1_b4.test_dfxp2srt_with_missing_style",
+    "test_round1_b4.test_dfxp2srt_with_invalid_style",
+    "test_round1_b7.test_dfxp2srt_with_empty_style",
+    "test_round1_b8.test_dfxp2srt",
+    "test_round1_b9.test_dfxp2srt_normal",
+    "test_round1_b9.test_dfxp2srt_invalid_style",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_1",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_2",
+    "test_round2_b4.test_dfxp2srt_mutant_M21",
+    "test_round2_b4.test_dfxp2srt_mutant_M22",
+    "test_round2_b7.test_dfxp2srt_mutant_M51",
+    "test_round2_b7.test_dfxp2srt_mutant_M52",
+    "test_round2_b7.test_dfxp2srt_mutant_M53",
+    "test_round2_b8.test_dfxp2srt_start_tag",
+    "test_round2_b8.test_dfxp2srt_end_tag"
+  ],
+  "scope_lines": 52,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2708
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2708
+    ]
+  ],
+  "tarantula": {
+    "rank": 8.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.1635,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2688,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2689,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2690,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2691,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2692,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2693,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2694,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2697,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2698,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2699,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 4.0,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0769,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2688,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2689,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2690,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2702,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2705,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2707,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2708,
+        1.0
+      ],
+      [
+        "youtube_dl/compat.py",
+        2510,
+        0.8839
+      ],
+      [
+        "youtube_dl/utils.py",
+        275,
+        0.8839
+      ],
+      [
+        "youtube_dl/utils.py",
+        276,
+        0.8839
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0192,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2708
+      ],
+      [
+        "youtube_dl/utils.py",
+        2612
+      ],
+      [
+        "youtube_dl/utils.py",
+        2657
+      ],
+      [
+        "youtube_dl/utils.py",
+        2665
+      ],
+      [
+        "youtube_dl/utils.py",
+        2668
+      ],
+      [
+        "youtube_dl/utils.py",
+        2671
+      ],
+      [
+        "youtube_dl/utils.py",
+        2674
+      ],
+      [
+        "youtube_dl/utils.py",
+        2675
+      ],
+      [
+        "youtube_dl/utils.py",
+        2707
+      ],
+      [
+        "youtube_dl/utils.py",
+        2709
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 8,
+    "functions_cut": 0,
+    "tokens": 4722,
+    "seconds": 54.8
+  },
+  "status": "ok",
+  "bug": "youtube-dl-16",
+  "case": "mut-cosmic_ray-dl_utils.py_2708_49_core_ReplaceBinaryOperator_Add_RShift_45",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:2708:49:core/ReplaceBinaryOperator_Add_RShift:45",
+    "function": "dfxp2srt",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2705,7 +2705,7 @@\n             break\n \n     for p in ('body', 'div'):\n-        ele = xpath_element(dfxp, [_x('.//ttml:' + p), './/' + p])\n+        ele = xpath_element(dfxp, [_x('.//ttml:' >> p), './/' + p])\n         if ele is None:\n             continue\n         style = styles.get(ele.get('style'))"
+  },
+  "seconds": 73.6
+}

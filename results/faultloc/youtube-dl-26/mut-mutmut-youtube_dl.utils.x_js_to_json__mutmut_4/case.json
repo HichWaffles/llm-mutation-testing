@@ -1,0 +1,232 @@
+{
+  "tests": 31,
+  "failing": [
+    "test_round1_b15.test_js_to_json_integer_with_colon",
+    "test_round1_b15.test_js_to_json_boolean_values",
+    "test_round1_b15.test_js_to_json_null_value",
+    "test_round1_b15.test_js_to_json_string_with_quotes",
+    "test_round1_b15.test_js_to_json_string_with_escaped_quotes",
+    "test_round1_b15.test_js_to_json_comment",
+    "test_round1_b15.test_js_to_json_variable",
+    "test_round1_b3.test_js_to_json_normal",
+    "test_round1_b3.test_js_to_json_trailing_comma_removal",
+    "test_round1_b4.test_boolean_and_null_values",
+    "test_round1_b5.test_js_to_json_mutant_M41",
+    "test_round1_b6.test_js_to_json_mutant_M55",
+    "test_round1_b6.test_js_to_json_mutant_M56",
+    "test_round2_b1.test_js_to_json_comment",
+    "test_round2_b1.test_js_to_json_integer_base_16",
+    "test_round2_b1.test_js_to_json_integer_base_8",
+    "test_round2_b1.test_js_to_json_integer_with_trailing_colon",
+    "test_round2_b1.test_js_to_json_integer_without_trailing_colon",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_2",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_3",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_4",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_5",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_6",
+    "test_round2_b1.test_js_to_json_integer_with_leading_zero_and_trailing_colon_7"
+  ],
+  "scope_lines": 13,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1942
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1942
+    ]
+  ],
+  "tarantula": {
+    "rank": 8.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.6538,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1944,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1947,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1955,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1960,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1961,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1962,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1966,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1941,
+        0.8333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1942,
+        0.8333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1943,
+        0.8219
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1154,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1941,
+        0.9813
+      ],
+      [
+        "youtube_dl/utils.py",
+        1942,
+        0.9813
+      ],
+      [
+        "youtube_dl/utils.py",
+        1943,
+        0.9414
+      ],
+      [
+        "youtube_dl/utils.py",
+        1940,
+        0.9158
+      ],
+      [
+        "youtube_dl/utils.py",
+        1968,
+        0.9158
+      ],
+      [
+        "youtube_dl/utils.py",
+        1975,
+        0.9158
+      ],
+      [
+        "youtube_dl/utils.py",
+        1944,
+        0.2774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1947,
+        0.2774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1955,
+        0.2774
+      ],
+      [
+        "youtube_dl/utils.py",
+        1960,
+        0.2774
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3846,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1963
+      ],
+      [
+        "youtube_dl/utils.py",
+        1964
+      ],
+      [
+        "youtube_dl/utils.py",
+        1966
+      ],
+      [
+        "youtube_dl/utils.py",
+        1948
+      ],
+      [
+        "youtube_dl/utils.py",
+        1950
+      ],
+      [
+        "youtube_dl/utils.py",
+        1951
+      ],
+      [
+        "youtube_dl/utils.py",
+        1952
+      ],
+      [
+        "youtube_dl/utils.py",
+        1953
+      ],
+      [
+        "youtube_dl/utils.py",
+        1954
+      ],
+      [
+        "youtube_dl/utils.py",
+        1955
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 1957,
+    "seconds": 44.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-26",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_4",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_4",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def js_to_json(code):\n     def fix_kv(m):\n         v = m.group(0)\n-        if v in ('true', 'false', 'null'):\n+        if v not in ('true', 'false', 'null'):\n             return v\n         elif v.startswith('/*') or v == ',':\n             return \"\""
+  },
+  "seconds": 50.3
+}

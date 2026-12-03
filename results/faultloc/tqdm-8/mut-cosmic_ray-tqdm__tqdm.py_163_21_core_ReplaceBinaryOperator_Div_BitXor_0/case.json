@@ -1,0 +1,254 @@
+{
+  "tests": 64,
+  "failing": [
+    "test_generated_p1.test_format_meter_no_total",
+    "test_generated_p1.test_format_meter_with_total",
+    "test_generated_p1.test_format_meter_with_total_and_ascii",
+    "test_round1_b12.test_format_meter_custom_bar_format",
+    "test_round1_b13.test_format_meter_with_total_and_ascii",
+    "test_round1_b19.test_format_meter_with_total_and_ascii",
+    "test_round1_b3.test_format_meter_n_fmt_none",
+    "test_round1_b3.test_format_meter_total_fmt_none",
+    "test_round1_b3.test_format_meter_total_fmt_none_with_ascii",
+    "test_round1_b3.test_format_meter_bar_args_none",
+    "test_round1_b3.test_format_meter_inv_rate_int_div",
+    "test_round1_b3.test_format_meter_inv_rate_not_equal_one",
+    "test_round1_b4.test_format_meter_n_greater_than_total",
+    "test_round1_b4.test_format_meter_n_equal_to_total",
+    "test_round1_b4.test_format_meter_bar_format_specified",
+    "test_round1_b4.test_format_meter_bar_format_invalid_variables",
+    "test_round1_b4.test_format_meter_bar_format_invalid_variables_ascii_true",
+    "test_round1_b4.test_format_meter_bar_format_invalid_variables_unit_scale_true",
+    "test_round1_b6.test_format_meter_with_total_and_ascii_custom_format_missing_l_bar_and_r_bar_and_bar_and_all_and_bar_and_r_bar_and_bar",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_ascii",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_custom_bar_format",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_specified",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_invalid_variables",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_invalid_variables_ascii_true",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_invalid_variables_unit_scale_true",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_bar_format_invalid_variables_ascii_true_unit_scale_true",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_elapsed_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_remaining_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_l_bar_uppercase",
+    "test_round2_b10.test_format_meter_ncols_bitwise_and_with_r_bar_uppercase",
+    "test_round2_b13.test_format_meter_no_total_ascii",
+    "test_round2_b13.test_format_meter_no_total_ascii_custom_format",
+    "test_round2_b14.test_format_meter_ascii_char_addition",
+    "test_round2_b14.test_format_meter_ascii_char_xor",
+    "test_round2_b14.test_format_meter_unicode_char_multiplication",
+    "test_round2_b14.test_format_meter_unicode_char_division",
+    "test_round2_b14.test_format_meter_unicode_char_integer_division",
+    "test_round2_b14.test_format_meter_unicode_char_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_power",
+    "test_round2_b14.test_format_meter_whitespace_padding_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_right_shift",
+    "test_round2_b14.test_format_meter_whitespace_padding_right_shift",
+    "test_round2_b2.test_format_meter_bar_format_invalid_variables",
+    "test_round2_b2.test_format_meter_bar_format_invalid_variables_ascii_true",
+    "test_round2_b2.test_format_meter_bar_format_invalid_variables_unit_scale_true",
+    "test_round2_b7.test_format_meter_desc_key_mutant_M55",
+    "test_round2_b7.test_format_meter_desc_key_mutant_M56"
+  ],
+  "scope_lines": 77,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      163
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      163
+    ]
+  ],
+  "tarantula": {
+    "rank": 5.0,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0649,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        155,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        163,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        237,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        238,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        240,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        241,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        242,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        264,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        265,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        233,
+        0.8
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.013,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        163,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        73,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        74,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        75,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        78,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        154,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        157,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        158,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        162,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        233,
+        0.4804
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.013,
+    "named_rank": 1,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        163
+      ],
+      [
+        "tqdm/_tqdm.py",
+        162
+      ],
+      [
+        "tqdm/_tqdm.py",
+        161
+      ],
+      [
+        "tqdm/_tqdm.py",
+        160
+      ],
+      [
+        "tqdm/_tqdm.py",
+        159
+      ],
+      [
+        "tqdm/_tqdm.py",
+        158
+      ],
+      [
+        "tqdm/_tqdm.py",
+        157
+      ],
+      [
+        "tqdm/_tqdm.py",
+        156
+      ],
+      [
+        "tqdm/_tqdm.py",
+        155
+      ],
+      [
+        "tqdm/_tqdm.py",
+        154
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 4584,
+    "seconds": 57.0
+  },
+  "status": "ok",
+  "bug": "tqdm-8",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_163_21_core_ReplaceBinaryOperator_Div_BitXor_0",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:163:21:core/ReplaceBinaryOperator_Div_BitXor:0",
+    "function": "format_meter",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -160,7 +160,7 @@\n         # if unspecified, attempt to use rate = average speed\n         # (we allow manual override since predicting time is an arcane art)\n         if rate is None and elapsed:\n-            rate = n / elapsed\n+            rate = n ^ elapsed\n         inv_rate = 1 / rate if (rate and (rate < 1)) else None\n         format_sizeof = tqdm.format_sizeof\n         rate_fmt = ((format_sizeof(inv_rate if inv_rate else rate)"
+  },
+  "seconds": 59.8
+}

@@ -1,0 +1,161 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 7,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1378,
+            "completion_tokens": 791,
+            "total_tokens": 2169,
+            "eval_seconds": 127.2
+          },
+          "seconds": 129.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2378,
+            "completion_tokens": 653,
+            "total_tokens": 3031,
+            "eval_seconds": 114.4
+          },
+          "seconds": 115.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 6,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The mutant raises a TypeError with None, which is not the original error message."
+    },
+    {
+      "sid": "M2",
+      "reason": "The mutant changes the error message, which does not affect the test."
+    },
+    {
+      "sid": "M3",
+      "reason": "The mutant changes the case of the error message, which does not affect the test."
+    },
+    {
+      "sid": "M4",
+      "reason": "The mutant changes the case of the error message, which does not affect the test."
+    },
+    {
+      "sid": "M5",
+      "reason": "The mutant changes the error message, which does not affect the test."
+    },
+    {
+      "sid": "M6",
+      "reason": "The mutant changes the case of the error message, which does not affect the test."
+    },
+    {
+      "sid": "M7",
+      "reason": "The mutant returns False instead of the iterable's bool value, which does not affect the test."
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n-                        ' for tqdm objects that have no iterable or total')\n+        raise TypeError(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_5"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('XXBoolean cast is undefinedXX'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_6"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('boolean cast is undefined'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_7"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        raise TypeError('Boolean cast is undefined'\n+        raise TypeError('BOOLEAN CAST IS UNDEFINED'",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_8"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        'XX for tqdm objects that have no iterable or totalXX')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_9"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-                        ' for tqdm objects that have no iterable or total')\n+                        ' FOR TQDM OBJECTS THAT HAVE NO ITERABLE OR TOTAL')",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_10"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M7"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  956: return bool(self.iterable)\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  953->956    line 953: if self.iterable is None:",
+  "final_passed": 12,
+  "final_failed": 0,
+  "tests_added": 6,
+  "tokens": 5200,
+  "seconds": 249.4,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

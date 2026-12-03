@@ -1,0 +1,216 @@
+{
+  "tests": 55,
+  "failing": [
+    "test_round1_b2.test_format_sizeof_zero",
+    "test_round1_b3.test_format_sizeof_zero",
+    "test_round1_b6.test_format_sizeof_zero",
+    "test_round2_b1.test_format_sizeof_small_numbers",
+    "test_round2_b1.test_format_sizeof_with_suffix_small_numbers",
+    "test_round2_b1.test_format_sizeof_with_suffix_large_numbers",
+    "test_round2_b1.test_format_sizeof_zero",
+    "test_round2_b4.test_format_sizeof_with_suffix",
+    "test_round2_b4.test_format_sizeof_zero",
+    "test_round2_b4.test_format_sizeof_mutant_M33"
+  ],
+  "scope_lines": 95,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      42
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      42
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0211,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        42,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        46,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        47,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        40,
+        0.8491
+      ],
+      [
+        "tqdm/_tqdm.py",
+        41,
+        0.8491
+      ],
+      [
+        "tqdm/_tqdm.py",
+        64,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        65,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        66,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        69,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        111,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0158,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        42,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        46,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        40,
+        0.7454
+      ],
+      [
+        "tqdm/_tqdm.py",
+        41,
+        0.7454
+      ],
+      [
+        "tqdm/_tqdm.py",
+        47,
+        0.5477
+      ],
+      [
+        "tqdm/_tqdm.py",
+        64,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        65,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        66,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        69,
+        0.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        111,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 3,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0316,
+    "named_rank": 3,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        40
+      ],
+      [
+        "tqdm/_tqdm.py",
+        41
+      ],
+      [
+        "tqdm/_tqdm.py",
+        42
+      ],
+      [
+        "tqdm/_tqdm.py",
+        43
+      ],
+      [
+        "tqdm/_tqdm.py",
+        44
+      ],
+      [
+        "tqdm/_tqdm.py",
+        45
+      ],
+      [
+        "tqdm/_tqdm.py",
+        46
+      ],
+      [
+        "tqdm/_tqdm.py",
+        47
+      ],
+      [
+        "tqdm/_tqdm.py",
+        48
+      ],
+      [
+        "tqdm/_tqdm.py",
+        37
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1333,
+    "seconds": 44.6
+  },
+  "status": "ok",
+  "bug": "tqdm-9",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_42_24_core_ReplaceComparisonOperator_Lt_Eq_1",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:42:24:core/ReplaceComparisonOperator_Lt_Eq:1",
+    "function": "format_sizeof",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -39,7 +39,7 @@\n     \"\"\"\n     for unit in ['', 'K', 'M', 'G', 'T', 'P', 'E', 'Z']:\n         if abs(num) < 999.95:\n-            if abs(num) < 99.95:\n+            if abs(num) == 99.95:\n                 if abs(num) < 9.995:\n                     return '{0:1.2f}'.format(num) + unit + suffix\n                 return '{0:2.1f}'.format(num) + unit + suffix"
+  },
+  "seconds": 52.0
+}

@@ -1,0 +1,202 @@
+{
+  "tests": 233,
+  "failing": [
+    "test_round2_b13.test_unit_divisor_default"
+  ],
+  "scope_lines": 280,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      646
+    ]
+  ],
+  "faulty_executed": [],
+  "tarantula": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        277,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        876,
+        0.8821
+      ],
+      [
+        "tqdm/_tqdm.py",
+        879,
+        0.8821
+      ],
+      [
+        "tqdm/_tqdm.py",
+        880,
+        0.8821
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1116,
+        0.7708
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1117,
+        0.7708
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1119,
+        0.7708
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1109,
+        0.7557
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1110,
+        0.7557
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1114,
+        0.7557
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        277,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        876,
+        0.1768
+      ],
+      [
+        "tqdm/_tqdm.py",
+        879,
+        0.1768
+      ],
+      [
+        "tqdm/_tqdm.py",
+        880,
+        0.1768
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1116,
+        0.1195
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1117,
+        0.1195
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1119,
+        0.1195
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1109,
+        0.1147
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1110,
+        0.1147
+      ],
+      [
+        "tqdm/_tqdm.py",
+        1114,
+        0.1147
+      ]
+    ]
+  },
+  "llm": {
+    "rank": null,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": null,
+    "named_rank": null,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        896
+      ],
+      [
+        "tqdm/_tqdm.py",
+        895
+      ],
+      [
+        "tqdm/_tqdm.py",
+        885
+      ],
+      [
+        "tqdm/_tqdm.py",
+        880
+      ],
+      [
+        "tqdm/_tqdm.py",
+        876
+      ],
+      [
+        "tqdm/_tqdm.py",
+        875
+      ],
+      [
+        "tqdm/_tqdm.py",
+        422
+      ],
+      [
+        "tqdm/_tqdm.py",
+        421
+      ],
+      [
+        "tqdm/_tqdm.py",
+        420
+      ],
+      [
+        "tqdm/_tqdm.py",
+        419
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 24,
+    "functions_cut": 5,
+    "tokens": 4399,
+    "seconds": 118.0
+  },
+  "status": "ok",
+  "bug": "tqdm-5",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_646_30_core_NumberReplacer_96",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:646:30:core/NumberReplacer:96",
+    "function": "__init__",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -643,7 +643,7 @@\n                  miniters=None, ascii=None, disable=False, unit='it',\n                  unit_scale=False, dynamic_ncols=False, smoothing=0.3,\n                  bar_format=None, initial=0, position=None, postfix=None,\n-                 unit_divisor=1000, gui=False, **kwargs):\n+                 unit_divisor= 1001, gui=False, **kwargs):\n         \"\"\"\n         Parameters\n         ----------"
+  },
+  "seconds": 120.7
+}

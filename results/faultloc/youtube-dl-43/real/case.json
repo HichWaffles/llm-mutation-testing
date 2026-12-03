@@ -1,0 +1,106 @@
+{
+  "tests": 1,
+  "failing": [
+    "test_generated.test_url_basename"
+  ],
+  "scope_lines": 4,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1090
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1090
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1090,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1091,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1092,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1093,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1090,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1091,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1092,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1093,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1093
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 366,
+    "seconds": 24.1
+  },
+  "status": "ok",
+  "bug": "youtube-dl-43",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 26.9
+}

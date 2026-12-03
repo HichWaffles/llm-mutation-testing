@@ -1,0 +1,209 @@
+{
+  "tests": 28,
+  "failing": [
+    "test_generated.test_tenumerate_start_1",
+    "test_round1_b1.test_tenumerate_no_numpy_with_start",
+    "test_round2_b1.test_tenumerate_no_numpy_with_start"
+  ],
+  "scope_lines": 318,
+  "faulty": [
+    [
+      "tqdm/contrib/__init__.py",
+      41
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/contrib/__init__.py",
+      41
+    ]
+  ],
+  "tarantula": {
+    "rank": 296.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.9324,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        146,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        149,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        150,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        151,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        152,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        155,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        170,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        171,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        173,
+        0.8929
+      ],
+      [
+        "tqdm/std.py",
+        174,
+        0.8929
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 288.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.9072,
+    "top_lines": [
+      [
+        "tqdm/std.py",
+        146,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        149,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        150,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        151,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        152,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        155,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        170,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        171,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        173,
+        0.7071
+      ],
+      [
+        "tqdm/std.py",
+        174,
+        0.7071
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 3,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0094,
+    "named_rank": 6,
+    "picks": [
+      [
+        "tqdm/contrib/__init__.py",
+        24
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        33
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        37
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        38
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        40
+      ],
+      [
+        "tqdm/contrib/__init__.py",
+        41
+      ],
+      [
+        "tqdm/std.py",
+        87
+      ],
+      [
+        "tqdm/std.py",
+        91
+      ],
+      [
+        "tqdm/std.py",
+        95
+      ],
+      [
+        "tqdm/std.py",
+        98
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 19,
+    "functions_cut": 20,
+    "tokens": 4540,
+    "seconds": 90.4
+  },
+  "status": "ok",
+  "bug": "tqdm-1",
+  "case": "mut-mutmut-tqdm.contrib.x_tenumerate__mutmut_12",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "tqdm.contrib.x_tenumerate__mutmut_12",
+    "function": "tenumerate",
+    "diff": "--- tqdm/contrib/__init__.py\n+++ tqdm/contrib/__init__.py\n@@ -15,4 +15,4 @@\n         if isinstance(iterable, np.ndarray):\n             return tqdm_class(np.ndenumerate(iterable),\n                               total=total or len(iterable), **tqdm_kwargs)\n-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(iterable, **tqdm_kwargs), )"
+  },
+  "seconds": 96.6
+}

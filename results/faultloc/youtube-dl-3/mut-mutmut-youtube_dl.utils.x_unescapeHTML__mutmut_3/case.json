@@ -1,0 +1,173 @@
+{
+  "tests": 18,
+  "failing": [
+    "test_generated.test_unescapeHTML_empty_string",
+    "test_generated.test_unescapeHTML_no_entities",
+    "test_generated.test_unescapeHTML_named_entity",
+    "test_round2_b1.test_unescapeHTML_type_check",
+    "test_round2_b1.test_unescapeHTML_non_string_input",
+    "test_round2_b1.test_unescapeHTML_named_entity_with_space",
+    "test_round2_b1.test_unescapeHTML_numeric_entity_with_space",
+    "test_round2_b1.test_unescapeHTML_hex_numeric_entity_with_space",
+    "test_round2_b1.test_unescapeHTML_unknown_entity",
+    "test_round2_b1.test_unescapeHTML_empty_entity",
+    "test_round2_b1.test_unescapeHTML_entity_with_semicolon",
+    "test_round2_b1.test_unescapeHTML_entity_without_semicolon",
+    "test_round2_b1.test_unescapeHTML_entity_with_space_and_semicolon",
+    "test_round2_b1.test_unescapeHTML_entity_with_space_and_numeric_entity",
+    "test_round2_b1.test_unescapeHTML_entity_with_space_and_hex_numeric_entity",
+    "test_round2_b1.test_unescapeHTML_entity_with_space_and_unknown_entity",
+    "test_round2_b1.test_unescapeHTML_entity_with_space_and_empty_entity"
+  ],
+  "scope_lines": 5,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      596
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      596
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.4,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        596,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        598,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        599,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        594,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        595,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        596,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        594,
+        0.9718
+      ],
+      [
+        "youtube_dl/utils.py",
+        598,
+        0.343
+      ],
+      [
+        "youtube_dl/utils.py",
+        599,
+        0.343
+      ],
+      [
+        "youtube_dl/utils.py",
+        595,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        596
+      ],
+      [
+        "youtube_dl/utils.py",
+        593
+      ],
+      [
+        "youtube_dl/utils.py",
+        597
+      ],
+      [
+        "youtube_dl/utils.py",
+        598
+      ],
+      [
+        "youtube_dl/utils.py",
+        599
+      ],
+      [
+        "youtube_dl/utils.py",
+        594
+      ],
+      [
+        "youtube_dl/utils.py",
+        595
+      ],
+      [
+        "youtube_dl/utils.py",
+        592
+      ],
+      [
+        "youtube_dl/utils.py",
+        591
+      ],
+      [
+        "youtube_dl/utils.py",
+        590
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1353,
+    "seconds": 40.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-3",
+  "case": "mut-mutmut-youtube_dl.utils.x_unescapeHTML__mutmut_3",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_unescapeHTML__mutmut_3",
+    "function": "unescapeHTML",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,7 +1,7 @@\n def unescapeHTML(s):\n     if s is None:\n         return None\n-    assert type(s) == compat_str\n+    assert type(s) != compat_str\n \n     return re.sub(\n         r'&([^&;]+;)', lambda m: _htmlentity_transform(m.group(1)), s)"
+  },
+  "seconds": 50.3
+}

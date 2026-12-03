@@ -1,0 +1,36 @@
+{
+  "bug": "youtube-dl-27",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:parse_dfxp_time_expr"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 641,
+        "completion_tokens": 2280,
+        "total_tokens": 2921,
+        "eval_seconds": 0.0
+      },
+      "seconds": 366.5,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 11,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 374.6,
+  "tokens": 2921,
+  "status": "ok"
+}

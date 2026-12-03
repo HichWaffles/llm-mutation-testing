@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 1,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1173,
+            "completion_tokens": 360,
+            "total_tokens": 1533,
+            "eval_seconds": 54.6
+          },
+          "seconds": 53.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2109,
+            "completion_tokens": 171,
+            "total_tokens": 2280,
+            "eval_seconds": 27.5
+          },
+          "seconds": 30.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 6,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The mutant returns a constant value instead of the iterable's bool value"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    return bool(self.iterable)\n+    return bool(None)",
+      "function": "tqdm.__bool__",
+      "ids": {
+        "mutmut": [
+          "tqdm._tqdm.x\u01c1tqdm\u01c1__bool____mutmut_11"
+        ]
+      },
+      "sid": "M1"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/_tqdm.py:\nLines no test runs:\n  956: return bool(self.iterable)\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  953->956    line 953: if self.iterable is None:",
+  "final_passed": 18,
+  "final_failed": 0,
+  "tests_added": 6,
+  "tokens": 3813,
+  "seconds": 87.8,
+  "status": "ok",
+  "bug": "tqdm-3",
+  "python": "3.12"
+}

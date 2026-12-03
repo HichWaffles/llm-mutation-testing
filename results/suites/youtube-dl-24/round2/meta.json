@@ -1,0 +1,888 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 57,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3169,
+            "completion_tokens": 635,
+            "total_tokens": 3804,
+            "eval_seconds": 127.2
+          },
+          "seconds": 133.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3323,
+            "completion_tokens": 636,
+            "total_tokens": 3959,
+            "eval_seconds": 127.3
+          },
+          "seconds": 131.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_match_one_comparison_value_strval_or_intval_empty",
+        "test_match_one_comparison_value_strval_or_intval_invalid",
+        "test_match_one_comparison_value_strval_or_intval_none",
+        "test_match_one_comparison_value_strval_or_intval_none_inclusive",
+        "test_match_one_comparison_value_strval_or_intval_none_inclusive_intval",
+        "test_match_one_comparison_value_strval_or_intval_none_inclusive_invalid",
+        "test_match_one_comparison_value_strval_or_intval_none_inclusive_strval"
+      ],
+      "tests_added": 12,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3146,
+            "completion_tokens": 720,
+            "total_tokens": 3866,
+            "eval_seconds": 0.0
+          },
+          "seconds": 142.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3452,
+            "completion_tokens": 417,
+            "total_tokens": 3869,
+            "eval_seconds": 82.4
+          },
+          "seconds": 85.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_match_one_comparison",
+        "test_match_one_invalid_filter_part",
+        "test_match_one_parse_filesize_none",
+        "test_match_one_unary_operators",
+        "test_parse_filesize_invalid_unit",
+        "test_parse_filesize_valid_units"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b3.py",
+      "survivors": [
+        "M21",
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M26",
+        "M27",
+        "M28",
+        "M29",
+        "M30"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3207,
+            "completion_tokens": 1240,
+            "total_tokens": 4447,
+            "eval_seconds": 0.0
+          },
+          "seconds": 251.2,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4094,
+            "completion_tokens": 896,
+            "total_tokens": 4990,
+            "eval_seconds": 188.4
+          },
+          "seconds": 195.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b4.py",
+      "survivors": [
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 3142,
+            "completion_tokens": 840,
+            "total_tokens": 3982,
+            "eval_seconds": 0.0
+          },
+          "seconds": 166.2,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3487,
+            "completion_tokens": 280,
+            "total_tokens": 3767,
+            "eval_seconds": 56.1
+          },
+          "seconds": 59.6,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b5.py",
+      "survivors": [
+        "M41",
+        "M42",
+        "M43",
+        "M44",
+        "M45",
+        "M46",
+        "M47",
+        "M48",
+        "M49",
+        "M50"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2804,
+            "completion_tokens": 561,
+            "total_tokens": 3365,
+            "eval_seconds": 110.3
+          },
+          "seconds": 112.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 12,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b6.py",
+      "survivors": [
+        "M51",
+        "M52",
+        "M53",
+        "M54",
+        "M55",
+        "M56",
+        "M57"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2616,
+            "completion_tokens": 631,
+            "total_tokens": 3247,
+            "eval_seconds": 123.3
+          },
+          "seconds": 124.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3362,
+            "completion_tokens": 631,
+            "total_tokens": 3993,
+            "eval_seconds": 125.9
+          },
+          "seconds": 128.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_match_one_comparison_operators",
+        "test_match_one_comparison_operators_invalid",
+        "test_match_one_empty_string_key_none_inclusive",
+        "test_match_one_int_comparison",
+        "test_match_one_missing_key",
+        "test_match_one_parse_filesize_none",
+        "test_match_one_string_comparison_invalid"
+      ],
+      "tests_added": 12,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M46",
+      "reason": "The string formatting operator is not changed"
+    },
+    {
+      "sid": "M47",
+      "reason": "The string formatting operator is not changed"
+    },
+    {
+      "sid": "M48",
+      "reason": "The string formatting operator is not changed"
+    },
+    {
+      "sid": "M49",
+      "reason": "The string formatting operator is not changed"
+    },
+    {
+      "sid": "M50",
+      "reason": "The string formatting operator is not changed"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-            if m.group('op') not in ('=', '!='):\n+            if m.group('op') not in ('XX=XX', '!='):",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_44"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-            if m.group('op') not in ('=', '!='):\n+            if m.group('op') not in ('=', 'XX!=XX'):",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_45"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = None",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_54"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') and m.group('intval')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_55"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2359:49:core/ReplaceOrWithAnd:31"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group(None) or m.group('intval')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_56"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('XXstrvalXX') or m.group('intval')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_57"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('STRVAL') or m.group('intval')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_58"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group(None)",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_59"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group('XXintvalXX')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_60"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            comparison_value = m.group('strval') or m.group('intval')\n+            comparison_value = m.group('strval') or m.group('INTVAL')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_61"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = None",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_67"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(None)",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_68"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group(None))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_69"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group('XXintvalXX'))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_70"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-                comparison_value = parse_filesize(m.group('intval'))\n+                comparison_value = parse_filesize(m.group('INTVAL'))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_71"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-                if comparison_value is None:\n+                if comparison_value is not None:",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_72",
+          "youtube_dl.utils.x__match_one__mutmut_81"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2365:36:core/ReplaceComparisonOperator_Is_IsNot:43",
+          "youtube_dl/utils.py:2367:36:core/ReplaceComparisonOperator_Is_IsNot:44"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = None",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_73"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(None)",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_74"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') - 'B')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_75"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Sub:29"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group(None) + 'B')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_76"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('XXintvalXX') + 'B')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_77"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('INTVAL') + 'B')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_78"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') + 'XXBXX')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_79"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') + 'b')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_80"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n-                            m.group('intval'), filter_part))\n+                        None)",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_82"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' / (",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_83"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Div:38"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'XXInvalid integer value %r in filter part %rXX' % (",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_84"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'invalid integer value %r in filter part %r' % (",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_85"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'INVALID INTEGER VALUE %R IN FILTER PART %R' % (",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_86"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-                            m.group('intval'), filter_part))\n+                            m.group(None), filter_part))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_87"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-                            m.group('intval'), filter_part))\n+                            m.group('XXintvalXX'), filter_part))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_88"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-                            m.group('intval'), filter_part))\n+                            m.group('INTVAL'), filter_part))",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_89"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group(None)",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_91"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group('XXnone_inclusiveXX')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_92"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-            return m.group('none_inclusive')\n+            return m.group('NONE_INCLUSIVE')",
+      "function": "_match_one",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__match_one__mutmut_93"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') * 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Mul:29"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') / 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Div:29"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') // 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_FloorDiv:29"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') % 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Mod:29"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') ** 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_Pow:29"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') >> 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_RShift:29"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') << 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_LShift:29"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') | 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitOr:29"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') & 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitAnd:29"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-                    comparison_value = parse_filesize(m.group('intval') + 'B')\n+                    comparison_value = parse_filesize(m.group('intval') ^ 'B')",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2366:72:core/ReplaceBinaryOperator_Add_BitXor:29"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' + (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Add:38"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' - (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Sub:38"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' * (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Mul:38"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' // (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_FloorDiv:38"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' ** (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_Pow:38"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' >> (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_RShift:38"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' << (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_LShift:38"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' | (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitOr:38"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' & (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitAnd:38"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-                        'Invalid integer value %r in filter part %r' % (\n+                        'Invalid integer value %r in filter part %r' ^ (",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2369:69:core/ReplaceBinaryOperator_Mod_BitXor:38"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-                if comparison_value is None:\n+                if not comparison_value is None:",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2365:19:core/AddNot:255",
+          "youtube_dl/utils.py:2367:19:core/AddNot:256"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-            except ValueError:\n+            except CosmicRayTestingException:",
+      "function": "_match_one",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2363:19:core/ExceptionReplacer:34"
+        ]
+      },
+      "sid": "M57"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  2359: comparison_value = m.group('strval') or m.group('intval')\n  2363: except ValueError:\n  2364: comparison_value = parse_filesize(m.group('intval'))\n  2365: if comparison_value is None:\n  2366: comparison_value = parse_filesize(m.group('intval') + 'B')\n  2367: if comparison_value is None:\n  2368: raise ValueError(\n  2372: return m.group('none_inclusive')\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  2356->2359    line 2356: if m.group('op') not in ('=', '!='):\n  2365->2366    line 2365: if comparison_value is None:\n  2365->2367    line 2365: if comparison_value is None:\n  2367->2368    line 2367: if comparison_value is None:\n  2367->2371    line 2367: if comparison_value is None:\n  2371->2372    line 2371: if actual_value is None:",
+  "final_passed": 67,
+  "final_failed": 0,
+  "tests_added": 36,
+  "tokens": 43289,
+  "seconds": 1576.6,
+  "status": "ok",
+  "bug": "youtube-dl-24",
+  "python": "3.12"
+}

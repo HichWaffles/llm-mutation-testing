@@ -1,0 +1,15 @@
+{
+  "status": "error",
+  "error": "TimeoutExpired(['/home/hicc/work/ltm/envs/tqdm-py3.12/bin/python', '-m', 'coverage', 'run', '--rcfile=/home/hicc/work/ltm/faultloc/tqdm-8/mut-cosmic_ray-tqdm__tqdm.py_257_37_core_ReplaceBinaryOperator_Sub_Pow_7/.coveragerc', '-m', 'pytest', '-q', '-p', 'no:cacheprovider', '--junitxml=/home/hicc/work/ltm/faultloc/tqdm-8/mut-cosmic_ray-tqdm__tqdm.py_257_37_core_ReplaceBinaryOperator_Sub_Pow_7/junit.xml', '/home/hicc/work/ltm/faultloc/tqdm-8/mut-cosmic_ray-tqdm__tqdm.py_257_37_core_ReplaceBinaryOperator_Sub_Pow_7/tests'], 1800)",
+  "bug": "tqdm-8",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_257_37_core_ReplaceBinaryOperator_Sub_Pow_7",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:257:37:core/ReplaceBinaryOperator_Sub_Pow:7",
+    "function": "format_meter",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -254,7 +254,7 @@\n                     ' ' * max(N_BARS - bar_length - 1, 0)\n             else:\n                 full_bar = bar + \\\n-                    ' ' * max(N_BARS - bar_length, 0)\n+                    ' ' * max(N_BARS ** bar_length, 0)\n \n             # Piece together the bar parts\n             return l_bar + full_bar + r_bar"
+  },
+  "seconds": 1805.0
+}

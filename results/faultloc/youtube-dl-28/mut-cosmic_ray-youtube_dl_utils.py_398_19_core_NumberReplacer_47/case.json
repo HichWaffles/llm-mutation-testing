@@ -1,0 +1,209 @@
+{
+  "tests": 15,
+  "failing": [
+    "test_generated.test_numeric_entity_decimal",
+    "test_round1_b1.test_numeric_entity_decimal",
+    "test_round2_b1.test_numeric_entity_dec"
+  ],
+  "scope_lines": 12,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      398
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      398
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        398,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        393,
+        0.7059
+      ],
+      [
+        "youtube_dl/utils.py",
+        394,
+        0.7059
+      ],
+      [
+        "youtube_dl/utils.py",
+        400,
+        0.7059
+      ],
+      [
+        "youtube_dl/utils.py",
+        401,
+        0.7059
+      ],
+      [
+        "youtube_dl/utils.py",
+        391,
+        0.5714
+      ],
+      [
+        "youtube_dl/utils.py",
+        392,
+        0.5714
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        395,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        398,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        393,
+        0.6124
+      ],
+      [
+        "youtube_dl/utils.py",
+        394,
+        0.6124
+      ],
+      [
+        "youtube_dl/utils.py",
+        400,
+        0.6124
+      ],
+      [
+        "youtube_dl/utils.py",
+        401,
+        0.6124
+      ],
+      [
+        "youtube_dl/utils.py",
+        391,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        392,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.4472
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        395,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 7,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.5833,
+    "named_rank": 8,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        391
+      ],
+      [
+        "youtube_dl/utils.py",
+        392
+      ],
+      [
+        "youtube_dl/utils.py",
+        393
+      ],
+      [
+        "youtube_dl/utils.py",
+        394
+      ],
+      [
+        "youtube_dl/utils.py",
+        395
+      ],
+      [
+        "youtube_dl/utils.py",
+        396
+      ],
+      [
+        "youtube_dl/utils.py",
+        397
+      ],
+      [
+        "youtube_dl/utils.py",
+        398
+      ],
+      [
+        "youtube_dl/utils.py",
+        399
+      ],
+      [
+        "youtube_dl/utils.py",
+        400
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 944,
+    "seconds": 39.9
+  },
+  "status": "ok",
+  "bug": "youtube-dl-28",
+  "case": "mut-cosmic_ray-youtube_dl_utils.py_398_19_core_NumberReplacer_47",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:398:19:core/NumberReplacer:47",
+    "function": "_htmlentity_transform",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -395,7 +395,7 @@\n             base = 16\n             numstr = '0%s' % numstr\n         else:\n-            base = 10\n+            base = 9\n         # See https://github.com/rg3/youtube-dl/issues/7518\n         try:\n             return compat_chr(int(numstr, base))"
+  },
+  "seconds": 48.7
+}

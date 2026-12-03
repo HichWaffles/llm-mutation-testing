@@ -1,0 +1,169 @@
+{
+  "tests": 14,
+  "failing": [
+    "test_generated.test_uppercase_escape_normal",
+    "test_generated.test_uppercase_escape_multiple",
+    "test_generated.test_uppercase_escape_no_escape",
+    "test_generated.test_uppercase_escape_invalid",
+    "test_generated.test_uppercase_escape_mixed",
+    "test_generated.test_uppercase_escape_edge_case",
+    "test_generated.test_uppercase_escape_boundary_values",
+    "test_round1_b1.test_uppercase_escape_normal",
+    "test_round1_b1.test_uppercase_escape_empty_string",
+    "test_round1_b1.test_uppercase_escape_no_escape",
+    "test_round1_b1.test_uppercase_escape_multiple",
+    "test_round1_b1.test_uppercase_escape_boundary_value",
+    "test_round1_b1.test_uppercase_escape_boundary_value_max"
+  ],
+  "scope_lines": 5,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1269
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1269
+    ]
+  ],
+  "tarantula": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1268,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1269,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1270,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1271,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 3.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.9636
+      ],
+      [
+        "youtube_dl/utils.py",
+        1268,
+        0.9636
+      ],
+      [
+        "youtube_dl/utils.py",
+        1269,
+        0.9636
+      ],
+      [
+        "youtube_dl/utils.py",
+        1270,
+        0.9636
+      ],
+      [
+        "youtube_dl/utils.py",
+        1271,
+        0.9636
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1269
+      ],
+      [
+        "youtube_dl/utils.py",
+        1270
+      ],
+      [
+        "youtube_dl/utils.py",
+        1268
+      ],
+      [
+        "youtube_dl/utils.py",
+        1266
+      ],
+      [
+        "youtube_dl/utils.py",
+        1271
+      ],
+      [
+        "youtube_dl/utils.py",
+        1267
+      ],
+      [
+        "youtube_dl/utils.py",
+        1265
+      ],
+      [
+        "youtube_dl/utils.py",
+        1264
+      ],
+      [
+        "youtube_dl/utils.py",
+        1263
+      ],
+      [
+        "youtube_dl/utils.py",
+        1262
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1181,
+    "seconds": 41.9
+  },
+  "status": "ok",
+  "bug": "youtube-dl-37",
+  "case": "mut-mutmut-youtube_dl.utils.x_uppercase_escape__mutmut_5",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_uppercase_escape__mutmut_5",
+    "function": "uppercase_escape",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def uppercase_escape(s):\n     unicode_escape = codecs.getdecoder('unicode_escape')\n     return re.sub(\n-        r'\\\\U[0-9a-fA-F]{8}',\n+        None,\n         lambda m: unicode_escape(m.group(0))[0],\n         s)"
+  },
+  "seconds": 46.2
+}

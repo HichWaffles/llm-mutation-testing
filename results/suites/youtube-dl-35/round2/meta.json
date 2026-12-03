@@ -1,0 +1,128 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 6,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1395,
+            "completion_tokens": 1353,
+            "total_tokens": 2748,
+            "eval_seconds": 252.1
+          },
+          "seconds": 253.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3594,
+            "completion_tokens": 1353,
+            "total_tokens": 4947,
+            "eval_seconds": 276.7
+          },
+          "seconds": 282.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_unified_strdate_m1",
+        "test_unified_strdate_m2",
+        "test_unified_strdate_m3",
+        "test_unified_strdate_m4",
+        "test_unified_strdate_m5",
+        "test_unified_strdate_m6"
+      ],
+      "tests_added": 0,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace('XX,XX', ' ')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_8"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        'XX%Y-%m-%dT%H:%M:%S.%fZXX',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_73"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        '%Y-%M-%DT%H:%M:%S.%FZ',",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_75"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_unified_strdate__mutmut_102"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 7]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:912:56:core/NumberReplacer:172"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 5]).strftime('%Y%m%d')",
+      "function": "unified_strdate",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:912:56:core/NumberReplacer:173"
+        ]
+      },
+      "sid": "M6"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 4,
+  "final_failed": 0,
+  "tests_added": 0,
+  "tokens": 7695,
+  "seconds": 540.1,
+  "status": "ok",
+  "bug": "youtube-dl-35",
+  "python": "3.12"
+}

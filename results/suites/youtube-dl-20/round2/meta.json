@@ -1,0 +1,272 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 18,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9",
+        "M10"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1790,
+            "completion_tokens": 539,
+            "total_tokens": 2329,
+            "eval_seconds": 100.8
+          },
+          "seconds": 102.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 11,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M18"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1554,
+            "completion_tokens": 697,
+            "total_tokens": 2251,
+            "eval_seconds": 129.4
+          },
+          "seconds": 131.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 8,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-def get_elements_by_attribute(attribute, value, html, escape_value=True):\n+def get_elements_by_attribute(attribute, value, html, escape_value=False):",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_1"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:360:67:core/ReplaceTrueWithFalse:1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if (escape_value) and False else value",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_3"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if (escape_value) or True else value",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_4"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') and res.startswith(\"'\"):",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_17"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:377:31:core/ReplaceOrWithAnd:2"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('XX\"XX') or res.startswith(\"'\"):",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_19"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-        if res.startswith('\"') or res.startswith(\"'\"):\n+        if res.startswith('\"') or res.startswith(\"XX'XX\"):",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_21"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = None",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_22"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[2:-1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_23"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:+1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_24"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_UAdd:0"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:-2]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_get_elements_by_attribute__mutmut_25"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:~1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_Invert:0"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:not 1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_USub_Not:0"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:24:core/ReplaceUnaryOperator_Delete_USub:0"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    value = re.escape(value) if escape_value else value\n+    value = re.escape(value) if not escape_value else value",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:363:32:core/AddNot:24"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[ 2:-1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:22:core/NumberReplacer:20"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[ 0:-1]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:22:core/NumberReplacer:21"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:- 2]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:25:core/NumberReplacer:22"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-            res = res[1:-1]\n+            res = res[1:- 0]",
+      "function": "get_elements_by_attribute",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:378:25:core/NumberReplacer:23"
+        ]
+      },
+      "sid": "M18"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  378: res = res[1:-1]\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  377->378    line 377: if res.startswith('\"') or res.startswith(\"'\"):",
+  "final_passed": 51,
+  "final_failed": 0,
+  "tests_added": 19,
+  "tokens": 4580,
+  "seconds": 244.1,
+  "status": "ok",
+  "bug": "youtube-dl-20",
+  "python": "3.12"
+}

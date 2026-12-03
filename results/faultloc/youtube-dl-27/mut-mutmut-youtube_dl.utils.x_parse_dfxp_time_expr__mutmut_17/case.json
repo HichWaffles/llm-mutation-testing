@@ -1,0 +1,138 @@
+{
+  "tests": 12,
+  "failing": [
+    "test_generated.test_parse_dfxp_time_expr",
+    "test_round1_b1.test_parse_dfxp_time_expr_hours_minutes_seconds",
+    "test_round1_b1.test_parse_dfxp_time_expr_leading_zeroes",
+    "test_round1_b1.test_parse_dfxp_time_expr_negative_values",
+    "test_round1_b1.test_parse_dfxp_time_expr_large_values",
+    "test_round1_b1.test_parse_dfxp_time_expr_edge_cases",
+    "test_round2_b1.test_parse_dfxp_time_expr_mutant_M1",
+    "test_round2_b1.test_parse_dfxp_time_expr_mutant_M2"
+  ],
+  "scope_lines": 6,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1985
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1985
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1985,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1981,
+        0.8
+      ],
+      [
+        "youtube_dl/utils.py",
+        1982,
+        0.8
+      ],
+      [
+        "youtube_dl/utils.py",
+        1978,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1983,
+        0.3333
+      ],
+      [
+        "youtube_dl/utils.py",
+        1979,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1985,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1981,
+        0.9428
+      ],
+      [
+        "youtube_dl/utils.py",
+        1982,
+        0.9428
+      ],
+      [
+        "youtube_dl/utils.py",
+        1978,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1983,
+        0.25
+      ],
+      [
+        "youtube_dl/utils.py",
+        1979,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1667,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1985
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1460,
+    "seconds": 7.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-27",
+  "case": "mut-mutmut-youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_17",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_17",
+    "function": "parse_dfxp_time_expr",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,6 +6,6 @@\n     if mobj:\n         return float(mobj.group('time_offset'))\n \n-    mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n+    mobj = re.match(time_expr)\n     if mobj:\n         return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))"
+  },
+  "seconds": 12.1
+}

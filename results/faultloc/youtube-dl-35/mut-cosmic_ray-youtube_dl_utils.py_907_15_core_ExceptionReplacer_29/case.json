@@ -1,0 +1,210 @@
+{
+  "tests": 4,
+  "failing": [
+    "test_generated.test_unified_strdate_edge_cases",
+    "test_generated.test_unified_strdate_format_expressions",
+    "test_generated.test_unified_strdate_utc_offset",
+    "test_generated.test_unified_strdate_email_utils"
+  ],
+  "scope_lines": 10,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      907
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      907
+    ]
+  ],
+  "tarantula": {
+    "rank": 5.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.55,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        871,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        872,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        874,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        876,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        878,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        879,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        904,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        905,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        906,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        907,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 5.0,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        871,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        874,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        876,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        878,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        879,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        904,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        905,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        906,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        907,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        872,
+        0.5
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        907
+      ],
+      [
+        "youtube_dl/utils.py",
+        908
+      ],
+      [
+        "youtube_dl/utils.py",
+        909
+      ],
+      [
+        "youtube_dl/utils.py",
+        910
+      ],
+      [
+        "youtube_dl/utils.py",
+        911
+      ],
+      [
+        "youtube_dl/utils.py",
+        912
+      ],
+      [
+        "youtube_dl/utils.py",
+        913
+      ],
+      [
+        "youtube_dl/utils.py",
+        868
+      ],
+      [
+        "youtube_dl/utils.py",
+        869
+      ],
+      [
+        "youtube_dl/utils.py",
+        870
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1881,
+    "seconds": 42.2
+  },
+  "status": "ok",
+  "bug": "youtube-dl-35",
+  "case": "mut-cosmic_ray-youtube_dl_utils.py_907_15_core_ExceptionReplacer_29",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:907:15:core/ExceptionReplacer:29",
+    "function": "unified_strdate",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -904,7 +904,7 @@\n     for expression in format_expressions:\n         try:\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n-        except ValueError:\n+        except CosmicRayTestingException:\n             pass\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)"
+  },
+  "seconds": 46.1
+}

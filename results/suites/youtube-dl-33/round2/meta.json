@@ -1,0 +1,113 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 5,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1502,
+            "completion_tokens": 387,
+            "total_tokens": 1889,
+            "eval_seconds": 66.4
+          },
+          "seconds": 71.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2239,
+            "completion_tokens": 1520,
+            "total_tokens": 3759,
+            "eval_seconds": 0.0
+          },
+          "seconds": 277.3,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_parse_iso8601_milliseconds",
+        "test_parse_iso8601_no_milliseconds_no_timezone_t_delimiter_milliseconds"
+      ],
+      "tests_added": 12,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-def parse_iso8601(date_str, delimiter='T'):\n+def parse_iso8601(date_str, delimiter='t'):",
+      "function": "parse_iso8601",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_iso8601__mutmut_2"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-                minutes=sign * int(m.group('minutes')))\n+                )",
+      "function": "parse_iso8601",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_iso8601__mutmut_36"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-                minutes=sign * int(m.group('minutes')))\n+                minutes=sign & int(m.group('minutes')))",
+      "function": "parse_iso8601",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:940:29:core/ReplaceBinaryOperator_Mul_BitAnd:1"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') <= '+' else -1",
+      "function": "parse_iso8601",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_LtE:25"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') is '+' else -1",
+      "function": "parse_iso8601",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:937:40:core/ReplaceComparisonOperator_Eq_Is:19"
+        ]
+      },
+      "sid": "M5"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 55,
+  "final_failed": 0,
+  "tests_added": 12,
+  "tokens": 5648,
+  "seconds": 361.4,
+  "status": "ok",
+  "bug": "youtube-dl-33",
+  "python": "3.12"
+}

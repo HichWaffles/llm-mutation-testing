@@ -1,0 +1,121 @@
+{
+  "tests": 9,
+  "failing": [
+    "test_round2_b1.test_str_to_int_non_string_input",
+    "test_round2_b1.test_str_to_int_integers_pass_through"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      3522
+    ],
+    [
+      "youtube_dl/utils.py",
+      3523
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      3522
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        3522,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        3524,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        3525,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        3522,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        3524,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        3525,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 3,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "named_rank": 4,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        3524
+      ],
+      [
+        "youtube_dl/utils.py",
+        3525
+      ],
+      [
+        "youtube_dl/utils.py",
+        3521
+      ],
+      [
+        "youtube_dl/utils.py",
+        3522
+      ],
+      [
+        "youtube_dl/utils.py",
+        3523
+      ],
+      [
+        "youtube_dl/utils.py",
+        3520
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 845,
+    "seconds": 38.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-11",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 52.2
+}

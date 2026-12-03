@@ -1,0 +1,174 @@
+{
+  "tests": 15,
+  "failing": [
+    "test_generated.test_invalid_hex_entity",
+    "test_generated.test_invalid_decimal_entity",
+    "test_generated.test_leading_space",
+    "test_round1_b1.test_leading_space"
+  ],
+  "scope_lines": 12,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      406
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      406
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        406,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        391,
+        0.5789
+      ],
+      [
+        "youtube_dl/utils.py",
+        392,
+        0.5789
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        393,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        394,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        395,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        396,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        398,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0833,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        406,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        391,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        392,
+        0.5774
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.5164
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        393,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        394,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        395,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        396,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        398,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0833,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        406
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1254,
+    "seconds": 46.1
+  },
+  "status": "ok",
+  "bug": "youtube-dl-28",
+  "case": "mut-cosmic_ray-e_dl_utils.py_406_19_core_ReplaceBinaryOperator_Mod_BitAnd_9",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:406:19:core/ReplaceBinaryOperator_Mod_BitAnd:9",
+    "function": "_htmlentity_transform",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -403,7 +403,7 @@\n             pass\n \n     # Unknown entity in name, return its literal representation\n-    return ('&%s;' % entity)\n+    return ('&%s;' & entity)\n \n \n def unescapeHTML(s):"
+  },
+  "seconds": 51.3
+}

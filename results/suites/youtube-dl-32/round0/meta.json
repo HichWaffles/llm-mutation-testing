@@ -1,0 +1,71 @@
+{
+  "bug": "youtube-dl-32",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:strip_jsonp"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 880,
+        "total_tokens": 1427,
+        "eval_seconds": 0.0
+      },
+      "seconds": 132.9,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 6,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2136,
+        "completion_tokens": 876,
+        "total_tokens": 3012,
+        "eval_seconds": 154.2
+      },
+      "seconds": 158.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 6,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2142,
+        "completion_tokens": 876,
+        "total_tokens": 3018,
+        "eval_seconds": 152.5
+      },
+      "seconds": 152.2,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_strip_jsonp_leading_whitespace",
+    "test_strip_jsonp_no_callback",
+    "test_strip_jsonp_no_callback_and_no_semicolon"
+  ],
+  "target_lines": 3,
+  "final_passed": 6,
+  "final_failed": 0,
+  "seconds": 453.7,
+  "tokens": 7457,
+  "status": "ok"
+}

@@ -1,0 +1,148 @@
+{
+  "tests": 15,
+  "failing": [
+    "test_generated.test_numeric_entity_decimal",
+    "test_generated.test_numeric_entity_hex",
+    "test_generated.test_invalid_hex_entity",
+    "test_generated.test_invalid_decimal_entity",
+    "test_generated.test_leading_space",
+    "test_round1_b1.test_numeric_entity_decimal",
+    "test_round1_b1.test_numeric_entity_hex",
+    "test_round1_b1.test_leading_space",
+    "test_round1_b1.test_mutant_M1",
+    "test_round2_b1.test_numeric_entity_hex",
+    "test_round2_b1.test_numeric_entity_dec",
+    "test_round2_b1.test_mutant_M1"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      391
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      391
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        391,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        391,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        388,
+        0.8944
+      ],
+      [
+        "youtube_dl/utils.py",
+        389,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        391
+      ],
+      [
+        "youtube_dl/utils.py",
+        392
+      ],
+      [
+        "youtube_dl/utils.py",
+        393
+      ],
+      [
+        "youtube_dl/utils.py",
+        394
+      ],
+      [
+        "youtube_dl/utils.py",
+        395
+      ],
+      [
+        "youtube_dl/utils.py",
+        396
+      ],
+      [
+        "youtube_dl/utils.py",
+        397
+      ],
+      [
+        "youtube_dl/utils.py",
+        398
+      ],
+      [
+        "youtube_dl/utils.py",
+        399
+      ],
+      [
+        "youtube_dl/utils.py",
+        400
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1558,
+    "seconds": 54.5
+  },
+  "status": "ok",
+  "bug": "youtube-dl-28",
+  "case": "mut-mutmut-youtube_dl.utils.x__htmlentity_transform__mutmut_6",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x__htmlentity_transform__mutmut_6",
+    "function": "_htmlentity_transform",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     if entity in compat_html_entities.name2codepoint:\n         return compat_chr(compat_html_entities.name2codepoint[entity])\n \n-    mobj = re.match(r'#(x[0-9a-fA-F]+|[0-9]+)', entity)\n+    mobj = re.match(entity)\n     if mobj is not None:\n         numstr = mobj.group(1)\n         if numstr.startswith('x'):"
+  },
+  "seconds": 60.0
+}

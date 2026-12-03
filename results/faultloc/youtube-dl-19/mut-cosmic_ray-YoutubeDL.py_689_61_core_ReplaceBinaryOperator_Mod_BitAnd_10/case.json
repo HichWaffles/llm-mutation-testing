@@ -1,0 +1,409 @@
+{
+  "tests": 221,
+  "failing": [
+    "test_generated_p1.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b1.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b1.test_prepare_filename_with_resolution",
+    "test_round1_b1.test_prepare_filename_with_height",
+    "test_round1_b10.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b11.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b14.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b14.test_prepare_filename_encodeFilename",
+    "test_round1_b15.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b17.test_prepare_filename_outtmpl_with_missing_fields",
+    "test_round1_b17.test_prepare_filename_outtmpl_with_format_specification",
+    "test_round1_b17.test_prepare_filename_outtmpl_with_missing_numeric_fields",
+    "test_round1_b17.test_prepare_filename_outtmpl_with_missing_numeric_fields_and_format_specification",
+    "test_round1_b18.test_prepare_filename_autonumber_format",
+    "test_round1_b19.test_prepare_filename_autonumber_size",
+    "test_round1_b2.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b20.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b20.test_prepare_filename_with_format_replacement",
+    "test_round1_b20.test_prepare_filename_with_expand_path",
+    "test_round1_b20.test_prepare_filename_with_preferredencoding",
+    "test_round1_b22.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b23.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b24.test_prepare_filename_default_outtmpl",
+    "test_round1_b26.test_prepare_filename_default_outtmpl",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure_2",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure_3",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure_4",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure_5",
+    "test_round1_b28.test_prepare_filename_default_outtmpl_with_missing_fields_and_numeric_conversion_failure_6",
+    "test_round1_b30.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round1_b30.test_prepare_filename_mutant_M285",
+    "test_round1_b30.test_prepare_filename_mutant_M288",
+    "test_round1_b6.test_prepare_filename_default_values",
+    "test_round1_b9.test_prepare_filename_default_outtmpl_with_missing_fields",
+    "test_round2_b1.test_prepare_filename_resolution_with_uppercase_resolution_none_uppercase_slash",
+    "test_round2_b1.test_prepare_filename_resolution_with_only_width",
+    "test_round2_b10.test_prepare_filename_with_missing_numeric_fields_and_format_specification_mutant_M35",
+    "test_round2_b10.test_prepare_filename_with_missing_numeric_fields_and_format_specification_mutant_M36",
+    "test_round2_b10.test_prepare_filename_with_missing_numeric_fields_and_format_specification_mutant_M37",
+    "test_round2_b10.test_prepare_filename_with_missing_numeric_fields_and_format_specification_mutant_M38",
+    "test_round2_b10.test_prepare_filename_with_missing_numeric_fields_and_format_specification_mutant_M39",
+    "test_round2_b12.test_prepare_filename_mutant_M45",
+    "test_round2_b12.test_prepare_filename_mutant_M46",
+    "test_round2_b12.test_prepare_filename_mutant_M47",
+    "test_round2_b12.test_prepare_filename_mutant_M48",
+    "test_round2_b13.test_prepare_filename_autonumber_format",
+    "test_round2_b13.test_prepare_filename_autonumber_size",
+    "test_round2_b13.test_prepare_filename_with_resolution",
+    "test_round2_b13.test_prepare_filename_with_height",
+    "test_round2_b13.test_prepare_filename_with_width",
+    "test_round2_b15.test_prepare_filename_normal",
+    "test_round2_b16.test_prepare_filename_normal",
+    "test_round2_b16.test_prepare_filename_with_non_ascii_title",
+    "test_round2_b16.test_prepare_filename_with_special_characters",
+    "test_round2_b16.test_prepare_filename_with_empty_title",
+    "test_round2_b17.test_prepare_filename_normal",
+    "test_round2_b17.test_prepare_filename_with_resolution",
+    "test_round2_b17.test_prepare_filename_with_playlist_index",
+    "test_round2_b17.test_prepare_filename_with_restricted_filenames",
+    "test_round2_b17.test_prepare_filename_with_missing_fields",
+    "test_round2_b17.test_prepare_filename_with_encoding_issues",
+    "test_round2_b17.test_prepare_filename_with_random_separator",
+    "test_round2_b17.test_prepare_filename_with_expanded_path",
+    "test_round2_b17.test_prepare_filename_with_no_extension",
+    "test_round2_b17.test_prepare_filename_with_empty_title",
+    "test_round2_b17.test_prepare_filename_with_empty_extension",
+    "test_round2_b17.test_prepare_filename_with_large_playlist_index",
+    "test_round2_b17.test_prepare_filename_with_large_resolution",
+    "test_round2_b17.test_prepare_filename_with_zero_resolution",
+    "test_round2_b17.test_prepare_filename_with_negative_width",
+    "test_round2_b18.test_prepare_filename_no_resolution",
+    "test_round2_b18.test_prepare_filename_with_restricted_filenames",
+    "test_round2_b18.test_prepare_filename_with_outtmpl",
+    "test_round2_b18.test_prepare_filename_with_encoding_issues",
+    "test_round2_b19.test_prepare_filename_autonumber_calculation",
+    "test_round2_b19.test_prepare_filename_autonumber_calculation_with_different_start",
+    "test_round2_b20.test_prepare_filename_outtmpl",
+    "test_round2_b20.test_prepare_filename_outtmpl_with_resolution",
+    "test_round2_b20.test_prepare_filename_outtmpl_with_resolution_height_only",
+    "test_round2_b21.test_prepare_filename_outtmpl_without_field_size_compat",
+    "test_round2_b21.test_prepare_filename_outtmpl_with_missing_numeric_field",
+    "test_round2_b21.test_prepare_filename_outtmpl_with_special_characters",
+    "test_round2_b21.test_prepare_filename_outtmpl_with_encoding_issues",
+    "test_round2_b23.test_prepare_filename_default_values",
+    "test_round2_b23.test_prepare_filename_resolution_with_no_dimensions",
+    "test_round2_b23.test_prepare_filename_with_custom_outtmpl",
+    "test_round2_b23.test_prepare_filename_with_missing_fields",
+    "test_round2_b23.test_prepare_filename_with_no_width_height",
+    "test_round2_b23.test_prepare_filename_with_non_string_info_dict",
+    "test_round2_b24.test_prepare_filename_mutant_M170",
+    "test_round2_b24.test_prepare_filename_mutant_M171",
+    "test_round2_b24.test_prepare_filename_mutant_M172",
+    "test_round2_b24.test_prepare_filename_mutant_M173",
+    "test_round2_b25.test_prepare_filename_mutant_M174",
+    "test_round2_b27.test_prepare_filename_autonumber_format",
+    "test_round2_b28.test_prepare_filename_normal",
+    "test_round2_b28.test_prepare_filename_with_restricted_filenames",
+    "test_round2_b28.test_prepare_filename_with_windows_encoding",
+    "test_round2_b29.test_prepare_filename_mutant_M191",
+    "test_round2_b29.test_prepare_filename_mutant_M193",
+    "test_round2_b29.test_prepare_filename_mutant_M195",
+    "test_round2_b29.test_prepare_filename_mutant_M197",
+    "test_round2_b29.test_prepare_filename_mutant_M199",
+    "test_round2_b3.test_prepare_filename_autonumber_none",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_2",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_3",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_4",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_5",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_6",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_7",
+    "test_round2_b32.test_prepare_filename_missing_numeric_fields_and_format_specification_mutant_M72_fail_8",
+    "test_round2_b33.test_prepare_filename_missing_numeric_fields",
+    "test_round2_b33.test_prepare_filename_missing_numeric_fields_custom_autonumber_size",
+    "test_round2_b33.test_prepare_filename_missing_numeric_fields_custom_autonumber_start",
+    "test_round2_b33.test_prepare_filename_missing_numeric_fields_custom_autonumber_size_and_start",
+    "test_round2_b35.test_prepare_filename_outtmpl_with_boundary_values",
+    "test_round2_b35.test_prepare_filename_outtmpl_with_custom_separator",
+    "test_round2_b35.test_prepare_filename_outtmpl_with_format_specification",
+    "test_round2_b35.test_prepare_filename_outtmpl_with_missing_numeric_fields",
+    "test_round2_b36.test_prepare_filename_mutant_M83",
+    "test_round2_b36.test_prepare_filename_mutant_M84",
+    "test_round2_b36.test_prepare_filename_mutant_M85",
+    "test_round2_b36.test_prepare_filename_mutant_M86",
+    "test_round2_b37.test_prepare_filename_mutant_M87",
+    "test_round2_b37.test_prepare_filename_mutant_M88",
+    "test_round2_b37.test_prepare_filename_mutant_M89",
+    "test_round2_b37.test_prepare_filename_mutant_M90",
+    "test_round2_b38.test_prepare_filename_mutant_M91",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_2",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_3",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_4",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_5",
+    "test_round2_b41.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_6",
+    "test_round2_b45.test_prepare_filename_normal",
+    "test_round2_b45.test_prepare_filename_with_missing_field",
+    "test_round2_b45.test_prepare_filename_with_non_numeric_field",
+    "test_round2_b46.test_prepare_filename_normal",
+    "test_round2_b46.test_prepare_filename_with_missing_field",
+    "test_round2_b47.test_prepare_filename_normal",
+    "test_round2_b47.test_prepare_filename_with_special_chars",
+    "test_round2_b48.test_prepare_filename_no_exception",
+    "test_round2_b51.test_prepare_filename_normal",
+    "test_round2_b51.test_prepare_filename_with_missing_field",
+    "test_round2_b51.test_prepare_filename_with_non_numeric_field",
+    "test_round2_b51.test_prepare_filename_with_special_characters",
+    "test_round2_b53.TestYoutubeDLPrepareFilename.test_prepare_filename_normal",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_2",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_3",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_4",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_5",
+    "test_round2_b54.test_prepare_filename_missing_numeric_fields_and_format_specification_failure_6",
+    "test_round2_b56.test_prepare_filename_normal",
+    "test_round2_b56.test_prepare_filename_with_missing_field",
+    "test_round2_b56.test_prepare_filename_with_invalid_format",
+    "test_round2_b56.test_prepare_filename_with_special_characters",
+    "test_round2_b56.test_prepare_filename_with_empty_title",
+    "test_round2_b56.test_prepare_filename_with_empty_ext",
+    "test_round2_b56.test_prepare_filename_with_non_string_title",
+    "test_round2_b56.test_prepare_filename_with_non_string_ext",
+    "test_round2_b56.test_prepare_filename_with_non_numeric_invalid_field",
+    "test_round2_b56.test_prepare_filename_with_non_string_special_characters",
+    "test_round2_b56.test_prepare_filename_with_non_string_empty_title",
+    "test_round2_b56.test_prepare_filename_with_non_string_empty_ext",
+    "test_round2_b56.test_prepare_filename_with_non_string_non_numeric_invalid_field",
+    "test_round2_b56.test_prepare_filename_with_non_string_non_string_special_characters",
+    "test_round2_b57.test_prepare_filename_normal",
+    "test_round2_b58.test_prepare_filename_normal",
+    "test_round2_b59.test_prepare_filename_mutant_M200",
+    "test_round2_b59.test_prepare_filename_mutant_M201",
+    "test_round2_b59.test_prepare_filename_mutant_M202",
+    "test_round2_b59.test_prepare_filename_mutant_M205",
+    "test_round2_b59.test_prepare_filename_mutant_M206",
+    "test_round2_b6.test_prepare_filename_normal_with_many_downloads_largest",
+    "test_round2_b60.test_prepare_filename_mutant_M210",
+    "test_round2_b60.test_prepare_filename_mutant_M211",
+    "test_round2_b60.test_prepare_filename_mutant_M212",
+    "test_round2_b60.test_prepare_filename_mutant_M213",
+    "test_round2_b61.test_prepare_filename_autonumber",
+    "test_round2_b7.test_prepare_filename_resolution_none",
+    "test_round2_b7.test_prepare_filename_width_none",
+    "test_round2_b7.test_prepare_filename_width_none_mutant_M24",
+    "test_round2_b7.test_prepare_filename_width_none_mutant_M25",
+    "test_round2_b8.test_prepare_filename_normal",
+    "test_round2_b8.test_prepare_filename_with_restricted_filenames",
+    "test_round2_b8.test_prepare_filename_with_missing_fields",
+    "test_round2_b8.test_prepare_filename_with_encoding_issues",
+    "test_round2_b9.test_prepare_filename_normal",
+    "test_round2_b9.test_prepare_filename_sanitize_filename",
+    "test_round2_b9.test_prepare_filename_missing_numeric_fields",
+    "test_round2_b9.test_prepare_filename_preferredencoding"
+  ],
+  "scope_lines": 175,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      689
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      689
+    ]
+  ],
+  "tarantula": {
+    "rank": 48.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.2771,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        328,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        346,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        347,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        348,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        471,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        472,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        488,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        503,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        504,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        507,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 13.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.0743,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        614,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        615,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        617,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        618,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        619,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        621,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        622,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        623,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        630,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        634,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0057,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        689
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        682
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        679
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        678
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        677
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        676
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        675
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        674
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        673
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        672
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 5,
+    "functions_cut": 19,
+    "tokens": 4714,
+    "seconds": 60.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-19",
+  "case": "mut-cosmic_ray-YoutubeDL.py_689_61_core_ReplaceBinaryOperator_Mod_BitAnd_10",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/YoutubeDL.py:689:61:core/ReplaceBinaryOperator_Mod_BitAnd:10",
+    "function": "prepare_filename",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -686,7 +686,7 @@\n             # because meta fields may contain env variables we don't want to\n             # be expanded. For example, for outtmpl \"%(title)s.%(ext)s\" and\n             # title \"Hello $PATH\", we don't want `$PATH` to be expanded.\n-            filename = expand_path(outtmpl).replace(sep, '') % template_dict\n+            filename = expand_path(outtmpl).replace(sep, '') & template_dict\n \n             # Temporary fix for #4787\n             # 'Treat' all problem characters by passing filename through preferredencoding"
+  },
+  "seconds": 86.5
+}

@@ -1,0 +1,92 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 3,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1421,
+            "completion_tokens": 920,
+            "total_tokens": 2341,
+            "eval_seconds": 0.0
+          },
+          "seconds": 170.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2267,
+            "completion_tokens": 611,
+            "total_tokens": 2878,
+            "eval_seconds": 118.3
+          },
+          "seconds": 121.9,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_relative_to_absolute",
+        "test_urljoin_empty_strings",
+        "test_urljoin_scheme_with_one_slash"
+      ],
+      "tests_added": 1,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = path.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_4"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    if re.match(r'^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//', path):\n+    if re.match(r'^(?:[a-za-z][a-za-z0-9+-.]*:)?//', path):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_13"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = base.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_18"
+        ]
+      },
+      "sid": "M3"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 38,
+  "final_failed": 0,
+  "tests_added": 1,
+  "tokens": 5219,
+  "seconds": 312.7,
+  "status": "ok",
+  "bug": "youtube-dl-13",
+  "python": "3.12"
+}

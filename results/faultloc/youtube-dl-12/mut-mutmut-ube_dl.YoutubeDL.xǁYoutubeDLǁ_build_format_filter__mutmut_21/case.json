@@ -1,0 +1,278 @@
+{
+  "tests": 73,
+  "failing": [
+    "test_generated.TestYoutubeDL.test_build_format_filter_invalid",
+    "test_generated.TestYoutubeDL.test_build_format_filter_invalid_operator",
+    "test_generated.TestYoutubeDL.test_build_format_filter_invalid_key",
+    "test_generated.TestYoutubeDL.test_build_format_filter_invalid_value",
+    "test_round1_b1.test_build_format_filter_valid_numeric",
+    "test_round1_b1.test_build_format_filter_valid_string",
+    "test_round1_b1.test_build_format_filter_valid_negation",
+    "test_round1_b1.test_build_format_filter_invalid_operator",
+    "test_round1_b11.test_build_format_filter_valid_int",
+    "test_round1_b11.test_build_format_filter_invalid_operator",
+    "test_round1_b11.test_build_format_filter_invalid_key",
+    "test_round1_b12.test_build_format_filter_invalid_operator",
+    "test_round1_b12.test_build_format_filter_invalid_key",
+    "test_round1_b12.test_build_format_filter_invalid_value",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_negation",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value_and_operator",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value_and_operator_and_key",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value_and_operator_and_key_and_value",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value_and_operator_and_key_and_value_and_operator",
+    "test_round1_b12.test_build_format_filter_invalid_value_with_unit_and_none_inclusive_and_negation_and_operator_and_key_and_value_and_operator_and_key_and_value_and_operator_and_key",
+    "test_round1_b2.test_build_format_filter_invalid_operator",
+    "test_round1_b2.test_build_format_filter_invalid_key",
+    "test_round1_b2.test_build_format_filter_invalid_value",
+    "test_round1_b2.test_build_format_filter_str_negation",
+    "test_round1_b2.test_build_format_filter_str_negation_str",
+    "test_round1_b2.test_build_format_filter_str_negation_str_str",
+    "test_round1_b3.test_build_format_filter_valid_size",
+    "test_round1_b3.test_build_format_filter_valid_string",
+    "test_round1_b3.test_build_format_filter_valid_string_negation",
+    "test_round1_b4.test_build_format_filter_invalid_operator",
+    "test_round1_b5.test_build_format_filter_invalid_operator",
+    "test_round1_b5.test_build_format_filter_invalid_key",
+    "test_round1_b5.test_build_format_filter_invalid_value",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_prefix",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value_and_operator",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value_and_operator_and_value",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value_and_operator_and_value_and_unit",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value_and_operator_and_value_and_unit_and_value",
+    "test_round1_b5.test_build_format_filter_invalid_value_with_unit_suffix_and_prefix_and_unit_and_value_and_operator_and_value_and_unit_and_value_and_unit",
+    "test_round1_b7.test_build_format_filter_invalid_operator",
+    "test_round1_b7.test_build_format_filter_invalid_key",
+    "test_round1_b7.test_build_format_filter_invalid_value",
+    "test_round1_b7.test_build_format_filter_str_eq",
+    "test_round1_b7.test_build_format_filter_str_neq",
+    "test_round1_b9.test_build_format_filter_invalid_key",
+    "test_round2_b2.test_build_format_filter_negative_values",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str_str_str_str_str",
+    "test_round2_b5.test_build_format_filter_invalid_none_inclusive_str_negation_str_str_str_str_str_str_str_str_str_str_str",
+    "test_round2_b6.test_build_format_filter_string_keys"
+  ],
+  "scope_lines": 90,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1049
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1049
+    ]
+  ],
+  "tarantula": {
+    "rank": 5.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.0611,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1035,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1036,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1037,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1038,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1039,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1040,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1041,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1043,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1048,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1049,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 5.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.0611,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1035,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1036,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1037,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1038,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1039,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1040,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1041,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1043,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1048,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1049,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0111,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1049
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1050
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1051
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1052
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1053
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1055
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1056
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1057
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1058
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 11,
+    "functions_cut": 5,
+    "tokens": 4821,
+    "seconds": 58.1
+  },
+  "status": "ok",
+  "bug": "youtube-dl-12",
+  "case": "mut-mutmut-ube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_21",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_21",
+    "function": "YoutubeDL._build_format_filter",
+    "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -15,7 +15,7 @@\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n             ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n-    m = operator_rex.search(filter_spec)\n+    m = operator_rex.search(None)\n     if m:\n         try:\n             comparison_value = int(m.group('value'))"
+  },
+  "seconds": 70.7
+}

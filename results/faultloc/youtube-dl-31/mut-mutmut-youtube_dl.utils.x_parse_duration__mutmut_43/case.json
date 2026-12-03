@@ -1,0 +1,212 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_parse_duration_hours_minutes_seconds",
+    "test_generated.test_parse_duration_minutes_seconds",
+    "test_generated.test_parse_duration_seconds",
+    "test_round1_b1.test_parse_duration_seconds",
+    "test_round1_b1.test_parse_duration_hours_minutes_seconds",
+    "test_round1_b1.test_parse_duration_minutes_seconds"
+  ],
+  "scope_lines": 16,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1227
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1227
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0938,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1226,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.875
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.7
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222,
+        0.7
+      ],
+      [
+        "youtube_dl/utils.py",
+        1205,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        1207,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        1208,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        1218,
+        0.5385
+      ],
+      [
+        "youtube_dl/utils.py",
+        1219,
+        0.5385
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0938,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1226,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1227,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224,
+        0.9258
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222,
+        0.8165
+      ],
+      [
+        "youtube_dl/utils.py",
+        1205,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        1207,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        1208,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        1218,
+        0.7071
+      ],
+      [
+        "youtube_dl/utils.py",
+        1219,
+        0.7071
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0625,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1227
+      ],
+      [
+        "youtube_dl/utils.py",
+        1226
+      ],
+      [
+        "youtube_dl/utils.py",
+        1225
+      ],
+      [
+        "youtube_dl/utils.py",
+        1224
+      ],
+      [
+        "youtube_dl/utils.py",
+        1223
+      ],
+      [
+        "youtube_dl/utils.py",
+        1222
+      ],
+      [
+        "youtube_dl/utils.py",
+        1221
+      ],
+      [
+        "youtube_dl/utils.py",
+        1219
+      ],
+      [
+        "youtube_dl/utils.py",
+        1218
+      ],
+      [
+        "youtube_dl/utils.py",
+        1217
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1860,
+    "seconds": 70.4
+  },
+  "status": "ok",
+  "bug": "youtube-dl-31",
+  "case": "mut-mutmut-youtube_dl.utils.x_parse_duration__mutmut_43",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_parse_duration__mutmut_43",
+    "function": "parse_duration",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -24,7 +24,7 @@\n     if m.group('only_hours'):\n         return float_or_none(m.group('only_hours'), invscale=60 * 60)\n     if m.group('secs'):\n-        res += int(m.group('secs'))\n+        res += int(m.group('SECS'))\n     if m.group('mins'):\n         res += int(m.group('mins')) * 60\n     if m.group('hours'):"
+  },
+  "seconds": 90.1
+}

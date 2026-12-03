@@ -1,0 +1,218 @@
+{
+  "tests": 64,
+  "failing": [
+    "test_generated_p1.test_format_meter_with_total",
+    "test_generated_p1.test_format_meter_with_total_and_ascii",
+    "test_round2_b14.test_format_meter_ascii_char_addition",
+    "test_round2_b14.test_format_meter_ascii_char_xor",
+    "test_round2_b14.test_format_meter_unicode_char_multiplication",
+    "test_round2_b14.test_format_meter_unicode_char_division",
+    "test_round2_b14.test_format_meter_unicode_char_integer_division",
+    "test_round2_b14.test_format_meter_unicode_char_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_power",
+    "test_round2_b14.test_format_meter_whitespace_padding_modulus",
+    "test_round2_b14.test_format_meter_unicode_char_right_shift",
+    "test_round2_b14.test_format_meter_whitespace_padding_right_shift"
+  ],
+  "scope_lines": 81,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      185
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      185
+    ]
+  ],
+  "tarantula": {
+    "rank": 24.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.3025,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        233,
+        0.8525
+      ],
+      [
+        "tqdm/_tqdm.py",
+        245,
+        0.7222
+      ],
+      [
+        "tqdm/_tqdm.py",
+        247,
+        0.7222
+      ],
+      [
+        "tqdm/_tqdm.py",
+        248,
+        0.7222
+      ],
+      [
+        "tqdm/_tqdm.py",
+        249,
+        0.7222
+      ],
+      [
+        "tqdm/_tqdm.py",
+        253,
+        0.7027
+      ],
+      [
+        "tqdm/_tqdm.py",
+        254,
+        0.7027
+      ],
+      [
+        "tqdm/_tqdm.py",
+        232,
+        0.6933
+      ],
+      [
+        "tqdm/_tqdm.py",
+        236,
+        0.6933
+      ],
+      [
+        "tqdm/_tqdm.py",
+        252,
+        0.6933
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 19.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.2407,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        233,
+        0.7559
+      ],
+      [
+        "tqdm/_tqdm.py",
+        253,
+        0.5941
+      ],
+      [
+        "tqdm/_tqdm.py",
+        254,
+        0.5941
+      ],
+      [
+        "tqdm/_tqdm.py",
+        232,
+        0.5855
+      ],
+      [
+        "tqdm/_tqdm.py",
+        236,
+        0.5855
+      ],
+      [
+        "tqdm/_tqdm.py",
+        252,
+        0.5855
+      ],
+      [
+        "tqdm/_tqdm.py",
+        260,
+        0.5855
+      ],
+      [
+        "tqdm/_tqdm.py",
+        245,
+        0.5303
+      ],
+      [
+        "tqdm/_tqdm.py",
+        247,
+        0.5303
+      ],
+      [
+        "tqdm/_tqdm.py",
+        248,
+        0.5303
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0247,
+    "named_rank": 3,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        183
+      ],
+      [
+        "tqdm/_tqdm.py",
+        184
+      ],
+      [
+        "tqdm/_tqdm.py",
+        185
+      ],
+      [
+        "tqdm/_tqdm.py",
+        186
+      ],
+      [
+        "tqdm/_tqdm.py",
+        187
+      ],
+      [
+        "tqdm/_tqdm.py",
+        188
+      ],
+      [
+        "tqdm/_tqdm.py",
+        189
+      ],
+      [
+        "tqdm/_tqdm.py",
+        190
+      ],
+      [
+        "tqdm/_tqdm.py",
+        191
+      ],
+      [
+        "tqdm/_tqdm.py",
+        192
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 4985,
+    "seconds": 296.0
+  },
+  "status": "ok",
+  "bug": "tqdm-8",
+  "case": "mut-cosmic_ray-tqdm__tqdm.py_185_51_core_ReplaceBinaryOperator_Sub_Div_1",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "tqdm/_tqdm.py:185:51:core/ReplaceBinaryOperator_Sub_Div:1",
+    "function": "format_meter",
+    "diff": "--- mutation diff ---\n--- a/tqdm/_tqdm.py\n+++ b/tqdm/_tqdm.py\n@@ -182,7 +182,7 @@\n             frac = n / total\n             percentage = frac * 100\n \n-            remaining_str = format_interval((total - n) / rate) \\\n+            remaining_str = format_interval((total / n) / rate) \\\n                 if rate else '?'\n \n             # format the stats displayed to the left and right sides of the bar"
+  },
+  "seconds": 299.2
+}

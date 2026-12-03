@@ -1,0 +1,259 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 13,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2844,
+            "completion_tokens": 1588,
+            "total_tokens": 4432,
+            "eval_seconds": 310.3
+          },
+          "seconds": 313.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 3479,
+            "completion_tokens": 1522,
+            "total_tokens": 5001,
+            "eval_seconds": 310.8
+          },
+          "seconds": 316.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 31,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M7",
+        "M8",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2882,
+            "completion_tokens": 3000,
+            "total_tokens": 5882,
+            "eval_seconds": 614.1
+          },
+          "seconds": 616.3,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 4826,
+            "completion_tokens": 2712,
+            "total_tokens": 7538,
+            "eval_seconds": 613.7
+          },
+          "seconds": 621.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_remove_trailing_comma",
+        "test_js_to_json_remove_trailing_comma_with_boolean",
+        "test_js_to_json_remove_trailing_comma_with_boolean_false",
+        "test_js_to_json_remove_trailing_comma_with_boolean_true",
+        "test_js_to_json_remove_trailing_comma_with_double_quoted_key",
+        "test_js_to_json_remove_trailing_comma_with_extra_quotes",
+        "test_js_to_json_remove_trailing_comma_with_false_value",
+        "test_js_to_json_remove_trailing_comma_with_floats",
+        "test_js_to_json_remove_trailing_comma_with_invalid_value",
+        "test_js_to_json_remove_trailing_comma_with_large_numbers",
+        "test_js_to_json_remove_trailing_comma_with_mixed_quotes",
+        "test_js_to_json_remove_trailing_comma_with_negative_floats",
+        "test_js_to_json_remove_trailing_comma_with_negative_numbers",
+        "test_js_to_json_remove_trailing_comma_with_nested",
+        "test_js_to_json_remove_trailing_comma_with_nested_object",
+        "test_js_to_json_remove_trailing_comma_with_nested_structure",
+        "test_js_to_json_remove_trailing_comma_with_non_string_value",
+        "test_js_to_json_remove_trailing_comma_with_null_values",
+        "test_js_to_json_remove_trailing_comma_with_number",
+        "test_js_to_json_remove_trailing_comma_with_numbers",
+        "test_js_to_json_remove_trailing_comma_with_single_quoted_key",
+        "test_js_to_json_remove_trailing_comma_with_special_characters",
+        "test_js_to_json_remove_trailing_comma_with_true_false",
+        "test_js_to_json_remove_trailing_comma_with_true_value",
+        "test_js_to_json_remove_trailing_comma_with_unicode"
+      ],
+      "tests_added": 15,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+    if sys.exc_info()[1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):",
+      "function": "ExtractorError.__init__",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_2"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        expected = True\n+        expected = None",
+      "function": "ExtractorError.__init__",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_4"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        expected = True\n+        expected = False",
+      "function": "ExtractorError.__init__",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_5"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:673:23:core/ReplaceTrueWithFalse:3"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-            assert '\"' not in key\n+            assert 'XX\"XX' not in key",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_8"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-            assert '\"' not in value\n+            assert 'XX\"XX' not in value",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_31"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r'XX,(\\s*\\])XX', lambda m: m.group(1), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_61"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: None, res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_62"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(None), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_63"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group(2), res)",
+      "function": "js_to_json",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_js_to_json__mutmut_64"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-        if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+        if sys.exc_info()[ 1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:672:26:core/NumberReplacer:152"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-        if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):\n+        if sys.exc_info()[ -1] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):",
+      "function": "__init__",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:672:26:core/NumberReplacer:153"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 2), res)",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1607:48:core/NumberReplacer:344"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    res = re.sub(r',(\\s*\\])', lambda m: m.group(1), res)\n+    res = re.sub(r',(\\s*\\])', lambda m: m.group( 0), res)",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1607:48:core/NumberReplacer:345"
+        ]
+      },
+      "sid": "M13"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  673: expected = True\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  672->673    line 672: if sys.exc_info()[0] in (compat_urllib_error.URLError, socket.timeout, UnavailableVideoError):",
+  "final_passed": 189,
+  "final_failed": 0,
+  "tests_added": 46,
+  "tokens": 22853,
+  "seconds": 1878.0,
+  "status": "ok",
+  "bug": "youtube-dl-34",
+  "python": "3.12"
+}

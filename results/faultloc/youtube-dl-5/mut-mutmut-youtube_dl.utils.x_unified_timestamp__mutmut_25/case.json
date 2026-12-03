@@ -1,0 +1,214 @@
+{
+  "tests": 13,
+  "failing": [
+    "test_generated.test_unified_timestamp_empty_string",
+    "test_generated.test_unified_timestamp_invalid_format",
+    "test_round1_b1.test_unified_timestamp_empty_string",
+    "test_round1_b1.test_unified_timestamp_invalid_format",
+    "test_round1_b3.test_unified_timestamp_empty_string",
+    "test_round1_b4.test_unified_timestamp_empty_string",
+    "test_round1_b6.test_unified_timestamp_timezone_adjustment",
+    "test_round2_b2.test_unified_timestamp_empty_string"
+  ],
+  "scope_lines": 18,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1108
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1108
+    ]
+  ],
+  "tarantula": {
+    "rank": 8.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.4722,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1030,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1031,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1032,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1033,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1034,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1036,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1037,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1040,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1041,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1042,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 5.0,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.2778,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1030,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1031,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1032,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1033,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1044,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1102,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1104,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1105,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1108,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1034,
+        0.9354
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0556,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1108
+      ],
+      [
+        "youtube_dl/utils.py",
+        1112
+      ],
+      [
+        "youtube_dl/utils.py",
+        1029
+      ],
+      [
+        "youtube_dl/utils.py",
+        1031
+      ],
+      [
+        "youtube_dl/utils.py",
+        1032
+      ],
+      [
+        "youtube_dl/utils.py",
+        1033
+      ],
+      [
+        "youtube_dl/utils.py",
+        1034
+      ],
+      [
+        "youtube_dl/utils.py",
+        1035
+      ],
+      [
+        "youtube_dl/utils.py",
+        1036
+      ],
+      [
+        "youtube_dl/utils.py",
+        1037
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 1700,
+    "seconds": 43.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-5",
+  "case": "mut-mutmut-youtube_dl.utils.x_unified_timestamp__mutmut_25",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_unified_timestamp__mutmut_25",
+    "function": "unified_timestamp",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     timezone, date_str = extract_timezone(date_str)\n \n     # Remove AM/PM + timezone\n-    date_str = re.sub(r'(?i)\\s*(?:AM|PM)(?:\\s+[A-Z]+)?', '', date_str)\n+    date_str = re.sub(None, '', date_str)\n \n     for expression in date_formats(day_first):\n         try:"
+  },
+  "seconds": 54.4
+}

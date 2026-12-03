@@ -1,0 +1,243 @@
+{
+  "tests": 41,
+  "failing": [
+    "test_generated.test_unified_strdate_valid_format",
+    "test_generated.test_unified_strdate_valid_format_with_day_first",
+    "test_generated.test_unified_strdate_valid_format_with_month_first",
+    "test_round1_b1.test_unified_strdate_normal",
+    "test_round1_b1.test_unified_strdate_valid_format_with_day_first",
+    "test_round1_b12.test_unified_strdate_mutant_M111",
+    "test_round1_b12.test_unified_strdate_mutant_M113",
+    "test_round1_b12.test_unified_strdate_mutant_M114",
+    "test_round1_b12.test_unified_strdate_mutant_M115",
+    "test_round1_b12.test_unified_strdate_mutant_M118",
+    "test_round1_b12.test_unified_strdate_mutant_M119",
+    "test_round1_b13.test_unified_strdate_normal",
+    "test_round1_b13.test_unified_strdate_with_timezone",
+    "test_round1_b13.test_unified_strdate_with_am_pm",
+    "test_round1_b13.test_unified_strdate_with_different_separators",
+    "test_round1_b13.test_unified_strdate_with_fractional_seconds",
+    "test_round1_b13.test_unified_strdate_with_different_month_formats",
+    "test_round1_b13.test_unified_strdate_with_different_year_formats",
+    "test_round1_b13.test_unified_strdate_with_different_time_formats",
+    "test_round1_b2.test_unified_strdate_normal",
+    "test_round1_b2.test_unified_strdate_valid_format_with_day_first",
+    "test_round1_b2.test_unified_strdate_valid_format_with_month_first",
+    "test_round1_b2.test_unified_strdate_timezone_offset",
+    "test_round1_b2.test_unified_strdate_am_pm",
+    "test_round1_b6.test_unified_strdate_mutant_M51",
+    "test_round1_b6.test_unified_strdate_mutant_M53",
+    "test_round1_b6.test_unified_strdate_mutant_M56",
+    "test_round1_b6.test_unified_strdate_mutant_M59",
+    "test_round1_b7.test_unified_strdate_mutant_M61",
+    "test_round1_b7.test_unified_strdate_mutant_M62",
+    "test_round1_b7.test_unified_strdate_mutant_M65",
+    "test_round1_b7.test_unified_strdate_mutant_M67",
+    "test_round1_b7.test_unified_strdate_mutant_M68",
+    "test_round1_b7.test_unified_strdate_invalid_input",
+    "test_round2_b2.test_unified_strdate_edge_cases",
+    "test_round2_b6.test_unified_strdate_mutant_M51",
+    "test_round2_b6.test_unified_strdate_mutant_M52"
+  ],
+  "scope_lines": 21,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      914
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      914
+    ]
+  ],
+  "tarantula": {
+    "rank": 10.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.4762,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        857,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        859,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        861,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        862,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        864,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        866,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        889,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        890,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        898,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        905,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 7.0,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": true,
+    "exam": 0.3333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        857,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        859,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        861,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        864,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        866,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        889,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        905,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        906,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        907,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        908,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 20,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.9524,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        856
+      ],
+      [
+        "youtube_dl/utils.py",
+        865
+      ],
+      [
+        "youtube_dl/utils.py",
+        874
+      ],
+      [
+        "youtube_dl/utils.py",
+        875
+      ],
+      [
+        "youtube_dl/utils.py",
+        876
+      ],
+      [
+        "youtube_dl/utils.py",
+        877
+      ],
+      [
+        "youtube_dl/utils.py",
+        878
+      ],
+      [
+        "youtube_dl/utils.py",
+        879
+      ],
+      [
+        "youtube_dl/utils.py",
+        880
+      ],
+      [
+        "youtube_dl/utils.py",
+        881
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 2569,
+    "seconds": 123.5
+  },
+  "status": "ok",
+  "bug": "youtube-dl-29",
+  "case": "mut-cosmic_ray-youtube_dl_utils.py_914_7_core_AddNot_106",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:914:7:core/AddNot:106",
+    "function": "unified_strdate",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -911,7 +911,7 @@\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n-    if upload_date is not None:\n+    if not upload_date is not None:\n         return compat_str(upload_date)"
+  },
+  "seconds": 154.2
+}

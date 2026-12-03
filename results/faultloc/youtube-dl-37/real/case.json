@@ -1,0 +1,124 @@
+{
+  "tests": 14,
+  "failing": [
+    "test_generated.test_uppercase_escape_normal",
+    "test_generated.test_uppercase_escape_multiple",
+    "test_generated.test_uppercase_escape_mixed",
+    "test_generated.test_uppercase_escape_edge_case",
+    "test_generated.test_uppercase_escape_boundary_values",
+    "test_round1_b1.test_uppercase_escape_normal",
+    "test_round1_b1.test_uppercase_escape_multiple",
+    "test_round1_b1.test_uppercase_escape_boundary_value",
+    "test_round1_b1.test_uppercase_escape_boundary_value_max"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      4
+    ],
+    [
+      "youtube_dl/utils.py",
+      5
+    ],
+    [
+      "youtube_dl/utils.py",
+      1265
+    ],
+    [
+      "youtube_dl/utils.py",
+      1266
+    ],
+    [
+      "youtube_dl/utils.py",
+      1268
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1266
+    ],
+    [
+      "youtube_dl/utils.py",
+      1268
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1266,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1268,
+        0.5
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1266,
+        0.8018
+      ],
+      [
+        "youtube_dl/utils.py",
+        1267,
+        0.8018
+      ],
+      [
+        "youtube_dl/utils.py",
+        1268,
+        0.8018
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1268
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1487,
+    "seconds": 8.1
+  },
+  "status": "ok",
+  "bug": "youtube-dl-37",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 11.5
+}

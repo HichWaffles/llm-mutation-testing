@@ -1,0 +1,66 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 2,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1024,
+            "completion_tokens": 344,
+            "total_tokens": 1368,
+            "eval_seconds": 59.6
+          },
+          "seconds": 61.6,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 2,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace('XX:XX', '.'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_39"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', 'XX.XX'))",
+      "function": "parse_dfxp_time_expr",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_parse_dfxp_time_expr__mutmut_40"
+        ]
+      },
+      "sid": "M2"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 12,
+  "final_failed": 0,
+  "tests_added": 2,
+  "tokens": 1368,
+  "seconds": 66.0,
+  "status": "ok",
+  "bug": "youtube-dl-27",
+  "python": "3.12"
+}

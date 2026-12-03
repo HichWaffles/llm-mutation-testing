@@ -1,0 +1,1595 @@
+{
+  "key": "youtube-dl-12",
+  "tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/YoutubeDL.py:YoutubeDL._build_format_filter"
+  ],
+  "real_bug": {
+    "fixed_passed": 4,
+    "fixed_failed": 0,
+    "buggy_passed": 4,
+    "buggy_failed": 0,
+    "buggy_failing_tests": [],
+    "caught": false,
+    "buggy_output_tail": "....                                                                     [100%]\n=============================== warnings summary ===============================\n../../../bugs/youtube-dl/12/buggy/youtube_dl/extractor/pandatv.py:39\n  /home/hicc/work/ltm/bugs/youtube-dl/12/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: \"is not\" with 'int' literal. Did you mean \"!=\"?\n    if error_code is not 0:\n\n../../../bugs/youtube-dl/12/buggy/youtube_dl/extractor/tvnow.py:210\n  /home/hicc/work/ltm/bugs/youtube-dl/12/buggy/youtube_dl/extractor/tvnow.py:210: SyntaxWarning: invalid escape sequence '\\.'\n    \"\"\"\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 2 warnings in 1.00s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 11,
+      "total": 31,
+      "pct": 35.5
+    },
+    "branch": {
+      "covered": 4,
+      "total": 16,
+      "pct": 25.0
+    },
+    "per_target": [
+      {
+        "target": "YoutubeDL._build_format_filter",
+        "covered": 11,
+        "total": 31
+      }
+    ],
+    "per_file": {
+      "youtube_dl/YoutubeDL.py": {
+        "covered": [
+          1035,
+          1043,
+          1049,
+          1050,
+          1063,
+          1064,
+          1070,
+          1076,
+          1077,
+          1085,
+          1086
+        ],
+        "missing": [
+          1051,
+          1052,
+          1053,
+          1054,
+          1055,
+          1056,
+          1057,
+          1058,
+          1061,
+          1078,
+          1079,
+          1080,
+          1081,
+          1083,
+          1088,
+          1089,
+          1090,
+          1091,
+          1092,
+          1093
+        ],
+        "partial": [
+          1050,
+          1063,
+          1077,
+          1085
+        ],
+        "ranges": [
+          [
+            1035,
+            1093
+          ]
+        ],
+        "missing_branches": [
+          [
+            1050,
+            1051
+          ],
+          [
+            1055,
+            1056
+          ],
+          [
+            1055,
+            1057
+          ],
+          [
+            1057,
+            1058
+          ],
+          [
+            1057,
+            1061
+          ],
+          [
+            1063,
+            1085
+          ],
+          [
+            1077,
+            1078
+          ],
+          [
+            1080,
+            1081
+          ],
+          [
+            1080,
+            1083
+          ],
+          [
+            1085,
+            1088
+          ],
+          [
+            1090,
+            1091
+          ],
+          [
+            1090,
+            1092
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 114,
+    "killed": 22,
+    "survived": 92,
+    "score": 19.3,
+    "by_status": {
+      "survived": 92,
+      "killed": 22
+    },
+    "seconds": 194.0,
+    "mutants": [
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_1",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -1,5 +1,5 @@\n def _build_format_filter(self, filter_spec):\n-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \"XX Returns a function to filter the formats according to the filter_spec XX\"\n \n     OPERATORS = {\n         '<': operator.lt,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_2",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -1,5 +1,5 @@\n def _build_format_filter(self, filter_spec):\n-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \" returns a function to filter the formats according to the filter_spec \"\n \n     OPERATORS = {\n         '<': operator.lt,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_3",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -1,5 +1,5 @@\n def _build_format_filter(self, filter_spec):\n-    \" Returns a function to filter the formats according to the filter_spec \"\n+    \" RETURNS A FUNCTION TO FILTER THE FORMATS ACCORDING TO THE FILTER_SPEC \"\n \n     OPERATORS = {\n         '<': operator.lt,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_4",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -1,14 +1,7 @@\n def _build_format_filter(self, filter_spec):\n     \" Returns a function to filter the formats according to the filter_spec \"\n \n-    OPERATORS = {\n-        '<': operator.lt,\n-        '<=': operator.le,\n-        '>': operator.gt,\n-        '>=': operator.ge,\n-        '=': operator.eq,\n-        '!=': operator.ne,\n-    }\n+    OPERATORS = None\n     operator_rex = re.compile(r'''(?x)\\s*\n             (?P<key>width|height|tbr|abr|vbr|asr|filesize|filesize_approx|fps)\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_5",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -2,7 +2,7 @@\n     \" Returns a function to filter the formats according to the filter_spec \"\n \n     OPERATORS = {\n-        '<': operator.lt,\n+        'XX<XX': operator.lt,\n         '<=': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_6",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -3,7 +3,7 @@\n \n     OPERATORS = {\n         '<': operator.lt,\n-        '<=': operator.le,\n+        'XX<=XX': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_7",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -4,7 +4,7 @@\n     OPERATORS = {\n         '<': operator.lt,\n         '<=': operator.le,\n-        '>': operator.gt,\n+        'XX>XX': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,\n         '!=': operator.ne,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_8",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -5,7 +5,7 @@\n         '<': operator.lt,\n         '<=': operator.le,\n         '>': operator.gt,\n-        '>=': operator.ge,\n+        'XX>=XX': operator.ge,\n         '=': operator.eq,\n         '!=': operator.ne,\n     }"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_9",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -6,7 +6,7 @@\n         '<=': operator.le,\n         '>': operator.gt,\n         '>=': operator.ge,\n-        '=': operator.eq,\n+        'XX=XX': operator.eq,\n         '!=': operator.ne,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_10",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -7,7 +7,7 @@\n         '>': operator.gt,\n         '>=': operator.ge,\n         '=': operator.eq,\n-        '!=': operator.ne,\n+        'XX!=XX': operator.ne,\n     }\n     operator_rex = re.compile(r'''(?x)\\s*\n             (?P<key>width|height|tbr|abr|vbr|asr|filesize|filesize_approx|fps)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_11",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -9,12 +9,7 @@\n         '=': operator.eq,\n         '!=': operator.ne,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-            (?P<key>width|height|tbr|abr|vbr|asr|filesize|filesize_approx|fps)\n-            \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n-            (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n-            $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+    operator_rex = None\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_12",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -9,12 +9,7 @@\n         '=': operator.eq,\n         '!=': operator.ne,\n     }\n-    operator_rex = re.compile(r'''(?x)\\s*\n-            (?P<key>width|height|tbr|abr|vbr|asr|filesize|filesize_approx|fps)\n-            \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n-            (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n-            $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+    operator_rex = re.compile(None)\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_13",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' / '|'.join(map(re.escape, OPERATORS.keys())))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_14",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % '|'.join(None))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_15",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % 'XX|XX'.join(map(re.escape, OPERATORS.keys())))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_16",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % '|'.join(map(None, OPERATORS.keys())))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_17",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % '|'.join(map(re.escape, None)))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_18",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % '|'.join(map(OPERATORS.keys())))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_19",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -14,7 +14,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' % '|'.join(map(re.escape, )))\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_20",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -15,7 +15,7 @@\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n             ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n-    m = operator_rex.search(filter_spec)\n+    m = None\n     if m:\n         try:\n             comparison_value = int(m.group('value'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_21",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -15,7 +15,7 @@\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n             ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n-    m = operator_rex.search(filter_spec)\n+    m = operator_rex.search(None)\n     if m:\n         try:\n             comparison_value = int(m.group('value'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_22",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -18,7 +18,7 @@\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:\n-            comparison_value = int(m.group('value'))\n+            comparison_value = None\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_23",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -18,7 +18,7 @@\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:\n-            comparison_value = int(m.group('value'))\n+            comparison_value = int(None)\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_24",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -18,7 +18,7 @@\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:\n-            comparison_value = int(m.group('value'))\n+            comparison_value = int(m.group(None))\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_25",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -18,7 +18,7 @@\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:\n-            comparison_value = int(m.group('value'))\n+            comparison_value = int(m.group('XXvalueXX'))\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_26",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -18,7 +18,7 @@\n     m = operator_rex.search(filter_spec)\n     if m:\n         try:\n-            comparison_value = int(m.group('value'))\n+            comparison_value = int(m.group('VALUE'))\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_27",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -20,7 +20,7 @@\n         try:\n             comparison_value = int(m.group('value'))\n         except ValueError:\n-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = None\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_28",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -20,7 +20,7 @@\n         try:\n             comparison_value = int(m.group('value'))\n         except ValueError:\n-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(None)\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_29",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -20,7 +20,7 @@\n         try:\n             comparison_value = int(m.group('value'))\n         except ValueError:\n-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group(None))\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_30",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -20,7 +20,7 @@\n         try:\n             comparison_value = int(m.group('value'))\n         except ValueError:\n-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group('XXvalueXX'))\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_31",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -20,7 +20,7 @@\n         try:\n             comparison_value = int(m.group('value'))\n         except ValueError:\n-            comparison_value = parse_filesize(m.group('value'))\n+            comparison_value = parse_filesize(m.group('VALUE'))\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_32",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -21,7 +21,7 @@\n             comparison_value = int(m.group('value'))\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n-            if comparison_value is None:\n+            if comparison_value is not None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_33",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = None\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_34",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(None)\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_35",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') - 'B')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_36",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group(None) + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_37",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('XXvalueXX') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_38",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('VALUE') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_39",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') + 'XXBXX')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_40",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -22,7 +22,7 @@\n         except ValueError:\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n-                comparison_value = parse_filesize(m.group('value') + 'B')\n+                comparison_value = parse_filesize(m.group('value') + 'b')\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_41",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -23,7 +23,7 @@\n             comparison_value = parse_filesize(m.group('value'))\n             if comparison_value is None:\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n-            if comparison_value is None:\n+            if comparison_value is not None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_42",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -25,8 +25,7 @@\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n-                    'Invalid value %r in format specification %r' % (\n-                        m.group('value'), filter_spec))\n+                    None)\n         op = OPERATORS[m.group('op')]\n \n     if not m:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_43",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -25,7 +25,7 @@\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n-                    'Invalid value %r in format specification %r' % (\n+                    'Invalid value %r in format specification %r' / (\n                         m.group('value'), filter_spec))\n         op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_44",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -25,7 +25,7 @@\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n-                    'Invalid value %r in format specification %r' % (\n+                    'XXInvalid value %r in format specification %rXX' % (\n                         m.group('value'), filter_spec))\n         op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_45",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -25,7 +25,7 @@\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n-                    'Invalid value %r in format specification %r' % (\n+                    'invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))\n         op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_46",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -25,7 +25,7 @@\n                 comparison_value = parse_filesize(m.group('value') + 'B')\n             if comparison_value is None:\n                 raise ValueError(\n-                    'Invalid value %r in format specification %r' % (\n+                    'INVALID VALUE %R IN FORMAT SPECIFICATION %R' % (\n                         m.group('value'), filter_spec))\n         op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_47",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -26,7 +26,7 @@\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n-                        m.group('value'), filter_spec))\n+                        m.group(None), filter_spec))\n         op = OPERATORS[m.group('op')]\n \n     if not m:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_48",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -26,7 +26,7 @@\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n-                        m.group('value'), filter_spec))\n+                        m.group('XXvalueXX'), filter_spec))\n         op = OPERATORS[m.group('op')]\n \n     if not m:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_49",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -26,7 +26,7 @@\n             if comparison_value is None:\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n-                        m.group('value'), filter_spec))\n+                        m.group('VALUE'), filter_spec))\n         op = OPERATORS[m.group('op')]\n \n     if not m:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_50",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -27,7 +27,7 @@\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))\n-        op = OPERATORS[m.group('op')]\n+        op = None\n \n     if not m:\n         STR_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_51",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -27,7 +27,7 @@\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))\n-        op = OPERATORS[m.group('op')]\n+        op = OPERATORS[m.group(None)]\n \n     if not m:\n         STR_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_52",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -27,7 +27,7 @@\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))\n-        op = OPERATORS[m.group('op')]\n+        op = OPERATORS[m.group('XXopXX')]\n \n     if not m:\n         STR_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_53",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -27,7 +27,7 @@\n                 raise ValueError(\n                     'Invalid value %r in format specification %r' % (\n                         m.group('value'), filter_spec))\n-        op = OPERATORS[m.group('op')]\n+        op = OPERATORS[m.group('OP')]\n \n     if not m:\n         STR_OPERATORS = {"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_54",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -29,7 +29,7 @@\n                         m.group('value'), filter_spec))\n         op = OPERATORS[m.group('op')]\n \n-    if not m:\n+    if m:\n         STR_OPERATORS = {\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_55",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -30,12 +30,7 @@\n         op = OPERATORS[m.group('op')]\n \n     if not m:\n-        STR_OPERATORS = {\n-            '=': operator.eq,\n-            '^=': lambda attr, value: attr.startswith(value),\n-            '$=': lambda attr, value: attr.endswith(value),\n-            '*=': lambda attr, value: value in attr,\n-        }\n+        STR_OPERATORS = None\n         str_operator_rex = re.compile(r'''(?x)\n                 \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_56",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -31,7 +31,7 @@\n \n     if not m:\n         STR_OPERATORS = {\n-            '=': operator.eq,\n+            'XX=XX': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_57",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -32,7 +32,7 @@\n     if not m:\n         STR_OPERATORS = {\n             '=': operator.eq,\n-            '^=': lambda attr, value: attr.startswith(value),\n+            'XX^=XX': lambda attr, value: attr.startswith(value),\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_58",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -32,7 +32,7 @@\n     if not m:\n         STR_OPERATORS = {\n             '=': operator.eq,\n-            '^=': lambda attr, value: attr.startswith(value),\n+            '^=': lambda attr, value: None,\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_59",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -32,7 +32,7 @@\n     if not m:\n         STR_OPERATORS = {\n             '=': operator.eq,\n-            '^=': lambda attr, value: attr.startswith(value),\n+            '^=': lambda attr, value: attr.startswith(None),\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_60",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -33,7 +33,7 @@\n         STR_OPERATORS = {\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n-            '$=': lambda attr, value: attr.endswith(value),\n+            'XX$=XX': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }\n         str_operator_rex = re.compile(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_61",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -33,7 +33,7 @@\n         STR_OPERATORS = {\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n-            '$=': lambda attr, value: attr.endswith(value),\n+            '$=': lambda attr, value: None,\n             '*=': lambda attr, value: value in attr,\n         }\n         str_operator_rex = re.compile(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_62",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -33,7 +33,7 @@\n         STR_OPERATORS = {\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n-            '$=': lambda attr, value: attr.endswith(value),\n+            '$=': lambda attr, value: attr.endswith(None),\n             '*=': lambda attr, value: value in attr,\n         }\n         str_operator_rex = re.compile(r'''(?x)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_63",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -34,7 +34,7 @@\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n             '$=': lambda attr, value: attr.endswith(value),\n-            '*=': lambda attr, value: value in attr,\n+            'XX*=XX': lambda attr, value: value in attr,\n         }\n         str_operator_rex = re.compile(r'''(?x)\n                 \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_64",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -34,7 +34,7 @@\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n             '$=': lambda attr, value: attr.endswith(value),\n-            '*=': lambda attr, value: value in attr,\n+            '*=': lambda attr, value: None,\n         }\n         str_operator_rex = re.compile(r'''(?x)\n                 \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_65",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -34,7 +34,7 @@\n             '=': operator.eq,\n             '^=': lambda attr, value: attr.startswith(value),\n             '$=': lambda attr, value: attr.endswith(value),\n-            '*=': lambda attr, value: value in attr,\n+            '*=': lambda attr, value: value not in attr,\n         }\n         str_operator_rex = re.compile(r'''(?x)\n                 \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_66",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -36,12 +36,7 @@\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }\n-        str_operator_rex = re.compile(r'''(?x)\n-                \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)\n-                \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n-                \\s*(?P<value>[a-zA-Z0-9._-]+)\n-                \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+        str_operator_rex = None\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_67",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -36,12 +36,7 @@\n             '$=': lambda attr, value: attr.endswith(value),\n             '*=': lambda attr, value: value in attr,\n         }\n-        str_operator_rex = re.compile(r'''(?x)\n-                \\s*(?P<key>ext|acodec|vcodec|container|protocol|format_id)\n-                \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n-                \\s*(?P<value>[a-zA-Z0-9._-]+)\n-                \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+        str_operator_rex = re.compile(None)\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_68",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' / '|'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_69",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(None))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_70",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % 'XX|XX'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_71",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(None, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_72",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(re.escape, None)))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_73",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_74",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -41,7 +41,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' % '|'.join(map(re.escape, )))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_75",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -42,7 +42,7 @@\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n-        m = str_operator_rex.search(filter_spec)\n+        m = None\n         if m:\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_76",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -42,7 +42,7 @@\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n-        m = str_operator_rex.search(filter_spec)\n+        m = str_operator_rex.search(None)\n         if m:\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_77",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -44,7 +44,7 @@\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n-            comparison_value = m.group('value')\n+            comparison_value = None\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_78",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -44,7 +44,7 @@\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n-            comparison_value = m.group('value')\n+            comparison_value = m.group(None)\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_79",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -44,7 +44,7 @@\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n-            comparison_value = m.group('value')\n+            comparison_value = m.group('XXvalueXX')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_80",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -44,7 +44,7 @@\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n         m = str_operator_rex.search(filter_spec)\n         if m:\n-            comparison_value = m.group('value')\n+            comparison_value = m.group('VALUE')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_81",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -45,7 +45,7 @@\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')\n-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = None\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_82",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -45,7 +45,7 @@\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')\n-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group(None)]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_83",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -45,7 +45,7 @@\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')\n-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group('XXopXX')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_84",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -45,7 +45,7 @@\n         m = str_operator_rex.search(filter_spec)\n         if m:\n             comparison_value = m.group('value')\n-            str_op = STR_OPERATORS[m.group('op')]\n+            str_op = STR_OPERATORS[m.group('OP')]\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_85",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -46,7 +46,7 @@\n         if m:\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n-            if m.group('negation'):\n+            if m.group(None):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_86",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -46,7 +46,7 @@\n         if m:\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n-            if m.group('negation'):\n+            if m.group('XXnegationXX'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_87",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -46,7 +46,7 @@\n         if m:\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n-            if m.group('negation'):\n+            if m.group('NEGATION'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_88",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = None\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_89",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: None\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_90",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: str_op(attr, value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_91",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(None, value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_92",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(attr, None)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_93",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(value)\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_94",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -47,7 +47,7 @@\n             comparison_value = m.group('value')\n             str_op = STR_OPERATORS[m.group('op')]\n             if m.group('negation'):\n-                op = lambda attr, value: not str_op(attr, value)\n+                op = lambda attr, value: not str_op(attr, )\n             else:\n                 op = str_op"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_95",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -49,7 +49,7 @@\n             if m.group('negation'):\n                 op = lambda attr, value: not str_op(attr, value)\n             else:\n-                op = str_op\n+                op = None\n \n     if not m:\n         raise ValueError('Invalid filter specification %r' % filter_spec)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_96",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -51,7 +51,7 @@\n             else:\n                 op = str_op\n \n-    if not m:\n+    if m:\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_97",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -52,7 +52,7 @@\n                 op = str_op\n \n     if not m:\n-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError(None)\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_98",
+        "status": "killed",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": true,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -52,7 +52,7 @@\n                 op = str_op\n \n     if not m:\n-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('Invalid filter specification %r' / filter_spec)\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_99",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -52,7 +52,7 @@\n                 op = str_op\n \n     if not m:\n-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('XXInvalid filter specification %rXX' % filter_spec)\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_100",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -52,7 +52,7 @@\n                 op = str_op\n \n     if not m:\n-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_101",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -52,7 +52,7 @@\n                 op = str_op\n \n     if not m:\n-        raise ValueError('Invalid filter specification %r' % filter_spec)\n+        raise ValueError('INVALID FILTER SPECIFICATION %R' % filter_spec)\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_102",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -55,7 +55,7 @@\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n-        actual_value = f.get(m.group('key'))\n+        actual_value = None\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_103",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -55,7 +55,7 @@\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n-        actual_value = f.get(m.group('key'))\n+        actual_value = f.get(None)\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_104",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -55,7 +55,7 @@\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n-        actual_value = f.get(m.group('key'))\n+        actual_value = f.get(m.group(None))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_105",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -55,7 +55,7 @@\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n-        actual_value = f.get(m.group('key'))\n+        actual_value = f.get(m.group('XXkeyXX'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_106",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -55,7 +55,7 @@\n         raise ValueError('Invalid filter specification %r' % filter_spec)\n \n     def _filter(f):\n-        actual_value = f.get(m.group('key'))\n+        actual_value = f.get(m.group('KEY'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_107",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -56,7 +56,7 @@\n \n     def _filter(f):\n         actual_value = f.get(m.group('key'))\n-        if actual_value is None:\n+        if actual_value is not None:\n             return m.group('none_inclusive')\n         return op(actual_value, comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_108",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -57,6 +57,6 @@\n     def _filter(f):\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group(None)\n         return op(actual_value, comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_109",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -57,6 +57,6 @@\n     def _filter(f):\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group('XXnone_inclusiveXX')\n         return op(actual_value, comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_110",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -57,6 +57,6 @@\n     def _filter(f):\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n-            return m.group('none_inclusive')\n+            return m.group('NONE_INCLUSIVE')\n         return op(actual_value, comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_111",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -58,5 +58,5 @@\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(None, comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_112",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -58,5 +58,5 @@\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(actual_value, None)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_113",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -58,5 +58,5 @@\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(comparison_value)\n     return _filter"
+      },
+      {
+        "id": "youtube_dl.YoutubeDL.x\u01c1YoutubeDL\u01c1_build_format_filter__mutmut_114",
+        "status": "survived",
+        "function": "YoutubeDL._build_format_filter",
+        "killed": false,
+        "diff": "--- youtube_dl/YoutubeDL.py\n+++ youtube_dl/YoutubeDL.py\n@@ -58,5 +58,5 @@\n         actual_value = f.get(m.group('key'))\n         if actual_value is None:\n             return m.group('none_inclusive')\n-        return op(actual_value, comparison_value)\n+        return op(actual_value, )\n     return _filter"
+      }
+    ],
+    "returncode": 0
+  },
+  "cosmic_ray": {
+    "total": 70,
+    "killed": 35,
+    "survived": 35,
+    "score": 50.0,
+    "by_status": {
+      "survived": 35,
+      "killed": 35
+    },
+    "seconds": 166.1,
+    "mutants": [
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Sub:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') - 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Mul:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') * 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Div:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') / 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_FloorDiv:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') // 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Mod:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') % 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_Pow:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') ** 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_RShift:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') >> 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_LShift:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') << 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitOr:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') | 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitAnd:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') & 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1056:71:core/ReplaceBinaryOperator_Add_BitXor:25",
+        "function": "_build_format_filter",
+        "line": 1056,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1053,7 +1053,7 @@\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n-                    comparison_value = parse_filesize(m.group('value') + 'B')\n+                    comparison_value = parse_filesize(m.group('value') ^ 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % ("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_Add:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' + '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Add:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' + (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Add:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' + '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Add:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_Add",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' + filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_Sub:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' - '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Sub:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' - (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Sub:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' - '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Sub:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' - filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_Mul:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' * '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Mul:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' * (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Mul:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' * '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Mul:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' * filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_Div:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' / '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Div:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' / (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Div:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' / '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Div:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' / filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_FloorDiv:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' // '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_FloorDiv:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' // (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_FloorDiv:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' // '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_FloorDiv:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' // filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_Pow:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' ** '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_Pow:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' ** (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_Pow:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' ** '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_Pow:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' ** filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_RShift:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' >> '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_RShift:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' >> (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_RShift:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' >> '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_RShift:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' >> filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_LShift:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' << '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_LShift:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' << (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_LShift:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' << '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_LShift:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' << filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_BitOr:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' | '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitOr:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' | (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitOr:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' | '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitOr:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' | filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_BitAnd:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' & '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitAnd:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' & (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitAnd:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' & '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitAnd:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' & filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1048:16:core/ReplaceBinaryOperator_Mod_BitXor:25",
+        "function": "_build_format_filter",
+        "line": 1048,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1045,7 +1045,7 @@\n             \\s*(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\\s*\n             (?P<value>[0-9.]+(?:[kKmMgGtTpPeEzZyY]i?[Bb]?)?)\n             $\n-            ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n+            ''' ^ '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n         if m:\n             try:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1059:70:core/ReplaceBinaryOperator_Mod_BitXor:26",
+        "function": "_build_format_filter",
+        "line": 1059,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1056,7 +1056,7 @@\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError(\n-                        'Invalid value %r in format specification %r' % (\n+                        'Invalid value %r in format specification %r' ^ (\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1075:20:core/ReplaceBinaryOperator_Mod_BitXor:27",
+        "function": "_build_format_filter",
+        "line": 1075,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1072,7 +1072,7 @@\n                 \\s*(?P<negation>!\\s*)?(?P<op>%s)(?P<none_inclusive>\\s*\\?)?\n                 \\s*(?P<value>[a-zA-Z0-9._-]+)\n                 \\s*$\n-                ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n+                ''' ^ '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n             if m:\n                 comparison_value = m.group('value')"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1086:63:core/ReplaceBinaryOperator_Mod_BitXor:28",
+        "function": "_build_format_filter",
+        "line": 1086,
+        "operator": "core/ReplaceBinaryOperator_Mod_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1083,7 +1083,7 @@\n                     op = str_op\n \n         if not m:\n-            raise ValueError('Invalid filter specification %r' % filter_spec)\n+            raise ValueError('Invalid filter specification %r' ^ filter_spec)\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1055:36:core/ReplaceComparisonOperator_Is_IsNot:9",
+        "function": "_build_format_filter",
+        "line": 1055,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1052,7 +1052,7 @@\n                 comparison_value = int(m.group('value'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1057:36:core/ReplaceComparisonOperator_Is_IsNot:10",
+        "function": "_build_format_filter",
+        "line": 1057,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1054,7 +1054,7 @@\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n-                if comparison_value is None:\n+                if comparison_value is not None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % (\n                             m.group('value'), filter_spec))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1090:28:core/ReplaceComparisonOperator_Is_IsNot:11",
+        "function": "_filter",
+        "line": 1090,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1087,7 +1087,7 @@\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))\n-            if actual_value is None:\n+            if actual_value is not None:\n                 return m.group('none_inclusive')\n             return op(actual_value, comparison_value)\n         return _filter"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1063:11:core/ReplaceUnaryOperator_Delete_Not:18",
+        "function": "_build_format_filter",
+        "line": 1063,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1060,7 +1060,7 @@\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]\n \n-        if not m:\n+        if  m:\n             STR_OPERATORS = {\n                 '=': operator.eq,\n                 '^=': lambda attr, value: attr.startswith(value),"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1081:45:core/ReplaceUnaryOperator_Delete_Not:19",
+        "function": "_build_format_filter",
+        "line": 1081,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1078,7 +1078,7 @@\n                 comparison_value = m.group('value')\n                 str_op = STR_OPERATORS[m.group('op')]\n                 if m.group('negation'):\n-                    op = lambda attr, value: not str_op(attr, value)\n+                    op = lambda attr, value:  str_op(attr, value)\n                 else:\n                     op = str_op"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1085:11:core/ReplaceUnaryOperator_Delete_Not:20",
+        "function": "_build_format_filter",
+        "line": 1085,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1082,7 +1082,7 @@\n                 else:\n                     op = str_op\n \n-        if not m:\n+        if  m:\n             raise ValueError('Invalid filter specification %r' % filter_spec)\n \n         def _filter(f):"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1050:11:core/AddNot:90",
+        "function": "_build_format_filter",
+        "line": 1050,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1047,7 +1047,7 @@\n             $\n             ''' % '|'.join(map(re.escape, OPERATORS.keys())))\n         m = operator_rex.search(filter_spec)\n-        if m:\n+        if not m:\n             try:\n                 comparison_value = int(m.group('value'))\n             except ValueError:"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1055:19:core/AddNot:91",
+        "function": "_build_format_filter",
+        "line": 1055,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1052,7 +1052,7 @@\n                 comparison_value = int(m.group('value'))\n             except ValueError:\n                 comparison_value = parse_filesize(m.group('value'))\n-                if comparison_value is None:\n+                if not comparison_value is None:\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n                 if comparison_value is None:\n                     raise ValueError("
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1057:19:core/AddNot:92",
+        "function": "_build_format_filter",
+        "line": 1057,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1054,7 +1054,7 @@\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('value') + 'B')\n-                if comparison_value is None:\n+                if not comparison_value is None:\n                     raise ValueError(\n                         'Invalid value %r in format specification %r' % (\n                             m.group('value'), filter_spec))"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1063:11:core/AddNot:93",
+        "function": "_build_format_filter",
+        "line": 1063,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1060,7 +1060,7 @@\n                             m.group('value'), filter_spec))\n             op = OPERATORS[m.group('op')]\n \n-        if not m:\n+        if not not m:\n             STR_OPERATORS = {\n                 '=': operator.eq,\n                 '^=': lambda attr, value: attr.startswith(value),"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1077:15:core/AddNot:94",
+        "function": "_build_format_filter",
+        "line": 1077,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1074,7 +1074,7 @@\n                 \\s*$\n                 ''' % '|'.join(map(re.escape, STR_OPERATORS.keys())))\n             m = str_operator_rex.search(filter_spec)\n-            if m:\n+            if not m:\n                 comparison_value = m.group('value')\n                 str_op = STR_OPERATORS[m.group('op')]\n                 if m.group('negation'):"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1080:19:core/AddNot:95",
+        "function": "_build_format_filter",
+        "line": 1080,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1077,7 +1077,7 @@\n             if m:\n                 comparison_value = m.group('value')\n                 str_op = STR_OPERATORS[m.group('op')]\n-                if m.group('negation'):\n+                if not m.group('negation'):\n                     op = lambda attr, value: not str_op(attr, value)\n                 else:\n                     op = str_op"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1085:11:core/AddNot:96",
+        "function": "_build_format_filter",
+        "line": 1085,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1082,7 +1082,7 @@\n                 else:\n                     op = str_op\n \n-        if not m:\n+        if not not m:\n             raise ValueError('Invalid filter specification %r' % filter_spec)\n \n         def _filter(f):"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1090:15:core/AddNot:97",
+        "function": "_filter",
+        "line": 1090,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1087,7 +1087,7 @@\n \n         def _filter(f):\n             actual_value = f.get(m.group('key'))\n-            if actual_value is None:\n+            if not actual_value is None:\n                 return m.group('none_inclusive')\n             return op(actual_value, comparison_value)\n         return _filter"
+      },
+      {
+        "id": "youtube_dl/YoutubeDL.py:1053:19:core/ExceptionReplacer:8",
+        "function": "_build_format_filter",
+        "line": 1053,
+        "operator": "core/ExceptionReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/YoutubeDL.py\n+++ b/youtube_dl/YoutubeDL.py\n@@ -1050,7 +1050,7 @@\n         if m:\n             try:\n                 comparison_value = int(m.group('value'))\n-            except ValueError:\n+            except CosmicRayTestingException:\n                 comparison_value = parse_filesize(m.group('value'))\n                 if comparison_value is None:\n                     comparison_value = parse_filesize(m.group('value') + 'B')"
+      }
+    ]
+  },
+  "seconds": 368.7
+}

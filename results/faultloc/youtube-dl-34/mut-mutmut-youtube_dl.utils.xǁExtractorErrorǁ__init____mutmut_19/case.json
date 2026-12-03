@@ -1,0 +1,217 @@
+{
+  "tests": 189,
+  "failing": [
+    "test_generated.test_extractor_error_init",
+    "test_round1_b10.test_extractor_error_init_with_video_id",
+    "test_round1_b10.test_extractor_error_init_with_cause",
+    "test_round1_b11.test_extractor_error_init_with_video_id",
+    "test_round1_b11.test_extractor_error_init_with_cause",
+    "test_round1_b12.test_extractor_error_init_with_video_id",
+    "test_round1_b12.test_extractor_error_init_with_cause",
+    "test_round1_b13.test_extractor_error_init_with_video_id",
+    "test_round1_b13.test_extractor_error_init_with_cause",
+    "test_round1_b3.test_extractor_error_init_with_video_id",
+    "test_round1_b3.test_extractor_error_init_with_cause"
+  ],
+  "scope_lines": 30,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      679
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      679
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        675,
+        0.8616
+      ],
+      [
+        "youtube_dl/utils.py",
+        679,
+        0.8558
+      ],
+      [
+        "youtube_dl/utils.py",
+        677,
+        0.8436
+      ],
+      [
+        "youtube_dl/utils.py",
+        672,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        674,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        676,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        678,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        680,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        682,
+        0.8279
+      ],
+      [
+        "youtube_dl/utils.py",
+        683,
+        0.8279
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0333,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        679,
+        0.518
+      ],
+      [
+        "youtube_dl/utils.py",
+        672,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        674,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        676,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        678,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        680,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        682,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        683,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        684,
+        0.4787
+      ],
+      [
+        "youtube_dl/utils.py",
+        685,
+        0.4787
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0333,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        679
+      ],
+      [
+        "youtube_dl/utils.py",
+        680
+      ],
+      [
+        "youtube_dl/utils.py",
+        677
+      ],
+      [
+        "youtube_dl/utils.py",
+        678
+      ],
+      [
+        "youtube_dl/utils.py",
+        675
+      ],
+      [
+        "youtube_dl/utils.py",
+        676
+      ],
+      [
+        "youtube_dl/utils.py",
+        673
+      ],
+      [
+        "youtube_dl/utils.py",
+        674
+      ],
+      [
+        "youtube_dl/utils.py",
+        669
+      ],
+      [
+        "youtube_dl/utils.py",
+        670
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1871,
+    "seconds": 43.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-34",
+  "case": "mut-mutmut-youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_19",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x\u01c1ExtractorError\u01c1__init____mutmut_19",
+    "function": "ExtractorError.__init__",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n     if cause:\n         msg += u' (caused by %r)' % cause\n     if not expected:\n-        msg = msg + u'; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.'\n+        msg = msg + u'XX; please report this issue on https://yt-dl.org/bug . Be sure to call youtube-dl with the --verbose flag and include its complete output. Make sure you are using the latest version; type  youtube-dl -U  to update.XX'\n     super(ExtractorError, self).__init__(msg)\n \n     self.traceback = tb"
+  },
+  "seconds": 48.1
+}

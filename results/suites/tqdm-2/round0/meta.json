@@ -1,0 +1,861 @@
+{
+  "bug": "tqdm-2",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "tqdm.std:tqdm.format_meter",
+    "tqdm.utils:disp_trim"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2650,
+        "completion_tokens": 1068,
+        "total_tokens": 3718,
+        "eval_seconds": 206.6
+      },
+      "seconds": 212.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 18,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4563,
+        "completion_tokens": 1067,
+        "total_tokens": 5630,
+        "eval_seconds": 219.7
+      },
+      "seconds": 228.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 1
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4563,
+        "completion_tokens": 362,
+        "total_tokens": 4925,
+        "eval_seconds": 76.6
+      },
+      "seconds": 76.9,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 3,
+      "errors": 0,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3543,
+        "completion_tokens": 497,
+        "total_tokens": 4040,
+        "eval_seconds": 99.9
+      },
+      "seconds": 101.9,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 3,
+      "errors": 1,
+      "collection_error": false,
+      "part": 1
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2648,
+        "completion_tokens": 879,
+        "total_tokens": 3527,
+        "eval_seconds": 171.2
+      },
+      "seconds": 177.1,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 2
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 3608,
+        "completion_tokens": 887,
+        "total_tokens": 4495,
+        "eval_seconds": 175.2
+      },
+      "seconds": 181.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 13,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4680,
+        "completion_tokens": 887,
+        "total_tokens": 5567,
+        "eval_seconds": 187.9
+      },
+      "seconds": 192.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 2
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4680,
+        "completion_tokens": 559,
+        "total_tokens": 5239,
+        "eval_seconds": 119.1
+      },
+      "seconds": 119.4,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false,
+      "part": 2
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 2648,
+        "completion_tokens": 975,
+        "total_tokens": 3623,
+        "eval_seconds": 187.6
+      },
+      "seconds": 192.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 15,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4465,
+        "completion_tokens": 972,
+        "total_tokens": 5437,
+        "eval_seconds": 203.3
+      },
+      "seconds": 212.3,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 15,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4483,
+        "completion_tokens": 972,
+        "total_tokens": 5455,
+        "eval_seconds": 207.2
+      },
+      "seconds": 213.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 3
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4483,
+        "completion_tokens": 777,
+        "total_tokens": 5260,
+        "eval_seconds": 164.3
+      },
+      "seconds": 164.5,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 11,
+      "errors": 0,
+      "collection_error": false,
+      "part": 3
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 3611,
+        "completion_tokens": 2640,
+        "total_tokens": 6251,
+        "eval_seconds": 0.0
+      },
+      "seconds": 541.9,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "salvaged": "loop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "next": "fresh",
+      "part": 4
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2648,
+        "completion_tokens": 684,
+        "total_tokens": 3332,
+        "eval_seconds": 131.4
+      },
+      "seconds": 131.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4429,
+        "completion_tokens": 693,
+        "total_tokens": 5122,
+        "eval_seconds": 144.1
+      },
+      "seconds": 154.0,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false,
+      "part": 4
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 4459,
+        "completion_tokens": 742,
+        "total_tokens": 5201,
+        "eval_seconds": 156.5
+      },
+      "seconds": 160.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 4
+    },
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 892,
+        "total_tokens": 1490,
+        "eval_seconds": 157.4
+      },
+      "seconds": 159.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 5
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1640,
+        "completion_tokens": 892,
+        "total_tokens": 2532,
+        "eval_seconds": 164.0
+      },
+      "seconds": 167.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer",
+      "part": 5
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1640,
+        "completion_tokens": 907,
+        "total_tokens": 2547,
+        "eval_seconds": 172.6
+      },
+      "seconds": 172.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 5
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1650,
+        "completion_tokens": 910,
+        "total_tokens": 2560,
+        "eval_seconds": 171.9
+      },
+      "seconds": 174.6,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true,
+      "part": 5
+    }
+  ],
+  "pruned": [
+    "test_format_meter_properties",
+    "test_format_meter_no_total",
+    "test_format_meter_with_total",
+    "test_format_meter_with_total_and_ascii",
+    "test_format_meter_with_total_and_postfix",
+    "test_format_meter_with_total_and_rate",
+    "test_format_meter_with_total_and_rate_inv"
+  ],
+  "target_lines": 214,
+  "chunks": [
+    {
+      "file": "tqdm/std.py",
+      "module": "tqdm.std",
+      "qualname": "tqdm.format_meter",
+      "start": 310,
+      "end": 373,
+      "index": 1,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "tqdm/std.py",
+      "module": "tqdm.std",
+      "qualname": "tqdm.format_meter",
+      "start": 374,
+      "end": 429,
+      "index": 2,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "tqdm/std.py",
+      "module": "tqdm.std",
+      "qualname": "tqdm.format_meter",
+      "start": 430,
+      "end": 446,
+      "index": 3,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "tqdm/std.py",
+      "module": "tqdm.std",
+      "qualname": "tqdm.format_meter",
+      "start": 447,
+      "end": 509,
+      "index": 4,
+      "of": 5,
+      "whole": false
+    },
+    {
+      "file": "tqdm/utils.py",
+      "module": "tqdm.utils",
+      "qualname": "disp_trim",
+      "start": 356,
+      "end": 369,
+      "index": 5,
+      "of": 5,
+      "whole": true
+    }
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "of": 5,
+      "qualname": "tqdm.format_meter",
+      "lines": [
+        310,
+        373
+      ],
+      "file": "test_generated_p1.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2650,
+            "completion_tokens": 1068,
+            "total_tokens": 3718,
+            "eval_seconds": 206.6
+          },
+          "seconds": 212.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 18,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4563,
+            "completion_tokens": 1067,
+            "total_tokens": 5630,
+            "eval_seconds": 219.7
+          },
+          "seconds": 228.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4563,
+            "completion_tokens": 362,
+            "total_tokens": 4925,
+            "eval_seconds": 76.6
+          },
+          "seconds": 76.9,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 3,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3543,
+            "completion_tokens": 497,
+            "total_tokens": 4040,
+            "eval_seconds": 99.9
+          },
+          "seconds": 101.9,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 3,
+          "errors": 1,
+          "collection_error": false
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 4,
+      "seconds": 623.8,
+      "tokens": 18313,
+      "status": "empty"
+    },
+    {
+      "part": 2,
+      "of": 5,
+      "qualname": "tqdm.format_meter",
+      "lines": [
+        374,
+        429
+      ],
+      "file": "test_generated_p2.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2648,
+            "completion_tokens": 879,
+            "total_tokens": 3527,
+            "eval_seconds": 171.2
+          },
+          "seconds": 177.1,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 3608,
+            "completion_tokens": 887,
+            "total_tokens": 4495,
+            "eval_seconds": 175.2
+          },
+          "seconds": 181.9,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 13,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4680,
+            "completion_tokens": 887,
+            "total_tokens": 5567,
+            "eval_seconds": 187.9
+          },
+          "seconds": 192.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4680,
+            "completion_tokens": 559,
+            "total_tokens": 5239,
+            "eval_seconds": 119.1
+          },
+          "seconds": 119.4,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 5,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_format_meter_properties"
+      ],
+      "final_passed": 0,
+      "final_failed": 4,
+      "seconds": 679.4,
+      "tokens": 18828,
+      "status": "empty"
+    },
+    {
+      "part": 3,
+      "of": 5,
+      "qualname": "tqdm.format_meter",
+      "lines": [
+        430,
+        446
+      ],
+      "file": "test_generated_p3.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 2648,
+            "completion_tokens": 975,
+            "total_tokens": 3623,
+            "eval_seconds": 187.6
+          },
+          "seconds": 192.4,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 15,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4465,
+            "completion_tokens": 972,
+            "total_tokens": 5437,
+            "eval_seconds": 203.3
+          },
+          "seconds": 212.3,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 15,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4483,
+            "completion_tokens": 972,
+            "total_tokens": 5455,
+            "eval_seconds": 207.2
+          },
+          "seconds": 213.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4483,
+            "completion_tokens": 777,
+            "total_tokens": 5260,
+            "eval_seconds": 164.3
+          },
+          "seconds": 164.5,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 11,
+          "errors": 0,
+          "collection_error": false
+        }
+      ],
+      "pruned": [
+        "test_format_meter_no_total",
+        "test_format_meter_with_total",
+        "test_format_meter_with_total_and_ascii",
+        "test_format_meter_with_total_and_postfix",
+        "test_format_meter_with_total_and_rate",
+        "test_format_meter_with_total_and_rate_inv"
+      ],
+      "final_passed": 0,
+      "final_failed": 5,
+      "seconds": 787.7,
+      "tokens": 19775,
+      "status": "empty"
+    },
+    {
+      "part": 4,
+      "of": 5,
+      "qualname": "tqdm.format_meter",
+      "lines": [
+        447,
+        509
+      ],
+      "file": "test_generated_p4.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 3611,
+            "completion_tokens": 2640,
+            "total_tokens": 6251,
+            "eval_seconds": 0.0
+          },
+          "seconds": 541.9,
+          "finish_reason": "loop",
+          "temperature": 0.2,
+          "salvaged": "loop",
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true,
+          "next": "fresh"
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 2648,
+            "completion_tokens": 684,
+            "total_tokens": 3332,
+            "eval_seconds": 131.4
+          },
+          "seconds": 131.7,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 8,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4429,
+            "completion_tokens": 693,
+            "total_tokens": 5122,
+            "eval_seconds": 144.1
+          },
+          "seconds": 154.0,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 8,
+          "errors": 0,
+          "collection_error": false
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 4459,
+            "completion_tokens": 742,
+            "total_tokens": 5201,
+            "eval_seconds": 156.5
+          },
+          "seconds": 160.3,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 992.9,
+      "tokens": 19906,
+      "status": "collection_error"
+    },
+    {
+      "part": 5,
+      "of": 5,
+      "qualname": "disp_trim",
+      "lines": [
+        356,
+        369
+      ],
+      "file": "test_generated_p5.py",
+      "steps": [
+        {
+          "step": 0,
+          "kind": "generate",
+          "usage": {
+            "prompt_tokens": 598,
+            "completion_tokens": 892,
+            "total_tokens": 1490,
+            "eval_seconds": 157.4
+          },
+          "seconds": 159.6,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 1,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1640,
+            "completion_tokens": 892,
+            "total_tokens": 2532,
+            "eval_seconds": 164.0
+          },
+          "seconds": 167.0,
+          "finish_reason": "stop",
+          "temperature": 0.2,
+          "result": "unchanged, retrying warmer"
+        },
+        {
+          "step": 2,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1640,
+            "completion_tokens": 907,
+            "total_tokens": 2547,
+            "eval_seconds": 172.6
+          },
+          "seconds": 172.8,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        },
+        {
+          "step": 3,
+          "kind": "repair",
+          "usage": {
+            "prompt_tokens": 1650,
+            "completion_tokens": 910,
+            "total_tokens": 2560,
+            "eval_seconds": 171.9
+          },
+          "seconds": 174.6,
+          "finish_reason": "stop",
+          "temperature": 0.6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "collection_error": true
+        }
+      ],
+      "pruned": [],
+      "final_passed": 0,
+      "final_failed": 1,
+      "seconds": 677.6,
+      "tokens": 9129,
+      "status": "collection_error"
+    }
+  ],
+  "final_passed": 0,
+  "final_failed": 0,
+  "seconds": 3761.5,
+  "parts_ok": 0,
+  "tokens": 85951,
+  "status": "empty"
+}

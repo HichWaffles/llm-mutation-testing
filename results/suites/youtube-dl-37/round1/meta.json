@@ -1,0 +1,94 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 2,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 771,
+            "completion_tokens": 122,
+            "total_tokens": 893,
+            "eval_seconds": 19.8
+          },
+          "seconds": 21.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1776,
+            "completion_tokens": 1200,
+            "total_tokens": 2976,
+            "eval_seconds": 0.0
+          },
+          "seconds": 227.1,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        }
+      ],
+      "pruned": [
+        "test_uppercase_escape_case_insensitive",
+        "test_uppercase_escape_invalid_hex",
+        "test_uppercase_escape_invalid_hex_beginning",
+        "test_uppercase_escape_invalid_hex_end",
+        "test_uppercase_escape_invalid_hex_middle",
+        "test_uppercase_escape_invalid_hex_non_hex",
+        "test_uppercase_escape_invalid_hex_non_hex_beginning",
+        "test_uppercase_escape_invalid_hex_non_hex_end",
+        "test_uppercase_escape_invalid_hex_non_hex_middle",
+        "test_uppercase_escape_invalid_hex_non_hex_middle_beginning",
+        "test_uppercase_escape_invalid_hex_non_hex_middle_end",
+        "test_uppercase_escape_invalid_hex_non_hex_middle_end_beginning",
+        "test_uppercase_escape_invalid_hex_non_hex_middle_end_beginning_too_few_digits",
+        "test_uppercase_escape_invalid_hex_non_hex_middle_end_beginning_too_many_digits",
+        "test_uppercase_escape_invalid_hex_too_few_digits",
+        "test_uppercase_escape_invalid_hex_too_many_digits"
+      ],
+      "tests_added": 6,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    unicode_escape = codecs.getdecoder('unicode_escape')\n+    unicode_escape = codecs.getdecoder('UNICODE_ESCAPE')",
+      "function": "uppercase_escape",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_uppercase_escape__mutmut_4"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        r'\\\\U[0-9a-fA-F]{8}',\n+        r'\\\\U[0-9A-FA-F]{8}',",
+      "function": "uppercase_escape",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_uppercase_escape__mutmut_13"
+        ]
+      },
+      "sid": "M2"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 14,
+  "final_failed": 0,
+  "tests_added": 6,
+  "tokens": 3869,
+  "seconds": 253.6,
+  "status": "ok",
+  "bug": "youtube-dl-37",
+  "python": "3.12"
+}

@@ -1,0 +1,85 @@
+{
+  "bug": "tqdm-1",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "tqdm.contrib:tenumerate"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 478,
+        "completion_tokens": 531,
+        "total_tokens": 1009,
+        "eval_seconds": 77.3,
+        "yielded": 3
+      },
+      "seconds": 638.4,
+      "finish_reason": "stop",
+      "passed": 0,
+      "failed": 0,
+      "errors": 1,
+      "collection_error": true
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1147,
+        "completion_tokens": 544,
+        "total_tokens": 1691,
+        "eval_seconds": 84.5
+      },
+      "seconds": 87.4,
+      "finish_reason": "stop",
+      "passed": 4,
+      "failed": 5,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 574,
+        "total_tokens": 2674,
+        "eval_seconds": 98.6
+      },
+      "seconds": 101.6,
+      "finish_reason": "stop",
+      "passed": 7,
+      "failed": 2,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2383,
+        "completion_tokens": 509,
+        "total_tokens": 2892,
+        "eval_seconds": 88.7
+      },
+      "seconds": 92.8,
+      "finish_reason": "stop",
+      "passed": 7,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [
+    "test_tenumerate_idempotence"
+  ],
+  "target_lines": 18,
+  "final_passed": 7,
+  "final_failed": 0,
+  "seconds": 931.2,
+  "tokens": 8266,
+  "status": "ok"
+}

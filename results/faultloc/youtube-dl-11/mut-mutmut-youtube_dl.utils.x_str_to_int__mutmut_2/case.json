@@ -1,0 +1,117 @@
+{
+  "tests": 9,
+  "failing": [
+    "test_generated.test_str_to_int_normal",
+    "test_generated.test_str_to_int_boundary_values",
+    "test_round1_b1.test_str_to_int_normal",
+    "test_round1_b1.test_str_to_int_boundary_values",
+    "test_round2_b1.test_str_to_int_normal",
+    "test_round2_b1.test_str_to_int_boundary_values",
+    "test_round2_b1.test_str_to_int_non_numeric_string_raises"
+  ],
+  "scope_lines": 4,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      3524
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      3524
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.375,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        3524,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        3525,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        3522,
+        0.6667
+      ],
+      [
+        "youtube_dl/utils.py",
+        3523,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.375,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        3524,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        3525,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        3522,
+        0.9354
+      ],
+      [
+        "youtube_dl/utils.py",
+        3523,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 4,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 1.0,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        3525
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 1363,
+    "seconds": 7.0
+  },
+  "status": "ok",
+  "bug": "youtube-dl-11",
+  "case": "mut-mutmut-youtube_dl.utils.x_str_to_int__mutmut_2",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_str_to_int__mutmut_2",
+    "function": "str_to_int",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,5 +2,5 @@\n     \"\"\" A more relaxed version of int_or_none \"\"\"\n     if not isinstance(int_str, compat_str):\n         return int_str\n-    int_str = re.sub(r'[,\\.\\+]', '', int_str)\n+    int_str = None\n     return int(int_str)"
+  },
+  "seconds": 20.8
+}

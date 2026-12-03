@@ -1,0 +1,432 @@
+{
+  "key": "youtube-dl-17",
+  "tests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:cli_bool_option"
+  ],
+  "real_bug": {
+    "fixed_passed": 6,
+    "fixed_failed": 0,
+    "buggy_passed": 5,
+    "buggy_failed": 1,
+    "buggy_failing_tests": [
+      "test_generated.py::test_cli_bool_option_missing_param"
+    ],
+    "caught": true,
+    "buggy_output_tail": "....F.                                                                   [100%]\n=================================== FAILURES ===================================\n______________________ test_cli_bool_option_missing_param ______________________\ntest_generated.py:26: in test_cli_bool_option_missing_param\n    result = cli_bool_option(params, '--option', 'option')\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../bugs/youtube-dl/17/buggy/youtube_dl/utils.py:2736: in cli_bool_option\n    assert isinstance(param, bool)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nE   AssertionError\n=============================== warnings summary ===============================\n../../../bugs/youtube-dl/17/buggy/youtube_dl/extractor/megaphone.py:21\n  /home/hicc/work/ltm/bugs/youtube-dl/17/buggy/youtube_dl/extractor/megaphone.py:21: SyntaxWarning: invalid escape sequence '\\.'\n    'thumbnail': 're:^https://.*\\.png.*$',\n\n../../../bugs/youtube-dl/17/buggy/youtube_dl/extractor/pandatv.py:39\n  /home/hicc/work/ltm/bugs/youtube-dl/17/buggy/youtube_dl/extractor/pandatv.py:39: SyntaxWarning: \"is not\" with 'int' literal. Did you mean \"!=\"?\n    if error_code is not 0:\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_generated.py::test_cli_bool_option_missing_param - AssertionError\n1 failed, 5 passed, 2 warnings in 0.93s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 7,
+      "total": 7,
+      "pct": 100.0
+    },
+    "branch": {
+      "covered": 4,
+      "total": 4,
+      "pct": 100.0
+    },
+    "per_target": [
+      {
+        "target": "cli_bool_option",
+        "covered": 7,
+        "total": 7
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          2735,
+          2736,
+          2737,
+          2738,
+          2739,
+          2740,
+          2741
+        ],
+        "missing": [],
+        "partial": [],
+        "ranges": [
+          [
+            2735,
+            2741
+          ]
+        ],
+        "missing_branches": []
+      }
+    }
+  },
+  "mutmut": {
+    "total": 13,
+    "killed": 13,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 13
+    },
+    "seconds": 30.3,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_1",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n+def cli_bool_option(params, command_option, param, true_value='XXtrueXX', false_value='false', separator=None):\n     param = params.get(param)\n     if param is None:\n         return []"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_2",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n+def cli_bool_option(params, command_option, param, true_value='TRUE', false_value='false', separator=None):\n     param = params.get(param)\n     if param is None:\n         return []"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_3",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n+def cli_bool_option(params, command_option, param, true_value='true', false_value='XXfalseXX', separator=None):\n     param = params.get(param)\n     if param is None:\n         return []"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_4",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,4 +1,4 @@\n-def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n+def cli_bool_option(params, command_option, param, true_value='true', false_value='FALSE', separator=None):\n     param = params.get(param)\n     if param is None:\n         return []"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_5",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n-    param = params.get(param)\n+    param = None\n     if param is None:\n         return []\n     assert isinstance(param, bool)"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_6",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n-    param = params.get(param)\n+    param = params.get(None)\n     if param is None:\n         return []\n     assert isinstance(param, bool)"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_7",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n     param = params.get(param)\n-    if param is None:\n+    if param is not None:\n         return []\n     assert isinstance(param, bool)\n     if separator:"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_8",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,5 +4,5 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator - (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_9",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,5 +4,5 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option - separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_10",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,5 +4,5 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator + (true_value if (param) and False else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_11",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,5 +4,5 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator + (true_value if (param) or True else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_12",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,4 +5,4 @@\n     assert isinstance(param, bool)\n     if separator:\n         return [command_option + separator + (true_value if param else false_value)]\n-    return [command_option, true_value if param else false_value]\n+    return [command_option, true_value if (param) and False else false_value]"
+      },
+      {
+        "id": "youtube_dl.utils.x_cli_bool_option__mutmut_13",
+        "status": "killed",
+        "function": "cli_bool_option",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,4 +5,4 @@\n     assert isinstance(param, bool)\n     if separator:\n         return [command_option + separator + (true_value if param else false_value)]\n-    return [command_option, true_value if param else false_value]\n+    return [command_option, true_value if (param) or True else false_value]"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 28,
+    "killed": 28,
+    "survived": 0,
+    "score": 100.0,
+    "by_status": {
+      "killed": 28
+    },
+    "seconds": 61.4,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_Sub:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option - separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_Sub:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator - (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_Mul:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option * separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_Mul:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator * (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_Div:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option / separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_Div:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator / (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_FloorDiv:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option // separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_FloorDiv:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator // (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_Mod:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option % separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_Mod:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator % (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_Pow:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option ** separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_Pow:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator ** (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_RShift:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option >> separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_RShift:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator >> (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_LShift:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option << separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_LShift:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator << (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_BitOr:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option | separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_BitOr:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator | (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_BitAnd:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option & separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_BitAnd:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator & (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:31:core/ReplaceBinaryOperator_Add_BitXor:48",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option ^ separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:43:core/ReplaceBinaryOperator_Add_BitXor:49",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/ReplaceBinaryOperator_Add_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator ^ (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2736:13:core/ReplaceComparisonOperator_Is_IsNot:50",
+        "function": "cli_bool_option",
+        "line": 2736,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2733,7 +2733,7 @@\n \n def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n     param = params.get(param)\n-    if param is None:\n+    if param is not None:\n         return []\n     assert isinstance(param, bool)\n     if separator:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2736:7:core/AddNot:301",
+        "function": "cli_bool_option",
+        "line": 2736,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2733,7 +2733,7 @@\n \n def cli_bool_option(params, command_option, param, true_value='true', false_value='false', separator=None):\n     param = params.get(param)\n-    if param is None:\n+    if not param is None:\n         return []\n     assert isinstance(param, bool)\n     if separator:"
+      },
+      {
+        "id": "youtube_dl/utils.py:2738:11:core/AddNot:302",
+        "function": "cli_bool_option",
+        "line": 2738,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2735,7 +2735,7 @@\n     param = params.get(param)\n     if param is None:\n         return []\n-    assert isinstance(param, bool)\n+    assert not isinstance(param, bool)\n     if separator:\n         return [command_option + separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2739:7:core/AddNot:303",
+        "function": "cli_bool_option",
+        "line": 2739,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2736,7 +2736,7 @@\n     if param is None:\n         return []\n     assert isinstance(param, bool)\n-    if separator:\n+    if not separator:\n         return [command_option + separator + (true_value if param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2740:60:core/AddNot:304",
+        "function": "cli_bool_option",
+        "line": 2740,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2737,7 +2737,7 @@\n         return []\n     assert isinstance(param, bool)\n     if separator:\n-        return [command_option + separator + (true_value if param else false_value)]\n+        return [command_option + separator + (true_value if not param else false_value)]\n     return [command_option, true_value if param else false_value]"
+      },
+      {
+        "id": "youtube_dl/utils.py:2741:42:core/AddNot:305",
+        "function": "cli_bool_option",
+        "line": 2741,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -2738,7 +2738,7 @@\n     assert isinstance(param, bool)\n     if separator:\n         return [command_option + separator + (true_value if param else false_value)]\n-    return [command_option, true_value if param else false_value]\n+    return [command_option, true_value if not param else false_value]\n \n \n def cli_valueless_option(params, command_option, param, expected_value=True):"
+      }
+    ]
+  },
+  "seconds": 99.0
+}

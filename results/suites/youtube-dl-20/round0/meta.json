@@ -1,0 +1,50 @@
+{
+  "bug": "youtube-dl-20",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:get_elements_by_attribute"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 843,
+        "completion_tokens": 800,
+        "total_tokens": 1643,
+        "eval_seconds": 0.0
+      },
+      "seconds": 119.3,
+      "finish_reason": "loop",
+      "temperature": 0.2,
+      "result": "no_parseable_code"
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 843,
+        "completion_tokens": 800,
+        "total_tokens": 1643,
+        "eval_seconds": 0.0
+      },
+      "seconds": 123.8,
+      "finish_reason": "loop",
+      "temperature": 0.6,
+      "salvaged": "loop",
+      "passed": 13,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 23,
+  "final_passed": 13,
+  "final_failed": 0,
+  "seconds": 248.9,
+  "tokens": 3286,
+  "status": "ok"
+}

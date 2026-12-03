@@ -1,0 +1,227 @@
+{
+  "tests": 28,
+  "failing": [
+    "test_generated.test_len_with_iterable",
+    "test_generated.test_len_with_iterable_shape",
+    "test_generated.test_len_with_non_iterable_no_total",
+    "test_generated.test_len_with_non_iterable_with_total",
+    "test_generated.test_len_with_empty_iterable",
+    "test_generated.test_len_with_iterable_with_total",
+    "test_generated.test_len_with_iterable_with_total_and_shape",
+    "test_round1_b1.test_len_with_iterable",
+    "test_round1_b1.test_len_with_iterable_shape",
+    "test_round1_b1.test_len_with_non_iterable_no_total",
+    "test_round1_b1.test_len_with_non_iterable_with_total",
+    "test_round1_b1.test_len_with_empty_iterable",
+    "test_round1_b1.test_len_with_iterable_with_total_and_shape",
+    "test_round2_b1.test_len_with_iterable_shape_and_false_condition",
+    "test_round2_b1.test_len_with_iterable_shape_and_different_attribute",
+    "test_round2_b1.test_len_with_iterable_shape_and_nonexistent_attribute",
+    "test_round2_b1.test_len_with_iterable_shape_and_nonexistent_attribute_name",
+    "test_round2_b1.test_len_with_iterable_shape_and_uppercase_attribute_name",
+    "test_round2_b1.test_len_with_getattr_and_empty_tuple",
+    "test_round2_b1.test_len_with_iterable_shape_and_extra_space",
+    "test_round2_b1.test_len_with_iterable_shape_and_negative_index"
+  ],
+  "scope_lines": 192,
+  "faulty": [
+    [
+      "tqdm/_tqdm.py",
+      855
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "tqdm/_tqdm.py",
+      855
+    ]
+  ],
+  "tarantula": {
+    "rank": 4.5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0234,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        309,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        310,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        755,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        756,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        757,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        758,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        854,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        855,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        300,
+        0.6538
+      ],
+      [
+        "tqdm/_tqdm.py",
+        301,
+        0.6538
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0078,
+    "top_lines": [
+      [
+        "tqdm/_tqdm.py",
+        854,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        855,
+        1.0
+      ],
+      [
+        "tqdm/_tqdm.py",
+        755,
+        0.8729
+      ],
+      [
+        "tqdm/_tqdm.py",
+        756,
+        0.8729
+      ],
+      [
+        "tqdm/_tqdm.py",
+        94,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        95,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        98,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        99,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        102,
+        0.866
+      ],
+      [
+        "tqdm/_tqdm.py",
+        105,
+        0.866
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0052,
+    "named_rank": 1,
+    "picks": [
+      [
+        "tqdm/_tqdm.py",
+        855
+      ],
+      [
+        "tqdm/_tqdm.py",
+        854
+      ],
+      [
+        "tqdm/_tqdm.py",
+        853
+      ],
+      [
+        "tqdm/_tqdm.py",
+        852
+      ],
+      [
+        "tqdm/_tqdm.py",
+        868
+      ],
+      [
+        "tqdm/_tqdm.py",
+        869
+      ],
+      [
+        "tqdm/_tqdm.py",
+        870
+      ],
+      [
+        "tqdm/_tqdm.py",
+        871
+      ],
+      [
+        "tqdm/_tqdm.py",
+        872
+      ],
+      [
+        "tqdm/_tqdm.py",
+        873
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 21,
+    "functions_cut": 3,
+    "tokens": 4370,
+    "seconds": 149.0
+  },
+  "status": "ok",
+  "bug": "tqdm-6",
+  "case": "mut-mutmut-tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_18",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "tqdm._tqdm.x\u01c1tqdm\u01c1__len____mutmut_18",
+    "function": "tqdm.__len__",
+    "diff": "--- tqdm/_tqdm.py\n+++ tqdm/_tqdm.py\n@@ -1,5 +1,5 @@\n def __len__(self):\n     return self.total if self.iterable is None else \\\n             (self.iterable.shape[0] if hasattr(self.iterable, \"shape\")\n-         else len(self.iterable) if hasattr(self.iterable, \"__len__\")\n+         else len(self.iterable) if hasattr(self.iterable, )\n          else getattr(self, \"total\", None))"
+  },
+  "seconds": 151.3
+}

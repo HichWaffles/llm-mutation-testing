@@ -1,0 +1,238 @@
+{
+  "tests": 52,
+  "failing": [
+    "test_generated.test_js_to_json_empty",
+    "test_generated.test_js_to_json_trailing_comma",
+    "test_generated.test_js_to_json_hypothesis",
+    "test_round1_b1.test_js_to_json_mutant_M9",
+    "test_round1_b1.test_js_to_json_mutant_M10",
+    "test_round1_b1.test_js_to_json_coverage_gap_2246",
+    "test_round1_b1.test_js_to_json_coverage_gap_2261",
+    "test_round1_b1.test_js_to_json_coverage_gap_2262",
+    "test_round1_b1.test_js_to_json_hypothesis_property",
+    "test_round1_b3.test_js_to_json_mutant_M21",
+    "test_round1_b3.test_js_to_json_mutant_M22",
+    "test_round1_b3.test_js_to_json_mutant_M23",
+    "test_round1_b3.test_js_to_json_mutant_M24",
+    "test_round1_b3.test_js_to_json_mutant_M25",
+    "test_round1_b3.test_js_to_json_mutant_M26",
+    "test_round1_b4.test_js_to_json_string",
+    "test_round1_b4.test_js_to_json_comment",
+    "test_round1_b4.test_js_to_json_array",
+    "test_round1_b4.test_js_to_json_object",
+    "test_round1_b4.test_js_to_json_special_chars",
+    "test_round1_b4.test_js_to_json_whitespace",
+    "test_round1_b4.test_js_to_json_empty_string",
+    "test_round1_b4.test_js_to_json_empty_array",
+    "test_round1_b4.test_js_to_json_empty_object",
+    "test_round1_b5.test_js_to_json_mutant_M41",
+    "test_round1_b5.test_js_to_json_mutant_M42",
+    "test_round1_b5.test_js_to_json_mutant_M43",
+    "test_round1_b5.test_js_to_json_mutant_M44",
+    "test_round1_b5.test_js_to_json_mutant_M45",
+    "test_round1_b5.test_js_to_json_mutant_M46",
+    "test_round1_b5.test_js_to_json_mutant_M47",
+    "test_round1_b5.test_js_to_json_mutant_M48",
+    "test_round1_b5.test_js_to_json_mutant_M49",
+    "test_round1_b5.test_js_to_json_mutant_M50",
+    "test_round1_b6.test_js_to_json_mutant_M51",
+    "test_round1_b6.test_js_to_json_mutant_M52",
+    "test_round1_b6.test_js_to_json_mutant_M53",
+    "test_round1_b6.test_js_to_json_mutant_M54",
+    "test_round1_b6.test_js_to_json_mutant_M55",
+    "test_round1_b6.test_js_to_json_mutant_M56",
+    "test_round1_b6.test_js_to_json_mutant_M57",
+    "test_round1_b6.test_js_to_json_mutant_M58",
+    "test_round1_b6.test_js_to_json_mutant_M59",
+    "test_round1_b6.test_js_to_json_mutant_M60",
+    "test_round1_b9.test_js_to_json_mutant_m81",
+    "test_round1_b9.test_js_to_json_integers",
+    "test_round1_b9.test_js_to_json_booleans",
+    "test_round1_b9.test_js_to_json_strings_with_comments",
+    "test_round1_b9.test_js_to_json_strings_with_leading_trailing_whitespace",
+    "test_round2_b1.test_js_to_json_mutant_M3",
+    "test_round2_b1.test_js_to_json_mutant_M4",
+    "test_round2_b1.test_js_to_json_mutant_M5"
+  ],
+  "scope_lines": 8,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2273
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2273
+    ]
+  ],
+  "tarantula": {
+    "rank": 4.5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2236,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2237,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2238,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2239,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2240,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2243,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2266,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2273,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 4.5,
+    "top1": false,
+    "top3": false,
+    "top5": true,
+    "top10": true,
+    "exam": 0.5625,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2236,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2237,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2238,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2239,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2240,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2243,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2266,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2273,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 2,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.25,
+    "named_rank": 8,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2266
+      ],
+      [
+        "youtube_dl/utils.py",
+        2267
+      ],
+      [
+        "youtube_dl/utils.py",
+        2268
+      ],
+      [
+        "youtube_dl/utils.py",
+        2269
+      ],
+      [
+        "youtube_dl/utils.py",
+        2270
+      ],
+      [
+        "youtube_dl/utils.py",
+        2271
+      ],
+      [
+        "youtube_dl/utils.py",
+        2272
+      ],
+      [
+        "youtube_dl/utils.py",
+        2273
+      ],
+      [
+        "youtube_dl/utils.py",
+        2235
+      ],
+      [
+        "youtube_dl/utils.py",
+        2236
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 2684,
+    "seconds": 44.3
+  },
+  "status": "ok",
+  "bug": "youtube-dl-15",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_98",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_98",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -36,4 +36,4 @@\n         (?:(?<![0-9])[eE]|[a-df-zA-DF-Z_])[.a-zA-Z_0-9]*|\n         \\b(?:0[xX][0-9a-fA-F]+|0+[0-7]+)(?:{skip}:)?|\n         [0-9]+(?={skip}:)\n-        '''.format(comment=COMMENT_RE, skip=SKIP_RE), fix_kv, code)\n+        '''.format(comment=COMMENT_RE, skip=SKIP_RE), code)"
+  },
+  "seconds": 69.7
+}

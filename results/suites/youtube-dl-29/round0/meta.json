@@ -1,0 +1,87 @@
+{
+  "bug": "youtube-dl-29",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:unified_strdate"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 996,
+        "completion_tokens": 677,
+        "total_tokens": 1673,
+        "eval_seconds": 104.3
+      },
+      "seconds": 105.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 1,
+      "failed": 10,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2422,
+        "completion_tokens": 712,
+        "total_tokens": 3134,
+        "eval_seconds": 125.6
+      },
+      "seconds": 129.7,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 5,
+      "failed": 6,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2499,
+        "completion_tokens": 712,
+        "total_tokens": 3211,
+        "eval_seconds": 126.6
+      },
+      "seconds": 129.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2499,
+        "completion_tokens": 712,
+        "total_tokens": 3211,
+        "eval_seconds": 127.1
+      },
+      "seconds": 124.7,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_unified_strdate_invalid_format",
+    "test_unified_strdate_invalid_format_with_day_first",
+    "test_unified_strdate_invalid_format_with_month_first",
+    "test_unified_strdate_max_length",
+    "test_unified_strdate_min_length",
+    "test_unified_strdate_none"
+  ],
+  "target_lines": 64,
+  "final_passed": 5,
+  "final_failed": 0,
+  "seconds": 514.8,
+  "tokens": 11229,
+  "status": "ok"
+}

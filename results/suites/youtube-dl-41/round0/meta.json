@@ -1,0 +1,68 @@
+{
+  "bug": "youtube-dl-41",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:unified_strdate"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 679,
+        "completion_tokens": 771,
+        "total_tokens": 1450,
+        "eval_seconds": 116.4
+      },
+      "seconds": 118.9,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 1,
+      "failed": 4,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 771,
+        "total_tokens": 3087,
+        "eval_seconds": 135.6
+      },
+      "seconds": 138.4,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2316,
+        "completion_tokens": 771,
+        "total_tokens": 3087,
+        "eval_seconds": 137.5
+      },
+      "seconds": 137.3,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_unified_strdate_edge_cases",
+    "test_unified_strdate_error_paths",
+    "test_unified_strdate_no_timezone",
+    "test_unified_strdate_normal"
+  ],
+  "target_lines": 32,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 399.7,
+  "tokens": 7624,
+  "status": "ok"
+}

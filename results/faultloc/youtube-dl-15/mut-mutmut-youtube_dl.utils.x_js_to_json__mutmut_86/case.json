@@ -1,0 +1,213 @@
+{
+  "tests": 52,
+  "failing": [
+    "test_round1_b1.test_js_to_json_coverage_gap_2261",
+    "test_round1_b1.test_js_to_json_coverage_gap_2262",
+    "test_round1_b5.test_js_to_json_mutant_M41",
+    "test_round1_b5.test_js_to_json_mutant_M42",
+    "test_round1_b5.test_js_to_json_mutant_M43",
+    "test_round2_b1.test_js_to_json_mutant_M3",
+    "test_round2_b1.test_js_to_json_mutant_M4"
+  ],
+  "scope_lines": 26,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2262
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2262
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0577,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2261,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2262,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2247,
+        0.7377
+      ],
+      [
+        "youtube_dl/utils.py",
+        2250,
+        0.7377
+      ],
+      [
+        "youtube_dl/utils.py",
+        2258,
+        0.7377
+      ],
+      [
+        "youtube_dl/utils.py",
+        2259,
+        0.7377
+      ],
+      [
+        "youtube_dl/utils.py",
+        2260,
+        0.7377
+      ],
+      [
+        "youtube_dl/utils.py",
+        2244,
+        0.7031
+      ],
+      [
+        "youtube_dl/utils.py",
+        2245,
+        0.7031
+      ],
+      [
+        "youtube_dl/utils.py",
+        2236,
+        0.6
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0577,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2261,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2262,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2247,
+        0.5517
+      ],
+      [
+        "youtube_dl/utils.py",
+        2250,
+        0.5517
+      ],
+      [
+        "youtube_dl/utils.py",
+        2258,
+        0.5517
+      ],
+      [
+        "youtube_dl/utils.py",
+        2259,
+        0.5517
+      ],
+      [
+        "youtube_dl/utils.py",
+        2260,
+        0.5517
+      ],
+      [
+        "youtube_dl/utils.py",
+        2244,
+        0.5189
+      ],
+      [
+        "youtube_dl/utils.py",
+        2245,
+        0.5189
+      ],
+      [
+        "youtube_dl/utils.py",
+        2236,
+        0.435
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0385,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2262
+      ],
+      [
+        "youtube_dl/utils.py",
+        2261
+      ],
+      [
+        "youtube_dl/utils.py",
+        2259
+      ],
+      [
+        "youtube_dl/utils.py",
+        2258
+      ],
+      [
+        "youtube_dl/utils.py",
+        2257
+      ],
+      [
+        "youtube_dl/utils.py",
+        2256
+      ],
+      [
+        "youtube_dl/utils.py",
+        2255
+      ],
+      [
+        "youtube_dl/utils.py",
+        2254
+      ],
+      [
+        "youtube_dl/utils.py",
+        2253
+      ],
+      [
+        "youtube_dl/utils.py",
+        2252
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 2,
+    "functions_cut": 0,
+    "tokens": 2424,
+    "seconds": 45.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-15",
+  "case": "mut-mutmut-youtube_dl.utils.x_js_to_json__mutmut_86",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_js_to_json__mutmut_86",
+    "function": "js_to_json",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             im = re.match(regex, v)\n             if im:\n                 i = int(im.group(1), base)\n-                return '\"%d\":' % i if v.endswith(':') else '%d' % i\n+                return '\"%d\":' % i if v.endswith(None) else '%d' % i\n \n         return '\"%s\"' % v"
+  },
+  "seconds": 60.2
+}

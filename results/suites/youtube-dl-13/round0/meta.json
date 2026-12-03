@@ -1,0 +1,66 @@
+{
+  "bug": "youtube-dl-13",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:urljoin"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 468,
+        "completion_tokens": 522,
+        "total_tokens": 990,
+        "eval_seconds": 76.0
+      },
+      "seconds": 76.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 10,
+      "failed": 1,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1468,
+        "completion_tokens": 522,
+        "total_tokens": 1990,
+        "eval_seconds": 83.9
+      },
+      "seconds": 84.2,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 1468,
+        "completion_tokens": 525,
+        "total_tokens": 1993,
+        "eval_seconds": 85.1
+      },
+      "seconds": 86.8,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 13,
+  "final_passed": 11,
+  "final_failed": 0,
+  "seconds": 266.3,
+  "tokens": 4973,
+  "status": "ok"
+}

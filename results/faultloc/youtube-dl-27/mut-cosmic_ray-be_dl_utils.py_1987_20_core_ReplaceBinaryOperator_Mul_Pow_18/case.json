@@ -1,0 +1,152 @@
+{
+  "tests": 12,
+  "failing": [
+    "test_round1_b1.test_parse_dfxp_time_expr_large_values",
+    "test_round1_b1.test_parse_dfxp_time_expr_edge_cases"
+  ],
+  "scope_lines": 8,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1987
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1987
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.125,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1987,
+        0.6667
+      ],
+      [
+        "youtube_dl/utils.py",
+        1985,
+        0.625
+      ],
+      [
+        "youtube_dl/utils.py",
+        1986,
+        0.625
+      ],
+      [
+        "youtube_dl/utils.py",
+        1981,
+        0.5882
+      ],
+      [
+        "youtube_dl/utils.py",
+        1982,
+        0.5882
+      ],
+      [
+        "youtube_dl/utils.py",
+        1978,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1979,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1983,
+        0.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.125,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1987,
+        0.5345
+      ],
+      [
+        "youtube_dl/utils.py",
+        1985,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1986,
+        0.5
+      ],
+      [
+        "youtube_dl/utils.py",
+        1981,
+        0.4714
+      ],
+      [
+        "youtube_dl/utils.py",
+        1982,
+        0.4714
+      ],
+      [
+        "youtube_dl/utils.py",
+        1978,
+        0.4082
+      ],
+      [
+        "youtube_dl/utils.py",
+        1979,
+        0.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1983,
+        0.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.125,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1987
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 748,
+    "seconds": 16.4
+  },
+  "status": "ok",
+  "bug": "youtube-dl-27",
+  "case": "mut-cosmic_ray-be_dl_utils.py_1987_20_core_ReplaceBinaryOperator_Mul_Pow_18",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "cosmic_ray",
+    "id": "youtube_dl/utils.py:1987:20:core/ReplaceBinaryOperator_Mul_Pow:18",
+    "function": "parse_dfxp_time_expr",
+    "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -1984,7 +1984,7 @@\n \n     mobj = re.match(r'^(\\d+):(\\d\\d):(\\d\\d(?:(?:\\.|:)\\d+)?)$', time_expr)\n     if mobj:\n-        return 3600 * int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n+        return 3600 ** int(mobj.group(1)) + 60 * int(mobj.group(2)) + float(mobj.group(3).replace(':', '.'))\n \n \n def srt_subtitles_timecode(seconds):"
+  },
+  "seconds": 22.1
+}

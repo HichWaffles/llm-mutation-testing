@@ -1,0 +1,207 @@
+{
+  "tests": 73,
+  "failing": [
+    "test_round1_b1.test_build_format_filter_valid_negation",
+    "test_round1_b2.test_build_format_filter_str_negation",
+    "test_round1_b2.test_build_format_filter_str_negation_str",
+    "test_round1_b2.test_build_format_filter_str_negation_str_str",
+    "test_round1_b3.test_build_format_filter_valid_string_negation",
+    "test_round1_b7.test_build_format_filter_str_neq"
+  ],
+  "scope_lines": 117,
+  "faulty": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1081
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/YoutubeDL.py",
+      1081
+    ]
+  ],
+  "tarantula": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0085,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1081,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1078,
+        0.9437
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1079,
+        0.9437
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1080,
+        0.9437
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1088,
+        0.9054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1089,
+        0.9054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1090,
+        0.9054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1092,
+        0.9054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1093,
+        0.9054
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        342,
+        0.5194
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 1.0,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0085,
+    "top_lines": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1081,
+        1.0
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1078,
+        0.7746
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1079,
+        0.7746
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1080,
+        0.7746
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1088,
+        0.6794
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1089,
+        0.6794
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1090,
+        0.6794
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1092,
+        0.6794
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1093,
+        0.6794
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        342,
+        0.297
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 67,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5726,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/YoutubeDL.py",
+        1088
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1090
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1092
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1035
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1036
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1037
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1038
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1039
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1040
+      ],
+      [
+        "youtube_dl/YoutubeDL.py",
+        1041
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 12,
+    "functions_cut": 5,
+    "tokens": 4717,
+    "seconds": 55.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-12",
+  "case": "real",
+  "kind": "real",
+  "round": 2,
+  "mutant": null,
+  "seconds": 63.7
+}

@@ -1,0 +1,88 @@
+{
+  "bug": "youtube-dl-23",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "youtube_dl.utils:js_to_json"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 735,
+        "completion_tokens": 963,
+        "total_tokens": 1698,
+        "eval_seconds": 148.1
+      },
+      "seconds": 151.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 1,
+      "failed": 8,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 1,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 940,
+        "total_tokens": 3505,
+        "eval_seconds": 170.4
+      },
+      "seconds": 173.6,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "passed": 1,
+      "failed": 7,
+      "errors": 0,
+      "collection_error": false
+    },
+    {
+      "step": 2,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 940,
+        "total_tokens": 3505,
+        "eval_seconds": 170.0
+      },
+      "seconds": 172.0,
+      "finish_reason": "stop",
+      "temperature": 0.2,
+      "result": "unchanged, retrying warmer"
+    },
+    {
+      "step": 3,
+      "kind": "repair",
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 940,
+        "total_tokens": 3505,
+        "eval_seconds": 169.9
+      },
+      "seconds": 173.2,
+      "finish_reason": "stop",
+      "temperature": 0.6,
+      "result": "unchanged"
+    }
+  ],
+  "pruned": [
+    "test_js_to_json_comments",
+    "test_js_to_json_integer_table",
+    "test_js_to_json_normal",
+    "test_js_to_json_round_trip",
+    "test_js_to_json_special_values",
+    "test_js_to_json_string_escapes",
+    "test_js_to_json_trailing_comma"
+  ],
+  "target_lines": 37,
+  "final_passed": 1,
+  "final_failed": 0,
+  "seconds": 683.3,
+  "tokens": 12213,
+  "status": "ok"
+}

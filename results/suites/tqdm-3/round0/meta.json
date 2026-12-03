@@ -1,0 +1,35 @@
+{
+  "bug": "tqdm-3",
+  "round": 0,
+  "model": "ollama/qwen2.5-coder:7b",
+  "python": "3.12",
+  "targets": [
+    "tqdm._tqdm:tqdm.__bool__",
+    "tqdm._tqdm:tqdm.__nonzero__"
+  ],
+  "steps": [
+    {
+      "step": 0,
+      "kind": "generate",
+      "usage": {
+        "prompt_tokens": 729,
+        "completion_tokens": 246,
+        "total_tokens": 975,
+        "eval_seconds": 35.6
+      },
+      "seconds": 36.3,
+      "finish_reason": "stop",
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "collection_error": false
+    }
+  ],
+  "pruned": [],
+  "target_lines": 9,
+  "final_passed": 6,
+  "final_failed": 0,
+  "seconds": 39.0,
+  "tokens": 975,
+  "status": "ok"
+}

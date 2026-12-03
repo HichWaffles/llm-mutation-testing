@@ -1,0 +1,214 @@
+{
+  "tests": 55,
+  "failing": [
+    "test_round1_b3.test_parse_iso8601_with_negative_timezone",
+    "test_round1_b4.test_parse_iso8601_with_negative_timezone",
+    "test_round1_b5.test_parse_iso8601_with_negative_timezone",
+    "test_round1_b6.test_parse_iso8601_negative_timezone",
+    "test_round1_b8.test_parse_iso8601_with_negative_timezone",
+    "test_round1_b9.test_parse_iso8601_negative_timezone",
+    "test_round2_b1.test_parse_iso8601_negative_timezone",
+    "test_round2_b1.test_parse_iso8601_no_milliseconds_no_timezone_t_delimiter_negative_timezone"
+  ],
+  "scope_lines": 17,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      937
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      937
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1471,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        937,
+        0.8103
+      ],
+      [
+        "youtube_dl/utils.py",
+        938,
+        0.8103
+      ],
+      [
+        "youtube_dl/utils.py",
+        939,
+        0.8103
+      ],
+      [
+        "youtube_dl/utils.py",
+        940,
+        0.8103
+      ],
+      [
+        "youtube_dl/utils.py",
+        933,
+        0.7705
+      ],
+      [
+        "youtube_dl/utils.py",
+        934,
+        0.7705
+      ],
+      [
+        "youtube_dl/utils.py",
+        943,
+        0.6104
+      ],
+      [
+        "youtube_dl/utils.py",
+        927,
+        0.6026
+      ],
+      [
+        "youtube_dl/utils.py",
+        928,
+        0.6026
+      ],
+      [
+        "youtube_dl/utils.py",
+        929,
+        0.6026
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.5,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1471,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        937,
+        0.6489
+      ],
+      [
+        "youtube_dl/utils.py",
+        938,
+        0.6489
+      ],
+      [
+        "youtube_dl/utils.py",
+        939,
+        0.6489
+      ],
+      [
+        "youtube_dl/utils.py",
+        940,
+        0.6489
+      ],
+      [
+        "youtube_dl/utils.py",
+        933,
+        0.603
+      ],
+      [
+        "youtube_dl/utils.py",
+        934,
+        0.603
+      ],
+      [
+        "youtube_dl/utils.py",
+        943,
+        0.4588
+      ],
+      [
+        "youtube_dl/utils.py",
+        927,
+        0.4529
+      ],
+      [
+        "youtube_dl/utils.py",
+        928,
+        0.4529
+      ],
+      [
+        "youtube_dl/utils.py",
+        929,
+        0.4529
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 3,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.1765,
+    "named_rank": 3,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        941
+      ],
+      [
+        "youtube_dl/utils.py",
+        938
+      ],
+      [
+        "youtube_dl/utils.py",
+        937
+      ],
+      [
+        "youtube_dl/utils.py",
+        936
+      ],
+      [
+        "youtube_dl/utils.py",
+        935
+      ],
+      [
+        "youtube_dl/utils.py",
+        934
+      ],
+      [
+        "youtube_dl/utils.py",
+        933
+      ],
+      [
+        "youtube_dl/utils.py",
+        932
+      ],
+      [
+        "youtube_dl/utils.py",
+        931
+      ],
+      [
+        "youtube_dl/utils.py",
+        929
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 3015,
+    "seconds": 67.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-33",
+  "case": "mut-mutmut-youtube_dl.utils.x_parse_iso8601__mutmut_31",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_parse_iso8601__mutmut_31",
+    "function": "parse_iso8601",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         if not m.group('sign'):\n             timezone = datetime.timedelta()\n         else:\n-            sign = 1 if m.group('sign') == '+' else -1\n+            sign = 1 if m.group('sign') == '+' else -2\n             timezone = datetime.timedelta(\n                 hours=sign * int(m.group('hours')),\n                 minutes=sign * int(m.group('minutes')))"
+  },
+  "seconds": 121.1
+}

@@ -1,0 +1,222 @@
+{
+  "tests": 67,
+  "failing": [
+    "test_generated.test_match_one_invalid_filesize",
+    "test_round1_b1.test_match_one_comparison_operators",
+    "test_round1_b2.test_match_one_comparison_operators",
+    "test_round1_b4.test_match_one_int_comparison",
+    "test_round1_b4.test_match_one_int_comparison_invalid",
+    "test_round1_b8.test_match_one_unsupported_operator",
+    "test_round1_b8.test_match_one_comparison_with_string_and_number",
+    "test_round2_b1.test_match_one_comparison_value_strval_or_intval",
+    "test_round2_b1.test_mutant_M3",
+    "test_round2_b1.test_mutant_M4",
+    "test_round2_b1.test_mutant_M5",
+    "test_round2_b1.test_mutant_M6",
+    "test_round2_b1.test_mutant_M7",
+    "test_round2_b1.test_mutant_M8",
+    "test_round2_b1.test_mutant_M9",
+    "test_round2_b1.test_mutant_M10"
+  ],
+  "scope_lines": 27,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2349
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2349
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0741,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2347,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2348,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2349,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2328,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2329,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2330,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2331,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2332,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2333,
+        0.505
+      ],
+      [
+        "youtube_dl/utils.py",
+        2334,
+        0.505
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.0741,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        2347,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2348,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2349,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2328,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2329,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2330,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2331,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2332,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2333,
+        0.4924
+      ],
+      [
+        "youtube_dl/utils.py",
+        2334,
+        0.4924
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.037,
+    "named_rank": 1,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2349
+      ],
+      [
+        "youtube_dl/utils.py",
+        2354
+      ],
+      [
+        "youtube_dl/utils.py",
+        2355
+      ],
+      [
+        "youtube_dl/utils.py",
+        2356
+      ],
+      [
+        "youtube_dl/utils.py",
+        2362
+      ],
+      [
+        "youtube_dl/utils.py",
+        2364
+      ],
+      [
+        "youtube_dl/utils.py",
+        2365
+      ],
+      [
+        "youtube_dl/utils.py",
+        2366
+      ],
+      [
+        "youtube_dl/utils.py",
+        2368
+      ],
+      [
+        "youtube_dl/utils.py",
+        2370
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 2172,
+    "seconds": 79.6
+  },
+  "status": "ok",
+  "bug": "youtube-dl-24",
+  "case": "mut-mutmut-youtube_dl.utils.x__match_one__mutmut_29",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x__match_one__mutmut_29",
+    "function": "_match_one",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -20,7 +20,7 @@\n     if m:\n         op = COMPARISON_OPERATORS[m.group('op')]\n         actual_value = dct.get(m.group('key'))\n-        if (m.group('strval') is not None or\n+        if (m.group(None) is not None or\n             # If the original field is a string and matching comparisonvalue is\n             # a number we should respect the origin of the original field\n             # and process comparison value as a string (see"
+  },
+  "seconds": 86.6
+}

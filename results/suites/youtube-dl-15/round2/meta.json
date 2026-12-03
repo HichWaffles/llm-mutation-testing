@@ -1,0 +1,113 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 5,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1800,
+            "completion_tokens": 253,
+            "total_tokens": 2053,
+            "eval_seconds": 45.3
+          },
+          "seconds": 47.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1738,
+            "completion_tokens": 253,
+            "total_tokens": 1991,
+            "eval_seconds": 44.9
+          },
+          "seconds": 46.9,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_js_to_json_mutant_M1",
+        "test_js_to_json_mutant_M2"
+      ],
+      "tests_added": 3,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') or v.startswith('//') or v is ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2247:59:core/ReplaceComparisonOperator_Eq_Is:36"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        elif v.startswith('/*') or v.startswith('//') or v == ',':\n+        elif v.startswith('/*') and v.startswith('//') or v == ',':",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2247:32:core/ReplaceOrWithAnd:28"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-        (r'(?s)^(0+[0-7]+){skip}:?$'.format(skip=SKIP_RE), 8),\n+        (r'(?s)^(0+[0-7]+){skip}:?$'.format(skip=SKIP_RE), 9),",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2240:59:core/NumberReplacer:564"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-        (r'(?s)^(0+[0-7]+){skip}:?$'.format(skip=SKIP_RE), 8),\n+        (r'(?s)^(0+[0-7]+){skip}:?$'.format(skip=SKIP_RE), 7),",
+      "function": "js_to_json",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2240:59:core/NumberReplacer:565"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        if v[0] in (\"'\", '\"'):\n+        if v[ -1] in (\"'\", '\"'):",
+      "function": "fix_kv",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:2250:13:core/NumberReplacer:569"
+        ]
+      },
+      "sid": "M5"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "",
+  "final_passed": 76,
+  "final_failed": 0,
+  "tests_added": 3,
+  "tokens": 4044,
+  "seconds": 111.3,
+  "status": "ok",
+  "bug": "youtube-dl-15",
+  "python": "3.12"
+}

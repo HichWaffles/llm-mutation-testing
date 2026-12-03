@@ -1,0 +1,44 @@
+import re
+import pytest
+from youtube_dl.utils import js_to_json
+from hypothesis import given, strategies as st
+
+
+def fix_kv(m):
+    v = m.group(0)
+    if v in ('true', 'false', 'null'):
+        return v
+    elif v.startswith('/*') or v.startswith('//') or v == ',':
+        return ""
+
+    if v[0] in ("'", '"'):
+        v = re.sub(r'(?s)\\.|"', lambda m: {
+            '"': '\\"',
+            "\\'": "'",
+            '\\\n': '',
+            '\\x': '\\u00',
+        }.get(m.group(0), m.group(0)), v[1:-1])
+
+    INTEGER_TABLE = (
+        (r'^(0[xX][0-9a-fA-F]+)\s*:?$', 16),
+        (r'^(0+[0-7]+)\s*:?$', 8),
+    )
+
+    for regex, base in INTEGER_TABLE:
+        im = re.match(regex, v)
+        if im:
+            i = int(im.group(1), base)
+            return '"%d"' % i if v.endswith(':') else '%d' % i
+
+    return '"%s"' % v
+
+
+
+
+@given(st.text())
+def test_hypothesis(js_code: str):
+    try:
+        result = js_to_json(js_code)
+        print(result)  # Hypothesis prints results for manual inspection
+    except Exception as e:
+        pytest.fail(f"Hypothesis failed with exception {e}")

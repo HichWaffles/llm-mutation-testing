@@ -1,0 +1,101 @@
+{
+  "tests": 1,
+  "failing": [
+    "test_generated.test_url_basename"
+  ],
+  "scope_lines": 3,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      1090
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      1090
+    ]
+  ],
+  "tarantula": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1090,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1091,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1092,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 2.0,
+    "top1": false,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.6667,
+    "top_lines": [
+      [
+        "youtube_dl/utils.py",
+        1090,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1091,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        1092,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 1,
+    "top1": true,
+    "top3": true,
+    "top5": true,
+    "top10": true,
+    "exam": 0.3333,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        1093
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 1,
+    "functions_cut": 0,
+    "tokens": 349,
+    "seconds": 4.9
+  },
+  "status": "ok",
+  "bug": "youtube-dl-43",
+  "case": "mut-mutmut-youtube_dl.utils.x_url_basename__mutmut_7",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_url_basename__mutmut_7",
+    "function": "url_basename",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,5 +1,5 @@\n def url_basename(url):\n-    m = re.match(r'(?:https?:|)//[^/]+/(?:[^?#]+/)?([^/?#]+)/?(?:[?#]|$)', url)\n+    m = re.match(r'(?:HTTPS?:|)//[^/]+/(?:[^?#]+/)?([^/?#]+)/?(?:[?#]|$)', url)\n     if not m:\n         return u''\n     return m.group(1)"
+  },
+  "seconds": 9.3
+}

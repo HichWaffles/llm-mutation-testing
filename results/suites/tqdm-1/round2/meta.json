@@ -1,0 +1,183 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 9,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1357,
+            "completion_tokens": 826,
+            "total_tokens": 2183,
+            "eval_seconds": 132.6
+          },
+          "seconds": 134.3,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "tests_added": 10,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M1",
+      "reason": "The mutant replaces np.ndenumerate with None, which is not iterable"
+    },
+    {
+      "sid": "M2",
+      "reason": "The mutant sets total=None, which is not used in the function"
+    },
+    {
+      "sid": "M3",
+      "reason": "The mutant removes total from the tqdm_class call"
+    },
+    {
+      "sid": "M4",
+      "reason": "The mutant removes **tqdm_kwargs from the tqdm_class call"
+    },
+    {
+      "sid": "M5",
+      "reason": "The mutant adds a trailing comma to **tqdm_kwargs"
+    },
+    {
+      "sid": "M6",
+      "reason": "The mutant replaces iterable with None, which is not iterable"
+    },
+    {
+      "sid": "M7",
+      "reason": "The mutant changes total to total and len(iterable), which is not used in the function"
+    },
+    {
+      "sid": "M8",
+      "reason": "The mutant removes **tqdm_kwargs from the enumerate call"
+    },
+    {
+      "sid": "M9",
+      "reason": "The mutant catches a CosmicRayTestingException, which is not raised by the function"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-            return tqdm_class(np.ndenumerate(iterable),\n+            return tqdm_class(None,",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_2"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=None, **tqdm_kwargs)",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_3"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-            return tqdm_class(np.ndenumerate(iterable),\n-                              total=total or len(iterable), **tqdm_kwargs)\n+            return tqdm_class(total=total or len(iterable), **tqdm_kwargs)",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_4"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-                              total=total or len(iterable), **tqdm_kwargs)\n+                              **tqdm_kwargs)",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_5"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=total or len(iterable), )",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_6"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-            return tqdm_class(np.ndenumerate(iterable),\n+            return tqdm_class(np.ndenumerate(None),",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_7"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-                              total=total or len(iterable), **tqdm_kwargs)\n+                              total=total and len(iterable), **tqdm_kwargs)",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_8"
+        ],
+        "cosmic_ray": [
+          "tqdm/contrib/__init__.py:40:42:core/ReplaceOrWithAnd:0"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-    return enumerate(tqdm_class(iterable, **tqdm_kwargs), start)\n+    return enumerate(tqdm_class(iterable, ), start)",
+      "function": "tenumerate",
+      "ids": {
+        "mutmut": [
+          "tqdm.contrib.x_tenumerate__mutmut_15"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    except ImportError:\n+    except CosmicRayTestingException:",
+      "function": "tenumerate",
+      "ids": {
+        "cosmic_ray": [
+          "tqdm/contrib/__init__.py:35:11:core/ExceptionReplacer:0"
+        ]
+      },
+      "sid": "M9"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File tqdm/contrib/__init__.py:\nLines no test runs:\n  35: except ImportError:\n  36: pass\n  39: return tqdm_class(np.ndenumerate(iterable),\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  38->39    line 38: if isinstance(iterable, np.ndarray):",
+  "final_passed": 28,
+  "final_failed": 0,
+  "tests_added": 10,
+  "tokens": 2183,
+  "seconds": 141.0,
+  "status": "ok",
+  "bug": "tqdm-1",
+  "python": "3.12"
+}

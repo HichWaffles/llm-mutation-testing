@@ -1,0 +1,129 @@
+{
+  "round": 1,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 6,
+  "batches": [
+    {
+      "file": "test_round1_b1.py",
+      "survivors": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1516,
+            "completion_tokens": 960,
+            "total_tokens": 2476,
+            "eval_seconds": 0.0
+          },
+          "seconds": 174.4,
+          "temperature": 0.2,
+          "finish_reason": "loop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2062,
+            "completion_tokens": 291,
+            "total_tokens": 2353,
+            "eval_seconds": 54.0
+          },
+          "seconds": 59.2,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_urljoin_absolute_missing_double_slashes"
+      ],
+      "tests_added": 3,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-        path = path.decode('utf-8')\n+        path = path.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_4"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    if not isinstance(path, compat_str) or not path:\n+    if not isinstance(path, compat_str) and not path:",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_5"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1753:40:core/ReplaceOrWithAnd:18"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    if re.match(r'^(?:https?:)?//', path):\n+    if re.match(r'XX^(?:https?:)?//XX', path):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_12"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-    if re.match(r'^(?:https?:)?//', path):\n+    if re.match(r'^(?:HTTPS?:)?//', path):",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_13"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-        base = base.decode('utf-8')\n+        base = base.decode('UTF-8')",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_17"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    if not isinstance(base, compat_str) or not re.match(\n+    if not isinstance(base, compat_str) and not re.match(",
+      "function": "urljoin",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x_urljoin__mutmut_18"
+        ],
+        "cosmic_ray": [
+          "youtube_dl/utils.py:1759:40:core/ReplaceOrWithAnd:19"
+        ]
+      },
+      "sid": "M6"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  1754: return None\n  1756: return path\n  1761: return None\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  1751->1753    line 1751: if isinstance(path, bytes):\n  1753->1754    line 1753: if not isinstance(path, compat_str) or not path:\n  1755->1756    line 1755: if re.match(r'^(?:https?:)?//', path):\n  1757->1759    line 1757: if isinstance(base, bytes):\n  1759->1761    line 1759: if not isinstance(base, compat_str) or not re.match(",
+  "final_passed": 7,
+  "final_failed": 0,
+  "tests_added": 3,
+  "tokens": 4829,
+  "seconds": 243.7,
+  "status": "ok",
+  "bug": "youtube-dl-21",
+  "python": "3.12"
+}

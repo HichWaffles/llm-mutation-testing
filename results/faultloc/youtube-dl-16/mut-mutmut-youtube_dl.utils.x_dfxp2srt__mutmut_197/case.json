@@ -1,0 +1,271 @@
+{
+  "tests": 68,
+  "failing": [
+    "test_generated_p1.test_dfxp2srt",
+    "test_round1_b1.test_dfxp2srt_normal",
+    "test_round1_b11.test_dfxp2srt_invalid_dfxp",
+    "test_round1_b12.test_dfxp2srt_missing_body",
+    "test_round1_b12.test_dfxp2srt_missing_p",
+    "test_round1_b19.test_dfxp2srt_normal",
+    "test_round1_b19.test_dfxp2srt_empty",
+    "test_round1_b19.test_dfxp2srt_missing_dur",
+    "test_round1_b23.test_dfxp2srt_with_style_inheritance",
+    "test_round1_b23.test_dfxp2srt_with_invalid_style",
+    "test_round1_b23.test_dfxp2srt_with_no_style",
+    "test_round1_b23.test_dfxp2srt_with_no_body",
+    "test_round1_b23.test_dfxp2srt_with_invalid_xml",
+    "test_round1_b24.test_dfxp2srt_m275",
+    "test_round1_b24.test_dfxp2srt_m276",
+    "test_round1_b24.test_dfxp2srt_m277",
+    "test_round1_b24.test_dfxp2srt_m278",
+    "test_round1_b26.test_dfxp2srt_simple",
+    "test_round1_b26.test_dfxp2srt_invalid_dfxp",
+    "test_round1_b29.test_dfxp2srt_with_style_id",
+    "test_round1_b29.test_dfxp2srt_with_no_paragraphs",
+    "test_round1_b3.test_dfxp2srt_normal",
+    "test_round1_b30.test_dfxp2srt_no_style",
+    "test_round1_b31.test_dfxp2srt_default_style_none",
+    "test_round1_b31.test_dfxp2srt_element_style_none",
+    "test_round1_b32.test_dfxp2srt_simple",
+    "test_round1_b32.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b33.test_dfxp2srt_no_paras",
+    "test_round1_b37.test_dfxp2srt_normal",
+    "test_round1_b37.test_dfxp2srt_unsupported_styling",
+    "test_round1_b37.test_dfxp2srt_nested_styles",
+    "test_round1_b37.test_dfxp2srt_invalid_namespace",
+    "test_round1_b37.test_dfxp2srt_empty_body",
+    "test_round1_b37.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b37.test_dfxp2srt_unsupported_attributes",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_body",
+    "test_round1_b37.test_dfxp2srt_unsupported_namespace_in_style_attribute",
+    "test_round1_b39.test_dfxp2srt_no_paragraphs",
+    "test_round1_b39.test_dfxp2srt_single_paragraph",
+    "test_round1_b39.test_dfxp2srt_multiple_paragraphs",
+    "test_round1_b39.test_dfxp2srt_with_undefined_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_unsupported_style",
+    "test_round1_b39.test_dfxp2srt_with_different_namespace_undefined_style",
+    "test_round1_b4.test_dfxp2srt_with_case_insensitive_namespace",
+    "test_round1_b4.test_dfxp2srt_with_empty_styles",
+    "test_round1_b4.test_dfxp2srt_with_missing_style",
+    "test_round1_b4.test_dfxp2srt_with_invalid_style",
+    "test_round1_b5.test_dfxp2srt_invalid_dfxp",
+    "test_round1_b7.test_dfxp2srt_with_empty_style",
+    "test_round1_b8.test_dfxp2srt",
+    "test_round1_b9.test_dfxp2srt_normal",
+    "test_round1_b9.test_dfxp2srt_invalid_style",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_1",
+    "test_round2_b16.test_dfxp2srt_coverage_gap_2",
+    "test_round2_b2.test_dfxp2srt_mutant_M11",
+    "test_round2_b2.test_dfxp2srt_mutant_M12",
+    "test_round2_b4.test_dfxp2srt_mutant_M21",
+    "test_round2_b4.test_dfxp2srt_mutant_M22",
+    "test_round2_b7.test_dfxp2srt_mutant_M51",
+    "test_round2_b7.test_dfxp2srt_mutant_M52",
+    "test_round2_b7.test_dfxp2srt_mutant_M53",
+    "test_round2_b8.test_dfxp2srt_start_tag",
+    "test_round2_b8.test_dfxp2srt_end_tag"
+  ],
+  "scope_lines": 24,
+  "faulty": [
+    [
+      "youtube_dl/utils.py",
+      2679
+    ]
+  ],
+  "faulty_executed": [
+    [
+      "youtube_dl/utils.py",
+      2679
+    ]
+  ],
+  "tarantula": {
+    "rank": 12.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5208,
+    "top_lines": [
+      [
+        "youtube_dl/compat.py",
+        2510,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2579,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2580,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2585,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2586,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2590,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2599,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2600,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2601,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2604,
+        1.0
+      ]
+    ]
+  },
+  "ochiai": {
+    "rank": 12.5,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.5208,
+    "top_lines": [
+      [
+        "youtube_dl/compat.py",
+        2510,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2579,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2580,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2585,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2586,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2590,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2599,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2600,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2601,
+        1.0
+      ],
+      [
+        "youtube_dl/utils.py",
+        2604,
+        1.0
+      ]
+    ]
+  },
+  "llm": {
+    "rank": 23,
+    "top1": false,
+    "top3": false,
+    "top5": false,
+    "top10": false,
+    "exam": 0.9583,
+    "named_rank": null,
+    "picks": [
+      [
+        "youtube_dl/utils.py",
+        2674
+      ],
+      [
+        "youtube_dl/utils.py",
+        2673
+      ],
+      [
+        "youtube_dl/utils.py",
+        2672
+      ],
+      [
+        "youtube_dl/utils.py",
+        2671
+      ],
+      [
+        "youtube_dl/utils.py",
+        2669
+      ],
+      [
+        "youtube_dl/utils.py",
+        2668
+      ],
+      [
+        "youtube_dl/utils.py",
+        2667
+      ],
+      [
+        "youtube_dl/utils.py",
+        2666
+      ],
+      [
+        "youtube_dl/utils.py",
+        2665
+      ],
+      [
+        "youtube_dl/utils.py",
+        2664
+      ]
+    ],
+    "model": "ollama/qwen2.5-coder:7b",
+    "functions_shown": 7,
+    "functions_cut": 0,
+    "tokens": 4540,
+    "seconds": 52.7
+  },
+  "status": "ok",
+  "bug": "youtube-dl-16",
+  "case": "mut-mutmut-youtube_dl.utils.x_dfxp2srt__mutmut_197",
+  "kind": "injected",
+  "round": 2,
+  "mutant": {
+    "tool": "mutmut",
+    "id": "youtube_dl.utils.x_dfxp2srt__mutmut_197",
+    "function": "dfxp2srt",
+    "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -103,7 +103,7 @@\n \n     for k, v in LEGACY_NAMESPACES:\n         for ns in v:\n-            dfxp_data = dfxp_data.replace(ns, k)\n+            dfxp_data = None\n \n     dfxp = compat_etree_fromstring(dfxp_data)\n     out = []"
+  },
+  "seconds": 79.5
+}

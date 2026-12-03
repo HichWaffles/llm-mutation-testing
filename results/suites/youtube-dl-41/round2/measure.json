@@ -1,0 +1,719 @@
+{
+  "key": "youtube-dl-41",
+  "tests": {
+    "passed": 45,
+    "failed": 0
+  },
+  "targets": [
+    "youtube_dl/utils.py:unified_strdate"
+  ],
+  "real_bug": {
+    "fixed_passed": 45,
+    "fixed_failed": 0,
+    "buggy_passed": 27,
+    "buggy_failed": 18,
+    "buggy_failing_tests": [
+      "test_round1_b1.py::test_unified_strdate_boundary_values[2020-02-29-20200229]",
+      "test_round1_b1.py::test_unified_strdate_boundary_values[2021-02-28-20210228]",
+      "test_round1_b1.py::test_unified_strdate_boundary_values[2023-01-01-20230101]",
+      "test_round1_b1.py::test_unified_strdate_boundary_values[2023-12-31-20231231]",
+      "test_round1_b1.py::test_unified_strdate_mutant_M1",
+      "test_round1_b1.py::test_unified_strdate_mutant_M10",
+      "test_round1_b1.py::test_unified_strdate_mutant_M2",
+      "test_round1_b1.py::test_unified_strdate_mutant_M3",
+      "test_round1_b1.py::test_unified_strdate_mutant_M4",
+      "test_round1_b1.py::test_unified_strdate_mutant_M5",
+      "test_round1_b1.py::test_unified_strdate_mutant_M6",
+      "test_round1_b1.py::test_unified_strdate_mutant_M7",
+      "test_round1_b1.py::test_unified_strdate_mutant_M8",
+      "test_round1_b1.py::test_unified_strdate_mutant_M9",
+      "test_round1_b2.py::test_unified_strdate_normal[2023-04-30-20230430]",
+      "test_round1_b5.py::test_unified_strdate_normal",
+      "test_round2_b2.py::test_unified_strdate_different_format12",
+      "test_round2_b2.py::test_unified_strdate_different_format4"
+    ],
+    "caught": true,
+    "buggy_output_tail": "/youtube_dl/extractor/metacafe.py:114: SyntaxWarning: invalid escape sequence '\\w'\n    m_external = re.match('^(\\w{2})-(.*)$', video_id)\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/myvideo.py:171\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/myvideo.py:171: SyntaxWarning: invalid escape sequence '\\('\n    video_swfobj = self._search_regex('swfobject.embedSWF\\(\\'(.+?)\\'', webpage, u'swfobj')\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/smotri.py:317\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/smotri.py:317: SyntaxWarning: invalid escape sequence '\\.'\n    'window\\.broadcast_control\\.addFlashVar\\\\(\\'file\\', \\'([^\\']+)\\'\\\\);',\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/spankwire.py:49\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/spankwire.py:49: SyntaxWarning: invalid escape sequence '\\.'\n    if webpage.find('flashvars\\.encrypted = \"true\"') != -1:\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:67\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:67: SyntaxWarning: invalid escape sequence '\\?'\n    links = orderedSet(re.findall('<a href=\"(VideoPage.php\\?[^\"]+)\">', coursepage))\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:93\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/stanfordoc.py:93: SyntaxWarning: invalid escape sequence '\\?'\n    links = orderedSet(re.findall('<a href=\"(CoursePage.php\\?[^\"]+)\">', rootpage))\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/tinypic.py:31\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/tinypic.py:31: SyntaxWarning: invalid escape sequence '\\s'\n    '\\s+fo\\.addVariable\\(\"s\",\\s\"(?P<serverid>\\d+)\"\\);', webpage)\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/vimeo.py:191\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/vimeo.py:191: SyntaxWarning: invalid escape sequence '\\w'\n    m_variable_name = re.search('(\\w)\\.video\\.id', webpage)\n\n../../../bugs/youtube-dl/41/buggy/youtube_dl/extractor/youku.py:37\n  /home/hicc/work/ltm/bugs/youtube-dl/41/buggy/youtube_dl/extractor/youku.py:37: SyntaxWarning: invalid escape sequence '\\:'\n    source = list(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ/\\:._-1234567890\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_round1_b1.py::test_unified_strdate_boundary_values[2023-01-01-20230101]\nFAILED test_round1_b1.py::test_unified_strdate_boundary_values[2023-12-31-20231231]\nFAILED test_round1_b1.py::test_unified_strdate_boundary_values[2020-02-29-20200229]\nFAILED test_round1_b1.py::test_unified_strdate_boundary_values[2021-02-28-20210228]\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M1 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M2 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M3 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M4 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M5 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M6 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M7 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M8 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M9 - AssertionError: as...\nFAILED test_round1_b1.py::test_unified_strdate_mutant_M10 - AssertionError: a...\nFAILED test_round1_b2.py::test_unified_strdate_normal[2023-04-30-20230430] - ...\nFAILED test_round1_b5.py::test_unified_strdate_normal - AssertionError: asser...\nFAILED test_round2_b2.py::test_unified_strdate_different_format4 - AssertionE...\nFAILED test_round2_b2.py::test_unified_strdate_different_format12 - Assertion...\n18 failed, 27 passed, 19 warnings in 0.28s\n"
+  },
+  "coverage": {
+    "line": {
+      "covered": 11,
+      "total": 14,
+      "pct": 78.6
+    },
+    "branch": {
+      "covered": 3,
+      "total": 6,
+      "pct": 50.0
+    },
+    "per_target": [
+      {
+        "target": "unified_strdate",
+        "covered": 11,
+        "total": 14
+      }
+    ],
+    "per_file": {
+      "youtube_dl/utils.py": {
+        "covered": [
+          757,
+          759,
+          761,
+          762,
+          777,
+          778,
+          779,
+          780,
+          781,
+          782,
+          786
+        ],
+        "missing": [
+          783,
+          784,
+          785
+        ],
+        "partial": [
+          782
+        ],
+        "ranges": [
+          [
+            757,
+            786
+          ]
+        ],
+        "missing_branches": [
+          [
+            782,
+            783
+          ],
+          [
+            784,
+            785
+          ],
+          [
+            784,
+            786
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 75,
+    "killed": 62,
+    "survived": 13,
+    "score": 82.7,
+    "by_status": {
+      "survived": 13,
+      "killed": 62
+    },
+    "seconds": 57.4,
+    "mutants": [
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_1",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -1,6 +1,6 @@\n def unified_strdate(date_str):\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n-    upload_date = None\n+    upload_date = \"\"\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_2",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = None\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_3",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(None, ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_4",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(',', None)\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_5",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(' ')\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_6",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(',', )\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_7",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace('XX,XX', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_8",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -2,7 +2,7 @@\n     \"\"\"Return a string with the date in the format YYYYMMDD\"\"\"\n     upload_date = None\n     #Replace commas\n-    date_str = date_str.replace(',', ' ')\n+    date_str = date_str.replace(',', 'XX XX')\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = ["
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_9",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = None\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_10",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(None, '', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_11",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', None, date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_12",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', None)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_13",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub('', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_14",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_15",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', )\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_16",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r'XX ?(\\+|-)[0-9]{2}:?[0-9]{2}$XX', '', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_17",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -4,7 +4,7 @@\n     #Replace commas\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n-    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n+    date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', 'XXXX', date_str)\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_18",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -5,21 +5,7 @@\n     date_str = date_str.replace(',', ' ')\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n-    format_expressions = [\n-        '%d %B %Y',\n-        '%B %d %Y',\n-        '%b %d %Y',\n-        '%Y-%m-%d',\n-        '%d/%m/%Y',\n-        '%Y/%m/%d %H:%M:%S',\n-        '%Y-%m-%d %H:%M:%S',\n-        '%d.%m.%Y %H:%M',\n-        '%Y-%m-%dT%H:%M:%SZ',\n-        '%Y-%m-%dT%H:%M:%S.%fZ',\n-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n-        '%Y-%m-%dT%H:%M:%S',\n-        '%Y-%m-%dT%H:%M',\n-    ]\n+    format_expressions = None\n     for expression in format_expressions:\n         try:\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_19",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n-        '%d %B %Y',\n+        'XX%d %B %YXX',\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_20",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n-        '%d %B %Y',\n+        '%d %b %y',\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_21",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -6,7 +6,7 @@\n     # %z (UTC offset) is only supported in python>=3.2\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n-        '%d %B %Y',\n+        '%D %B %Y',\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_22",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n         '%d %B %Y',\n-        '%B %d %Y',\n+        'XX%B %d %YXX',\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_23",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n         '%d %B %Y',\n-        '%B %d %Y',\n+        '%b %d %y',\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_24",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -7,7 +7,7 @@\n     date_str = re.sub(r' ?(\\+|-)[0-9]{2}:?[0-9]{2}$', '', date_str)\n     format_expressions = [\n         '%d %B %Y',\n-        '%B %d %Y',\n+        '%B %D %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_25",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',\n-        '%b %d %Y',\n+        'XX%b %d %YXX',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_26",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',\n-        '%b %d %Y',\n+        '%b %d %y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_27",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -8,7 +8,7 @@\n     format_expressions = [\n         '%d %B %Y',\n         '%B %d %Y',\n-        '%b %d %Y',\n+        '%B %D %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_28",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n         '%d %B %Y',\n         '%B %d %Y',\n         '%b %d %Y',\n-        '%Y-%m-%d',\n+        'XX%Y-%m-%dXX',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_29",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n         '%d %B %Y',\n         '%B %d %Y',\n         '%b %d %Y',\n-        '%Y-%m-%d',\n+        '%y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_30",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -9,7 +9,7 @@\n         '%d %B %Y',\n         '%B %d %Y',\n         '%b %d %Y',\n-        '%Y-%m-%d',\n+        '%Y-%M-%D',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_31",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',\n-        '%d/%m/%Y',\n+        'XX%d/%m/%YXX',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_32",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',\n-        '%d/%m/%Y',\n+        '%d/%m/%y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_33",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -10,7 +10,7 @@\n         '%B %d %Y',\n         '%b %d %Y',\n         '%Y-%m-%d',\n-        '%d/%m/%Y',\n+        '%D/%M/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_34",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n-        '%Y/%m/%d %H:%M:%S',\n+        'XX%Y/%m/%d %H:%M:%SXX',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_35",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n-        '%Y/%m/%d %H:%M:%S',\n+        '%y/%m/%d %h:%m:%s',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_36",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -11,7 +11,7 @@\n         '%b %d %Y',\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n-        '%Y/%m/%d %H:%M:%S',\n+        '%Y/%M/%D %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_37",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n-        '%Y-%m-%d %H:%M:%S',\n+        'XX%Y-%m-%d %H:%M:%SXX',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_38",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n-        '%Y-%m-%d %H:%M:%S',\n+        '%y-%m-%d %h:%m:%s',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_39",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -12,7 +12,7 @@\n         '%Y-%m-%d',\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n-        '%Y-%m-%d %H:%M:%S',\n+        '%Y-%M-%D %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_40",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n-        '%d.%m.%Y %H:%M',\n+        'XX%d.%m.%Y %H:%MXX',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_41",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n-        '%d.%m.%Y %H:%M',\n+        '%d.%m.%y %h:%m',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_42",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -13,7 +13,7 @@\n         '%d/%m/%Y',\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n-        '%d.%m.%Y %H:%M',\n+        '%D.%M.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_43",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n-        '%Y-%m-%dT%H:%M:%SZ',\n+        'XX%Y-%m-%dT%H:%M:%SZXX',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_44",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n-        '%Y-%m-%dT%H:%M:%SZ',\n+        '%y-%m-%dt%h:%m:%sz',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_45",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -14,7 +14,7 @@\n         '%Y/%m/%d %H:%M:%S',\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n-        '%Y-%m-%dT%H:%M:%SZ',\n+        '%Y-%M-%DT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_46",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        'XX%Y-%m-%dT%H:%M:%S.%fZXX',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_47",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        '%y-%m-%dt%h:%m:%s.%fz',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_48",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -15,7 +15,7 @@\n         '%Y-%m-%d %H:%M:%S',\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n-        '%Y-%m-%dT%H:%M:%S.%fZ',\n+        '%Y-%M-%DT%H:%M:%S.%FZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_49",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        'XX%Y-%m-%dT%H:%M:%S.%f0ZXX',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',\n     ]"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_50",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%y-%m-%dt%h:%m:%s.%f0z',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',\n     ]"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_51",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -16,7 +16,7 @@\n         '%d.%m.%Y %H:%M',\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n-        '%Y-%m-%dT%H:%M:%S.%f0Z',\n+        '%Y-%M-%DT%H:%M:%S.%F0Z',\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',\n     ]"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_52",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n-        '%Y-%m-%dT%H:%M:%S',\n+        'XX%Y-%m-%dT%H:%M:%SXX',\n         '%Y-%m-%dT%H:%M',\n     ]\n     for expression in format_expressions:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_53",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n-        '%Y-%m-%dT%H:%M:%S',\n+        '%y-%m-%dt%h:%m:%s',\n         '%Y-%m-%dT%H:%M',\n     ]\n     for expression in format_expressions:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_54",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -17,7 +17,7 @@\n         '%Y-%m-%dT%H:%M:%SZ',\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n-        '%Y-%m-%dT%H:%M:%S',\n+        '%Y-%M-%DT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',\n     ]\n     for expression in format_expressions:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_55",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n-        '%Y-%m-%dT%H:%M',\n+        'XX%Y-%m-%dT%H:%MXX',\n     ]\n     for expression in format_expressions:\n         try:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_56",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n-        '%Y-%m-%dT%H:%M',\n+        '%y-%m-%dt%h:%m',\n     ]\n     for expression in format_expressions:\n         try:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_57",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -18,7 +18,7 @@\n         '%Y-%m-%dT%H:%M:%S.%fZ',\n         '%Y-%m-%dT%H:%M:%S.%f0Z',\n         '%Y-%m-%dT%H:%M:%S',\n-        '%Y-%m-%dT%H:%M',\n+        '%Y-%M-%DT%H:%M',\n     ]\n     for expression in format_expressions:\n         try:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_58",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = None\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_59",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, expression).strftime(None)\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_60",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(None, expression).strftime('%Y%m%d')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_61",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, None).strftime('%Y%m%d')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_62",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(expression).strftime('%Y%m%d')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_63",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, ).strftime('%Y%m%d')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_64",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, expression).strftime('XX%Y%m%dXX')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_65",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%y%m%d')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_66",
+        "status": "killed",
+        "function": "unified_strdate",
+        "killed": true,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -22,7 +22,7 @@\n     ]\n     for expression in format_expressions:\n         try:\n-            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n+            upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%M%D')\n         except ValueError:\n             pass\n     if upload_date is None:"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_67",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -25,7 +25,7 @@\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n         except ValueError:\n             pass\n-    if upload_date is None:\n+    if upload_date is not None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_68",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n         except ValueError:\n             pass\n     if upload_date is None:\n-        timetuple = email.utils.parsedate_tz(date_str)\n+        timetuple = None\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_69",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -26,7 +26,7 @@\n         except ValueError:\n             pass\n     if upload_date is None:\n-        timetuple = email.utils.parsedate_tz(date_str)\n+        timetuple = email.utils.parsedate_tz(None)\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_70",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = None\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_71",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime(None)\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_72",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:7]).strftime('%Y%m%d')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_73",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('XX%Y%m%dXX')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_74",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('%y%m%d')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl.utils.x_unified_strdate__mutmut_75",
+        "status": "survived",
+        "function": "unified_strdate",
+        "killed": false,
+        "diff": "--- youtube_dl/utils.py\n+++ youtube_dl/utils.py\n@@ -28,5 +28,5 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%M%D')\n     return upload_date"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 7,
+    "killed": 2,
+    "survived": 5,
+    "score": 28.6,
+    "by_status": {
+      "survived": 5,
+      "killed": 2
+    },
+    "seconds": 14.8,
+    "mutants": [
+      {
+        "id": "youtube_dl/utils.py:782:19:core/ReplaceComparisonOperator_Is_IsNot:7",
+        "function": "unified_strdate",
+        "line": 782,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -779,7 +779,7 @@\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n         except ValueError:\n             pass\n-    if upload_date is None:\n+    if upload_date is not None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')"
+      },
+      {
+        "id": "youtube_dl/utils.py:782:7:core/AddNot:81",
+        "function": "unified_strdate",
+        "line": 782,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -779,7 +779,7 @@\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n         except ValueError:\n             pass\n-    if upload_date is None:\n+    if not upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')"
+      },
+      {
+        "id": "youtube_dl/utils.py:784:11:core/AddNot:82",
+        "function": "unified_strdate",
+        "line": 784,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -781,7 +781,7 @@\n             pass\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n-        if timetuple:\n+        if not timetuple:\n             upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n     return upload_date"
+      },
+      {
+        "id": "youtube_dl/utils.py:780:15:core/ExceptionReplacer:25",
+        "function": "unified_strdate",
+        "line": 780,
+        "operator": "core/ExceptionReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -777,7 +777,7 @@\n     for expression in format_expressions:\n         try:\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n-        except ValueError:\n+        except CosmicRayTestingException:\n             pass\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)"
+      },
+      {
+        "id": "youtube_dl/utils.py:785:56:core/NumberReplacer:154",
+        "function": "unified_strdate",
+        "line": 785,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -782,7 +782,7 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 7]).strftime('%Y%m%d')\n     return upload_date\n \n def determine_ext(url, default_ext=u'unknown_video'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:785:56:core/NumberReplacer:155",
+        "function": "unified_strdate",
+        "line": 785,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -782,7 +782,7 @@\n     if upload_date is None:\n         timetuple = email.utils.parsedate_tz(date_str)\n         if timetuple:\n-            upload_date = datetime.datetime(*timetuple[:6]).strftime('%Y%m%d')\n+            upload_date = datetime.datetime(*timetuple[: 5]).strftime('%Y%m%d')\n     return upload_date\n \n def determine_ext(url, default_ext=u'unknown_video'):"
+      },
+      {
+        "id": "youtube_dl/utils.py:777:22:core/ZeroIterationForLoop:8",
+        "function": "unified_strdate",
+        "line": 777,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/youtube_dl/utils.py\n+++ b/youtube_dl/utils.py\n@@ -774,7 +774,7 @@\n         '%Y-%m-%dT%H:%M:%S',\n         '%Y-%m-%dT%H:%M',\n     ]\n-    for expression in format_expressions:\n+    for expression in []:\n         try:\n             upload_date = datetime.datetime.strptime(date_str, expression).strftime('%Y%m%d')\n         except ValueError:"
+      }
+    ]
+  },
+  "seconds": 76.8
+}

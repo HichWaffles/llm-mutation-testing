@@ -1,0 +1,83 @@
+{
+  "round": 2,
+  "model": "ollama/qwen2.5-coder:7b",
+  "survivors_sent": 2,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1",
+        "M2"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1037,
+            "completion_tokens": 154,
+            "total_tokens": 1191,
+            "eval_seconds": 25.6
+          },
+          "seconds": 27.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1669,
+            "completion_tokens": 320,
+            "total_tokens": 1989,
+            "eval_seconds": 57.2
+          },
+          "seconds": 59.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_coverage_gap",
+        "test_invalid_dec_entity",
+        "test_invalid_hex_entity",
+        "test_mutant_M2",
+        "test_unknown_entity"
+      ],
+      "tests_added": 4,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [],
+  "survivors": [
+    {
+      "diff": "-    mobj = re.match(r'#(x[0-9a-fA-F]+|[0-9]+)', entity)\n+    mobj = re.match(r'#(x[0-9a-fa-f]+|[0-9]+)', entity)",
+      "function": "_htmlentity_transform",
+      "ids": {
+        "mutmut": [
+          "youtube_dl.utils.x__htmlentity_transform__mutmut_9"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-        except ValueError:\n+        except CosmicRayTestingException:",
+      "function": "_htmlentity_transform",
+      "ids": {
+        "cosmic_ray": [
+          "youtube_dl/utils.py:402:15:core/ExceptionReplacer:6"
+        ]
+      },
+      "sid": "M2"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File youtube_dl/utils.py:\nLines no test runs:\n  402: except ValueError:\n  403: pass",
+  "final_passed": 15,
+  "final_failed": 0,
+  "tests_added": 4,
+  "tokens": 3180,
+  "seconds": 94.0,
+  "status": "ok",
+  "bug": "youtube-dl-28",
+  "python": "3.12"
+}
