@@ -1,0 +1,14 @@
+INFO:     Started server process [82560]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8780 (Press CTRL+C to quit)
+INFO:     127.0.0.1:41048 - "GET /api/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44456 - "POST /api/runs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44782 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56012 - "POST /api/runs HTTP/1.1" 200 OK
+  llm: answer was looping; stopped after 2400 tokens
+  llm: answer was looping; stopped after 2840 tokens
+  llm: answer was looping; stopped after 3000 tokens
+  llm: answer was looping; stopped after 2080 tokens
+  llm: answer was looping; stopped after 2680 tokens
+  llm: answer was looping; stopped after 1960 tokens

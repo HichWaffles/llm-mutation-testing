@@ -1,0 +1,1145 @@
+{
+  "round": 2,
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "survivors_sent": 58,
+  "batches": [
+    {
+      "file": "test_round2_b1.py",
+      "survivors": [
+        "M1"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1515,
+            "completion_tokens": 3000,
+            "total_tokens": 4515,
+            "eval_seconds": 329.8
+          },
+          "seconds": 331.8,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1574,
+            "completion_tokens": 1342,
+            "total_tokens": 2916,
+            "eval_seconds": 131.7
+          },
+          "seconds": 134.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 2,
+      "tests_added": 5,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b2.py",
+      "survivors": [
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M30",
+        "M31",
+        "M32",
+        "M42",
+        "M43"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2082,
+            "completion_tokens": 3000,
+            "total_tokens": 5082,
+            "eval_seconds": 349.2
+          },
+          "seconds": 352.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1692,
+            "completion_tokens": 3000,
+            "total_tokens": 4692,
+            "eval_seconds": 334.4
+          },
+          "seconds": 336.7,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [],
+      "part": 3,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b3.py",
+      "survivors": [
+        "M7",
+        "M8",
+        "M9",
+        "M44"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1831,
+            "completion_tokens": 3000,
+            "total_tokens": 4831,
+            "eval_seconds": 344.1
+          },
+          "seconds": 346.5,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1831,
+            "completion_tokens": 2214,
+            "total_tokens": 4045,
+            "eval_seconds": 241.5
+          },
+          "seconds": 242.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 7,
+      "status": "dropped"
+    },
+    {
+      "file": "test_round2_b4.py",
+      "survivors": [
+        "M10",
+        "M11",
+        "M34",
+        "M45",
+        "M46",
+        "M47"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1903,
+            "completion_tokens": 3000,
+            "total_tokens": 4903,
+            "eval_seconds": 354.1
+          },
+          "seconds": 357.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1903,
+            "completion_tokens": 2975,
+            "total_tokens": 4878,
+            "eval_seconds": 341.4
+          },
+          "seconds": 343.4,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "TestUwuStutterReplace::test_mutant_m45_default_strength_one",
+        "TestUwuStutterReplace::test_stutter_replace_no_change_with_default_strong",
+        "TestUwuStutterReplace::test_stutter_with_zero_strength_no_change"
+      ],
+      "part": 8,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b5.py",
+      "survivors": [
+        "M12",
+        "M13",
+        "M48"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1735,
+            "completion_tokens": 3000,
+            "total_tokens": 4735,
+            "eval_seconds": 341.4
+          },
+          "seconds": 344.1,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1812,
+            "completion_tokens": 1744,
+            "total_tokens": 3556,
+            "eval_seconds": 182.2
+          },
+          "seconds": 184.4,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "test_nyaify_n_a_b_count_neg1",
+        "test_nyaify_n_a_b_count_one",
+        "test_nyaify_n_a_t_count_neg1",
+        "test_nyaify_n_a_t_count_one",
+        "test_nyaify_n_e_t_count_one"
+      ],
+      "part": 9,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b6.py",
+      "survivors": [
+        "M14",
+        "M15",
+        "M16",
+        "M17",
+        "M49"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1898,
+            "completion_tokens": 3000,
+            "total_tokens": 4898,
+            "eval_seconds": 348.5
+          },
+          "seconds": 351.6,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1898,
+            "completion_tokens": 2489,
+            "total_tokens": 4387,
+            "eval_seconds": 278.7
+          },
+          "seconds": 279.6,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "TestUwuEmoji::test_mutant_m14_maxsplit_zero_vs_no_arg",
+        "TestUwuEmoji::test_mutant_m15_strength_none",
+        "TestUwuEmoji::test_mutant_m16_no_strength",
+        "TestUwuEmoji::test_mutant_m17_maxsplit_one",
+        "TestUwuEmoji::test_mutant_m49_maxsplit_negone"
+      ],
+      "part": 10,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b7.py",
+      "survivors": [
+        "M18",
+        "M50",
+        "M51"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1845,
+            "completion_tokens": 3000,
+            "total_tokens": 4845,
+            "eval_seconds": 346.3
+          },
+          "seconds": 348.5,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1845,
+            "completion_tokens": 2906,
+            "total_tokens": 4751,
+            "eval_seconds": 332.7
+          },
+          "seconds": 333.8,
+          "temperature": 0.6,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "TestUwuEmojiReplace::test_emoji_replace_strength_half",
+        "TestUwuEmojiReplace::test_emoji_replace_strength_negative",
+        "TestUwuEmojiReplace::test_emoji_replace_strength_one",
+        "TestUwuEmojiReplace::test_emoji_replace_strength_zero"
+      ],
+      "part": 11,
+      "tests_added": 1,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b8.py",
+      "survivors": [
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2140,
+            "completion_tokens": 2946,
+            "total_tokens": 5086,
+            "eval_seconds": 345.8
+          },
+          "seconds": 348.7,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2401,
+            "completion_tokens": 3000,
+            "total_tokens": 5401,
+            "eval_seconds": 361.4
+          },
+          "seconds": 364.1,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "test_animated_emoji_cannot_be_displayed",
+        "test_emoji_can_be_displayed_but_not_in_server",
+        "test_emoji_can_be_displayed_but_not_in_server_with_animated",
+        "test_multiple_emojis",
+        "test_normal_case_emoji_cannot_be_displayed"
+      ],
+      "part": 12,
+      "tests_added": 2,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b9.py",
+      "survivors": [
+        "M22",
+        "M23",
+        "M24",
+        "M25",
+        "M28",
+        "M52",
+        "M53",
+        "M54",
+        "M55"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2364,
+            "completion_tokens": 3000,
+            "total_tokens": 5364,
+            "eval_seconds": 355.1
+          },
+          "seconds": 358.4,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2310,
+            "completion_tokens": 2632,
+            "total_tokens": 4942,
+            "eval_seconds": 311.6
+          },
+          "seconds": 315.1,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "TestUwuUwuify::test_mutant_m23_emoji_strength_1_1",
+        "TestUwuUwuify::test_mutant_m25_emoji_with_none"
+      ],
+      "part": 14,
+      "tests_added": 3,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b10.py",
+      "survivors": [
+        "M29",
+        "M33",
+        "M35",
+        "M36",
+        "M37",
+        "M38",
+        "M39",
+        "M40",
+        "M41",
+        "M56"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 2867,
+            "completion_tokens": 3000,
+            "total_tokens": 5867,
+            "eval_seconds": 370.7
+          },
+          "seconds": 374.5,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2826,
+            "completion_tokens": 2111,
+            "total_tokens": 4937,
+            "eval_seconds": 256.7
+          },
+          "seconds": 260.8,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [
+        "TestUwuCommand::test_uwu_command_embeds_not_present",
+        "TestUwuCommand::test_uwu_command_embeds_present",
+        "TestUwuCommand::test_uwu_command_text_is_message",
+        "TestUwuCommand::test_uwu_command_text_is_message_no_embeds",
+        "TestUwuCommand::test_uwu_command_text_is_not_none",
+        "TestUwuCommand::test_uwu_command_text_none_reference_resolved",
+        "TestUwuCommand::test_uwu_command_text_none_reference_resolved_none",
+        "TestUwuCommand::test_uwu_command_text_not_present",
+        "TestUwuCommand::test_uwu_command_text_not_present_reference_resolved",
+        "TestUwuCommand::test_uwu_command_text_not_present_reference_resolved_none",
+        "TestUwuCommand::test_uwu_command_text_present",
+        "TestUwuCommand::test_uwu_command_text_present_with_embed"
+      ],
+      "part": 15,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b11.py",
+      "survivors": [
+        "M57",
+        "M58"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1950,
+            "completion_tokens": 3000,
+            "total_tokens": 4950,
+            "eval_seconds": 343.4
+          },
+          "seconds": 345.1,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 2241,
+            "completion_tokens": 3000,
+            "total_tokens": 5241,
+            "eval_seconds": 355.3
+          },
+          "seconds": 358.5,
+          "temperature": 0.2,
+          "finish_reason": "length"
+        }
+      ],
+      "pruned": [
+        "TestUwu::test_uwu_command_aliases",
+        "TestUwu::test_uwu_command_embeds_first",
+        "TestUwu::test_uwu_command_no_text_and_embeds"
+      ],
+      "part": 15,
+      "tests_added": 0,
+      "status": "ok"
+    },
+    {
+      "file": "test_round2_b12.py",
+      "survivors": [
+        "M26",
+        "M27"
+      ],
+      "steps": [
+        {
+          "usage": {
+            "prompt_tokens": 1550,
+            "completion_tokens": 1902,
+            "total_tokens": 3452,
+            "eval_seconds": 198.8
+          },
+          "seconds": 201.0,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        },
+        {
+          "usage": {
+            "prompt_tokens": 1555,
+            "completion_tokens": 2825,
+            "total_tokens": 4380,
+            "eval_seconds": 313.8
+          },
+          "seconds": 316.5,
+          "temperature": 0.2,
+          "finish_reason": "stop"
+        }
+      ],
+      "pruned": [],
+      "part": 16,
+      "tests_added": 0,
+      "status": "ok"
+    }
+  ],
+  "equivalent": [
+    {
+      "sid": "M14",
+      "reason": "Changing maxsplit from 0 to no argument may not affect if regex doesn't match anything."
+    },
+    {
+      "sid": "M15",
+      "reason": "Passing strength=None instead of given value could be equivalent in some cases where it's ignored."
+    },
+    {
+      "sid": "M16",
+      "reason": "Removing strength parameter entirely may lead to same outcome if the replacement logic does not use it."
+    },
+    {
+      "sid": "M17",
+      "reason": "Setting maxsplit=1 limits substitution count and might not impact for small inputs."
+    },
+    {
+      "sid": "M49",
+      "reason": "Using -1 as maxsplit is similar to unlimited substitutions; but actual behavior depends on how re.sub handles negative values."
+    },
+    {
+      "sid": "M26",
+      "reason": "Adding None to bot's cogs does not raise an exception, but the actual behavior is wrong"
+    },
+    {
+      "sid": "M27",
+      "reason": "Adding Uwu with None as bot may cause errors in the cog's initialization, but setup doesn't raise"
+    }
+  ],
+  "survivors": [
+    {
+      "diff": "-    return bot.get_emoji(self.uid) is not None\n+    return bot.get_emoji(None) is not None",
+      "function": "Emoji.can_display",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1can_display__mutmut_1"
+        ]
+      },
+      "sid": "M1"
+    },
+    {
+      "diff": "-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), None)",
+      "function": "Emoji.from_match",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_10"
+        ]
+      },
+      "sid": "M2"
+    },
+    {
+      "diff": "-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), )",
+      "function": "Emoji.from_match",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_13"
+        ]
+      },
+      "sid": "M3"
+    },
+    {
+      "diff": "-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[1] == \"a\")",
+      "function": "Emoji.from_match",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_17"
+        ]
+      },
+      "sid": "M4"
+    },
+    {
+      "diff": "-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[0] == \"XXaXX\")",
+      "function": "Emoji.from_match",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_19"
+        ]
+      },
+      "sid": "M5"
+    },
+    {
+      "diff": "-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[0] == \"A\")",
+      "function": "Emoji.from_match",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_20"
+        ]
+      },
+      "sid": "M6"
+    },
+    {
+      "diff": "-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, )",
+      "function": "Uwu._stutter",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_6"
+        ]
+      },
+      "sid": "M7"
+    },
+    {
+      "diff": "-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, ), input_string, 0)",
+      "function": "Uwu._stutter",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_10"
+        ]
+      },
+      "sid": "M8"
+    },
+    {
+      "diff": "-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 1)",
+      "function": "Uwu._stutter",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_11"
+        ],
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:116:98:core/NumberReplacer:10"
+        ]
+      },
+      "sid": "M9"
+    },
+    {
+      "diff": "-def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+def _stutter_replace(self, match: re.Match, strength: float = 1.0) -> str:",
+      "function": "Uwu._stutter_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_1"
+        ]
+      },
+      "sid": "M10"
+    },
+    {
+      "diff": "-    if random.random() < strength:\n+    if random.random() <= strength:",
+      "function": "Uwu._stutter_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_3"
+        ],
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_LtE:0"
+        ]
+      },
+      "sid": "M11"
+    },
+    {
+      "diff": "-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, )",
+      "function": "Uwu._nyaify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_6"
+        ]
+      },
+      "sid": "M12"
+    },
+    {
+      "diff": "-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 1)",
+      "function": "Uwu._nyaify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_7"
+        ],
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:127:59:core/NumberReplacer:16"
+        ]
+      },
+      "sid": "M13"
+    },
+    {
+      "diff": "-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, )",
+      "function": "Uwu._emoji",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_6"
+        ]
+      },
+      "sid": "M14"
+    },
+    {
+      "diff": "-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=None), input_string, 0)",
+      "function": "Uwu._emoji",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_8"
+        ]
+      },
+      "sid": "M15"
+    },
+    {
+      "diff": "-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, ), input_string, 0)",
+      "function": "Uwu._emoji",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_10"
+        ]
+      },
+      "sid": "M16"
+    },
+    {
+      "diff": "-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 1)",
+      "function": "Uwu._emoji",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_11"
+        ],
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:131:100:core/NumberReplacer:18"
+        ]
+      },
+      "sid": "M17"
+    },
+    {
+      "diff": "-def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+def _emoji_replace(self, match: re.Match, strength: float = 1.0) -> str:",
+      "function": "Uwu._emoji_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji_replace__mutmut_1"
+        ]
+      },
+      "sid": "M18"
+    },
+    {
+      "diff": "-        re.escape(str(e)): random.choice(EMOJIS)\n+        re.escape(str(e)): random.choice(None)",
+      "function": "Uwu._ext_emoji_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_8"
+        ]
+      },
+      "sid": "M19"
+    },
+    {
+      "diff": "-        for e in emojis if e and not e.can_display(self.bot)\n+        for e in emojis if e or not e.can_display(self.bot)",
+      "function": "Uwu._ext_emoji_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_9"
+        ],
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:147:33:core/ReplaceAndWithOr:0"
+        ]
+      },
+      "sid": "M20"
+    },
+    {
+      "diff": "-        emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n+        emojis_re = re.compile(\"XX|XX\".join(emojis_map.keys()))",
+      "function": "Uwu._ext_emoji_replace",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_15"
+        ]
+      },
+      "sid": "M21"
+    },
+    {
+      "diff": "-def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+def _uwuify(self, input_string: str, *, stutter_strength: float = 1.2, emoji_strength: float = 0.1) -> str:",
+      "function": "Uwu._uwuify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_1"
+        ]
+      },
+      "sid": "M22"
+    },
+    {
+      "diff": "-def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 1.1) -> str:",
+      "function": "Uwu._uwuify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_2"
+        ]
+      },
+      "sid": "M23"
+    },
+    {
+      "diff": "-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = self._stutter(None, input_string)",
+      "function": "Uwu._uwuify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_12"
+        ]
+      },
+      "sid": "M24"
+    },
+    {
+      "diff": "-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = self._emoji(None, input_string)",
+      "function": "Uwu._uwuify",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_17"
+        ]
+      },
+      "sid": "M25"
+    },
+    {
+      "diff": "-    await bot.add_cog(Uwu(bot))\n+    await bot.add_cog(None)",
+      "function": "setup",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x_setup__mutmut_1"
+        ]
+      },
+      "sid": "M26"
+    },
+    {
+      "diff": "-    await bot.add_cog(Uwu(bot))\n+    await bot.add_cog(Uwu(None))",
+      "function": "setup",
+      "ids": {
+        "mutmut": [
+          "bot.exts.fun.uwu.x_setup__mutmut_2"
+        ]
+      },
+      "sid": "M27"
+    },
+    {
+      "diff": "-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, /, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:",
+      "function": "_uwuify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Div:0"
+        ]
+      },
+      "sid": "M28"
+    },
+    {
+      "diff": "-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, /, text: str | None = None) -> None:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Div:1"
+        ]
+      },
+      "sid": "M29"
+    },
+    {
+      "diff": "-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] > \"a\")",
+      "function": "from_match",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_Gt:0"
+        ]
+      },
+      "sid": "M30"
+    },
+    {
+      "diff": "-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] >= \"a\")",
+      "function": "from_match",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_GtE:0"
+        ]
+      },
+      "sid": "M31"
+    },
+    {
+      "diff": "-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] is \"a\")",
+      "function": "from_match",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_Is:0"
+        ]
+      },
+      "sid": "M32"
+    },
+    {
+      "diff": "-        if text is None:\n+        if text is not None:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:195:16:core/ReplaceComparisonOperator_Is_IsNot:0"
+        ]
+      },
+      "sid": "M33"
+    },
+    {
+      "diff": "-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[not 1]}\"  # Stutter the last character",
+      "function": "_stutter_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:122:50:core/ReplaceUnaryOperator_USub_Not:0"
+        ]
+      },
+      "sid": "M34"
+    },
+    {
+      "diff": "-        if isinstance(text, discord.Message):\n+        if not isinstance(text, discord.Message):",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:189:11:core/AddNot:5"
+        ]
+      },
+      "sid": "M35"
+    },
+    {
+      "diff": "-        if text is None:\n+        if not text is None:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:195:11:core/AddNot:6"
+        ]
+      },
+      "sid": "M36"
+    },
+    {
+      "diff": "-        if embeds:\n+        if not embeds:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:202:11:core/AddNot:7"
+        ]
+      },
+      "sid": "M37"
+    },
+    {
+      "diff": "-            if embed:\n+            if not embed:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:209:15:core/AddNot:8"
+        ]
+      },
+      "sid": "M38"
+    },
+    {
+      "diff": "-        if text:\n+        if not text:",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:213:11:core/AddNot:9"
+        ]
+      },
+      "sid": "M39"
+    },
+    {
+      "diff": "-        text = await clean_content(fix_channel_mentions=True).convert(ctx, text)\n+        text = await clean_content(fix_channel_mentions=False).convert(ctx, text)",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:199:56:core/ReplaceTrueWithFalse:2"
+        ]
+      },
+      "sid": "M40"
+    },
+    {
+      "diff": "-        text = text or getattr(ctx.message.reference, \"resolved\", None)\n+        text = text and getattr(ctx.message.reference, \"resolved\", None)",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:188:20:core/ReplaceOrWithAnd:2"
+        ]
+      },
+      "sid": "M41"
+    },
+    {
+      "diff": "-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[ 1] == \"a\")",
+      "function": "from_match",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:95:50:core/NumberReplacer:8"
+        ]
+      },
+      "sid": "M42"
+    },
+    {
+      "diff": "-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[ -1] == \"a\")",
+      "function": "from_match",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:95:50:core/NumberReplacer:9"
+        ]
+      },
+      "sid": "M43"
+    },
+    {
+      "diff": "-        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, -1)",
+      "function": "_stutter",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:116:98:core/NumberReplacer:11"
+        ]
+      },
+      "sid": "M44"
+    },
+    {
+      "diff": "-    def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _stutter_replace(self, match: re.Match, strength: float = 1.0) -> str:",
+      "function": "_stutter_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:118:66:core/NumberReplacer:12"
+        ]
+      },
+      "sid": "M45"
+    },
+    {
+      "diff": "-    def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _stutter_replace(self, match: re.Match, strength: float = -1.0) -> str:",
+      "function": "_stutter_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:118:66:core/NumberReplacer:13"
+        ]
+      },
+      "sid": "M46"
+    },
+    {
+      "diff": "-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[- 0]}\"  # Stutter the last character",
+      "function": "_stutter_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:122:51:core/NumberReplacer:15"
+        ]
+      },
+      "sid": "M47"
+    },
+    {
+      "diff": "-        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, -1)",
+      "function": "_nyaify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:127:59:core/NumberReplacer:17"
+        ]
+      },
+      "sid": "M48"
+    },
+    {
+      "diff": "-        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, -1)",
+      "function": "_emoji",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:131:100:core/NumberReplacer:19"
+        ]
+      },
+      "sid": "M49"
+    },
+    {
+      "diff": "-    def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _emoji_replace(self, match: re.Match, strength: float = 1.0) -> str:",
+      "function": "_emoji_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:133:64:core/NumberReplacer:20"
+        ]
+      },
+      "sid": "M50"
+    },
+    {
+      "diff": "-    def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _emoji_replace(self, match: re.Match, strength: float = -1.0) -> str:",
+      "function": "_emoji_replace",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:133:64:core/NumberReplacer:21"
+        ]
+      },
+      "sid": "M51"
+    },
+    {
+      "diff": "-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 1.2, emoji_strength: float = 0.1) -> str:",
+      "function": "_uwuify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:166:70:core/NumberReplacer:22"
+        ]
+      },
+      "sid": "M52"
+    },
+    {
+      "diff": "-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = -0.8, emoji_strength: float = 0.1) -> str:",
+      "function": "_uwuify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:166:70:core/NumberReplacer:23"
+        ]
+      },
+      "sid": "M53"
+    },
+    {
+      "diff": "-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 1.1) -> str:",
+      "function": "_uwuify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:166:99:core/NumberReplacer:24"
+        ]
+      },
+      "sid": "M54"
+    },
+    {
+      "diff": "-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = -0.9) -> str:",
+      "function": "_uwuify",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:166:99:core/NumberReplacer:25"
+        ]
+      },
+      "sid": "M55"
+    },
+    {
+      "diff": "-            embed = messages.convert_embed(self._uwuify, embeds[0])\n+            embed = messages.convert_embed(self._uwuify, embeds[ 1])",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:203:64:core/NumberReplacer:26"
+        ]
+      },
+      "sid": "M56"
+    },
+    {
+      "diff": "-            embed = messages.convert_embed(self._uwuify, embeds[0])\n+            embed = messages.convert_embed(self._uwuify, embeds[ -1])",
+      "function": "uwu_command",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:203:64:core/NumberReplacer:27"
+        ]
+      },
+      "sid": "M57"
+    },
+    {
+      "diff": "-\n-    @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))",
+      "function": "Uwu",
+      "ids": {
+        "cosmic_ray": [
+          "bot/exts/fun/uwu.py:178:4:core/RemoveDecorator:2"
+        ]
+      },
+      "sid": "M58"
+    }
+  ],
+  "feedback": [
+    "mutants",
+    "coverage"
+  ],
+  "coverage_gaps_sent": "File bot/exts/fun/uwu.py:\nLines no test runs:\n  188: text = text or getattr(ctx.message.reference, \"resolved\", None)\n  189: if isinstance(text, discord.Message):\n  190: embeds = text.embeds\n  191: text = text.content\n  193: embeds = None\n  195: if text is None:\n  197: raise commands.UserInputError(\"Your message must have content or you must reply to a message.\")\n  199: text = await clean_content(fix_channel_mentions=True).convert(ctx, text)\n  202: if embeds:\n  203: embed = messages.convert_embed(self._uwuify, embeds[0])\n  206: text, embed = await messages.get_text_and_embed(ctx, text)\n  209: if embed:\n  210: embed = messages.convert_embed(self._uwuify, embed)\n  213: if text:\n  214: converted_text = self._uwuify(text)\n  215: converted_text = helpers.suppress_links(converted_text)\n  216: converted_text = f\">>> {converted_text.lstrip('> ')}\"\n  218: converted_text = None\n  220: await ctx.send(content=converted_text, embed=embed)\nBranches no test takes (from line -> to line; 'exit' = the function returns there):\n  189->190    line 189: if isinstance(text, discord.Message):\n  189->193    line 189: if isinstance(text, discord.Message):\n  195->197    line 195: if text is None:\n  195->199    line 195: if text is None:\n  202->203    line 202: if embeds:\n  202->206    line 202: if embeds:\n  209->210    line 209: if embed:\n  209->213    line 209: if embed:\n  213->214    line 213: if text:\n  213->218    line 213: if text:",
+  "final_passed": 212,
+  "final_failed": 0,
+  "tests_added": 18,
+  "tokens": 112654,
+  "seconds": 7577.2,
+  "status": "ok"
+}

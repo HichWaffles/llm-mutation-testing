@@ -39,12 +39,19 @@ class Code(BaseModel):
     code: str
 
 
+class ProjectSource(BaseModel):
+    source: str
+    subdir: str = ""
+
+
 class RunSpec(BaseModel):
     mode: str = "code"
     name: str | None = None
     code: str | None = None
     targets: list[str] = []
     bug: str | None = None
+    source: str | None = None        # mode=project: a folder on the pipeline machine or a Git URL
+    subdir: str = ""
     rounds: int = 2
     until_no_gain: bool = False
     tools: list[str] = ["mutmut", "cosmic-ray"]
@@ -57,6 +64,15 @@ def parse(body: Code):
         return {"functions": jobs.functions_in(body.code)}
     except SyntaxError as e:
         raise HTTPException(400, f"syntax error on line {e.lineno}: {e.msg}")
+
+
+@app.post("/api/scan")
+def scan(body: ProjectSource):
+    """What a project run would test (clones a Git URL first, so it can take a while)."""
+    try:
+        return jobs.scan_project(body.source, body.subdir)
+    except (ValueError, RuntimeError) as e:
+        raise HTTPException(400, str(e))
 
 
 @app.get("/api/bugs")

@@ -22,7 +22,7 @@ import chunks
 import llm
 import prompts
 from bugsinpy import checkout, load_bug
-from config import RESULTS, WORK
+from config import RESULTS, SCRATCH as WORK   # working suites (WORK unless a side experiment moves them)
 from envs import env_python
 from runner import remove_tests, run_suite, test_names, write_suite
 from targets import save_targets
@@ -99,25 +99,27 @@ def generate_round0(project: str, bug_id: int, python_version: str, force: bool 
 
 
 def generate_chunked(src, targets, python, python_version: str, suite_dir, meta: dict,
-                     progress=lambda *a, **k: None) -> None:
+                     progress=lambda *a, **k: None, note: str = "", suite_fn=None) -> None:
     """Long targets: one request per part (chunks.py), each part's tests in test_generated_p<k>.py.
-    A part whose file ends up broken or empty is removed so it can't break the parts after it."""
+    A part whose file ends up broken or empty is removed so it can't break the parts after it.
+    `note` is added to every request's code context (project runs: how to test async Discord code)."""
     if suite_dir.exists():
         shutil.rmtree(suite_dir)
     parts = chunks.plan(src, targets, MAX_TARGET_LINES)
     meta["chunks"] = chunks.parts_to_json(parts)
     meta["parts"], log, t0 = [], [], time.time()
+    meta.setdefault("steps", []); meta.setdefault("pruned", [])   # project runs' meta (web/jobs.py) starts without them
     for p in parts:
         fname = f"test_generated_p{p.index}.py"
-        ctx = chunks.context(src, p, targets, chunks.GEN_BUDGET, python=python_version)
-        done = [n for f in sorted(suite_dir.glob("test_*.py")) for n in _test_names_in(f.read_text())] if suite_dir.exists() else []
+        ctx = chunks.context(src, p, targets, chunks.GEN_BUDGET, python=python_version) + note
+        done =[n for f in sorted(suite_dir.glob("test_*.py")) for n in _test_names_in(f.read_text())] if suite_dir.exists() else []
         pm = {"part": p.index, "of": p.of, "qualname": p.qualname, "lines": [p.start, p.end], "file": fname}
         progress("generate", step=f"part {p.index} of {p.of}")
-        code, plog = generate_suite(
+        code, plog = (suite_fn or generate_suite)(      # suite_fn: graph.generate_suite_graph for dashboard runs
             ctx, [t for t in targets if t.qualname == p.qualname], python, src, suite_dir, pm, progress=progress,
             user_prompt=chunks.generate_prompt(p, ctx, done), fname=fname,
             repair_context=lambda code, fails, p=p: chunks.context(src, p, targets, chunks.repair_budget(code, fails),
-                                                                    python=python_version))
+                                                                    python=python_version) + note)
         log.append({"part": p.index, "log": plog})
         if pm["status"] != "ok":
             (suite_dir / fname).unlink(missing_ok=True)

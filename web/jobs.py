@@ -10,7 +10,9 @@ Scratch (venv copies, mutants, sqlite) lives in ~/work/ltm/web/<run id>/.
 from __future__ import annotations
 
 import ast
+import functools
 import json
+import os
 import queue
 import re
 import shutil
@@ -28,15 +30,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 
 import llm                                     # noqa: E402
 llm.PRIORITY = "high"          # website runs go ahead of the batch run on the shared GPU
+import chunks                                  # noqa: E402
+import project                                 # noqa: E402
 import prompts                                 # noqa: E402
 from bugsinpy import checkout, load_bug        # noqa: E402
 from config import RESULTS, UV, WORK           # noqa: E402
 from envs import env_python                    # noqa: E402
-from generate import MAX_TARGET_LINES, generate_suite   # noqa: E402
+from generate import MAX_TARGET_LINES, generate_chunked, generate_suite   # noqa: E402
 from measure import Workspace, measure         # noqa: E402
-from runner import suite_env                   # noqa: E402
+from runner import run_suite, suite_env        # noqa: E402
 from strengthen import strengthen              # noqa: E402
 from targets import Target, changed_fixed_lines, find_targets, load_targets  # noqa: E402
+try:                                           # the agents as LangGraph graphs (pipeline/graph.py)
+    import graph                               # noqa: E402
+except ImportError:                            # langgraph not installed: the same steps, run in plain order
+    graph = None
 
 RUNS = RESULTS / "web"
 SCRATCH = WORK / "web"
@@ -109,12 +117,26 @@ def create_run(spec: dict) -> dict:
 
     if spec.get("mode") == "bug":
         key = spec["bug"]
-        project, bug_id = key.rsplit("-", 1)
+        proj, bug_id = key.rsplit("-", 1)          # not "project": that name is the module used below
         rows = json.loads((RESULTS / "repro" / "repro.json").read_text())
-        row = next((r for r in rows if r["project"] == project and str(r["bug"]) == bug_id), None)
+        row = next((r for r in rows if r["project"] == proj and str(r["bug"]) == bug_id), None)
         if not row or row["status"] != "reproduced":
             raise ValueError(f"{key} is not a reproduced bug")
         run.update({"id": f"{stamp}-{key}", "mode": "bug", "bug": key, "name": key, "python": row["python"]})
+    elif spec.get("mode") == "project":
+        source = (spec.get("source") or "").strip()
+        if not source:
+            raise ValueError("enter a folder path or a Git URL")
+        if not project.is_url(source) and not Path(source).expanduser().is_dir():
+            raise ValueError(f"{source} is not a folder on the machine running the pipeline, nor a Git URL")
+        sub = (spec.get("subdir") or "").strip().strip("/")
+        python = spec.get("python") or "auto"
+        if python not in PYTHONS + ["auto"]:
+            raise ValueError(f"Python {python} is not offered; choose auto or one of {', '.join(PYTHONS)}")
+        base = project.slug(source).rsplit("-", 1)[0]
+        name = module_name(f"{base}-{sub.split('/')[-1]}" if sub else base)
+        run.update({"id": f"{stamp}-{name}", "mode": "project", "name": name, "source": source, "subdir": sub,
+                    "python": python})
     else:
         code = spec.get("code", "")
         if not code.strip():
@@ -210,20 +232,103 @@ def _install_imports(python: Path, code: str, say=lambda *a, **k: None) -> list[
     return pips
 
 
+# ---------------------------------------------------------------- a whole project (folder or Git URL)
+
+PROJECTS = WORK / "projects"           # clones of Git URLs
+ASYNC_NOTE = ("\nIf the function is `async`, write `async def test_...` tests (pytest-asyncio runs them). "
+              "Build Discord objects (context, message, member, channel, bot) with unittest.mock.MagicMock / AsyncMock "
+              "and assert on what the function returns or sends; never connect to Discord or the network.\n")
+# The verifier agent's extra instructions for project runs (2026-12-04): how to really call a discord.py command.
+DISCORD_HINTS = """- A method under `@commands.command` (discord.py) is a Command object, not a plain method. Build the cog \
+yourself (`cog = MyCog(MagicMock())`) and call the function inside the command: \
+`await MyCog.my_command.callback(cog, ctx, ...)`.
+- Make `ctx = MagicMock()` with `ctx.send = AsyncMock()`, then check what was sent with `ctx.send.await_args`.
+- Replace what the command awaits from discord (converters such as `clean_content(...).convert`, helpers from \
+other modules) with `unittest.mock.patch("<module under test>.<name>", ...)` and `AsyncMock(return_value=...)`.
+"""
+
+
+def scan_project(source: str, subdir: str = "") -> dict:
+    """What a project run would test, before starting it: counts, the functions, fix commits, Python."""
+    folder = project.fetch(source, PROJECTS)
+    loc = project.locate(folder, subdir)
+    root = Path(loc["root"])
+    targets, skipped = project.scan(root, loc["scope"])
+    sizes = [t.end_lineno - t.lineno + 1 for t in targets]
+    parts = chunks.plan(root, targets, MAX_TARGET_LINES) if targets else []
+    fixes = project.fix_commits(root, loc["sha"], loc["scope"], labels=project.load_labels(source, root)) if loc["sha"] else []
+    return {**loc, "python": project.python_version(root), "files": len({t.file for t in targets}),
+            "functions": len(targets), "lines": sum(sizes), "long_functions": sum(s > chunks.CHUNK_LINES + chunks.MIN_PART for s in sizes),
+            "requests_round0": len(parts), "fix_commits": len(fixes), "skipped_files": skipped,
+            "dependencies": [Path(a).name for a in project.dependency_args(root) if a != "-r"],
+            "list": [{"file": t.file, "qualname": t.qualname, "lines": t.end_lineno - t.lineno + 1} for t in targets[:400]]}
+
+
+def _project_env(run: dict, src: Path, say) -> Path:
+    """The project's own venv: our base packages + its dependencies + pytest-asyncio. Reinstalled when its
+    dependency files change."""
+    python = env_python(f"proj-{project.slug(run['source'])}", run["python"])
+    marker = python.parent.parent / ".project-deps"
+    key = project.deps_key(src) + ":pytest-asyncio"
+    if not marker.exists() or marker.read_text() != key:
+        say("stage", stage="prepare", detail="installing the project's dependencies")
+        args = project.dependency_args(src)
+        p = subprocess.run([str(UV), "pip", "install", "--quiet", "--python", str(python), "pytest-asyncio", *args],
+                           capture_output=True, text=True, timeout=3600)
+        if p.returncode != 0:
+            raise RuntimeError("could not install the project's dependencies:\n" + (p.stderr or p.stdout)[-1500:])
+        marker.write_text(key)
+    return python
+
+
+def _project_workspace(run: dict, scratch: Path, say) -> tuple[Path, list[Target], Path]:
+    folder = project.fetch(run["source"], PROJECTS, say)
+    loc = project.locate(folder, run.get("subdir", ""))
+    run.update(loc)
+    # Settings the project insists on at import time (e.g. a bot token); fake values from its labels file.
+    # The pytest, mutmut and Cosmic Ray subprocesses inherit them through os.environ.
+    labels = project.load_labels(run["source"], Path(loc["root"])) or {}
+    for k, v in labels.get("env", {}).items():
+        os.environ.setdefault(k, v)
+    run["env_set"] = sorted(labels.get("env", {}))
+    say("stage", stage="prepare", detail=f"copying commit {(loc['sha'] or 'working folder')[:10]}")
+    src = project.snapshot(Path(loc["root"]), loc["sha"], scratch / "src")
+    targets, skipped = project.scan(src, loc["scope"])
+    run["skipped_files"] = skipped
+    if run["python"] == "auto":
+        run["python"] = project.python_version(src)
+    python = _project_env(run, src, say)
+    # A module that can't even be imported (needs a token, a database...) can't be tested: left out, with why.
+    failures = {}
+    for mod in sorted({t.module for t in targets}):
+        p = subprocess.run([str(python), "-c", f"import {mod}"], cwd=src, env=suite_env(src), capture_output=True,
+                           text=True, timeout=120)
+        if p.returncode != 0:
+            failures[mod] = (p.stderr or p.stdout).strip().splitlines()[-1:][0][:300] if (p.stderr or p.stdout).strip() else "import failed"
+    run["import_failures"] = failures
+    targets = [t for t in targets if t.module not in failures]
+    say("stage", stage="prepare", detail=f"{len(targets)} functions in {len({t.file for t in targets})} files to test"
+        + (f"; {len(failures)} modules don't import and are left out" if failures else ""))
+    return src, targets, python
+
+
 def _workspace(run: dict, say=lambda *a, **k: None) -> tuple[Path, Path | None, list[Target], Path]:
     """(src root, buggy root or None, targets, python) for a run, preparing files as needed."""
     scratch = SCRATCH / run["id"]
     out = run_dir(run["id"])
-    if run["mode"] == "bug":
-        project, bug_id = run["bug"].rsplit("-", 1)
-        bug = load_bug(project, int(bug_id))
+    if run["mode"] == "project":
+        src, targets, python = _project_workspace(run, scratch, say)
+        buggy = None
+    elif run["mode"] == "bug":
+        proj, bug_id = run["bug"].rsplit("-", 1)
+        bug = load_bug(proj, int(bug_id))
         for version in ("fixed", "buggy"):
             if not (bug.dir / version).exists():
                 checkout(bug, version)
         tfile = RESULTS / "suites" / run["bug"] / "targets.json"
         targets = load_targets(tfile) if tfile.exists() else find_targets(bug)
         src, buggy = bug.dir / "fixed", bug.dir / "buggy"
-        python = env_python(project, run["python"])
+        python = env_python(proj, run["python"])
     else:
         src, buggy = scratch / "src", None
         (src / SNIPPET_PKG).mkdir(parents=True, exist_ok=True)
@@ -260,14 +365,20 @@ def _execute(run_id: str) -> None:
         if p.returncode != 0:
             raise RuntimeError("the pasted code does not import:\n" + (p.stderr or p.stdout)[-1500:])
 
-    context = prompts.context_for(src, targets, python=run["python"])
-    est = llm.estimate_tokens([{"content": prompts.SYSTEM}, {"content": prompts.generate_prompt(context, targets)}])
-    if est > PROMPT_LIMIT:
-        raise RuntimeError(f"the prompt would be ~{est} tokens; the free tier's 8k tokens/min leaves too little "
-                           "for the answer. Choose fewer or shorter functions.")
+    is_project = run["mode"] == "project"
+    if is_project:
+        context = ""                                 # every request carries its own part's code instead
+    else:
+        context = prompts.context_for(src, targets, python=run["python"])
+        est = llm.estimate_tokens([{"content": prompts.SYSTEM}, {"content": prompts.generate_prompt(context, targets)}])
+        if est > PROMPT_LIMIT:
+            raise RuntimeError(f"the prompt would be ~{est} tokens; the free tier's 8k tokens/min leaves too little "
+                               "for the answer. Choose fewer or shorter functions.")
     tools = tuple(run["tools"])
     suites = SCRATCH / run_id / "suites"
     out = run_dir(run_id)
+
+    per_round_history: dict[int, dict] = {}
 
     def measure_round(r: int) -> dict:
         say("stage", stage="measure", round=r, detail="coverage, real bug and mutation testing")
@@ -276,33 +387,55 @@ def _execute(run_id: str) -> None:
                        progress=lambda ev, **d: say("progress", round=r, tool=ev, **d))
         m = measure(ws, suites / f"round{r}", tools)
         (out / f"round{r}" / "measure.json").write_text(json.dumps(m, indent=2))
+        # A project's real bugs are checked after every round, like a BugsInPy bug, so the gain shows round by round.
+        if is_project and run.get("sha"):
+            per_round_history[r] = _check_history(run, src, targets, python, suites / f"round{r}", say, rnd=r)
         run["completed_rounds"].append(r)
         _save_run(run)
         say("round_done", round=r, line=m["coverage"]["line"]["pct"], branch=m["coverage"]["branch"]["pct"],
             mutmut=(m.get("mutmut") or {}).get("score"), cosmic_ray=(m.get("cosmic_ray") or {}).get("score"),
-            caught=(m.get("real_bug") or {}).get("caught"))
+            caught=(m.get("real_bug") or {}).get("caught"),
+            history_caught=(per_round_history.get(r) or {}).get("caught"))
         return m
 
-    # Round 0: the LLM writes the baseline suite.
-    say("stage", stage="generate", round=0, detail="the LLM writes the baseline suite")
-    meta = {"round": 0, "model": llm.MODEL, "targets": [f"{t.module}:{t.qualname}" for t in targets]}
-    code, log = generate_suite(context, targets, python, src, suites / "round0", meta,
-                               progress=lambda ev, **d: say("progress", round=0, tool=ev, **d))
-    r0 = out / "round0"
-    r0.mkdir(parents=True, exist_ok=True)
-    (r0 / "meta.json").write_text(json.dumps(meta, indent=2))
-    (r0 / "conversation.json").write_text(json.dumps(log, indent=2, ensure_ascii=False))
-    if code is None or meta.get("status") != "ok":
-        raise RuntimeError(f"baseline generation ended with status {meta.get('status')}")
-    shutil.copy2(suites / "round0" / "test_generated.py", r0 / "test_generated.py")
-    history = [measure_round(0)]
+    plan = {"parts": None, "part_context": None}
+    # Dashboard runs add the checker + verifier agents to each suite (one function per request in project runs).
+    suite_fn = functools.partial(graph.generate_suite_graph, verify_tests=True,
+                                 hints=DISCORD_HINTS if is_project else "") if graph else generate_suite
 
-    limit = run["max_rounds"] if run["until_no_gain"] else run["rounds"]
-    for r in range(1, limit + 1):
+    def write_round0() -> None:
+        """Agents writer + repairer: the baseline suite (round 0)."""
+        meta = {"round": 0, "model": llm.MODEL, "targets": [f"{t.module}:{t.qualname}" for t in targets]}
+        r0 = out / "round0"
+        r0.mkdir(parents=True, exist_ok=True)
+        if is_project:
+            # Every function is its own request (long ones in parts): a whole folder never fits one request.
+            say("stage", stage="generate", round=0, detail=f"the model writes tests for {len(targets)} functions, one request each")
+            generate_chunked(src, targets, python, run["python"], suites / "round0", meta,
+                             progress=lambda ev, **d: say("progress", round=0, tool=ev, **d), note=ASYNC_NOTE,
+                             suite_fn=suite_fn)
+            log = meta.pop("_log", [])
+            plan["parts"] = chunks.parts_from_json(meta["chunks"])
+            plan["part_context"] = lambda p, budget: chunks.context(src, p, targets, budget, python=run["python"]) + ASYNC_NOTE
+            code = True if meta.get("status") == "ok" else None
+        else:
+            say("stage", stage="generate", round=0, detail="the LLM writes the baseline suite")
+            code, log = suite_fn(context, targets, python, src, suites / "round0", meta,
+                                 progress=lambda ev, **d: say("progress", round=0, tool=ev, **d))
+        (r0 / "meta.json").write_text(json.dumps(meta, indent=2))
+        (r0 / "conversation.json").write_text(json.dumps(log, indent=2, ensure_ascii=False))
+        if code is None or meta.get("status") != "ok":
+            raise RuntimeError(f"baseline generation ended with status {meta.get('status')}")
+        for f in (suites / "round0").glob("test_*.py"):
+            shutil.copy2(f, r0 / f.name)
+
+    def hunt(r: int, last: dict) -> dict:
+        """Agent mutant hunter: round r = round r-1 + tests aimed at its surviving mutants."""
         say("stage", stage="strengthen", round=r, detail="surviving mutants go back to the LLM")
-        meta = strengthen(context=context, measure=history[-1], prev_suite=suites / f"round{r-1}",
+        meta = strengthen(context=context, measure=last, prev_suite=suites / f"round{r-1}",
                           next_suite=suites / f"round{r}", python=python, src=src, next_round=r,
-                          progress=lambda ev, **d: say("progress", round=r, tool=ev, **d))
+                          progress=lambda ev, **d: say("progress", round=r, tool=ev, **d),
+                          parts=plan["parts"], part_context=plan["part_context"])
         d = out / f"round{r}"
         d.mkdir(parents=True, exist_ok=True)
         for f in (suites / f"round{r}").glob("test_*.py"):
@@ -310,18 +443,107 @@ def _execute(run_id: str) -> None:
         (d / "conversation.json").write_text(json.dumps(meta.pop("_log", []), indent=2, ensure_ascii=False))
         (d / "meta.json").write_text(json.dumps(meta, indent=2))
         if meta["status"] == "no_survivors":
-            say("stage", stage="stop", round=r, detail="no surviving mutants left")
             shutil.rmtree(d)
-            break
-        history.append(measure_round(r))
-        gained = _killed(history[-1]) - _killed(history[-2])
-        if r >= run["rounds"] and run["until_no_gain"] and not gained:
-            say("stage", stage="stop", round=r, detail="this round killed no new mutant")
-            break
+        return meta
+
+    def check_bugs() -> None:
+        """Tool bug checker: the project's own bug fixes, checked after each round; history.json sums them up."""
+        if is_project and per_round_history:
+            hist = merge_history(run_id, per_round_history)
+            say("history_done", caught=hist["caught"], checked=hist["checked"],
+                skipped=len(hist["fixes"]) - hist["checked"], by_round=[b["caught"] for b in hist["by_round"]])
+
+    if graph:
+        run["graph"] = "langgraph"
+        graph.run_graph(write_round0=write_round0, measure=measure_round, hunt=hunt, check_bugs=check_bugs,
+                        killed=_killed, rounds=run["rounds"], max_rounds=run["max_rounds"],
+                        until_no_gain=run["until_no_gain"], say=say)
+    else:                                        # same steps, same order, without LangGraph
+        write_round0()
+        history = [measure_round(0)]
+        limit = run["max_rounds"] if run["until_no_gain"] else run["rounds"]
+        for r in range(1, limit + 1):
+            if hunt(r, history[-1])["status"] == "no_survivors":
+                say("stage", stage="stop", round=r, detail="no surviving mutants left")
+                break
+            history.append(measure_round(r))
+            if r >= run["rounds"] and run["until_no_gain"] and not (_killed(history[-1]) - _killed(history[-2])):
+                say("stage", stage="stop", round=r, detail="this round killed no new mutant")
+                break
+        check_bugs()
 
     run.update({"status": "done", "finished": time.time()})
     _save_run(run)
     say("done")
+
+
+def _check_history(run: dict, src: Path, targets: list[Target], python: Path, suite: Path, say,
+                   rnd: int | None = None) -> dict:
+    """Real bugs from the project's own past (agreed 2026-12-02): each fix commit is reverted onto HEAD;
+    caught = the suite passes on HEAD and fails with the fix reverted. Saved as round<rnd>/history.json
+    (history.json when rnd is None)."""
+    root = Path(run["root"])
+    labels = project.load_labels(run["source"], root)
+    fixes = project.fix_commits(root, run["sha"], run["scope"], labels=labels)
+    say("stage", stage="history", round=rnd,
+        detail=f"checking the {'final suite' if rnd is None else f'round {rnd} suite'} against {len(fixes)} bug fixes from the history"
+        + (" (labelled by hand)" if labels else " (commits whose message says fix)"))
+    head = run_suite(python, src, suite)
+    rows = []
+    for i, f in enumerate(fixes, 1):
+        dest = SCRATCH / run["id"] / "history" / f"{f['short']}-r{rnd}"
+        ok, why = project.revert_onto(root, src, f, dest)
+        row = {k: f[k] for k in ("sha", "short", "date", "subject", "files", "why", "how") if k in f}
+        if not ok:
+            rows.append({**row, "status": "skipped", "reason": why})
+            continue
+        lines = project.touched_targets(src, dest, f["files"], targets)
+        functions = sorted(set(project.functions_at(targets, lines))
+                           | set(project.functions_via_constants(src, project.changed_lines(src, dest, f["files"]), targets)))
+        if not functions:
+            rows.append({**row, "status": "skipped", "reason": "the fix touches none of the tested functions"})
+            shutil.rmtree(dest, ignore_errors=True)
+            continue
+        res = run_suite(python, dest, suite)
+        caught = head["exit"] == 0 and (res["failed"] + res["errors"] > 0 or res["exit"] not in (0,))
+        rows.append({**row, "status": "caught" if caught else "missed", "functions": functions,
+                     "lines": lines, "failing_tests": res["failing"][:30], "output_tail": res["output"][-3000:]})
+        shutil.rmtree(dest, ignore_errors=True)
+        say("progress", round=rnd, tool="history", step=f"{i} of {len(fixes)}", commit=f["short"], status=rows[-1]["status"])
+    m = re.match(r"https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?$", run["source"])
+    hist = {"sha": run["sha"], "head_passed": head["passed"], "head_failed": head["failed"] + head["errors"],
+            "commit_url": f"https://github.com/{m.group(1)}/commit/" if m else None, "fixes": rows,
+            "labelled": (labels or {}).get("labelled"),
+            "caught": sum(r["status"] == "caught" for r in rows), "checked": sum(r["status"] in ("caught", "missed") for r in rows)}
+    if rnd is not None:
+        hist["round"] = rnd
+    dest = run_dir(run["id"]) / (f"round{rnd}" if rnd is not None else "") / "history.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(hist, indent=2))
+    if rnd is None:
+        say("history_done", caught=hist["caught"], checked=hist["checked"], skipped=len(rows) - hist["checked"])
+    return hist
+
+
+def merge_history(run_id: str, per_round: dict[int, dict]) -> dict:
+    """history.json = the last round's check, plus the count caught after each round and, per fix, the first
+    round whose suite caught it."""
+    last = per_round[max(per_round)]
+    first: dict[str, int] = {}
+    for r in sorted(per_round):
+        for f in per_round[r]["fixes"]:
+            if f["status"] == "caught":
+                first.setdefault(f["sha"], r)
+    hist = {**last, "fixes": [dict(f) for f in last["fixes"]],
+            "by_round": [{"round": r, "caught": h["caught"], "checked": h["checked"],
+                          "caught_shorts": [f["short"] for f in h["fixes"] if f["status"] == "caught"]}
+                         for r, h in sorted(per_round.items())]}
+    hist.pop("round", None)
+    for f in hist["fixes"]:
+        if f["sha"] in first:
+            f["first_caught_round"] = first[f["sha"]]
+    (run_dir(run_id) / "history.json").write_text(json.dumps(hist, indent=2))
+    return hist
 
 
 def _killed(m: dict) -> set[str]:
@@ -346,9 +568,11 @@ def run_view(run_id: str) -> dict:
     run.pop("code", None)
     rounds = sorted((int(p.name[5:]), p) for p in d.glob("round*") if p.name[5:].isdigit())
     src = d / "source"
+    hist = d / "history.json"
     return {"run": run, "rounds": [{"round": n, **_round_files(p)} for n, p in rounds],
-            "sources": {str(f.relative_to(src)): f.read_text(errors="replace")
-                        for f in sorted(src.rglob("*.py"))} if src.exists() else {}}
+            "sources": {f.relative_to(src).as_posix(): f.read_text(errors="replace")
+                        for f in sorted(src.rglob("*.py"))} if src.exists() else {},
+            "history": json.loads(hist.read_text()) if hist.exists() else None}
 
 
 def pipeline_view(key: str) -> dict:
@@ -491,13 +715,22 @@ def dashboard() -> dict:
         run = json.loads(p.read_text())
         tl = run.get("target_list") or []
         meta0 = json.loads((p.parent / "round0" / "meta.json").read_text()) if (p.parent / "round0" / "meta.json").exists() else {}
+        rounds = _rounds_in(p.parent)
+        if run["status"] in ("failed", "interrupted", "cancelled") and not rounds:
+            continue                     # runs that never measured a round: still open at /run/<id>, not listed here
+        if run["mode"] == "bug":
+            proj = run["bug"].rsplit("-", 1)[0]
+        elif run["mode"] == "project":
+            proj = (run.get("source") or "project").rstrip("/").rsplit("/", 1)[-1].removesuffix(".git")
+        else:
+            proj = "pasted code"
         rows.append({"id": run["id"], "source": "web", "name": run["name"],
-                     "project": run["bug"].rsplit("-", 1)[0] if run["mode"] == "bug" else "pasted code",
+                     "project": proj,
                      "python": run.get("python"), "status": meta0.get("status") or run["status"],
                      "error": run.get("error"), "model": run.get("model"),
                      "targets": [f"{t['module']}:{t['qualname']}" for t in tl],
                      "target_lines": sum(t["end_lineno"] - t["lineno"] + 1 for t in tl) or None,
-                     "rounds": _rounds_in(p.parent), "created": run.get("created")})
+                     "rounds": rounds, "created": run.get("created")})
     return {"rows": rows, "limit_lines": MAX_TARGET_LINES, "generated": time.time(),
             "planned_rounds": PLANNED_ROUNDS, "in_progress": _batch_in_progress()}
 

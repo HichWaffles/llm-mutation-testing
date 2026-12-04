@@ -1,0 +1,54 @@
+  stage {'stage': 'prepare', 'detail': 'cloning https://github.com/python-discord/sir-lancebot'}
+  stage {'stage': 'prepare', 'detail': 'copying commit da7d84d55d'}
+  stage {'stage': 'prepare', 'detail': "installing the project's dependencies"}
+  stage {'stage': 'prepare', 'detail': '16 functions in 1 files to test'}
+  stage {'stage': 'history', 'detail': 'checking the round 0 suite against 7 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 7', 'commit': 'f3b80006af', 'status': 'caught'}
+  progress {'step': '2 of 7', 'commit': 'a5adaf03e5', 'status': 'caught'}
+  progress {'step': '3 of 7', 'commit': '1cf62552f7', 'status': 'missed'}
+  progress {'step': '4 of 7', 'commit': '1f50781638', 'status': 'missed'}
+  progress {'step': '5 of 7', 'commit': '1fc0bcf09c', 'status': 'missed'}
+  progress {'step': '6 of 7', 'commit': '9d3ae7f11c', 'status': 'missed'}
+  progress {'step': '7 of 7', 'commit': '57ea1dc0d0', 'status': 'caught'}
+20261202-191036-python_discord_sir_lancebot_uwu round 0: caught 3 of 7
+  stage {'stage': 'history', 'detail': 'checking the round 1 suite against 7 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 7', 'commit': 'f3b80006af', 'status': 'caught'}
+  progress {'step': '2 of 7', 'commit': 'a5adaf03e5', 'status': 'caught'}
+  progress {'step': '3 of 7', 'commit': '1cf62552f7', 'status': 'missed'}
+  progress {'step': '4 of 7', 'commit': '1f50781638', 'status': 'missed'}
+  progress {'step': '5 of 7', 'commit': '1fc0bcf09c', 'status': 'missed'}
+  progress {'step': '6 of 7', 'commit': '9d3ae7f11c', 'status': 'missed'}
+  progress {'step': '7 of 7', 'commit': '57ea1dc0d0', 'status': 'caught'}
+20261202-191036-python_discord_sir_lancebot_uwu round 1: caught 3 of 7
+  stage {'stage': 'history', 'detail': 'checking the round 2 suite against 7 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 7', 'commit': 'f3b80006af', 'status': 'caught'}
+  progress {'step': '2 of 7', 'commit': 'a5adaf03e5', 'status': 'caught'}
+  progress {'step': '3 of 7', 'commit': '1cf62552f7', 'status': 'missed'}
+  progress {'step': '4 of 7', 'commit': '1f50781638', 'status': 'missed'}
+  progress {'step': '5 of 7', 'commit': '1fc0bcf09c', 'status': 'missed'}
+  progress {'step': '6 of 7', 'commit': '9d3ae7f11c', 'status': 'missed'}
+  progress {'step': '7 of 7', 'commit': '57ea1dc0d0', 'status': 'caught'}
+20261202-191036-python_discord_sir_lancebot_uwu round 2 recheck: caught 3 of 7 here, 3 of 7 in the run: SAME
+20261202-191036-python_discord_sir_lancebot_uwu by round: 3 -> 3 -> 3 of 7
+  stage {'stage': 'prepare', 'detail': 'updating the clone'}
+  stage {'stage': 'prepare', 'detail': 'copying commit da7d84d55d'}
+  stage {'stage': 'prepare', 'detail': '19 functions in 1 files to test'}
+  stage {'stage': 'history', 'detail': 'checking the round 0 suite against 4 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 4', 'commit': '462b83c815', 'status': 'caught'}
+  progress {'step': '2 of 4', 'commit': 'bc35c93416', 'status': 'missed'}
+  progress {'step': '3 of 4', 'commit': '70be524b71', 'status': 'missed'}
+  progress {'step': '4 of 4', 'commit': 'af6357c444', 'status': 'missed'}
+20261202-191106-python_discord_sir_lancebot_tic_tac_toe round 0: caught 1 of 4
+  stage {'stage': 'history', 'detail': 'checking the round 1 suite against 4 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 4', 'commit': '462b83c815', 'status': 'caught'}
+  progress {'step': '2 of 4', 'commit': 'bc35c93416', 'status': 'missed'}
+  progress {'step': '3 of 4', 'commit': '70be524b71', 'status': 'missed'}
+  progress {'step': '4 of 4', 'commit': 'af6357c444', 'status': 'missed'}
+20261202-191106-python_discord_sir_lancebot_tic_tac_toe round 1: caught 1 of 4
+  stage {'stage': 'history', 'detail': 'checking the round 2 suite against 4 bug fixes from the history (labelled by hand)'}
+  progress {'step': '1 of 4', 'commit': '462b83c815', 'status': 'caught'}
+  progress {'step': '2 of 4', 'commit': 'bc35c93416', 'status': 'missed'}
+  progress {'step': '3 of 4', 'commit': '70be524b71', 'status': 'missed'}
+  progress {'step': '4 of 4', 'commit': 'af6357c444', 'status': 'missed'}
+20261202-191106-python_discord_sir_lancebot_tic_tac_toe round 2 recheck: caught 1 of 4 here, 1 of 4 in the run: SAME
+20261202-191106-python_discord_sir_lancebot_tic_tac_toe by round: 1 -> 1 -> 1 of 4

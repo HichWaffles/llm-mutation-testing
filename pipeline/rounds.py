@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 import chunks
 import prompts
 from bugsinpy import load_bug
-from config import RESULTS, WORK
+from config import RESULTS, SCRATCH as WORK   # working suites (WORK unless a side experiment moves them)
 from envs import env_python
 from measure_bugs import measure_bug
 from strengthen import strengthen

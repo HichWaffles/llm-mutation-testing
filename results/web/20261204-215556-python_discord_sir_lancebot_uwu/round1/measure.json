@@ -1,0 +1,2272 @@
+{
+  "key": "20261204-215556-python_discord_sir_lancebot_uwu",
+  "tests": {
+    "passed": 170,
+    "failed": 0
+  },
+  "targets": [
+    "bot/exts/fun/uwu.py:Emoji.__str__",
+    "bot/exts/fun/uwu.py:Emoji.can_display",
+    "bot/exts/fun/uwu.py:Emoji.from_match",
+    "bot/exts/fun/uwu.py:Uwu.__init__",
+    "bot/exts/fun/uwu.py:Uwu._word_replace",
+    "bot/exts/fun/uwu.py:Uwu._char_replace",
+    "bot/exts/fun/uwu.py:Uwu._stutter",
+    "bot/exts/fun/uwu.py:Uwu._stutter_replace",
+    "bot/exts/fun/uwu.py:Uwu._nyaify",
+    "bot/exts/fun/uwu.py:Uwu._emoji",
+    "bot/exts/fun/uwu.py:Uwu._emoji_replace",
+    "bot/exts/fun/uwu.py:Uwu._ext_emoji_replace",
+    "bot/exts/fun/uwu.py:Uwu._uwu_emojis",
+    "bot/exts/fun/uwu.py:Uwu._uwuify",
+    "bot/exts/fun/uwu.py:Uwu.uwu_command",
+    "bot/exts/fun/uwu.py:setup"
+  ],
+  "real_bug": null,
+  "coverage": {
+    "line": {
+      "covered": 42,
+      "total": 61,
+      "pct": 68.9
+    },
+    "branch": {
+      "covered": 12,
+      "total": 22,
+      "pct": 54.5
+    },
+    "per_target": [
+      {
+        "target": "Emoji.__str__",
+        "covered": 2,
+        "total": 2
+      },
+      {
+        "target": "Emoji.can_display",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Emoji.from_match",
+        "covered": 3,
+        "total": 3
+      },
+      {
+        "target": "Uwu.__init__",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Uwu._word_replace",
+        "covered": 3,
+        "total": 3
+      },
+      {
+        "target": "Uwu._char_replace",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Uwu._stutter",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Uwu._stutter_replace",
+        "covered": 4,
+        "total": 4
+      },
+      {
+        "target": "Uwu._nyaify",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Uwu._emoji",
+        "covered": 1,
+        "total": 1
+      },
+      {
+        "target": "Uwu._emoji_replace",
+        "covered": 4,
+        "total": 4
+      },
+      {
+        "target": "Uwu._ext_emoji_replace",
+        "covered": 7,
+        "total": 7
+      },
+      {
+        "target": "Uwu._uwu_emojis",
+        "covered": 3,
+        "total": 3
+      },
+      {
+        "target": "Uwu._uwuify",
+        "covered": 9,
+        "total": 9
+      },
+      {
+        "target": "Uwu.uwu_command",
+        "covered": 0,
+        "total": 19
+      },
+      {
+        "target": "setup",
+        "covered": 1,
+        "total": 1
+      }
+    ],
+    "per_file": {
+      "bot/exts/fun/uwu.py": {
+        "covered": [
+          83,
+          84,
+          88,
+          93,
+          94,
+          95,
+          102,
+          106,
+          107,
+          108,
+          112,
+          116,
+          120,
+          121,
+          122,
+          123,
+          127,
+          131,
+          135,
+          136,
+          137,
+          138,
+          142,
+          143,
+          145,
+          149,
+          151,
+          153,
+          158,
+          162,
+          163,
+          164,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          225
+        ],
+        "missing": [
+          188,
+          189,
+          190,
+          191,
+          193,
+          195,
+          197,
+          199,
+          202,
+          203,
+          206,
+          209,
+          210,
+          213,
+          214,
+          215,
+          216,
+          218,
+          220
+        ],
+        "partial": [],
+        "ranges": [
+          [
+            83,
+            84
+          ],
+          [
+            88,
+            88
+          ],
+          [
+            93,
+            95
+          ],
+          [
+            102,
+            102
+          ],
+          [
+            106,
+            108
+          ],
+          [
+            112,
+            112
+          ],
+          [
+            116,
+            116
+          ],
+          [
+            120,
+            123
+          ],
+          [
+            127,
+            127
+          ],
+          [
+            131,
+            131
+          ],
+          [
+            135,
+            138
+          ],
+          [
+            142,
+            158
+          ],
+          [
+            162,
+            164
+          ],
+          [
+            168,
+            176
+          ],
+          [
+            188,
+            220
+          ],
+          [
+            225,
+            225
+          ]
+        ],
+        "missing_branches": [
+          [
+            189,
+            190
+          ],
+          [
+            189,
+            193
+          ],
+          [
+            195,
+            197
+          ],
+          [
+            195,
+            199
+          ],
+          [
+            202,
+            203
+          ],
+          [
+            202,
+            206
+          ],
+          [
+            209,
+            210
+          ],
+          [
+            209,
+            213
+          ],
+          [
+            213,
+            214
+          ],
+          [
+            213,
+            218
+          ]
+        ]
+      }
+    }
+  },
+  "mutmut": {
+    "total": 130,
+    "killed": 103,
+    "survived": 27,
+    "score": 79.2,
+    "by_status": {
+      "killed": 103,
+      "survived": 27
+    },
+    "seconds": 101.8,
+    "mutants": [
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_1",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = None\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_2",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = \"a\" if (self.animated) and False else \"\"\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_3",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = \"a\" if (self.animated) or True else \"\"\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_4",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = \"XXaXX\" if self.animated else \"\"\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_5",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = \"A\" if self.animated else \"\"\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1__str____mutmut_6",
+        "status": "killed",
+        "function": "Emoji.__str__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def __str__(self):\n-    anim_bit = \"a\" if self.animated else \"\"\n+    anim_bit = \"a\" if self.animated else \"XXXX\"\n     return f\"<{anim_bit}:{self.name}:{self.uid}>\""
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1can_display__mutmut_1",
+        "status": "survived",
+        "function": "Emoji.can_display",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def can_display(self, bot: Bot) -> bool:\n     \"\"\"Determines if a bot is in a server with the emoji.\"\"\"\n-    return bot.get_emoji(self.uid) is not None\n+    return bot.get_emoji(None) is not None"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1can_display__mutmut_2",
+        "status": "killed",
+        "function": "Emoji.can_display",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def can_display(self, bot: Bot) -> bool:\n     \"\"\"Determines if a bot is in a server with the emoji.\"\"\"\n-    return bot.get_emoji(self.uid) is not None\n+    return bot.get_emoji(self.uid) is None"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_1",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match or len(match) != 3 and not match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_2",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match and len(match) != 3 or not match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_3",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if match or len(match) != 3 or not match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_4",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match or len(match) == 3 or not match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_5",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match or len(match) != 4 or not match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_6",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match or len(match) != 3 or match[2].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_7",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n @classmethod\n def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-    if not match or len(match) != 3 or not match[2].isdecimal():\n+    if not match or len(match) != 3 or not match[3].isdecimal():\n         return None\n     return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_8",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(None, int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_9",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], None, match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_10",
+        "status": "survived",
+        "function": "Emoji.from_match",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_11",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_12",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_13",
+        "status": "survived",
+        "function": "Emoji.from_match",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), )"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_14",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[2], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_15",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(None), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_16",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[3]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_17",
+        "status": "survived",
+        "function": "Emoji.from_match",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[1] == \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_18",
+        "status": "killed",
+        "function": "Emoji.from_match",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[0] != \"a\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_19",
+        "status": "survived",
+        "function": "Emoji.from_match",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[0] == \"XXaXX\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Emoji\u01c1from_match__mutmut_20",
+        "status": "survived",
+        "function": "Emoji.from_match",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,4 +3,4 @@\n     \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n     if not match or len(match) != 3 or not match[2].isdecimal():\n         return None\n-    return cls(match[1], int(match[2]), match[0] == \"a\")\n+    return cls(match[1], int(match[2]), match[0] == \"A\")"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1__init____mutmut_1",
+        "status": "killed",
+        "function": "Uwu.__init__",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,2 +1,2 @@\n def __init__(self, bot: Bot):\n-    self.bot = bot\n+    self.bot = None"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_word_replace__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._word_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _word_replace(self, input_string: str) -> str:\n     \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n     for word, replacement in WORD_REPLACE.items():\n-        input_string = input_string.replace(word, replacement)\n+        input_string = None\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_word_replace__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._word_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _word_replace(self, input_string: str) -> str:\n     \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n     for word, replacement in WORD_REPLACE.items():\n-        input_string = input_string.replace(word, replacement)\n+        input_string = input_string.replace(None, replacement)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_word_replace__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._word_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _word_replace(self, input_string: str) -> str:\n     \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n     for word, replacement in WORD_REPLACE.items():\n-        input_string = input_string.replace(word, replacement)\n+        input_string = input_string.replace(word, None)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_word_replace__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._word_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _word_replace(self, input_string: str) -> str:\n     \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n     for word, replacement in WORD_REPLACE.items():\n-        input_string = input_string.replace(word, replacement)\n+        input_string = input_string.replace(replacement)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_word_replace__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._word_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _word_replace(self, input_string: str) -> str:\n     \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n     for word, replacement in WORD_REPLACE.items():\n-        input_string = input_string.replace(word, replacement)\n+        input_string = input_string.replace(word, )\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(None, input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(\"w\", None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(\"w\", )"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(\"XXwXX\", input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_char_replace__mutmut_6",
+        "status": "killed",
+        "function": "Uwu._char_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _char_replace(self, input_string: str) -> str:\n     \"\"\"Replace certain characters with 'w'.\"\"\"\n-    return REGEX_WORD_REPLACE.sub(\"w\", input_string)\n+    return REGEX_WORD_REPLACE.sub(\"W\", input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(None, input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), None, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_6",
+        "status": "survived",
+        "function": "Uwu._stutter",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, )"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_7",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(None, strength=strength), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_8",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=None), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_9",
+        "status": "killed",
+        "function": "Uwu._stutter",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(strength=strength), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_10",
+        "status": "survived",
+        "function": "Uwu._stutter",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, ), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter__mutmut_11",
+        "status": "survived",
+        "function": "Uwu._stutter",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _stutter(self, strength: float, input_string: str) -> str:\n     \"\"\"Adds stuttering to a string.\"\"\"\n-    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+    return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 1)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_1",
+        "status": "survived",
+        "function": "Uwu._stutter_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,4 +1,4 @@\n-def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+def _stutter_replace(self, match: re.Match, strength: float = 1.0) -> str:\n     \"\"\"Replaces a single character with a stuttered character.\"\"\"\n     match_string = match.group()\n     if random.random() < strength:"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._stutter_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n     \"\"\"Replaces a single character with a stuttered character.\"\"\"\n-    match_string = match.group()\n+    match_string = None\n     if random.random() < strength:\n         return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_3",
+        "status": "survived",
+        "function": "Uwu._stutter_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n     \"\"\"Replaces a single character with a stuttered character.\"\"\"\n     match_string = match.group()\n-    if random.random() < strength:\n+    if random.random() <= strength:\n         return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._stutter_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -2,5 +2,5 @@\n     \"\"\"Replaces a single character with a stuttered character.\"\"\"\n     match_string = match.group()\n     if random.random() < strength:\n-        return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+        return f\"{match_string}-{match_string[+1]}\"  # Stutter the last character\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_stutter_replace__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._stutter_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -2,5 +2,5 @@\n     \"\"\"Replaces a single character with a stuttered character.\"\"\"\n     match_string = match.group()\n     if random.random() < strength:\n-        return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+        return f\"{match_string}-{match_string[-2]}\"  # Stutter the last character\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._nyaify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(None, input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._nyaify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, None, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._nyaify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._nyaify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._nyaify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_6",
+        "status": "survived",
+        "function": "Uwu._nyaify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, )"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_nyaify__mutmut_7",
+        "status": "survived",
+        "function": "Uwu._nyaify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _nyaify(self, input_string: str) -> str:\n     \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+    return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 1)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(None, input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), None, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_6",
+        "status": "survived",
+        "function": "Uwu._emoji",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, )"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_7",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(None, strength=strength), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_8",
+        "status": "survived",
+        "function": "Uwu._emoji",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=None), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_9",
+        "status": "killed",
+        "function": "Uwu._emoji",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(strength=strength), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_10",
+        "status": "survived",
+        "function": "Uwu._emoji",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, ), input_string, 0)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji__mutmut_11",
+        "status": "survived",
+        "function": "Uwu._emoji",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n def _emoji(self, strength: float, input_string: str) -> str:\n     \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+    return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 1)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji_replace__mutmut_1",
+        "status": "survived",
+        "function": "Uwu._emoji_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,4 +1,4 @@\n-def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+def _emoji_replace(self, match: re.Match, strength: float = 1.0) -> str:\n     \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n     match_string = match.group()\n     if random.random() < strength:"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji_replace__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n     \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n-    match_string = match.group()\n+    match_string = None\n     if random.random() < strength:\n         return f\" {random.choice(EMOJIS)} \"\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji_replace__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n     \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n     match_string = match.group()\n-    if random.random() < strength:\n+    if random.random() <= strength:\n         return f\" {random.choice(EMOJIS)} \"\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_emoji_replace__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -2,5 +2,5 @@\n     \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n     match_string = match.group()\n     if random.random() < strength:\n-        return f\" {random.choice(EMOJIS)} \"\n+        return f\" {random.choice(None)} \"\n     return match_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _ext_emoji_replace(self, input_string: str) -> str:\n     \"\"\"Replaces any emoji the bot cannot send in input_text with a random emoticons.\"\"\"\n-    groups = REGEX_EMOJI.findall(input_string)\n+    groups = None\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _ext_emoji_replace(self, input_string: str) -> str:\n     \"\"\"Replaces any emoji the bot cannot send in input_text with a random emoticons.\"\"\"\n-    groups = REGEX_EMOJI.findall(input_string)\n+    groups = REGEX_EMOJI.findall(None)\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,7 +1,7 @@\n def _ext_emoji_replace(self, input_string: str) -> str:\n     \"\"\"Replaces any emoji the bot cannot send in input_text with a random emoticons.\"\"\"\n     groups = REGEX_EMOJI.findall(input_string)\n-    emojis = {Emoji.from_match(match) for match in groups}\n+    emojis = None\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n         re.escape(str(e)): random.choice(EMOJIS)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,7 +1,7 @@\n def _ext_emoji_replace(self, input_string: str) -> str:\n     \"\"\"Replaces any emoji the bot cannot send in input_text with a random emoticons.\"\"\"\n     groups = REGEX_EMOJI.findall(input_string)\n-    emojis = {Emoji.from_match(match) for match in groups}\n+    emojis = {Emoji.from_match(None) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n         re.escape(str(e)): random.choice(EMOJIS)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,10 +3,7 @@\n     groups = REGEX_EMOJI.findall(input_string)\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n-    emojis_map = {\n-        re.escape(str(e)): random.choice(EMOJIS)\n-        for e in emojis if e and not e.can_display(self.bot)\n-    }\n+    emojis_map = None\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced\n         emojis_re = re.compile(\"|\".join(emojis_map.keys()))"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_6",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n-        re.escape(str(e)): random.choice(EMOJIS)\n+        re.escape(None): random.choice(EMOJIS)\n         for e in emojis if e and not e.can_display(self.bot)\n     }\n     if emojis_map:"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_7",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n-        re.escape(str(e)): random.choice(EMOJIS)\n+        re.escape(str(None)): random.choice(EMOJIS)\n         for e in emojis if e and not e.can_display(self.bot)\n     }\n     if emojis_map:"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_8",
+        "status": "survived",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     emojis = {Emoji.from_match(match) for match in groups}\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n-        re.escape(str(e)): random.choice(EMOJIS)\n+        re.escape(str(e)): random.choice(None)\n         for e in emojis if e and not e.can_display(self.bot)\n     }\n     if emojis_map:"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_9",
+        "status": "survived",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n         re.escape(str(e)): random.choice(EMOJIS)\n-        for e in emojis if e and not e.can_display(self.bot)\n+        for e in emojis if e or not e.can_display(self.bot)\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_10",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n         re.escape(str(e)): random.choice(EMOJIS)\n-        for e in emojis if e and not e.can_display(self.bot)\n+        for e in emojis if e and e.can_display(self.bot)\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_11",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     # Replace with random emoticon if unable to display\n     emojis_map = {\n         re.escape(str(e)): random.choice(EMOJIS)\n-        for e in emojis if e and not e.can_display(self.bot)\n+        for e in emojis if e and not e.can_display(None)\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_12",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -9,7 +9,7 @@\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced\n-        emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n+        emojis_re = None\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_13",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -9,7 +9,7 @@\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced\n-        emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n+        emojis_re = re.compile(None)\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_14",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -9,7 +9,7 @@\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced\n-        emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n+        emojis_re = re.compile(\"|\".join(None))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_15",
+        "status": "survived",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -9,7 +9,7 @@\n     }\n     if emojis_map:\n         # Pattern for all emoji markdowns to be replaced\n-        emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n+        emojis_re = re.compile(\"XX|XX\".join(emojis_map.keys()))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_16",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -12,7 +12,7 @@\n         emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n-            lambda m: emojis_map[re.escape(m.group())],\n+            None,\n             input_string\n         )\n     # Return original if no replacement"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_17",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -13,7 +13,7 @@\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],\n-            input_string\n+            None\n         )\n     # Return original if no replacement\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_18",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -12,7 +12,6 @@\n         emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n-            lambda m: emojis_map[re.escape(m.group())],\n             input_string\n         )\n     # Return original if no replacement"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_19",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -13,7 +13,6 @@\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n             lambda m: emojis_map[re.escape(m.group())],\n-            input_string\n-        )\n+            )\n     # Return original if no replacement\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_20",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -12,7 +12,7 @@\n         emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n-            lambda m: emojis_map[re.escape(m.group())],\n+            lambda m: None,\n             input_string\n         )\n     # Return original if no replacement"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_ext_emoji_replace__mutmut_21",
+        "status": "killed",
+        "function": "Uwu._ext_emoji_replace",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -12,7 +12,7 @@\n         emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n         # Replace matches with random emoticon\n         return emojis_re.sub(\n-            lambda m: emojis_map[re.escape(m.group())],\n+            lambda m: emojis_map[re.escape(None)],\n             input_string\n         )\n     # Return original if no replacement"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwu_emojis__mutmut_1",
+        "status": "killed",
+        "function": "Uwu._uwu_emojis",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _uwu_emojis(self, input_string: str) -> str:\n     \"\"\"Replaces certain emojis with better emojis.\"\"\"\n     for old, new in EMOJI_REPLACE.items():\n-        input_string = input_string.replace(old, new)\n+        input_string = None\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwu_emojis__mutmut_2",
+        "status": "killed",
+        "function": "Uwu._uwu_emojis",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _uwu_emojis(self, input_string: str) -> str:\n     \"\"\"Replaces certain emojis with better emojis.\"\"\"\n     for old, new in EMOJI_REPLACE.items():\n-        input_string = input_string.replace(old, new)\n+        input_string = input_string.replace(None, new)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwu_emojis__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._uwu_emojis",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _uwu_emojis(self, input_string: str) -> str:\n     \"\"\"Replaces certain emojis with better emojis.\"\"\"\n     for old, new in EMOJI_REPLACE.items():\n-        input_string = input_string.replace(old, new)\n+        input_string = input_string.replace(old, None)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwu_emojis__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._uwu_emojis",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _uwu_emojis(self, input_string: str) -> str:\n     \"\"\"Replaces certain emojis with better emojis.\"\"\"\n     for old, new in EMOJI_REPLACE.items():\n-        input_string = input_string.replace(old, new)\n+        input_string = input_string.replace(new)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwu_emojis__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._uwu_emojis",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,5 +1,5 @@\n def _uwu_emojis(self, input_string: str) -> str:\n     \"\"\"Replaces certain emojis with better emojis.\"\"\"\n     for old, new in EMOJI_REPLACE.items():\n-        input_string = input_string.replace(old, new)\n+        input_string = input_string.replace(old, )\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_1",
+        "status": "survived",
+        "function": "Uwu._uwuify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,4 +1,4 @@\n-def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+def _uwuify(self, input_string: str, *, stutter_strength: float = 1.2, emoji_strength: float = 0.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_2",
+        "status": "survived",
+        "function": "Uwu._uwuify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,4 +1,4 @@\n-def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 1.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_3",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n-    input_string = input_string.lower()\n+    input_string = None\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_4",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,6 +1,6 @@\n def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n-    input_string = input_string.lower()\n+    input_string = input_string.upper()\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_5",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,7 +1,7 @@\n def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n-    input_string = self._word_replace(input_string)\n+    input_string = None\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_6",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,7 +1,7 @@\n def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n-    input_string = self._word_replace(input_string)\n+    input_string = self._word_replace(None)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_7",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -2,7 +2,7 @@\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)\n-    input_string = self._nyaify(input_string)\n+    input_string = None\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_8",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -2,7 +2,7 @@\n     \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)\n-    input_string = self._nyaify(input_string)\n+    input_string = self._nyaify(None)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_9",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,7 +3,7 @@\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n-    input_string = self._char_replace(input_string)\n+    input_string = None\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_10",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -3,7 +3,7 @@\n     input_string = input_string.lower()\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n-    input_string = self._char_replace(input_string)\n+    input_string = self._char_replace(None)\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_11",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = None\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_12",
+        "status": "survived",
+        "function": "Uwu._uwuify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = self._stutter(None, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_13",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = self._stutter(stutter_strength, None)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_14",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = self._stutter(input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_15",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -4,7 +4,7 @@\n     input_string = self._word_replace(input_string)\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n-    input_string = self._stutter(stutter_strength, input_string)\n+    input_string = self._stutter(stutter_strength, )\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_16",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = None\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_17",
+        "status": "survived",
+        "function": "Uwu._uwuify",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = self._emoji(None, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_18",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = self._emoji(emoji_strength, None)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_19",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = self._emoji(input_string)\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_20",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -5,7 +5,7 @@\n     input_string = self._nyaify(input_string)\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n-    input_string = self._emoji(emoji_strength, input_string)\n+    input_string = self._emoji(emoji_strength, )\n     input_string = self._ext_emoji_replace(input_string)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_21",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -6,6 +6,6 @@\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n-    input_string = self._ext_emoji_replace(input_string)\n+    input_string = None\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_22",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -6,6 +6,6 @@\n     input_string = self._char_replace(input_string)\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n-    input_string = self._ext_emoji_replace(input_string)\n+    input_string = self._ext_emoji_replace(None)\n     input_string = self._uwu_emojis(input_string)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_23",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -7,5 +7,5 @@\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n-    input_string = self._uwu_emojis(input_string)\n+    input_string = None\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x\u01c1Uwu\u01c1_uwuify__mutmut_24",
+        "status": "killed",
+        "function": "Uwu._uwuify",
+        "killed": true,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -7,5 +7,5 @@\n     input_string = self._stutter(stutter_strength, input_string)\n     input_string = self._emoji(emoji_strength, input_string)\n     input_string = self._ext_emoji_replace(input_string)\n-    input_string = self._uwu_emojis(input_string)\n+    input_string = self._uwu_emojis(None)\n     return input_string"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x_setup__mutmut_1",
+        "status": "survived",
+        "function": "setup",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n async def setup(bot: Bot) -> None:\n     \"\"\"Load the uwu cog.\"\"\"\n-    await bot.add_cog(Uwu(bot))\n+    await bot.add_cog(None)"
+      },
+      {
+        "id": "bot.exts.fun.uwu.x_setup__mutmut_2",
+        "status": "survived",
+        "function": "setup",
+        "killed": false,
+        "diff": "--- bot/exts/fun/uwu.py\n+++ bot/exts/fun/uwu.py\n@@ -1,3 +1,3 @@\n async def setup(bot: Bot) -> None:\n     \"\"\"Load the uwu cog.\"\"\"\n-    await bot.add_cog(Uwu(bot))\n+    await bot.add_cog(Uwu(None))"
+      }
+    ],
+    "returncode": 0,
+    "set_aside_tests": []
+  },
+  "cosmic_ray": {
+    "total": 115,
+    "killed": 79,
+    "survived": 36,
+    "score": 68.7,
+    "by_status": {
+      "killed": 79,
+      "survived": 36
+    },
+    "seconds": 113.4,
+    "mutants": [
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Add:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, +, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Add:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, +, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Sub:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, -, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Sub:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, -, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Div:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, /, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Div:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_Div",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, /, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_FloorDiv:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, //, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_FloorDiv:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, //, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Mod:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, %, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Mod:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, %, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_Pow:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, **, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_Pow:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, **, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_RShift:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, >>, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_RShift:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, >>, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_LShift:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, <<, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_LShift:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, <<, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_BitOr:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, |, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_BitOr:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitOr",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, |, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_BitAnd:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, &, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_BitAnd:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, &, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:41:core/ReplaceBinaryOperator_Mul_BitXor:0",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, ^, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:46:core/ReplaceBinaryOperator_Mul_BitXor:1",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_Mul_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, ^, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Add:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Add",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str + None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Sub:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Sub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str - None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Mul:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Mul",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str * None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Div:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Div",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str / None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_FloorDiv:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_FloorDiv",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str // None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Mod:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Mod",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str % None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_Pow:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_Pow",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str ** None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_RShift:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_RShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str >> None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_LShift:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_LShift",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str << None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_BitAnd:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_BitAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str & None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:179:59:core/ReplaceBinaryOperator_BitOr_BitXor:0",
+        "function": "uwu_command",
+        "line": 179,
+        "operator": "core/ReplaceBinaryOperator_BitOr_BitXor",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -176,7 +176,7 @@\n         return input_string\n \n     @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n-    async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n+    async def uwu_command(self, ctx: Context, *, text: str ^ None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_NotEq:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] != \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_Lt:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] < \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_LtE:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] <= \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_Gt:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_Gt",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] > \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_GtE:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_GtE",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] >= \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_Is:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_Is",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] is \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:53:core/ReplaceComparisonOperator_Eq_IsNot:0",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/ReplaceComparisonOperator_Eq_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[0] is not \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:35:core/ReplaceComparisonOperator_NotEq_Eq:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceComparisonOperator_NotEq_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) == 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:35:core/ReplaceComparisonOperator_NotEq_Lt:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceComparisonOperator_NotEq_Lt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) < 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:35:core/ReplaceComparisonOperator_NotEq_LtE:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceComparisonOperator_NotEq_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) <= 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:35:core/ReplaceComparisonOperator_NotEq_Gt:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceComparisonOperator_NotEq_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) > 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:35:core/ReplaceComparisonOperator_NotEq_GtE:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceComparisonOperator_NotEq_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) >= 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_Eq:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() == strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_Eq:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_Eq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() == strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_NotEq:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() != strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_NotEq:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_NotEq",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() != strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_LtE:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_LtE",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() <= strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_LtE:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_LtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() <= strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_Gt:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() > strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_Gt:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_Gt",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() > strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_GtE:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() >= strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_GtE:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_GtE",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() >= strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_Is:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() is strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_Is:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() is strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:27:core/ReplaceComparisonOperator_Lt_IsNot:0",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/ReplaceComparisonOperator_Lt_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() is not strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:27:core/ReplaceComparisonOperator_Lt_IsNot:1",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/ReplaceComparisonOperator_Lt_IsNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if random.random() is not strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:195:16:core/ReplaceComparisonOperator_Is_IsNot:0",
+        "function": "uwu_command",
+        "line": 195,
+        "operator": "core/ReplaceComparisonOperator_Is_IsNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -192,7 +192,7 @@\n         else:\n             embeds = None\n \n-        if text is None:\n+        if text is not None:\n             # If we weren't able to get the content of a replied message\n             raise commands.UserInputError(\"Your message must have content or you must reply to a message.\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:88:39:core/ReplaceComparisonOperator_IsNot_Is:0",
+        "function": "can_display",
+        "line": 88,
+        "operator": "core/ReplaceComparisonOperator_IsNot_Is",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -85,7 +85,7 @@\n \n     def can_display(self, bot: Bot) -> bool:\n         \"\"\"Determines if a bot is in a server with the emoji.\"\"\"\n-        return bot.get_emoji(self.uid) is not None\n+        return bot.get_emoji(self.uid) is None\n \n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:50:core/ReplaceUnaryOperator_USub_UAdd:0",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/ReplaceUnaryOperator_USub_UAdd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[+1]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:50:core/ReplaceUnaryOperator_USub_Invert:0",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/ReplaceUnaryOperator_USub_Invert",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[~1]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:50:core/ReplaceUnaryOperator_USub_Not:0",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/ReplaceUnaryOperator_USub_Not",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[not 1]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:50:core/ReplaceUnaryOperator_Delete_USub:0",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/ReplaceUnaryOperator_Delete_USub",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[1]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:11:core/ReplaceUnaryOperator_Delete_Not:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if  match or len(match) != 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:43:core/ReplaceUnaryOperator_Delete_Not:1",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 3 or  match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:147:37:core/ReplaceUnaryOperator_Delete_Not:2",
+        "function": "_ext_emoji_replace",
+        "line": 147,
+        "operator": "core/ReplaceUnaryOperator_Delete_Not",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -144,7 +144,7 @@\n         # Replace with random emoticon if unable to display\n         emojis_map = {\n             re.escape(str(e)): random.choice(EMOJIS)\n-            for e in emojis if e and not e.can_display(self.bot)\n+            for e in emojis if e and  e.can_display(self.bot)\n         }\n         if emojis_map:\n             # Pattern for all emoji markdowns to be replaced"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:83:26:core/AddNot:0",
+        "function": "__str__",
+        "line": 83,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -80,7 +80,7 @@\n     animated: bool = False\n \n     def __str__(self):\n-        anim_bit = \"a\" if self.animated else \"\"\n+        anim_bit = \"a\" if not self.animated else \"\"\n         return f\"<{anim_bit}:{self.name}:{self.uid}>\"\n \n     def can_display(self, bot: Bot) -> bool:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:11:core/AddNot:1",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:121:11:core/AddNot:2",
+        "function": "_stutter_replace",
+        "line": 121,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -118,7 +118,7 @@\n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if not random.random() < strength:\n             return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:136:11:core/AddNot:3",
+        "function": "_emoji_replace",
+        "line": 136,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -133,7 +133,7 @@\n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n-        if random.random() < strength:\n+        if not random.random() < strength:\n             return f\" {random.choice(EMOJIS)} \"\n         return match_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:149:11:core/AddNot:4",
+        "function": "_ext_emoji_replace",
+        "line": 149,
+        "operator": "core/AddNot",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -146,7 +146,7 @@\n             re.escape(str(e)): random.choice(EMOJIS)\n             for e in emojis if e and not e.can_display(self.bot)\n         }\n-        if emojis_map:\n+        if not emojis_map:\n             # Pattern for all emoji markdowns to be replaced\n             emojis_re = re.compile(\"|\".join(emojis_map.keys()))\n             # Replace matches with random emoticon"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:189:11:core/AddNot:5",
+        "function": "uwu_command",
+        "line": 189,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -186,7 +186,7 @@\n         \"\"\"\n         # If `text` isn't provided then we try to get message content of a replied message\n         text = text or getattr(ctx.message.reference, \"resolved\", None)\n-        if isinstance(text, discord.Message):\n+        if not isinstance(text, discord.Message):\n             embeds = text.embeds\n             text = text.content\n         else:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:195:11:core/AddNot:6",
+        "function": "uwu_command",
+        "line": 195,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -192,7 +192,7 @@\n         else:\n             embeds = None\n \n-        if text is None:\n+        if not text is None:\n             # If we weren't able to get the content of a replied message\n             raise commands.UserInputError(\"Your message must have content or you must reply to a message.\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:202:11:core/AddNot:7",
+        "function": "uwu_command",
+        "line": 202,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -199,7 +199,7 @@\n         text = await clean_content(fix_channel_mentions=True).convert(ctx, text)\n \n         # Grabs the text from the embed for uwuification\n-        if embeds:\n+        if not embeds:\n             embed = messages.convert_embed(self._uwuify, embeds[0])\n         else:\n             # Parse potential message links in text"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:209:15:core/AddNot:8",
+        "function": "uwu_command",
+        "line": 209,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -206,7 +206,7 @@\n             text, embed = await messages.get_text_and_embed(ctx, text)\n \n             # If an embed is found, grab and uwuify its text\n-            if embed:\n+            if not embed:\n                 embed = messages.convert_embed(self._uwuify, embed)\n \n         # Adds the text harvested from an embed to be put into another quote block."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:213:11:core/AddNot:9",
+        "function": "uwu_command",
+        "line": 213,
+        "operator": "core/AddNot",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -210,7 +210,7 @@\n                 embed = messages.convert_embed(self._uwuify, embed)\n \n         # Adds the text harvested from an embed to be put into another quote block.\n-        if text:\n+        if not text:\n             converted_text = self._uwuify(text)\n             converted_text = helpers.suppress_links(converted_text)\n             converted_text = f\">>> {converted_text.lstrip('> ')}\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:199:56:core/ReplaceTrueWithFalse:2",
+        "function": "uwu_command",
+        "line": 199,
+        "operator": "core/ReplaceTrueWithFalse",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -196,7 +196,7 @@\n             # If we weren't able to get the content of a replied message\n             raise commands.UserInputError(\"Your message must have content or you must reply to a message.\")\n \n-        text = await clean_content(fix_channel_mentions=True).convert(ctx, text)\n+        text = await clean_content(fix_channel_mentions=False).convert(ctx, text)\n \n         # Grabs the text from the embed for uwuification\n         if embeds:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:147:33:core/ReplaceAndWithOr:0",
+        "function": "_ext_emoji_replace",
+        "line": 147,
+        "operator": "core/ReplaceAndWithOr",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -144,7 +144,7 @@\n         # Replace with random emoticon if unable to display\n         emojis_map = {\n             re.escape(str(e)): random.choice(EMOJIS)\n-            for e in emojis if e and not e.can_display(self.bot)\n+            for e in emojis if e or not e.can_display(self.bot)\n         }\n         if emojis_map:\n             # Pattern for all emoji markdowns to be replaced"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:21:core/ReplaceOrWithAnd:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match and len(match) != 3 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:40:core/ReplaceOrWithAnd:1",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 3 and not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:188:20:core/ReplaceOrWithAnd:2",
+        "function": "uwu_command",
+        "line": 188,
+        "operator": "core/ReplaceOrWithAnd",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -185,7 +185,7 @@\n         'hewwo, m-my name is j-john nyaa~'.\n         \"\"\"\n         # If `text` isn't provided then we try to get message content of a replied message\n-        text = text or getattr(ctx.message.reference, \"resolved\", None)\n+        text = text and getattr(ctx.message.reference, \"resolved\", None)\n         if isinstance(text, discord.Message):\n             embeds = text.embeds\n             text = text.content"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:38:core/NumberReplacer:0",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 4 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:38:core/NumberReplacer:1",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 2 or not match[2].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:53:core/NumberReplacer:2",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 3 or not match[ 3].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:93:53:core/NumberReplacer:3",
+        "function": "from_match",
+        "line": 93,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -90,7 +90,7 @@\n     @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n-        if not match or len(match) != 3 or not match[2].isdecimal():\n+        if not match or len(match) != 3 or not match[ 1].isdecimal():\n             return None\n         return cls(match[1], int(match[2]), match[0] == \"a\")"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:25:core/NumberReplacer:4",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[ 2], int(match[2]), match[0] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:25:core/NumberReplacer:5",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[ 0], int(match[2]), match[0] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:39:core/NumberReplacer:6",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[ 3]), match[0] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:39:core/NumberReplacer:7",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[ 1]), match[0] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:50:core/NumberReplacer:8",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[ 1] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:95:50:core/NumberReplacer:9",
+        "function": "from_match",
+        "line": 95,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -92,7 +92,7 @@\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():\n             return None\n-        return cls(match[1], int(match[2]), match[0] == \"a\")\n+        return cls(match[1], int(match[2]), match[ -1] == \"a\")\n \n \n class Uwu(Cog):"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:116:98:core/NumberReplacer:10",
+        "function": "_stutter",
+        "line": 116,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -113,7 +113,7 @@\n \n     def _stutter(self, strength: float, input_string: str) -> str:\n         \"\"\"Adds stuttering to a string.\"\"\"\n-        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 1)\n \n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:116:98:core/NumberReplacer:11",
+        "function": "_stutter",
+        "line": 116,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -113,7 +113,7 @@\n \n     def _stutter(self, strength: float, input_string: str) -> str:\n         \"\"\"Adds stuttering to a string.\"\"\"\n-        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n+        return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, -1)\n \n     def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:118:66:core/NumberReplacer:12",
+        "function": "_stutter_replace",
+        "line": 118,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -115,7 +115,7 @@\n         \"\"\"Adds stuttering to a string.\"\"\"\n         return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n \n-    def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _stutter_replace(self, match: re.Match, strength: float = 1.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:118:66:core/NumberReplacer:13",
+        "function": "_stutter_replace",
+        "line": 118,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -115,7 +115,7 @@\n         \"\"\"Adds stuttering to a string.\"\"\"\n         return REGEX_STUTTER.sub(partial(self._stutter_replace, strength=strength), input_string, 0)\n \n-    def _stutter_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _stutter_replace(self, match: re.Match, strength: float = -1.0) -> str:\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:51:core/NumberReplacer:14",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/NumberReplacer",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[- 2]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:122:51:core/NumberReplacer:15",
+        "function": "_stutter_replace",
+        "line": 122,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -119,7 +119,7 @@\n         \"\"\"Replaces a single character with a stuttered character.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:\n-            return f\"{match_string}-{match_string[-1]}\"  # Stutter the last character\n+            return f\"{match_string}-{match_string[- 0]}\"  # Stutter the last character\n         return match_string\n \n     def _nyaify(self, input_string: str) -> str:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:127:59:core/NumberReplacer:16",
+        "function": "_nyaify",
+        "line": 127,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -124,7 +124,7 @@\n \n     def _nyaify(self, input_string: str) -> str:\n         \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 1)\n \n     def _emoji(self, strength: float, input_string: str) -> str:\n         \"\"\"Replaces some punctuation with emoticons.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:127:59:core/NumberReplacer:17",
+        "function": "_nyaify",
+        "line": 127,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -124,7 +124,7 @@\n \n     def _nyaify(self, input_string: str) -> str:\n         \"\"\"Nyaifies a string by adding a 'y' between an 'n' and a vowel.\"\"\"\n-        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, 0)\n+        return REGEX_NYA.sub(SUBSTITUTE_NYA, input_string, -1)\n \n     def _emoji(self, strength: float, input_string: str) -> str:\n         \"\"\"Replaces some punctuation with emoticons.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:131:100:core/NumberReplacer:18",
+        "function": "_emoji",
+        "line": 131,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -128,7 +128,7 @@\n \n     def _emoji(self, strength: float, input_string: str) -> str:\n         \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 1)\n \n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:131:100:core/NumberReplacer:19",
+        "function": "_emoji",
+        "line": 131,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -128,7 +128,7 @@\n \n     def _emoji(self, strength: float, input_string: str) -> str:\n         \"\"\"Replaces some punctuation with emoticons.\"\"\"\n-        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n+        return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, -1)\n \n     def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\""
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:133:64:core/NumberReplacer:20",
+        "function": "_emoji_replace",
+        "line": 133,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -130,7 +130,7 @@\n         \"\"\"Replaces some punctuation with emoticons.\"\"\"\n         return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n \n-    def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _emoji_replace(self, match: re.Match, strength: float = 1.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:133:64:core/NumberReplacer:21",
+        "function": "_emoji_replace",
+        "line": 133,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -130,7 +130,7 @@\n         \"\"\"Replaces some punctuation with emoticons.\"\"\"\n         return REGEX_PUNCTUATION.sub(partial(self._emoji_replace, strength=strength), input_string, 0)\n \n-    def _emoji_replace(self, match: re.Match, strength: float = 0.0) -> str:\n+    def _emoji_replace(self, match: re.Match, strength: float = -1.0) -> str:\n         \"\"\"Replaces a punctuation character with an emoticon.\"\"\"\n         match_string = match.group()\n         if random.random() < strength:"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:70:core/NumberReplacer:22",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 1.2, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:70:core/NumberReplacer:23",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = -0.8, emoji_strength: float = 0.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:99:core/NumberReplacer:24",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 1.1) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:166:99:core/NumberReplacer:25",
+        "function": "_uwuify",
+        "line": 166,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -163,7 +163,7 @@\n             input_string = input_string.replace(old, new)\n         return input_string\n \n-    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = 0.1) -> str:\n+    def _uwuify(self, input_string: str, *, stutter_strength: float = 0.2, emoji_strength: float = -0.9) -> str:\n         \"\"\"Takes a string and returns an uwuified version of it.\"\"\"\n         input_string = input_string.lower()\n         input_string = self._word_replace(input_string)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:203:64:core/NumberReplacer:26",
+        "function": "uwu_command",
+        "line": 203,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -200,7 +200,7 @@\n \n         # Grabs the text from the embed for uwuification\n         if embeds:\n-            embed = messages.convert_embed(self._uwuify, embeds[0])\n+            embed = messages.convert_embed(self._uwuify, embeds[ 1])\n         else:\n             # Parse potential message links in text\n             text, embed = await messages.get_text_and_embed(ctx, text)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:203:64:core/NumberReplacer:27",
+        "function": "uwu_command",
+        "line": 203,
+        "operator": "core/NumberReplacer",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -200,7 +200,7 @@\n \n         # Grabs the text from the embed for uwuification\n         if embeds:\n-            embed = messages.convert_embed(self._uwuify, embeds[0])\n+            embed = messages.convert_embed(self._uwuify, embeds[ -1])\n         else:\n             # Parse potential message links in text\n             text, embed = await messages.get_text_and_embed(ctx, text)"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:90:4:core/RemoveDecorator:1",
+        "function": "Emoji",
+        "line": 90,
+        "operator": "core/RemoveDecorator",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -86,8 +86,6 @@\n     def can_display(self, bot: Bot) -> bool:\n         \"\"\"Determines if a bot is in a server with the emoji.\"\"\"\n         return bot.get_emoji(self.uid) is not None\n-\n-    @classmethod\n     def from_match(cls, match: tuple[str, str, str]) -> t.Optional[\"Emoji\"]:\n         \"\"\"Creates an Emoji from a regex match tuple.\"\"\"\n         if not match or len(match) != 3 or not match[2].isdecimal():"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:178:4:core/RemoveDecorator:2",
+        "function": "Uwu",
+        "line": 178,
+        "operator": "core/RemoveDecorator",
+        "status": "survived",
+        "killed": false,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -174,8 +174,6 @@\n         input_string = self._ext_emoji_replace(input_string)\n         input_string = self._uwu_emojis(input_string)\n         return input_string\n-\n-    @commands.command(name=\"uwu\", aliases=(\"uwuwize\", \"uwuify\",))\n     async def uwu_command(self, ctx: Context, *, text: str | None = None) -> None:\n         \"\"\"\n         Echo an uwuified version the passed text."
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:106:33:core/ZeroIterationForLoop:0",
+        "function": "_word_replace",
+        "line": 106,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -103,7 +103,7 @@\n \n     def _word_replace(self, input_string: str) -> str:\n         \"\"\"Replaces words that are keys in the word replacement hash to the values specified.\"\"\"\n-        for word, replacement in WORD_REPLACE.items():\n+        for word, replacement in []:\n             input_string = input_string.replace(word, replacement)\n         return input_string"
+      },
+      {
+        "id": "bot/exts/fun/uwu.py:162:24:core/ZeroIterationForLoop:1",
+        "function": "_uwu_emojis",
+        "line": 162,
+        "operator": "core/ZeroIterationForLoop",
+        "status": "killed",
+        "killed": true,
+        "diff": "--- mutation diff ---\n--- a/bot/exts/fun/uwu.py\n+++ b/bot/exts/fun/uwu.py\n@@ -159,7 +159,7 @@\n \n     def _uwu_emojis(self, input_string: str) -> str:\n         \"\"\"Replaces certain emojis with better emojis.\"\"\"\n-        for old, new in EMOJI_REPLACE.items():\n+        for old, new in []:\n             input_string = input_string.replace(old, new)\n         return input_string"
+      }
+    ]
+  },
+  "seconds": 218.3
+}
