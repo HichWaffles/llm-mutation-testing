@@ -1,0 +1,34 @@
+import pytest
+from bot.exts.fun.tic_tac_toe import check_win
+
+def test_check_win_horizontal_1_2_3_all_X():
+    board = {1: 'X', 2: 'X', 3: 'X', 4: 'X', 5: 'X', 6: 'X', 7: 'X', 8: 'X', 9: 'X'}
+    assert check_win(board) == True
+
+def test_check_win_horizontal_1_2_3_all_O():
+    board = {1: 'O', 2: 'O', 3: 'O', 4: 'O', 5: 'O', 6: 'O', 7: 'O', 8: 'O', 9: 'O'}
+    assert check_win(board) == True
+
+def test_check_win_horizontal_4_5_6_all_X():
+    board = {4: 'X', 5: 'X', 6: 'X', 1: 'X', 2: 'X', 3: 'X', 7: 'X', 8: 'X', 9: 'X'}
+    assert check_win(board) == True
+
+def test_check_win_horizontal_4_5_6_all_O():
+    board = {4: 'O', 5: 'O', 6: 'O', 1: 'O', 2: 'O', 3: 'O', 7: 'O', 8: 'O', 9: 'O'}
+    assert check_win(board) == True
+
+def test_check_win_horizontal_7_8_9_all_X():
+    board = {7: 'X', 8: 'X', 9: 'X', 1: 'X', 2: 'X', 3: 'X', 4: 'X', 5: 'X', 6: 'X'}
+    assert check_win(board) == True
+
+def test_check_win_horizontal_7_8_9_all_O():
+    board = {7: 'O', 8: 'O', 9: 'O', 1: 'O', 2: 'O', 3: 'O', 4: 'O', 5: 'O', 6: 'O'}
+    assert check_win(board) == True
+
+def test_check_win_vertical_1_4_7_all_X():
+    board = {1: 'X', 4: 'X', 7: 'X', 2: 'X', 3: 'X', 5: 'X', 6: 'X', 8: 'X', 9: 'X'}
+    assert check_win(board) == True
+
+def test_check_win_vertical_1_4_7_all_O():
+    board = {1: 'O', 4: 'O', 7: 'O', 2: 'O', 3: 'O', 5: 'O', 6: 'O', 8: 'O', 9: 'O'}
+    assert check_win(board) == True

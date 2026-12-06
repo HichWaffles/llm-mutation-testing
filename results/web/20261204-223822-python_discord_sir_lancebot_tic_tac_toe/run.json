@@ -1,0 +1,169 @@
+{
+  "created": 1796420302.0894945,
+  "rounds": 2,
+  "until_no_gain": false,
+  "max_rounds": 6,
+  "tools": [
+    "mutmut",
+    "cosmic-ray"
+  ],
+  "status": "done",
+  "model": "ollama/hf.co/mradermacher/UTRL-4B-GGUF:Q4_K_M",
+  "completed_rounds": [
+    0,
+    1,
+    2
+  ],
+  "id": "20261204-223822-python_discord_sir_lancebot_tic_tac_toe",
+  "mode": "project",
+  "name": "python_discord_sir_lancebot_tic_tac_toe",
+  "source": "https://github.com/python-discord/sir-lancebot",
+  "subdir": "bot/exts/fun/tic_tac_toe.py",
+  "python": "3.13",
+  "started": 1796450110.6551583,
+  "root": "/home/hicc/work/ltm/projects/python-discord-sir-lancebot-9d6933",
+  "scope": "bot/exts/fun/tic_tac_toe.py",
+  "sha": "da7d84d55df24a08d9282b08d36188de200fc595",
+  "env_set": [
+    "CLIENT_TOKEN"
+  ],
+  "skipped_files": [],
+  "import_failures": {},
+  "target_list": [
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "check_win",
+      "lineno": 17,
+      "end_lineno": 33
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.__init__",
+      "lineno": 39,
+      "end_lineno": 42
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.get_move",
+      "lineno": 44,
+      "end_lineno": 64
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Player.__str__",
+      "lineno": 66,
+      "end_lineno": 68
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.__init__",
+      "lineno": 74,
+      "end_lineno": 76
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.get_move",
+      "lineno": 78,
+      "end_lineno": 98
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "AI.__str__",
+      "lineno": 100,
+      "end_lineno": 102
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.__init__",
+      "lineno": 108,
+      "end_lineno": 131
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.get_confirmation",
+      "lineno": 133,
+      "end_lineno": 176
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.add_reactions",
+      "lineno": 178,
+      "end_lineno": 182
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.format_board",
+      "lineno": 184,
+      "end_lineno": 190
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "Game.play",
+      "lineno": 192,
+      "end_lineno": 231
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "is_channel_free",
+      "lineno": 234,
+      "end_lineno": 238
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "is_requester_free",
+      "lineno": 241,
+      "end_lineno": 247
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.__init__",
+      "lineno": 253,
+      "end_lineno": 254
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.tic_tac_toe",
+      "lineno": 256,
+      "end_lineno": 291
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.tic_tac_toe_logs",
+      "lineno": 293,
+      "end_lineno": 314
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "TicTacToe.show_tic_tac_toe_board",
+      "lineno": 316,
+      "end_lineno": 333
+    },
+    {
+      "file": "bot/exts/fun/tic_tac_toe.py",
+      "module": "bot.exts.fun.tic_tac_toe",
+      "qualname": "setup",
+      "lineno": 336,
+      "end_lineno": 338
+    }
+  ],
+  "graph": "langgraph",
+  "finished": 1796568793.570467
+}
