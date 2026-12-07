@@ -53,6 +53,7 @@ class SuiteState(TypedDict, total=False):
     vtries: int            # verifier attempts so far
     vran: int              # lines of the function the kept file runs
     vproblems: list
+    vfails: str | None     # why the verifier's last file was not kept, for its next try (2026-12-07)
 
 
 def _suite_graph(ctx: dict):
@@ -146,6 +147,8 @@ def _suite_graph(ctx: dict):
         ran, total = verify.executed(ctx["python"], ctx["src"], ctx["suite_dir"], ctx["fname"], v["file"], v["a"], v["b"]) \
             if ok else (0, 0)
         probs = verify.problems(meta.get("status"), code, v["func"], v["is_async"], ran, total, v["a"], v["b"])
+        if probs and s.get("vfails"):
+            probs = probs + [s["vfails"]]
         meta.setdefault("verify", []).append({"try": tries, "ran": ran, "total": total, "problems": probs})
         progress("generate", step=f"checked: {ran} of {total} lines run", agent="checker")
         if not probs or tries >= verify.MAX_VERIFY:
@@ -166,21 +169,24 @@ def _suite_graph(ctx: dict):
             return {"vtries": verify.MAX_VERIFY, "step": s["step"] + 1}
         temp = COOL if tries == 1 else WARM
         progress("generate", step=f"verify {tries}", agent="verifier")
-        resp = llm.chat(messages, temperature=temp, repeat_penalty=ANTI_LOOP if temp == WARM else None)
+        resp = llm.chat(messages, temperature=temp, max_tokens=verify.answer_cap(messages),
+                        repeat_penalty=ANTI_LOOP if temp == WARM else None)
         log.append({"step": s["step"], "request": messages, "reply": resp["content"], "temperature": temp, "agent": "verifier"})
         rec.update({"usage": resp["usage"], "seconds": resp["seconds"], "finish_reason": resp["finish_reason"],
                     "temperature": temp})
         new = extract_code(resp["content"])
-        out = {"vtries": tries, "step": s["step"] + 1}
+        out = {"vtries": tries, "step": s["step"] + 1, "vfails": None}
         if new is None:
             meta["steps"].append({**rec, "result": "no_parseable_code"})
-            return out
+            return {**out, "vfails": verify.CUT_OFF}
         suite_dir, fname = ctx["suite_dir"], ctx["fname"]
         write_suite(suite_dir, new, fname)
+        errors = None
         for _ in range(3):                 # its failing tests are dropped, as the pruner does
             res = run_suite(ctx["python"], ctx["src"], suite_dir)
             if res["exit"] == 0 or res["collection_error"]:
                 break
+            errors = errors or _trim(res["output"])
             names = test_names([f for f in res["failing"] if f.split("::")[0].endswith(fname)])
             if not names:
                 break
@@ -199,7 +205,15 @@ def _suite_graph(ctx: dict):
                          "tokens": sum(st["usage"].get("total_tokens", 0) for st in meta["steps"]),
                          "seconds": round(time.time() - ctx["t0"], 1)})
             return {**out, "code": new}
-        rec["result"] = "not kept: " + ("it fails" if not passes else f"runs {ran} lines, no more than before")
+        left = verify.count_tests(new)
+        rec["tests_left"] = left
+        # Before 2026-12-07 a file whose tests all failed and were dropped was logged as "runs 0 lines".
+        rec["result"] = "not kept: " + ("all its tests failed on the reference code and were dropped" if not left else
+                                        "it fails" if not passes else f"runs {ran} lines, no more than before")
+        if errors and (not passes or not left):
+            out["vfails"] = verify.failed_rewrite(errors)
+        elif res["collection_error"]:
+            out["vfails"] = verify.failed_rewrite(_trim(res["output"]))
         meta["steps"].append(rec)
         if prev is not None:               # back to the file the checker looked at
             write_suite(suite_dir, prev, fname)

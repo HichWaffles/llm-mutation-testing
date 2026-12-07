@@ -18,13 +18,49 @@ from pathlib import Path
 from runner import suite_env
 
 MAX_VERIFY = 3          # verifier attempts per function (the repairer's limit is also 3)
+# The verifier's answer cap (Ollama). UTRL-4B writes its reasoning as plain text before the code; under the usual
+# 3,000-token cap 10 of the 41 answers for tic_tac_toe's flagged functions stopped mid-code (2026-12-07).
+VERIFY_MAX_OUTPUT = 6000
 
 HINTS = """How to make a test really run the function:
 - `await` every async function or method you call; calling it without `await` runs none of its code.
 - Don't wrap the call in `pytest.raises(Exception)`: that also passes when the call crashes before doing \
 anything. Use `pytest.raises(SomeError)` only where the code is meant to raise that error.
 - Assert on what the function returns, sends or changes; a test with no assert checks nothing.
+- Anything the code awaits on a mock (`bot.add_cog`, `ctx.send`, ...) must be an `AsyncMock`: a plain `MagicMock` can't be awaited.
+- Import the project's own classes and constants (e.g. `Emojis`) from the code under test. Don't redefine them in the test file: the code keeps using the real ones, so made-up values never match.
+- Think briefly, then write the whole file. An answer that runs out of room before the end of the ```python block is lost.
 """
+
+
+def answer_cap(messages: list[dict]) -> int | None:
+    """Room for the verifier's answer: VERIFY_MAX_OUTPUT, or what the context window leaves. None off Ollama
+    (the cloud backend sizes answers itself)."""
+    import llm
+    if llm.BACKEND != "ollama":
+        return None
+    return min(VERIFY_MAX_OUTPUT, llm.OLLAMA_NUM_CTX - llm.estimate_tokens(messages) - 200)
+
+
+def count_tests(code: str) -> int:
+    """Test functions in a file (0 if it doesn't parse)."""
+    try:
+        tree = ast.parse(code)
+    except SyntaxError:
+        return 0
+    return sum(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) and n.name.startswith("test")
+               for n in ast.walk(tree))
+
+
+def failed_rewrite(errors: str) -> str:
+    """What the next try is told when every test of the last rewrite failed on the reference code."""
+    return ("Your last rewrite was not kept: every one of its tests FAILED on the reference code, so all were "
+            "dropped. Fix the causes below (wrong call, missing AsyncMock, made-up constants, ...):\n"
+            f"```\n{errors.strip()}\n```")
+
+
+CUT_OFF = ("Your last answer had no complete ```python block: it ran out of room before the code ended. "
+           "Keep the reasoning short and return the whole file.")
 
 
 def body_range(src: Path, file: str, start: int, end: int) -> tuple[int, int]:
@@ -55,12 +91,12 @@ def executed(python, src: Path, suite_dir: Path, fname: str, file: str, a: int, 
                    cwd=suite_dir, env=env, capture_output=True, text=True, timeout=300)
     try:
         data = json.loads((work / "cov.json").read_text())
-    except (OSError, ValueError):
-        return 0, 0
+    except (OSError, ValueError):         # no data at all: the module was never imported
+        return 0, b - a + 1
     d = next((v for k, v in data.get("files", {}).items() if Path(k).resolve() == target), None)
     shutil.rmtree(work, ignore_errors=True)
-    if d is None:
-        return 0, 0
+    if d is None:                 # the file never imported the module: none of its lines ran (2026-12-07;
+        return 0, b - a + 1       # before, "0 of 0 lines" let such a file through the checker)
     run = [l for l in d["executed_lines"] if a <= l <= b]
     miss = [l for l in d["missing_lines"] if a <= l <= b]
     return len(run), len(run) + len(miss)
