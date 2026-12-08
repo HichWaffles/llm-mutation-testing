@@ -40,6 +40,7 @@ export function describe(e: RunEvent): string | null {
       return `${r}${tool}: ${step ?? ""} ${Object.entries(rest).map(([k, v]) => `${k}=${v}`).join(" ")}`;
     }
     case "round_done": return `${r}measured: line ${pct(e.line)}, branch ${pct(e.branch)}, mutmut ${pct(e.mutmut)}, Cosmic Ray ${pct(e.cosmic_ray)}`;
+    case "possible_bugs": return `${r}judge: ${e.count} failing test${e.count === 1 ? "" : "s"} point at a bug in the code`;
     case "done": return "done";
     case "failed": return `failed: ${e.error}`;
   }

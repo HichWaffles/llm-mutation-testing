@@ -89,7 +89,7 @@ def _reserve(tokens: int) -> None:
 
 
 def chat(messages: list[dict], *, temperature: float = 0.2, max_tokens: int | None = None,
-         reasoning_effort: str = "medium", retries: int = 8, repeat_penalty: float | None = None) -> dict:
+         reasoning_effort: str = os.environ.get("GROQ_REASONING", "medium"), retries: int = 8, repeat_penalty: float | None = None) -> dict:
     """Return {"content", "usage", "model", "seconds", "finish_reason"}."""
     if BACKEND == "ollama":
         return _ollama_chat(messages, temperature=temperature, max_tokens=max_tokens, retries=retries,

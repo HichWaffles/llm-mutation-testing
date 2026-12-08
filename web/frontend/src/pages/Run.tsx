@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { diffLines } from "diff";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useParams } from "react-router-dom";
-import { api, type BugInfo, type Measure, type Round, type RunView } from "../api";
+import { api, type BugInfo, type Measure, type PossibleBug, type Round, type RunView } from "../api";
 import { TrendChart } from "../components/charts";
 import { CodeLines } from "../components/Code";
 import { Delta, ErrorText, Eyebrow, Hint, Panel, Segmented, SelectField, Stat, StatusPill, TabPanel, Tabs, Verdict } from "../components/ui";
@@ -50,6 +50,9 @@ export default function Run() {
 
       {q.data.bug && <TheBug bug={q.data.bug} rounds={measured} />}
 
+      <PossibleBugs bugs={rounds.find(r => r.round === 0)?.meta?.possible_bugs ?? []} />{run.mode === "code" && rounds.find(r => r.round === 0)?.meta?.status === "ok" && !(rounds.find(r => r.round === 0)?.meta?.possible_bugs ?? []).length &&
+        <Hint>No test pointed at a bug in this code.</Hint>}
+
       {live && <Live run={q.data} events={events} />}
 
       {cur ? (
@@ -82,6 +85,34 @@ export default function Run() {
         </>
       ) : !live && <Hint>No round of this run has been measured.</Hint>}
     </div>
+  );
+}
+
+// ------------------------------------------------------------------ possible bugs (judge agent, pasted code)
+
+function PossibleBugs({ bugs }: { bugs: PossibleBug[] }) {
+  if (!bugs.length) return null;
+  return (
+    <Panel className="border-crit/40 p-4">
+      <Eyebrow className="mb-1">Possible bugs in your code</Eyebrow>
+      <p className="mb-3 text-[13px] text-ink-2">
+        {bugs.length === 1 ? "This test fails" : `These ${bugs.length} tests fail`} on your code, and the judge agent says the code is wrong, not the test.
+        {" "}{bugs.length === 1 ? "It is" : "They are"} kept out of the mutation scores, which need a suite that passes.
+      </p>
+      <div className="flex flex-col gap-3">
+        {bugs.map(b => (
+          <div key={b.test} className="rounded-lg border border-line bg-surface">
+            <div className="flex flex-wrap items-baseline gap-x-3 border-b border-line px-3 py-2">
+              <span className="font-mono text-[13px] font-semibold">{b.test}</span>
+              <span className="text-[13px] text-ink-2">{b.reason}</span>
+            </div>
+            <div className="grid gap-0 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+              <div className="overflow-auto"><CodeLines code={b.source} /></div>
+              <pre className="overflow-auto whitespace-pre-wrap border-t border-line bg-surface-2 px-3 py-2 font-mono text-xs text-crit md:border-l md:border-t-0">{b.failure}</pre>
+            </div>
+          </div>))}
+      </div>
+    </Panel>
   );
 }
 
@@ -288,6 +319,7 @@ function Tests({ cur, prev }: { cur: Round; prev: Round | null }) {
   return (
     <div className="flex flex-col gap-3">
       <Hint>{cur.round === 0 ? "The baseline suite the model wrote, after repairs." : `What round ${cur.round} added to round ${cur.round - 1}. Earlier files stay as they were.`}
+        {(cur.meta?.possible_bugs ?? []).length > 0 && <> Taken out because they point at a bug in the code (see Possible bugs): <span className="font-mono">{cur.meta!.possible_bugs!.map(b => b.test).join(", ")}</span>.</>}
         {pruned.length > 0 && <> Removed because they failed on the reference code: <span className="font-mono">{pruned.join(", ")}</span>.</>}</Hint>
       {Object.entries(cur.tests).map(([name, code]) => {
         const old = before[name];

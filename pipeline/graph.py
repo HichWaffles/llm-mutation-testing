@@ -30,6 +30,7 @@ from typing import Any, Callable, TypedDict
 
 from langgraph.graph import END, StateGraph
 
+import judge
 import llm
 import prompts
 import verify
@@ -54,6 +55,8 @@ class SuiteState(TypedDict, total=False):
     vran: int              # lines of the function the kept file runs
     vproblems: list
     vfails: str | None     # why the verifier's last file was not kept, for its next try (2026-12-07)
+    best: str              # the file where the most tests ran (pasted code: the pruner falls back to it)
+    best_n: int
 
 
 def _suite_graph(ctx: dict):
@@ -105,16 +108,32 @@ def _suite_graph(ctx: dict):
         rec.update({k: res[k] for k in ("passed", "failed", "errors", "collection_error")})
         meta["steps"].append(rec)
         progress("generate", step="ran tests", passed=res["passed"], failed=res["failed"] + res["errors"], agent="executor")
+        changed = {}
+        if ctx.get("judge") and res["exit"] != 0 and not res["collection_error"]:
+            # Pasted code: the judge sees failing tests BEFORE the repairer, which would otherwise rewrite or
+            # delete the tests that expose a bug. Tests it says found a bug are set aside; the rest get repaired.
+            names = sorted(test_names([f for f in res["failing"] if f.split("::")[0].endswith(ctx["fname"])]))
+            found = judge.review(ctx["context"], code, names, res["output"], meta=meta, log=log,
+                                 step=s["step"], progress=progress, too_big=_too_big)
+            if found:
+                code = remove_tests(code, {f["test"] for f in found})
+                write_suite(ctx["suite_dir"], code, ctx["fname"])
+                res = run_suite(ctx["python"], ctx["src"], ctx["suite_dir"])
+                changed = {"code": code}
+        ran_n = res["passed"] + res["failed"]
+        best = {"best": code, "best_n": ran_n} if not res["collection_error"] and ran_n >= s.get("best_n", 1) else {}
+        best.update(changed)
         if res["exit"] == 0:
-            return {"route": "pruner"}
+            return {"route": "pruner", **best}
         if res["passed"] == 0 and rec.get("finish_reason") == "loop":
             # Nothing passes and the file is what was left of a loop: a fresh file from the writer, warmer.
             rec["next"] = "fresh"
-            return {"messages": s["first_messages"], "temp": WARM, "route": "writer"}
+            return {"messages": s["first_messages"], "temp": WARM, "route": "writer", **best}
         fails = _trim(res["output"])
         rc = ctx["repair_context"]
-        return {"messages": prompts.repair_messages(rc(code, fails) if rc else ctx["context"], code, fails),
-                "route": "repairer"}
+        repair = judge.repair_messages if ctx.get("judge") else prompts.repair_messages
+        return {"messages": repair(rc(code, fails) if rc else ctx["context"], code, fails),
+                "route": "repairer", **best}
 
     def pruner(s: SuiteState) -> dict:
         code = s.get("code")
@@ -122,6 +141,22 @@ def _suite_graph(ctx: dict):
             meta["status"] = "no_code"
             return {"route": "checker" if ctx.get("verify") else "end"}
         suite_dir, fname = ctx["suite_dir"], ctx["fname"]
+        if ctx.get("judge"):               # pasted code: a failing test may have found a bug (judge.py)
+            res = run_suite(ctx["python"], ctx["src"], suite_dir)
+            if (res["collection_error"] or res["passed"] + res["failed"] == 0) and s.get("best") \
+                    and s["best"] != code:     # a later repair broke the file: back to the best one that ran
+                code = s["best"]
+                meta["steps"].append({"step": s["step"], "kind": "revert", "agent": "pruner",
+                                      "result": f"back to the file where {s['best_n']} tests ran", "usage": {}})
+                write_suite(suite_dir, code, fname)
+                res = run_suite(ctx["python"], ctx["src"], suite_dir)
+            if res["exit"] != 0 and not res["collection_error"]:
+                names = sorted(test_names([f for f in res["failing"] if f.split("::")[0].endswith(fname)]))
+                found = judge.review(ctx["context"], code, names, res["output"], meta=meta, log=log,
+                                     step=s["step"], progress=progress, too_big=_too_big)
+                if found:
+                    code = remove_tests(code, {f["test"] for f in found})
+                    write_suite(suite_dir, code, fname)
         for _ in range(3):                 # remove what still fails on the reference code
             res = run_suite(ctx["python"], ctx["src"], suite_dir)
             if res["exit"] == 0 or res["collection_error"]:
@@ -162,7 +197,7 @@ def _suite_graph(ctx: dict):
         old = prev if meta.get("status") == "ok" else None
         rc = ctx["repair_context"]
         text = rc(old or "", "\n".join(s["vproblems"])) if rc else ctx["context"]
-        messages = verify.verify_messages(prompts.SYSTEM, text, old, s["vproblems"], v["hints"])
+        messages = verify.verify_messages(ctx.get("system", prompts.SYSTEM), text, old, s["vproblems"], v["hints"])
         rec = {"step": s["step"], "kind": "verify", "agent": "verifier", "try": tries}
         if _too_big(messages):
             meta["steps"].append({**rec, "usage": {}, "result": "request too large for the model's window; stopped"})
@@ -257,16 +292,20 @@ def _verify_target(targets, src, meta: dict, hints: str) -> dict | None:
 def generate_suite_graph(context: str, targets, python, src, suite_dir, meta: dict,
                          progress=lambda *a, **k: None, *, user_prompt: str | None = None,
                          fname: str = "test_generated.py", repair_context=None,
-                         verify_tests: bool = False, hints: str = "") -> tuple[str | None, list]:
+                         verify_tests: bool = False, hints: str = "", judge_bugs: bool = False) -> tuple[str | None, list]:
     """generate.generate_suite, run as the suite graph. Same arguments, same meta, same (code, log).
-    verify_tests=True adds the checker and verifier after the pruner (hints: extra calling instructions)."""
+    verify_tests=True adds the checker and verifier after the pruner (hints: extra calling instructions).
+    judge_bugs=True (pasted code): the code may be wrong; the judge sorts failing tests into wrong tests and
+    possible bugs (meta['possible_bugs'])."""
     meta.setdefault("steps", []); meta.setdefault("pruned", [])
     meta["graph"] = "langgraph"
-    first = [{"role": "system", "content": prompts.SYSTEM},
+    system = judge.SYSTEM if judge_bugs else prompts.SYSTEM
+    first = [{"role": "system", "content": system},
              {"role": "user", "content": user_prompt or prompts.generate_prompt(context, targets)}]
     log: list = []
     ctx = {"meta": meta, "log": log, "progress": progress, "python": python, "src": src, "suite_dir": suite_dir,
            "fname": fname, "context": context, "repair_context": repair_context, "t0": time.time(),
+           "judge": judge_bugs, "system": system,
            "verify": _verify_target(targets, src, meta, hints) if verify_tests else None}
     out = _suite_graph(ctx).invoke({"messages": first, "first_messages": first, "code": None, "temp": COOL, "step": 0},
                                    {"recursion_limit": RECURSION_LIMIT})

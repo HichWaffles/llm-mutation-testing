@@ -20,9 +20,10 @@ export interface Measure {
 export interface Step { kind?: string; step?: number; result?: string; passed?: number; failed?: number; errors?: number; seconds?: number; usage?: { prompt_tokens?: number; completion_tokens?: number; total_tokens?: number } }
 export interface Survivor { sid: string; diff: string; function?: string; ids: Record<string, string[]> }
 export interface Batch { file: string; survivors: string[]; status?: string; tests_added?: number; pruned?: string[]; steps: Step[] }
+export interface PossibleBug { test: string; source: string; failure: string; reason: string }
 export interface RoundMeta {
   round: number; model?: string; status?: string; tokens?: number; seconds?: number;
-  steps?: Step[]; pruned?: string[];
+  steps?: Step[]; pruned?: string[]; possible_bugs?: PossibleBug[];
   survivors_sent?: number; survivors?: Survivor[]; batches?: Batch[]; equivalent?: { sid: string; reason: string }[];
   tests_added?: number; feedback?: string[]; coverage_gaps_sent?: string;
 }

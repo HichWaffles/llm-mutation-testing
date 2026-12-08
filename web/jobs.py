@@ -400,8 +400,10 @@ def _execute(run_id: str) -> None:
 
     plan = {"parts": None, "part_context": None}
     # Dashboard runs add the checker + verifier agents to each suite (one function per request in project runs).
+    # Pasted code may itself be wrong: the judge agent sorts failing tests into wrong tests and possible bugs.
     suite_fn = functools.partial(graph.generate_suite_graph, verify_tests=True,
-                                 hints=DISCORD_HINTS if is_project else "") if graph else generate_suite
+                                 hints=DISCORD_HINTS if is_project else "",
+                                 judge_bugs=run["mode"] == "code") if graph else generate_suite
 
     def write_round0() -> None:
         """Agents writer + repairer: the baseline suite (round 0)."""
@@ -424,6 +426,9 @@ def _execute(run_id: str) -> None:
                                  progress=lambda ev, **d: say("progress", round=0, tool=ev, **d))
         (r0 / "meta.json").write_text(json.dumps(meta, indent=2))
         (r0 / "conversation.json").write_text(json.dumps(log, indent=2, ensure_ascii=False))
+        if meta.get("possible_bugs"):
+            say("possible_bugs", round=0, count=len(meta["possible_bugs"]),
+                tests=[b["test"] for b in meta["possible_bugs"]])
         if code is None or meta.get("status") != "ok":
             raise RuntimeError(f"baseline generation ended with status {meta.get('status')}")
         for f in (suites / "round0").glob("test_*.py"):
