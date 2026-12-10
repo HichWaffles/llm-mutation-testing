@@ -1,6 +1,6 @@
 """Bonus: fault localization. Spectrum-based (Tarantula, Ochiai) against the model, on the same cases.
 
-Agreed 2026-11-24:
+Design:
   - bugs: real BugsInPy bugs our final suite catches (fails on buggy, passes on fixed), plus injected bugs:
     mutants our final suite kills, applied one at a time to the fixed code (known faulty line)
   - spectrum: our final generated suite, per test (pass/fail) and per line (which tests execute it)

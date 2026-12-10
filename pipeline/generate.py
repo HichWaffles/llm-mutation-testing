@@ -74,7 +74,7 @@ def generate_round0(project: str, bug_id: int, python_version: str, force: bool 
     meta_path = out_dir / "round0" / "meta.json"
     if meta_path.exists() and not force:
         old = json.loads(meta_path.read_text())
-        if old.get("status") not in ("error", "too_large"):    # too_large: long targets are chunked since 2026-11-26
+        if old.get("status") not in ("error", "too_large"):    # too_large: retried, long targets are now tested in parts
             return old
     if not (bug.dir / "fixed").exists():
         checkout(bug, "fixed")
@@ -144,8 +144,8 @@ def _test_names_in(code: str) -> list[str]:
 
 def _too_big(messages) -> bool:
     """A request the local model's window can't hold with room for an answer (Ollama only; Groq's is larger)."""
-    # Same limit as llm._ollama_chat (2026-11-27: this said NUM_CTX - 1200 while the chat refused above
-    # NUM_CTX - 1700, so youtube-dl-2's 6,888-token repair passed here and then failed the whole bug).
+    # Must be the same limit as llm._ollama_chat: a looser check here lets a request through that the chat
+    # then refuses, which fails the whole bug (youtube-dl-2's 6,888-token repair).
     return llm.BACKEND == "ollama" and llm.estimate_tokens(messages) > llm.ollama_prompt_limit()
 
 

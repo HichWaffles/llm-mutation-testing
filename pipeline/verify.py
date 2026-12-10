@@ -1,4 +1,4 @@
-"""The verifier agent's checks (2026-12-04): does a passing suite actually run the code it is meant to test?
+"""The verifier agent's checks: does a passing suite actually run the code it is meant to test?
 
 Found on the Discord bot: 16 tests for the .uwu command passed in every round while running 0 of its 19 lines.
 They called the command object the wrong way (TypeError before line 1, hidden by pytest.raises(Exception)),
@@ -19,7 +19,7 @@ from runner import suite_env
 
 MAX_VERIFY = 3          # verifier attempts per function (the repairer's limit is also 3)
 # The verifier's answer cap (Ollama). UTRL-4B writes its reasoning as plain text before the code; under the usual
-# 3,000-token cap 10 of the 41 answers for tic_tac_toe's flagged functions stopped mid-code (2026-12-07).
+# 3,000-token cap 10 of the 41 answers for tic_tac_toe's flagged functions stopped mid-code.
 VERIFY_MAX_OUTPUT = 6000
 
 HINTS = """How to make a test really run the function:
@@ -95,8 +95,8 @@ def executed(python, src: Path, suite_dir: Path, fname: str, file: str, a: int, 
         return 0, b - a + 1
     d = next((v for k, v in data.get("files", {}).items() if Path(k).resolve() == target), None)
     shutil.rmtree(work, ignore_errors=True)
-    if d is None:                 # the file never imported the module: none of its lines ran (2026-12-07;
-        return 0, b - a + 1       # before, "0 of 0 lines" let such a file through the checker)
+    if d is None:                 # the file never imported the module: none of its lines ran
+        return 0, b - a + 1       # ("0 of 0 lines" would let it through the checker)
     run = [l for l in d["executed_lines"] if a <= l <= b]
     miss = [l for l in d["missing_lines"] if a <= l <= b]
     return len(run), len(run) + len(miss)

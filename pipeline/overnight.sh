@@ -5,9 +5,6 @@
 cd "$(dirname "$0")/.."
 stamp() { echo "== $(date '+%F %T') $*"; }
 
-stamp "waiting for the model trial to finish"
-while pgrep -f "pipeline/trial.sh" > /dev/null; do sleep 30; done
-
 # The Groq suites stay on disk under another name; this run starts from nothing.
 if [ -d results/suites ] && [ ! -d results/suites_groq ]; then
   stamp "keeping the Groq suites in results/suites_groq"

@@ -1,4 +1,4 @@
-"""A whole project as the system under test (agreed 2026-12-02; first one: python-discord/sir-lancebot).
+"""A whole project as the system under test (used for python-discord/sir-lancebot).
 
 Input: a folder on this machine or a Git URL (cloned under WORK/projects/<slug>), plus an optional subfolder.
   1. snapshot  the HEAD commit is copied out (git archive), so the run never sees uncommitted edits

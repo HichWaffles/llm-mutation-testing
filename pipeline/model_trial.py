@@ -1,7 +1,7 @@
 """Which local model writes the best baseline suites? Round 0 only, same bugs, same prompts.
 
 The model comes from the environment (LLM_BACKEND=ollama OLLAMA_MODEL=...), so run once per model:
-  LLM_BACKEND=ollama OLLAMA_URL=http://172.26.176.1:11434 OLLAMA_MODEL=qwen2.5-coder:3b \
+  LLM_BACKEND=ollama OLLAMA_URL=http://127.0.0.1:11434 OLLAMA_MODEL=qwen2.5-coder:3b \
       python3 pipeline/model_trial.py --bugs tqdm-3,tqdm-9,youtube-dl-3,youtube-dl-12
 Writes results/model_trial/<model>/<bug>/{test_generated.py, meta.json, measure.json}.
 Measured with mutmut only (plus coverage and the real-bug check) to keep the trial short.

@@ -1,4 +1,4 @@
-"""The agents as LangGraph graphs (2026-12-03).
+"""The agents as LangGraph graphs.
 
 Two graphs, both built from the pipeline's own steps:
 
@@ -8,7 +8,7 @@ Two graphs, both built from the pipeline's own steps:
            fails   v  |  repaired code  v  |  a file that runs more of the function
                  repairer            verifier
       repairer: at most MAX_REPAIRS times; a looping answer goes back to the writer, warmer.
-      checker/verifier (2026-12-04, dashboard runs): tests that pass without running the function (never called,
+      checker/verifier (dashboard runs): tests that pass without running the function (never called,
       not awaited, `pass`, errors swallowed by pytest.raises(Exception)) go back to the verifier, at most
       verify.MAX_VERIFY times; its file is kept only if it passes and runs more of the function.
 
@@ -54,7 +54,7 @@ class SuiteState(TypedDict, total=False):
     vtries: int            # verifier attempts so far
     vran: int              # lines of the function the kept file runs
     vproblems: list
-    vfails: str | None     # why the verifier's last file was not kept, for its next try (2026-12-07)
+    vfails: str | None     # why the verifier's last file was not kept, for its next try
     best: str              # the file where the most tests ran (pasted code: the pruner falls back to it)
     best_n: int
 
@@ -242,7 +242,6 @@ def _suite_graph(ctx: dict):
             return {**out, "code": new}
         left = verify.count_tests(new)
         rec["tests_left"] = left
-        # Before 2026-12-07 a file whose tests all failed and were dropped was logged as "runs 0 lines".
         rec["result"] = "not kept: " + ("all its tests failed on the reference code and were dropped" if not left else
                                         "it fails" if not passes else f"runs {ran} lines, no more than before")
         if errors and (not passes or not left):

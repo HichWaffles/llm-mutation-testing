@@ -25,7 +25,7 @@ BASE_PACKAGES = ["pytest", "coverage", "hypothesis", "mutmut", "cosmic-ray"]
 # Extra packages a project's own tests import. Filled in from experiments, not guessed.
 PROJECT_PACKAGES: dict[str, list[str]] = {
     # Optional dependencies the code under test imports (found by scanning the target modules'
-    # imports, 2026-11-24). Python 2 fallbacks (urllib2, cookielib, ...) and msvcrt are not needed.
+    # imports). Python 2 fallbacks (urllib2, cookielib, ...) and msvcrt are not needed.
     "youtube-dl": ["xattr"],
     # Old tqdm tests import nose (with_setup, SkipTest, assert_raises, eq_). nose itself is broken on
     # Python >= 3.10; pynose is its maintained fork. pytest 8 dropped nose-style setup, hence < 8.

@@ -162,7 +162,7 @@ def mutmut_patterns(t: Target) -> str:
 
 
 # mutmut first runs the suite on its own rewritten copy of the code (every function goes through a
-# "trampoline"). A test can pass on the real code and still fail there (2026-11-26, youtube-dl-15: a
+# "trampoline"). A test can pass on the real code and still fail there (youtube-dl-15: a
 # Hypothesis test of js_to_json failed on '00' only inside mutmut), and then mutmut refuses to test any
 # mutant. Such tests are set aside for mutmut only (named in the result), and mutmut is run again.
 _MUTMUT_CLEAN_FAILED = ("failed to collect stats. runner returned", "Failed to run clean test")

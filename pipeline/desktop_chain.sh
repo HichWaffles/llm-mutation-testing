@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# The rest of the experiment on the desktop (moved there 2026-11-25): rounds 1-2 for every bug with a round-0
-# suite; then (since 2026-11-26) round 0 for the long targets, tested in parts (pipeline/chunks.py), and their
+# The experiment after round 0: rounds 1-2 for every bug with a round-0
+# suite; then round 0 for the long targets, tested in parts (pipeline/chunks.py), and their
 # rounds; then fault localization. Every step skips what is already done, so a relaunch resumes where it stopped.
-# Started by desktop_launch.sh (the SCAFO supervisor's launcher for the queue job "ltm").
 cd "$(dirname "$0")/.."
 LOG=results/logs/desktop_run.log
 echo "== $(date '+%F %T') rounds 1-2" >> $LOG

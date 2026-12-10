@@ -1,4 +1,4 @@
-"""Real bugs caught round by round, for project runs made before the check ran after every round (2026-12-04).
+"""Real bugs caught round by round, for project runs made before the check ran after every round.
 
 Those runs checked the project's past bug fixes once, on the final suite (history.json). The suites of the
 earlier rounds are saved (results/web/<run>/round<N>/test_*.py, each round holding the whole suite so far), so

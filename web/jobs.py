@@ -238,7 +238,7 @@ PROJECTS = WORK / "projects"           # clones of Git URLs
 ASYNC_NOTE = ("\nIf the function is `async`, write `async def test_...` tests (pytest-asyncio runs them). "
               "Build Discord objects (context, message, member, channel, bot) with unittest.mock.MagicMock / AsyncMock "
               "and assert on what the function returns or sends; never connect to Discord or the network.\n")
-# The verifier agent's extra instructions for project runs (2026-12-04): how to really call a discord.py command.
+# The verifier agent's extra instructions for project runs: how to really call a discord.py command.
 DISCORD_HINTS = """- A method under `@commands.command` (discord.py) is a Command object, not a plain method. Build the cog \
 yourself (`cog = MyCog(MagicMock())`) and call the function inside the command: \
 `await MyCog.my_command.callback(cog, ctx, ...)`.
@@ -484,7 +484,7 @@ def _execute(run_id: str) -> None:
 
 def _check_history(run: dict, src: Path, targets: list[Target], python: Path, suite: Path, say,
                    rnd: int | None = None) -> dict:
-    """Real bugs from the project's own past (agreed 2026-12-02): each fix commit is reverted onto HEAD;
+    """Real bugs from the project's own past: each fix commit is reverted onto HEAD;
     caught = the suite passes on HEAD and fails with the fix reverted. Saved as round<rnd>/history.json
     (history.json when rnd is None)."""
     root = Path(run["root"])

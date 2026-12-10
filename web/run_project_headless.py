@@ -1,4 +1,4 @@
-"""Run one project run without the web server (2026-12-02: the Discord bot on Kaggle's GPUs).
+"""Run one project run without the web server (for example on a remote GPU).
 
 Does exactly what the dashboard's "Folder or Git repo" mode does (jobs.create_run + jobs._execute) and writes the
 normal results/web/<run id>/ folder, which can be copied into the desktop's results/web/ to appear on the dashboard.

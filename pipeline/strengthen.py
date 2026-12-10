@@ -24,7 +24,7 @@ import prompts
 from generate import ANTI_LOOP, COOL, WARM, _too_big, extract_code
 from runner import CONFTEST, remove_tests, run_suite, test_names
 
-FEED_COVERAGE = os.environ.get("LTM_FEED_COVERAGE", "true").lower() == "true"   # agreed 2026-11-24
+FEED_COVERAGE = os.environ.get("LTM_FEED_COVERAGE", "true").lower() == "true"   # also send uncovered lines and branches
 MAX_PER_BATCH = 10       # more mutants in one request means an answer too long for the output cap
 PROMPT_BUDGET = 3800     # tokens of prompt per batch; the rest of the 8k/min goes to the answer
 MAX_OUTPUT = 3000

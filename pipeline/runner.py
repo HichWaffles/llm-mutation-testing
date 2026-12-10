@@ -14,7 +14,7 @@ settings.register_profile("ltm", derandomize=True, deadline=None, max_examples=5
                           database=None, suppress_health_check=list(HealthCheck))
 settings.load_profile("ltm")
 
-# Async code under test (2026-12-02, Discord bots): `async def test_...` runs under pytest-asyncio when the env
+# Async code under test (Discord bots): `async def test_...` runs under pytest-asyncio when the env
 # has it (project runs install it). Without the plugin nothing changes.
 try:
     import inspect as _inspect
